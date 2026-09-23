@@ -1,0 +1,75 @@
+    Tema 7: LÍMITES DE FUNCIONES                            Defini ión formal de límite                 126
+
+
+
+    Para ello, quizá sería onveniente al ular separadamente el límite:
+
+
+                          lı́m         g(x)h(x) = [1∞ ] = ek ,   siendo k =    lı́m    h(x)[g(x) − 1]
+                        x→a,±∞                                                x→a,±∞
+
+
+
+
+          Ejemplo 7.164
+
+                               x−1
+                                  1
+                      2x + 1                          1   √
+           lı́m                          = 1±∞ = ek = e 3 = 3 e
+           x→1         x+2
+                                                   
+                     1     2x + 1             1   x−1           1    1
+           k = lı́m               − 1 = lı́m            = lı́m     =
+               x→1 x − 1   x+2          x→1  x−1 x+2      x→1  x+2   3
+
+                               1−x 2
+
+                      x+1          x                      1
+           lı́m                          = 1−∞ = ek = e−1 =
+           x→∞         x                                    e
+                                                 
+                    1 − x2 x + 1            1 − x2 1       1 − x2   −1
+           k = lı́m              − 1 = lı́m           lı́m        =    = −1
+              x→∞     x      x        x→∞     x    x x→∞ x2         1
+
+                               3x2
+                      2x − 2
+           lı́m                          = [1∞ ] = ek = e−∞ = 0
+           x→∞        2x + 1
+                                                              
+                           2       2x − 2              2    −3          −9x2
+           k = lı́m 3x                    − 1 = lı́m 3x            lı́m      = −∞
+                  x→∞              2x + 1      x→∞         2x + 1 x→∞ 2x + 1
+
+                                   1
+            lı́m+ (x − 2) (x−3)2 = [1∞ ] = ek = e∞ = ∞
+           x→3
+
+
+                            1                         1                     1    1
+           k = lı́m             2
+                                  [x − 2 − 1] = lı́m      2
+                                                            [x − 3] = lı́m     = + =∞
+                  x→3+   (x − 3)               x→3 (x − 3)
+                                                    +                x→3 x − 3
+                                                                          +     0
+          hapuza
+                                                                 ◭
+
+
+
+6      Definición formal de límite
+    La deni ión de límite de una fun ión expuesta es intuitiva pero po o rigurosa, pues habría que probar
+que las imágenes de todas las su esiones posibles onvergen al mismo límite. Para los uriosos, aquí está
+la deni ión formal:
+
+Deni ión 16. Sean a, L ∈ R, f una fun ión;
+
+     lı́m f (x) = L ⇐⇒ ∀ǫ > 0, ∃ δ > 0 / si |x − a| < δ ⇒ |f (x) − L| < ǫ
+    x→a
+
+    (Para ualquier intervalo que prejemos, por muy pequeño que sea, alrededor de L, siempre podremos
+en ontrar otro intervalo alrededor de a de manera que sus imágenes quedan dentro del primero prejado)
+    Con una idea pare ida se denen los límites innitos y en el innito.
+

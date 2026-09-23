@@ -1,0 +1,86 @@
+    Tema 11: VECTORES                         Opera iones bási as                                                                                  205
+
+
+
+2      Operaciones básicas
+    Las opera iones, desde el punto de vista numéri o, se denen de forma natural, y tienen una inter-
+preta ión geométri a omo la dada en el siguiente ejemplo:
+
+
+         Ejemplo 11.244
+
+
+              (2, 3) + (3, −1) = (5, 2)                                                             2 · (3, 1) = (6, 2)
+
+                                      (3, −
+                                              1)
+               3)
+              (2,
+
+
+
+
+                                                                             (−                        )
+                                                                                2    , 1)        (3, 1
+                                       )                                                                                  )
+                                 (5, 2                                                                              (6, 2
+
+
+                                                                                                  (4,
+                                                                                                      −    2)
+
+
+
+                                                                                                 −2 · (−2, 1) = (4, −2)
+          hapuza
+                                                                    ◭
+
+    En general,                  (a1 , a2 ) + (b1 , b2 ) = (a1 + b1 , a2 + b2 )              y                     t · (a1 , a2 ) = (t · a1 , t · a2 )
+
+Suma grá a: on atenados los dos ve tores, unir origen del primero on extremo del segundo
+Produ to por es alar grá o: estirar o redu ir el ve tor ini ial tal omo indique el es alar, ambiando
+      el sentido si el es alar es negativo.
+
+Observa ión 34. a~i + b~j = a(1, 0) + b(0, 1) = (a, 0) + (0, b) = (a, b) . La nota ión on ~i y ~j es que se
+utiliza en físi a.
+
+
+         Ejemplo 11.245
+
+
+           3~i − ~j = (3, −1)
+           2 · (−1, 2) − 3 · (−2, 1) = (−2, 4) + (6, −3) = (4, 1)
+
+
+                                                                                            −3
+                                                                                                 · (−
+                                                                                                        2, 1
+                                                                                                               )
+                                                                          , 2)  1
+                                                                           · (−
+
+
+
+
+                                                                                                    (4, 1)
+                                                                                 2
+
+
+
+
+               ~i      3~i
+         ~j
+
+
+
+
+                                     −~j
+
+
+
+
+                    (3, −
+                            1)
+          hapuza
+                                                                    ◭
+

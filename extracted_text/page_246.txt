@@ -1,0 +1,65 @@
+    Tema 13: LUGARES GEOMÉTRICOS                      La elipse                                                246
+
+
+
+
+         Ejemplo 13.297
+
+       En uentra la posi ión relativa de los puntos D(0, 4), E(1′ 2, 5′ 8) y F (0′ 4, 5′ 4) respe to a la ir-
+     unferen ia c : (x − 2)2 + (y − 4)2 = 4
+
+    Solu ión:
+
+                                                                                      F        E
+                               2             2
+           P(D, c) = (0 − 2) + (4 − 4) − 4 = 0 ⇒
+           ⇒ D ∈ c.                                                               D
+                        ′          2     ′       2
+           P(E, c) = (1 2 − 2) + (5 8 − 4) − 4 = −0 12 ⇒ ′                                             C
+           ⇒ E es interior a c.
+           P(F, c) = (0′ 4 − 2)2 + (5, 4 − 4)2 − 4 = 0′ 52 > 0 ⇒
+           ⇒ F es exterior a c.
+
+
+
+          hapuza
+                                                        ◭
+
+
+
+3      La elipse
+    Fijados dos puntos llamados fo os, F y F ′ , la elipse es el lugar geométri o de los puntos uya suma
+de distan ias a los fo os es onstante. Esta onstante es 2a, según se puede observar en la grá a.
+                                                                                  B
+
+                                                                                                   a
+          2a: longitud del eje mayor.                          P
+                                                                                  b
+          2b: longitud del eje menor.                                                                          A
+          2c: distan ia fo al.                                                                     c       F
+                                                                           a          C
+          a2 = b2 + c2 ⇒ a > c (los vérti es            A′             ′
+          son exteriores a los fo os) y a > b.                     F
+
+          A, A′ , B y B ′ vérti es, C (punto medio
+          entre los fo os) entro de la elipse.
+                                                                                          B′
+
+
+
+
+             Pin ha aquí para variar los elementos de la elipse, y ver que en ualquiera
+             de ellas la suma de distan ias a los fo os es onstante.
+
+    La e ua ión que nos quedaría al apli ar la deni ión a un punto de la elipse P (x, y) sería
+
+                                                             d(P, F ) + d(P, F ′ ) = 2a
+                                                                                  ..
+                                                                                   .
+                            p                         q
+                             (x − f1 )2 + (y − f2 )2 + (x − f1′ )2 + (y − f2′ )2 = 2a
+
+    lo que nos llevaría a una e ua ión uadráti a general de la forma
+
+                                       Ax2 + Bx2 + Cx + Dy + Exy + F = 0
+

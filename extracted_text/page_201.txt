@@ -1,0 +1,77 @@
+ Tema 10: APLICACIONES DE LAS DERIVADAS                       Ejer i ios propuestos                       201
+
+
+
+14. Cal ula el área máxima que puede tener un triángulo re tángulo tal que la suma de la longitudes
+    de sus dos atetos vale 4 m.                                                             → 2 m2
+
+15. De entre todos los re tángulos de perímetro 8, al ula el que tiene área máxima.
+                                                                                      → Un   uadrado de lado 2
+
+
+
+16. Se quiere vallar un ampo re tangular que está junto a un amino. Si la valla del lado del amino
+     uesta 80 e/m y la de los otros 10 e/m, halla el área del mayor ampo que puede er arse on
+    28800 e.                                                                              → 115200 m2
+
+
+17. Entre todos los re tángulos ins ritos en una ir unferen ia de radio 10 m, al ula las dimensiones
+    del que tenga área máxima.                                                                       √
+                                                                                Un uadrado de lado 10 2
+
+
+
+18. Tenemos que ha er dos hapas uadradas de dos distintos materiales. Los dos materiales tienen
+    pre ios respe tivamente de 2 y 3 euros por entímetro uadrado. ¾Cómo tenemos que elegir los
+    lados de los uadrados si queremos que el oste total sea mínimo y si además nos piden que la suma
+    de los perímetros de los dos uadrados ha de ser de un metro?           Un uadrado de lado 10 m y 15 m
+
+
+
+19. Se quiere onstruir un depósito abierto de base uadrada y paredes verti ales on apa idad para
+    13, 5 metros úbi os. Cal ula las dimensiones del depósito para que el gasto en hapa sea el menor
+    posible.                                                                              → 3 × 3 × 1,5
+
+
+20. De todos los prismas re tos de base uadrada y tales que el perímetro de una ara lateral es de 30
+     m, halla las dimensiones del que tiene volumen máximo                               → 10 × 10 × 5
+
+
+21. Se desea onstruir un depósito on forma de prisma re tangular de base uadrada y on una
+     apa idad de 360 m3 . Los ostes por m2 son los siguientes: 40 e para el fondo, 30 e para las
+    paredes laterales y 60 e para el te ho del depósito. Cal ula las dimensiones del depósito para que
+    su oste sea el menor posible.                                                            → 6 × 6 × 10
+
+22. Cal ula las dimensiones de un re tángulo ins rito en un semi ír ulo de 10 m de radio para que su
+    área sea máxima.                                                                       √     √
+                                                                                         → 50 × 2 50
+
+23. Una empresa viní ola tiene plantadas 1200 epas de vid en una n a, produ iendo ada epa una
+    media de 16 kg de uva. Existe un estudio previo que garantiza que por ada epa que se añade a
+    la n a, las epas produ en de media 0, 01 kg menos de uva ada una. Halla el número de epas
+    que se deben añadir a las existentes para que la produ ión de uvas de la n a sea máxima. → 200
+24. A partir de una artulina uadrada de 60 m de lado se va a onstruir una aja de base uadrada,
+    sin tapa, a base de re ortar uatro uadrados iguales en las esquinas de la artulina y doblando
+    después de la manera ade uada. Un observador indi a que la aja de más apa idad se obtendrá si
+    los uadrados eliminados tienen 10 m. de lado. ¾Está en lo ierto?                          → Sí
+
+
+25. Deriva las siguientes fun iones, utilizando la regla de L'Hpital:
+
+              3x2 − 5x − 2                     ex − e−x
+       a) lı́m                    → 7   b) lı́m                     → 2    ) lı́mπ (tg x − 1) sec 2x    → −1
+          x→2 2x2 − 6x + 4
+                                    2
+                                           x→0   sen x                       x→ 4
+
+                 ln x                             sen 3x
+       d) lı́m                    → 0   e) lı́m                   → −3    f) lı́m ctg x arc sen x         → 1
+          x→∞ x − 1                        x→0     3 sen 2x          2
+                                                                             x→0
+                                               x−
+                                                       2
+              ln(1 + x) − sen x                 ex                               (ln x)n
+       g) lı́m                     1
+                                → −2    h) lı́m n , ∀n ∈ N         → ∞    i) lı́m        , ∀n ∈ N         → 0
+          x→0      x sen x                 x→∞ x                             x→∞    x
+

@@ -1,0 +1,47 @@
+   Tema 10: APLICACIONES DE LAS DERIVADAS                       Monotonía y extremos relativos             183
+
+
+
+
+                                   f ′ (a) = 0,                                   f ′ (a) = 0,
+                                   f no re iente en a                             f no re iente en a
+                                   f no de re iente en a                          f no de re iente en a
+
+                          a                                               a
+
+
+
+
+                                   f ′ (a) = 0                                    f ′ (a) = 0
+                                   f re iente en a                                f de re iente en a
+
+
+
+                          a                                               a
+
+    Para ara terizar los extremos relativos, por tanto, es ne esario añadir otra ondi ión a la de deri-
+vada nula: que antes de x = a sea de re iente y después re iente (Mínimo) o antes re iente y después
+de re iente (Máximo). Si no ambia de monotonía en un entorno de x = a, ésta se mantiene también en a.
+
+   De una manera esquemáti a, estudiando el signo de la derivada, o urrirá:
+
+
+              a                          a                            a                        a
+
+   f′   −     0    +          f′   +     0     −           f′    +    0       +       f′   −   0       −
+
+    f   ց   MÍN    ր           f   ր   MÁX     ց           f     ր   ր        ր       f    ց   ց   ց
+
+
+
+
+Observa ión 32. Antes de empezar el estudio del signo, habrá que al ular el dominio, pues en deter-
+minados asos el dominio de la derivada amplía el de la fun ión de la que deriva. Téngase en uenta
+                                                       1
+que, por ejemplo, para y = ln x −→ D(y) = (0, ∞), y ′ = −→ D(y ′ ) = R − {0}. No podemos de ir que
+                                                       x
+y es, por ejemplo, de re iente en x = −1 porque no tiene imagen; sin embargo, apli ando el ál ulo de
+derivadas, es y ′ (−1) = −1
+                          1
+                            = −1 (absurdo).
+

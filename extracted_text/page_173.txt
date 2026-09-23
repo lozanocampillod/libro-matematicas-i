@@ -1,0 +1,55 @@
+Tema 9: DERIVADAS             Derivabilidad                                               173
+
+
+
+
+    Ejemplo 9.220
+                               
+                               1 − x2           si x ≤ 1
+   Deriva la fun ión f (x) =
+                                2
+                                x − 4x + 3       si x > 1
+
+Solu ión:
+               
+               −2x     si x < 1
+   f ′ (x) =                       ; veamos si podemos añadir la igualdad:
+               
+                2x − 4 si x > 1
+
+                                        
+     • f (1) = lı́m− f (x) = 1 − 11 = 0 
+                                        
+                 x→1
+                                              =⇒ f ontinua en x = 1
+     • lı́m+ f (x) = 12 − 4 · 1 + 3 = 0 
+                                        
+       x→1
+
+
+        ′
+                                   )
+     • f− (1) = −2 · 1 = −2
+                                       =⇒ f es derivable en x = −1
+        ′
+     • f+ (1) = 2 · 1 − 4 = −2
+
+                                                                    
+                                                                    −2x       si x ≤ 1
+                       Podemos añadir la igualdad: f ′ (x) =
+                                                                    
+                                                                        2x − 4 si x > 1
+                                                            m
+                                                            =−
+
+
+
+
+     hapuza
+                                                                2
+
+
+
+
+                                                   ◭
+

@@ -1,0 +1,63 @@
+    Tema 4: RESOLUCIÓN DE TRIÁNGULOS                     Resolu ión de ualquier triángulo              59
+
+
+
+         Ejemplo 4.71
+
+       El ángulo de eleva ión del sol sobre la horizontal es de 35◦ . Cal ula la longitud de la
+    sombra que proye tará una persona de 1′ 75 m. de estatura.
+    Solu ión:
+
+
+
+                    1′ 75         1′ 75
+
+
+
+
+                                                                                        1′ 75 m.
+         tg 35◦ =         =⇒ x =        ≈ 2′ 5 m.
+                     x           tg 35◦                                         ◦
+                                                                              35
+         hapuza                                                               x
+                                                     ◭
+
+
+3      Resolución de cualquier triángulo
+   De manera análoga a la nota ión utilizada en los triángulos re tángulos, vamos a nombrar
+ on a, b y c a los lados y on A, B y C , respe tivamente, a los ángulos opuestos a di hos lados:
+                                   B
+
+
+                            c                    a
+
+
+
+                        A                                      C
+                                          b
+
+3 1 El teorema del seno
+Teorema 1 (Teorema del seno). En ualquier triángulo se umple la rela ión:
+                                         a       b       c
+                                             =       =
+                                       sen A   sen B   sen C
+Demostra ión:
+Trazando la altura h que pasa por el vér-
+ti e del ángulo C , onseguimos dos trián-
+gulos re tángulos. En el naranja:                                  C
+
+                 h
+       sen A =     =⇒ h = b · sen A                        b                        a
+                 b                                                   h
+En el triángulo azul:
+                 h                              A                                                  B
+       sen B =     =⇒ h = a · sen B                                       c
+                 a
+                                         a       b
+Igualando, a · sen B = b · sen A =⇒          =       .
+                                       sen A   sen B
+Trazando las alturas por los otros dos vérti es, obtenemos las otras dos igualdades del enun iado.
+
+Pin ha aquí si quieres ir a una presenta ión, paso a paso, de la anterior demostra-
+ ión.Des árgala y ábrela on Adobe A robat Reader, para verla en modo presenta ión.
+

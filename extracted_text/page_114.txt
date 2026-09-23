@@ -1,0 +1,58 @@
+    Tema 7: LÍMITES DE FUNCIONES                    Expresiones determinadas e indeterminadas     114
+
+
+
+4      Expresiones determinadas e indeterminadas
+    Hasta ahora, uando hemos tenido que al ular un límite en una ab isa que no tiene imagen,
+sin disponer de la grá a, el úni o re urso ha sido onstruir una tabla. Este pro edimiento
+presenta di ultades:
+
+      Es lento, tanto más uanto más ompleja es la expresión algebrai a que manejamos.
+      Es inútil en los asos en los que el límite es irra ional, o engañoso si la su esión de imágenes
+       onverge o diverge muy lentamente.
+
+         Ejemplo 7.140
+
+                             1−x2
+                    x+1         x
+         lı́m                         = ???
+        x→∞          x
+
+              x                       10      100           1000      →     ∞
+           x+1
+                1−x2
+            x
+                     x
+                              0, 38923547 0, 36974800 0, 36806367 → ???
+         Veremos, uando aprendamos a al ular este tipo de límites, que es exa tamente el irra-
+      ional 1e = 0, 36787944 . . .
+          hapuza
+                                                       ◭
+
+   Lo primero que tenemos que ha er para al ular un límite es sustituir la variable de la
+fun ión por el número o ±∞ al que tiende. Nos dará una expresión que puede ser:
+
+4 1      Determinaciones
+   Dan lugar a un sólo límite, independientemente de donde provenga esa expresión. Casi todas,
+ex epto unas uantas que se espe i an en el apartado 4 2 , son determinadas.
+         Ejemplo 7.141
+
+                    k
+        Como          = 0, ∞k = ∞ (k > 0),
+                    ∞
+
+                    3        3    3                                   1     1
+       a) lı́m           =      =   =0                       b) lı́m e x = e ∞ = e0 = 1
+          x→∞ x2             ∞2   ∞                             x→∞
+
+          hapuza
+                                                       ◭
+
+   Ello impli ará aprender una ierta `álgebra de eros e innitos' para expresiones determi-
+nadas, es de ir, expresiones que no dan lugar a un número real, pero para las que sí podemos
+dedu ir el límite.
+
+   Di ho álgebra de eros e innitos es bastante intuitivo. Siempre que haya alguna duda, po-
+demos re urrir a una su esión on su forma, la más sen illa posible, que nos la a lare. Sólo hay
+que ambiar 0 o ±∞ por una su esión que tienda a él. Todos los resultados son 0 o ±∞.
+

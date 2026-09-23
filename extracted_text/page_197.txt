@@ -1,0 +1,59 @@
+    Tema 10: APLICACIONES DE LAS DERIVADAS                      Representa ión de fun iones       197
+
+
+
+
+         Ejemplo 10.239
+
+                                  L'H
+                  x2 − 4         0 ↓             2x     4
+          lı́m              =        = lı́m           = =4
+          x→2 x2 − 3x + 2        0       x→2  2x − 3    1
+                                            L'H
+               2x3 − 8x2 + 4x + 6         0 ↓         6x2 − 16x + 4    10   5
+          lı́m          2
+                                    =          = lı́m               =     =
+          x→3         x −9                0       x→3      2x           6   3
+                           L'H
+               sen x      0 ↓         cos x     1
+          lı́m        =      = lı́m          = =1
+          x→0    x        0      x→0    1       1
+                              L'H                     L'H
+               cos x − 1      0 ↓          − sen x     0 ↓        − cos x   −1
+          lı́m            =       =  lı́m           =      = lı́m         =
+          x→0      x2         0      x→0      2x       0      x→0    2      2
+
+                ex h ∞ i ↓
+                           L'H
+                                  ex    ∞
+           lı́m     =     = lı́m      =   =∞
+          x→∞ x        ∞     x→∞ 1      1
+                ln x h ∞ i ↓        1
+                           L'H
+                                            1   1
+           lı́m      =     = lı́m x = lı́m    =   =0
+          x→∞ x         ∞      x→∞  1   x→∞ x   ∞
+          hapuza
+                                                     ◭
+
+Observa ión 33. Hay que ser uidadoso on las ondi iones de apli a ión, ualquier des uido ondu iría
+a ál ulos de límites erróneos: sabemos, por ejemplo, que
+                                              3x2 + 5   5
+                                          lı́m        = + =∞
+                                          x→0   x2     0
+Sin embargo, si apli amos (in orre tamente) la regla de L'Hpital,
+                                                      3
+                                                    6✁✁✕x
+                                             L'H
+                                      3x2 + 5 ↓
+                                 lı́m         = lı́m ✁ = lı́m 3 = 3 (falso)
+                                 x→0    x2      x→0 2✁x ✁ x→0
+
+
+
+
+5      Representación gráfica de funciones
+    El estudio de la monomonía y la urvatura añaden nueva informa ión a la que ya sabíamos obtener
+ on el ál ulo del dominio, asíntotas, orte on los ejes, et étera, ompletando un onjunto de pistas que
+nos permitirán esbozar la grá a de mu has fun iones.
+

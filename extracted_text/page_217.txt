@@ -1,0 +1,28 @@
+                                                         12
+                                                  TEMA
+                                             I
+                                             M
+                                          TE
+                                        MA
+             GEOMETRÍA MÉTRICA DEL
+                    PLANO
+Índi e
+         1    Puntos y ve tores en el plano . . . . . . . . . . . . . . . . . . . . . . . . . . . . 218
+              1       Punto medio . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 218
+              2       Parti iones propor ionales de un segmento . . . . . . . . . . . . . . . . 218
+              3       Punto simétri o respe to a otro . . . . . . . . . . . . . . . . . . . . . . 219
+         2    E ua iones de la re ta . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 219
+         3    Proye ión de un punto sobre una re ta . . . . . . . . . . . . . . . . . . . . . . 224
+         4    Posi ión relativa entre dos re tas . . . . . . . . . . . . . . . . . . . . . . . . . . 225
+         5    Ángulo entre dos re tas . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 228
+         6    Distan ias . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 230
+              1       Entre dos puntos . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 230
+              2       Entre punto y re ta . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 231
+              3       Entre dos re tas . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 232
+         7    Algunos problemas geométri os . . . . . . . . . . . . . . . . . . . . . . . . . . 233
+              1       Bise tri es de dos re tas . . . . . . . . . . . . . . . . . . . . . . . . . . 233
+              2       Mediatriz de dos puntos . . . . . . . . . . . . . . . . . . . . . . . . . . 234
+              3       Simétri o de un punto respe to de una re ta . . . . . . . . . . . . . . . 235
+              4       Área de un triángulo . . . . . . . . . . . . . . . . . . . . . . . . . . . . 236
+         8    Ejer i ios propuestos . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 237
+

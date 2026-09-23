@@ -1,0 +1,184 @@
+    Tema 3: RAZONES TRIGONOMÉTRICAS                                 Ejer i ios propuestos                                                                                                       54
+
+
+
+8       Ejercicios propuestos
+                                                                                                 → 135◦ , 240◦ , 270◦ , 108◦ , 30◦ , 150◦ , 300◦ , 600◦ ,
+    1. Expresa en grados o radianes, según orresponda:                                           3π 7π 4π 2π π 13π π π
+                                                                                                    ,    ,    ,     ,   ,      ,    ,   , π,
+                                                                                                                                             7π 23π
+                                                                                                                                                 ,
+                                                                                                  4   4     3    3    3    9     4 2          18    18
+
+
+       3π             4π              3π             3π            π                5π                        5π                                  10π
+          =              =               =              =            =                 =                         =                                    =
+        4              3               2              5            6                 6                         3                                   3
+
+      135◦ =          315◦ =               240◦ =       120◦ =              60◦ =                    260◦ =                              45◦ =
+
+      90◦ =           180◦ =           70◦ =          230◦ =
+
+    2. Redu e a la primera vuelta:                                                         → 280◦ , 315◦ , 355◦ , 40◦ , 240◦ , 0◦ , 160◦ , 70◦ , 220◦
+
+
+
+
+      1360◦ =             −45◦ =            715◦ =          400◦ =              −120◦ =
+
+      3600◦ =             −200◦ =            430◦ =           −500◦ =
+
+    3. ¾Puede o urrir que 2 cos α = 3?                                                                                                                                                   → No
+
+
+    4. ¾Puede ser tg α = −7?¾Existe la tangente de todos los ángulos?                                                   → Sí (α ≈ −81,87◦ ), No (6 ∃ tg π
+                                                                                                                                                        2
+                                                                                                                                                          )
+
+                                                                                       √   √      √         √          √
+                                                                                    3 1      3      3         3   1, − 3 y 1,
+                                                                            → 1                           1
+    5. Cal ula exa tamente seno y oseno de:                                 √
+                                                                             3
+                                                                              2
+                                                                                y
+                                                                                  2
+                                                                                  1
+                                                                                     ,
+
+                                                                               y − , −
+                                                                                       2√
+                                                                                         y
+                                                                                         3
+                                                                                            2
+                                                                                               ,
+                                                                                                 1
+                                                                                           y − , −
+                                                                                                      y − ,
+                                                                                                   2 √ 2 √2
+                                                                                                        2
+                                                                                                          y
+                                                                                                             2 1
+                                                                                                              ,
+                                                                                                                y
+                                                                                                                  2
+                                                                                                                  y −
+                                                                                                                      √2 √ 2
+                                                                                                                       3
+                                                                                                                         ,
+                                                                                                                            2
+                                                                                                                              y −
+                                                                                                                                  √
+                                                                                                                                   2
+                                                                            2     2     2        2     2    2   2     2    2      2
+
+
+       13π                                                     5π                                  4π
+                  750◦             1920◦       −300◦                        120◦                                    315◦                                 −210◦                            135◦
+        6                                                       3                                   3
+                 4 3π
+    6. cos α = ,      < α < 2π . Cal ula las restantes razones.                                                                          → sen α = −
+                                                                                                                                                                          3
+                                                                                                                                                                              ; tg α = −
+                                                                                                                                                                                                  3
+
+                 5 2                                                                                                                                                      5                       4
+
+
+                                   3π                                                                                                                      √                                  √
+    7. tg α = 2, π < α <              . Cal ula las restantes razones.                                                   → sen α = −
+                                                                                                                                                          2 5
+                                                                                                                                                                         ; cos α = −
+                                                                                                                                                                                                  5
+
+                                    2                                                                                                                            5                              5
+
+                                                                                                                                        √
+    8. sec α = 2, α ∈ IV . Cal ula las restantes razones.                                                → sen α = −
+                                                                                                                                         2
+                                                                                                                                             3
+                                                                                                                                                 ; cos α =
+                                                                                                                                                                         1
+                                                                                                                                                                         2
+                                                                                                                                                                             ; tg α = −
+                                                                                                                                                                                              √
+                                                                                                                                                                                                    3
+
+
+                 −1                                                                         √            √                               √                       √               √
+    9. sen α =      , α ∈ III , al ula:                                         → a) −
+                                                                                             8
+                                                                                                  , b)
+                                                                                                          2
+                                                                                                              ,   ) −
+                                                                                                                         1
+                                                                                                                             , d)
+                                                                                                                                              8
+                                                                                                                                                  , e) −
+                                                                                                                                                                     8
+                                                                                                                                                                          , f)
+                                                                                                                                                                                  8
+                                                                                                                                                                                         , g)
+                                                                                                                                                                                                  1
+
+                 3                                                                           3           4               3                   3                       3               3            3
+
+                                                                                           π       
+         a) cos α                          b) tg α                          ) cos                 −α                                d) cos(π + α)
+                                                                                             2
+                     π     
+         e) sen           +α               f) cos(π − α)                 g) sen(−α)
+                      2
+                 3                                                                                                              √                        √                     √
+10. cos x = , x ∈ I . Cal ula:                                                                       → a)
+                                                                                                              3
+                                                                                                                  , b) −
+                                                                                                                                    7
+                                                                                                                                         ,       ) −
+                                                                                                                                                             7
+                                                                                                                                                                 , d) −
+                                                                                                                                                                                   7
+                                                                                                                                                                                       , e) −
+                                                                                                                                                                                                  3
+
+                 4                                                                                            4                     4                     4                      3                4
+
+                     π                                      π        
+         a) sen           −x                         b) cos        +x                                         ) sen(π + x)
+                      2                                        2
+         d) tg(−x)                                   e) cos(π − x)
+                                                                                           √              √             √                        √                               √            √
+11. Cal ula sen x y cos x en los siguientes asos:                           → a)
+                                                                                   1
+                                                                                   5
+                                                                                       ;
+                                                                                            24
+                                                                                             5
+                                                                                                  , b)
+                                                                                                         2 5
+                                                                                                          5
+                                                                                                                  ; −
+                                                                                                                        5
+                                                                                                                            5
+                                                                                                                                ,       ) −
+                                                                                                                                                  3
+                                                                                                                                                     8
+                                                                                                                                                         ; −
+                                                                                                                                                                 1
+                                                                                                                                                                 3
+                                                                                                                                                                     , d) −
+                                                                                                                                                                                  14
+                                                                                                                                                                                     4
+                                                                                                                                                                                          ;
+                                                                                                                                                                                                4
+                                                                                                                                                                                                  2
+
+
+
+                                1
+         a) x ∈ I , sen(π − x) =                                         b) x ∈ II , tg(π + x) = −2
+                                5
+                                −1                                                                                 π                                      √
+          ) x ∈ III , cos(−x) =                                          d) x ∈ IV , cosec( − x) = 2 2
+                                 3                                                                                 2
+

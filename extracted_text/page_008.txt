@@ -1,0 +1,82 @@
+Tema 1: NÚMEROS REALES                       Radi ales                                8
+
+
+   √ p    √
+ ( n a) = n ap (poten ia de un radi al)
+
+
+      Ejemplo 1.7
+
+              √            5     p           √
+                                 = 20 (x4 )5 = ✚ x✚
+                  20                           20
+          •            x4                         20 = x
+
+
+         hapuza
+                                                         ◭
+  p√      √
+  mn
+     a = mn a (radi al de un radi al)
+
+
+      Ejemplo 1.8
+
+              p
+              5
+                √   √
+          •    x = 10 x
+            p √
+            4 3
+                      √    √
+                      12   3
+          •     x8 = x8 = x2
+            qp
+                √        √
+                         8
+          •       x8 = x8 = x
+
+         hapuza
+                                                         ◭
+
+  √       √     √
+  n
+      a · n b = n a · b (produ to de radi ales on el mismo índi e)
+
+
+      Ejemplo 1.9
+
+              √   √       √       √
+          •  x · x = x · x = x2 = x
+            √         √     √
+          • n x · · · n x = n xn = x
+            | {z }
+                       n
+            √ √3
+                    √
+                    3
+          • 3 x x5 = x6 = x2
+
+         hapuza
+                                                         ◭
+
+ Utilizando la propiedad en sentido ontrario al enun iado podremos, si el exponente del
+ radi ando es mayor que el del índi e, sa ar fa tores del radi al:
+
+
+      Ejemplo 1.10
+
+              √   √    √         √ √         √
+          •   8 = 23 = 22 · 2 = 22 2 = 2 2
+            √       √
+                    3
+                          √
+          • 3 81 = 34 = 3 3 3
+            p         p         p                 √       √
+          •   32x2 y = 25 x2 y = 24 · 2x2 y = 22 x 2y = 4x 2y
+            √      √         √
+          • 48 = 16 · 3 = 4 3
+
+         hapuza
+                                                         ◭
+

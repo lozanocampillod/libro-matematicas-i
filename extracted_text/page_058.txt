@@ -1,0 +1,47 @@
+    Tema 4: RESOLUCIÓN DE TRIÁNGULOS                  Introdu       ión                           58
+
+
+
+1      Introducción
+
+L   a resolu ión de triángulos es una de las herramientas matemáti as más amplia y diversamente
+    apli adas: desde las antiguas medi iones topográ as ( ál ulo de alturas y distan ias, sobre
+todo a lugares ina esibles) hasta los modernos sistemas de posi ionamiento y lo aliza ión (radar,
+GPS. . . ). Como ya disponemos de la base teóri a (los ángulos y sus razones trigonométri as),
+podemos a ometer su estudio:
+
+2      Resolución de triángulos rectángulos
+    Resolver un triángulo signi a al ular todos sus elementos: sus tres ángulos (A, B y C ) y sus
+tres lados (a, b y c, los opuestos a sus respe tivas mayús ulas); podemos utilizar tres herramientas
+ ono idas para ello:
+
+      La suma de los ángulos de un triángulo es 180◦ ; en parti ular, omo un ángulo es re to (en
+      los triángulos re tángulos), los otros dos suman 90◦ .
+      El teorema de Pitágoras, que rela iona sus tres lados (los dos atetos y la hipotenusa).
+      Las deni iones de las razones trigonométri as.
+
+
+                                   C
+                                              a
+                               b
+
+                                                                B
+                                   A
+                                              c
+
+
+         Ejemplo 4.70
+
+        Sabiendo que a = 12 y b = 6, resuelve el triángulo.
+     Solu ión:
+                                                                          √
+        122 = 62 + c2 ⇐⇒ 144 = 36 + c2 ⇐⇒ c2 = 108 ⇐⇒ c =                  108
+
+                   b    6  1
+        sen B =      =    = =⇒ B = 30◦
+                   a   12  2
+         C = 90◦ − 30◦ = 60◦
+
+          hapuza
+                                                  ◭
+

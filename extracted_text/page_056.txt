@@ -1,0 +1,92 @@
+ Tema 3: RAZONES TRIGONOMÉTRICAS                        Ejer i ios propuestos                                                      56
+
+
+20. Resuelve las e ua iones trigonométri as:
+                     √
+                 π     3
+      a) sen(x + ) =                                                                               →
+                                                                                                        π
+                                                                                                             ,
+                                                                                                                     5π
+                                                                                                                          + 2kπ
+                 4    2                                                                                 12           12
+                      √
+                  π     3
+      b) sen(2x + ) =                                                                               →
+                                                                                                         π
+                                                                                                                 ,
+                                                                                                                     5π
+                                                                                                                              + kπ
+                  4    2                                                                                24            24
+
+
+       ) sen x = cos x                                                                       → 45◦ , 225◦ + k · 360◦
+
+
+      d) sen x = tg x                                                                         → 0◦ , 180◦ + k · 360◦
+
+
+      e) sen2 x − 1 = 2 cos2 x                                                                     → 90◦ + k · 180◦
+
+
+      f) sen 2x = cos x                                                          → 30◦ , 90◦ , 150◦ , 270◦ + k · 360◦
+
+
+      g) cos 2x + 6 cos2 x = 1                                                  → 60◦ , 120◦ , 240◦ , 300◦ + k · 360◦
+
+
+      h) sen x · cos x = 12                                                                        → 45◦ + k · 180◦
+
+
+      i) cos2 x − cos x = 0                                                             → 0◦ , 90◦ , 270◦ + k · 360◦
+
+
+      j) cos 2x + 5 cos x + 3 = 0                                                          → 120◦ , 240◦ + k · 360◦
+
+
+      k) −3 sen x + cos2 x = 3                                                                    → 270◦ + k · 360◦
+
+
+      l) sen x − 2 cos 2x = − 21                                           → 30◦ , 150◦ , 228,6◦ , 311,4◦ + k · 360◦
+
+
+      m) 4 cos 2x + 3 cos x = 1                                                 → 51,32◦ , 180◦ , 308,68◦ + k · 360◦
+
+
+                              4
+      n) 8 sen x = 2 +             ,   x ∈ [0, 360◦ )                                                    → 30◦ , 150◦
+                           cosec x
+      ñ) cos x(cos x + 5) = 2 + sen2 x, x ∈ [0, 2π)                                                              →
+                                                                                                                          π
+                                                                                                                          3
+                                                                                                                              ,
+                                                                                                                                  5π
+                                                                                                                                  3
+
+      o) sen 2x = 2 sen x,       x ∈ [0, 360◦ )                                                              → 0◦ , 180◦
+
+           √
+      p)       3 sen x + cos x = 1                                                            → 0◦ , 120◦ + k · 360◦
+
+
+      q) 2 cos x + sen x = 1                                                          → 90◦ , 323◦ 7′ 48′′ + k · 360◦
+
+
+                                          1
+      r) sen( π6 − x) + cos( π3 − x) =                                                              →
+                                                                                                         π
+                                                                                                             ,
+                                                                                                                     5π
+                                                                                                                          + 2kπ
+                                          2                                                              3           3
+
+
+      s) cos(x + π3 ) − cos(x + 2π
+                                 3 )=0                                                              →
+                                                                                                         π
+                                                                                                         2
+                                                                                                             ,
+                                                                                                                     3π
+                                                                                                                     2
+                                                                                                                          + 2kπ
+

@@ -1,0 +1,52 @@
+    Tema 1: NÚMEROS REALES              Intervalos                                                   5
+
+
+C   onseguir la su iente habilidad para manejarnos on soltura on los números y las expre-
+    siones algebrai as es lave para el desarrollo de las matemáti as en Ba hillerato. Los dos
+primeros temas, que aquí ini iamos, revisan los on eptos ya estudiados durante la ESO, desde
+un punto de vista eminentemente prá ti o.
+
+1      Intervalos
+    Los intervalos son una forma sen illa de referirnos a trozos, nitos o innitos, de la re ta real.
+         Ejemplo 1.1
+
+
+
+
+          (−1, 2)    {x/    − 1 < x < 2}
+                                                         −1              2
+
+
+           (0, 1]     {x/ 0 < x ≤ 1}
+                                                              0   1
+
+
+          [−1, 1)    {x/    − 1 ≤ x < 1}
+                                                         −1       1
+
+
+            [0, 2]    {x/ 0 ≤ x ≤ 2}
+                                                              0          2
+
+
+          (−∞, 2)        {x/   x < 2}
+                                                                         2
+
+
+          (−∞, 0]        {x/   x ≤ 0}
+                                                              0
+
+
+          (−1, ∞)       {x/ x > −1}
+                                                         −1
+
+
+           [1, ∞)        {x/   x ≥ 1}
+                                                                  1
+          hapuza
+                                                     ◭
+
+    A partir de estos intervalos simples podemos también referirnos a trozos in onexos de la
+re ta real, utilizando los símbolos matemáti os ∪ (unión) y − (sustraer, quitar); los números
+positivos ex epto el número 1, por ejemplo, se podría expresar así:
+

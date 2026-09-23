@@ -1,0 +1,209 @@
+\chapter{Resolución de triángulos}
+
+\section{Introducción}
+La resolución de triángulos es una de las herramientas matemáticas más amplia y diversamente aplicadas: desde las antiguas mediciones topográficas (cálculo de alturas y distancias, sobre todo a lugares inaccesibles) hasta los modernos sistemas de posicionamiento y localización (radar, GPS\dots). Como ya disponemos de la base teórica (los ángulos y sus razones trigonométricas), podemos acometer su estudio.
+
+\section{Resolución de triángulos rectángulos}
+Resolver un triángulo significa calcular todos sus elementos: sus tres ángulos ($A$, $B$ y $C$) y sus tres lados ($a$, $b$ y $c$, los opuestos a sus respectivas mayúsculas). Para ello disponemos de tres herramientas fundamentales:
+\begin{itemize}
+  \item La suma de los ángulos de un triángulo es $180^\circ$; en particular, como un ángulo es recto ($A = 90^\circ$ en los triángulos rectángulos), los otros dos son agudos y complementarios: $B + C = 90^\circ$.
+  \item El \textbf{Teorema de Pitágoras}, que relaciona sus tres lados (los dos catetos y la hipotenusa): $a^2 = b^2 + c^2$.
+  \item Las definiciones de las \textbf{razones trigonométricas}:
+  $$\operatorname{sen} B = \frac{b}{a}, \quad \cos B = \frac{c}{a}, \quad \operatorname{tg} B = \frac{b}{c}$$
+\end{itemize}
+
+\begin{center}
+\begin{tikzpicture}[scale=0.85]
+  \coordinate (A) at (0,0);
+  \coordinate (C) at (0,2.5);
+  \coordinate (B) at (5,0);
+  \draw[thick] (A) -- (B) node[midway, below] {$c$} -- (C) node[midway, above right] {$a$} -- cycle node[midway, left] {$b$};
+  \draw (0.3,0) |- (0,0.3);
+  \node[left] at (A) {$A$};
+  \node[above] at (C) {$C$};
+  \node[right] at (B) {$B$};
+\end{tikzpicture}
+\end{center}
+
+\begin{ejemplo}{4.70}
+Sabiendo que $a = 12$ y $b = 6$, resuelve el triángulo.
+
+\textbf{Solución:}
+Por el teorema de Pitágoras:
+$$12^2 = 6^2 + c^2 \iff 144 = 36 + c^2 \iff c^2 = 108 \iff c = \sqrt{108} = 6\sqrt{3} \approx 10,39$$
+
+Calculamos el ángulo $B$ mediante el seno:
+$$\operatorname{sen} B = \frac{b}{a} = \frac{6}{12} = \frac{1}{2} \implies B = 30^\circ$$
+
+Finalmente, el ángulo restante $C$ es:
+$$C = 90^\circ - 30^\circ = 60^\circ$$
+\end{ejemplo}
+
+\begin{ejemplo}{4.71}
+El ángulo de elevación del sol sobre la horizontal es de $35^\circ$. Calcula la longitud de la sombra que proyectará una persona de $1,75\text{ m}$ de estatura.
+
+\textbf{Solución:}
+Planteamos la tangente del ángulo de elevación:
+$$\operatorname{tg} 35^\circ = \frac{1,75}{x} \implies x = \frac{1,75}{\operatorname{tg} 35^\circ} \approx 2,5\text{ m}$$
+\end{ejemplo}
+
+\section{Resolución de cualquier triángulo}
+De manera análoga a la notación utilizada en los triángulos rectángulos, nombramos con $a, b, c$ a los lados y con $A, B, C$, respectivamente, a los ángulos opuestos a dichos lados:
+
+\subsection{El teorema del seno}
+\begin{teorema}[Teorema del seno]
+En cualquier triángulo se cumple la relación:
+$$\frac{a}{\operatorname{sen} A} = \frac{b}{\operatorname{sen} B} = \frac{c}{\operatorname{sen} C}$$
+\end{teorema}
+
+\textbf{Demostración:}
+Trazando la altura $h$ que pasa por el vértice del ángulo $C$, conseguimos dos triángulos rectángulos:
+\begin{itemize}
+  \item En el triángulo rectángulo de la izquierda: $\operatorname{sen} A = \frac{h}{b} \implies h = b \cdot \operatorname{sen} A$
+  \item En el triángulo rectángulo de la derecha: $\operatorname{sen} B = \frac{h}{a} \implies h = a \cdot \operatorname{sen} B$
+\end{itemize}
+Igualando ambas expresiones para la altura $h$:
+$$a \cdot \operatorname{sen} B = b \cdot \operatorname{sen} A \implies \frac{a}{\operatorname{sen} A} = \frac{b}{\operatorname{sen} B}$$
+Trazando las alturas correspondientes a los otros dos vértices, se obtienen análogamente las demás igualdades del teorema. \qed
+
+\begin{observacion}{6}
+El Teorema del Seno expresa que existe proporcionalidad directa entre las longitudes de los lados de cualquier triángulo y los senos de sus respectivos ángulos opuestos.
+\end{observacion}
+
+\begin{ejemplo}{4.72}
+Resuelve el triángulo con $b = 7$, $c = 5$ y $B = 30^\circ$.
+
+\textbf{Solución:}
+Aplicando el teorema del seno a los lados $b$ y $c$:
+$$\frac{7}{\operatorname{sen} 30^\circ} = \frac{5}{\operatorname{sen} C} \implies \operatorname{sen} C = \frac{5 \cdot \operatorname{sen} 30^\circ}{7} = \frac{5 \cdot \frac{1}{2}}{7} = \frac{5}{14} \implies C = \operatorname{arcsen}\left(\frac{5}{14}\right) \approx 20,925^\circ$$
+\textit{(La posible solución del segundo cuadrante, $180^\circ - 20,925^\circ = 159,075^\circ$, es imposible puesto que $B + C = 30^\circ + 159,075^\circ = 189,075^\circ > 180^\circ$)}.
+
+El tercer ángulo $A$ es:
+$$A \approx 180^\circ - 20,925^\circ - 30^\circ = 129,075^\circ$$
+Y calculamos el lado $a$ mediante el teorema del seno:
+$$\frac{7}{\operatorname{sen} 30^\circ} = \frac{a}{\operatorname{sen} 129,075^\circ} \implies a = \frac{7 \cdot \operatorname{sen} 129,075^\circ}{\operatorname{sen} 30^\circ} \approx 10,87$$
+\end{ejemplo}
+
+\begin{observacion}{7}
+Si los datos disponibles son un ángulo y los dos lados contiguos a él (caso LAL), o bien los tres lados sin ningún ángulo (caso LLL), el teorema del seno resulta insuficiente, pues cualquier igualdad contendría dos incógnitas. En estos casos se requiere el Teorema del Coseno.
+\end{observacion}
+
+\subsection{El teorema del coseno}
+\begin{teorema}[Teorema del coseno]
+En cualquier triángulo se verifica:
+$$a^2 = b^2 + c^2 - 2bc \cos A$$
+$$b^2 = a^2 + c^2 - 2ac \cos B$$
+$$c^2 = a^2 + b^2 - 2ab \cos C$$
+\end{teorema}
+
+\textbf{Demostración:}
+Trazando la altura $h$ sobre el lado $c$ desde el vértice $C$, el lado $c$ queda dividido en dos segmentos $m$ y $n$ con $m + n = c \implies n = c - m$.
+Aplicando el teorema de Pitágoras en el triángulo rectángulo que contiene al lado $a$:
+$$a^2 = n^2 + h^2 = (c - m)^2 + h^2 = c^2 - 2cm + m^2 + h^2$$
+En el triángulo rectángulo que contiene al lado $b$, se cumple $m^2 + h^2 = b^2$. Sustituyendo:
+$$a^2 = c^2 - 2cm + b^2$$
+Como $\cos A = \frac{m}{b} \implies m = b \cos A$, sustituimos y obtenemos finalmente:
+$$a^2 = b^2 + c^2 - 2bc \cos A \qed$$
+
+\begin{observacion}{8}
+El Teorema de Pitágoras es un caso particular del Teorema del Coseno: si $A = 90^\circ$, entonces $\cos 90^\circ = 0$, obteniéndose directamente $a^2 = b^2 + c^2$.
+\end{observacion}
+
+\begin{ejemplo}{4.73}
+Dos de los lados de un triángulo miden $3\text{ m}$ y $5\text{ m}$, respectivamente, y forman un ángulo de $40^\circ$. Calcula el tercer lado.
+
+\textbf{Solución:}
+Llamando $b = 3$, $c = 5$ y $A = 40^\circ$:
+$$a^2 = 3^2 + 5^2 - 2 \cdot 3 \cdot 5 \cdot \cos 40^\circ \approx 9 + 25 - 30 \cdot 0,7660 = 11,02 \implies a \approx \sqrt{11,02} \approx 3,32\text{ m}$$
+\end{ejemplo}
+
+\begin{ejemplo}{4.74}
+Los lados de un triángulo miden $a = 3\text{ m}$, $b = 5\text{ m}$ y $c = 6\text{ m}$. Calcula el ángulo $A$.
+
+\textbf{Solución:}
+Aplicando el Teorema del Coseno:
+$$3^2 = 5^2 + 6^2 - 2 \cdot 5 \cdot 6 \cdot \cos A \iff 9 = 61 - 60 \cos A \iff \cos A = \frac{9 - 61}{-60} = \frac{52}{60} \approx 0,867$$
+$$A = \arccos(0,867) \approx 29,93^\circ$$
+\end{ejemplo}
+
+\begin{observacion}{9}
+Antes de dar por válida la resolución de un triángulo, debe comprobarse que los datos son geométricamente coherentes:
+\begin{itemize}
+  \item La suma de los tres ángulos interiores debe ser estrictamente $180^\circ$.
+  \item Desigualdad triangular: la suma de dos lados cualesquiera debe ser estrictamente mayor que el tercer lado.
+  \item Al lado mayor se opone siempre el ángulo mayor, y al menor, el ángulo menor.
+\end{itemize}
+\end{observacion}
+
+\section{Ejercicios propuestos}
+\begin{enumerate}[label=\textbf{\arabic*.}, leftmargin=*]
+  \item Calcula los ángulos y lados que faltan en cada triángulo:
+  \begin{enumerate}[label=\alph*)]
+    \item $a = 10$, $b = 9$, $C = 70^\circ$ \solucion{$c = 10,93;\ A = 59,3^\circ;\ B = 50,7^\circ$}
+    \item $a = 12$, $A = 30^\circ$, $B = 100^\circ$ \solucion{$b = 23,63;\ c = 18,38;\ C = 50^\circ$}
+    \item $a = 4$, $b = 8$, $B = 40^\circ$ \solucion{$c = 10,64;\ A = 18,74^\circ;\ C = 121,25^\circ$}
+    \item $a = 6$, $b = 7$, $c = 8$ \solucion{$A = 46,56^\circ;\ B = 57,9^\circ;\ C = 75,5^\circ$}
+    \item $a = 8$, $b = 12$, $c = 20$ \solucion{$\not\exists \text{ (no forma triángulo, } 8+12=20)$}
+    \item $b = 10$, $c = 6$, $C = 45^\circ$ \solucion{$\not\exists \text{ (imposible, } \operatorname{sen} B > 1)$}
+    \item $a = 10$, $A = 45^\circ$, $C = 75^\circ$ \solucion{$b = 12,24;\ c = 13,66;\ B = 60^\circ$}
+    \item $a = 1$, $c = \sqrt{3}$, $B = 30^\circ$ \solucion{$b = 1;\ A = 30^\circ;\ C = 120^\circ$}
+  \end{enumerate}
+
+  \item Halla la altura y el área de un triángulo equilátero de $2,5\text{ m}$ de lado. \solucion{$h = 2,2\text{ m};\ S = 2,75\text{ m}^2$}
+
+  \item En un triángulo isósceles el lado correspondiente al ángulo desigual mide $7,4\text{ m}$ y uno de los ángulos iguales mide $63^\circ$. Halla la altura y el área. \solucion{$h = 7,26\text{ m};\ S = 26,86\text{ m}^2$}
+
+  \item Halla el área de un triángulo isósceles sabiendo que su base mide $4\text{ m}$ y el ángulo opuesto $45^\circ$. \solucion{$S = 9,66\text{ m}^2$}
+
+  \item El perímetro de un rombo es de $28\text{ m}$ y sus ángulos agudos miden $40^\circ$. ¿Cuánto miden sus diagonales? \solucion{$d_1 = 4,79\text{ m};\ d_2 = 13,16\text{ m}$}
+
+  \item Calcula los ángulos de un rombo cuyo perímetro es $10\text{ m}$ y su diagonal mayor $4\text{ m}$. \solucion{$73,74^\circ;\ 106,26^\circ$}
+
+  \item Calcula los ángulos de un rombo cuyas diagonales miden $12\text{ m}$ y $6\text{ m}$. \solucion{$126^\circ 52' 12'';\ 53^\circ 7' 48''$}
+
+  \item Calcula el área del decágono regular de $8\text{ m}$ de lado. \solucion{$\frac{160}{\operatorname{tg} 18^\circ}\text{ m}^2 \approx 492,43\text{ m}^2$}
+
+  \item Obtén el área de un pentágono regular inscrito en una circunferencia de $30\text{ m}$ de diámetro. \solucion{$534,97\text{ m}^2$}
+
+  \item Halla el área de un octógono regular que está inscrito en una circunferencia de $20\text{ m}$ de radio. \solucion{$1131,44\text{ m}^2$}
+
+  \item Calcula el área de un pentágono regular de $30\text{ m}$ de perímetro. \solucion{$61,94\text{ m}^2$}
+
+  \item Desde un punto distante $25\text{ m}$ del centro de una circunferencia de radio $10\text{ m}$, se trazan las dos tangentes a ella. Determina el ángulo que forman esas tangentes. \solucion{$47,16^\circ$}
+
+  \item Desde un punto $A$ del suelo se observa el punto más alto de una torre bajo un ángulo de $31^\circ$. Se avanza $40\text{ m}$ en dirección a la torre, se mira y se la ve ahora bajo un ángulo de $58^\circ$. Halla la altura de la torre y la distancia de $A$ a su pie. \solucion{$h = 38,4\text{ m};\ d = 64\text{ m}$}
+
+  \item Un poste estaba sujeto con un cable tensado de acero de $12,3\text{ m}$ de longitud y formando un ángulo de $60^\circ$ con el suelo. El cable se ha roto pero se puede aprovechar si el anclaje al suelo se mueve $1,2\text{ m}$ hacia la base del poste. ¿Cuáles son las longitudes de los dos trozos del cable roto? Haz un dibujo. \solucion{$11,746\text{ m};\ 0,554\text{ m}$}
+
+  \item Un poste está sujeto con dos cables anclados al suelo en puntos que distan $12,54\text{ m}$ entre sí. Los ángulos formados con el suelo son de $46^\circ$ y $63^\circ$. Calcula la altura del poste y las longitudes de los cables. \solucion{$\text{Poste: } 8,5\text{ m};\ \text{Cables: } 9,5403\text{ m y } 11,817\text{ m}$}
+
+  \item Halla la altura de una torre y la anchura de un río a su pie, sabiendo que desde la orilla opuesta se observa la torre bajo un ángulo de $60^\circ$, y retrocediendo $8\text{ m}$ en perpendicular a la orilla, se observa bajo un ángulo de $45^\circ$. \solucion{$\text{Torre: } 18,93\text{ m};\ \text{Río: } 10,93\text{ m}$}
+
+  \item Calcula la distancia entre los puntos $A$ y $C$ conociendo que $AB = 50\text{ m}$, $\widehat{B} = 98^\circ$ y $\widehat{A} = 38^\circ$. \solucion{$AC = 71,28\text{ m}$}
+
+  \item Una avioneta en vuelo horizontal se acerca a un poblado $P$ a $150\text{ km/h}$. El ángulo que forman la línea de vuelo y la visual a $P$ en un momento dado es de $26^\circ$ y, $6$ segundos más tarde, de $58^\circ$. ¿Cuál es la altura del vuelo? \solucion{$175,39\text{ m}$}
+
+  \item En un observatorio astronómico comprueban que la distancia a un satélite $A$ es de $580\text{ km}$ y a otro $B$ es de $420\text{ km}$. El ángulo que forman las señales recibidas es de $37^\circ$. ¿A qué distancia se encuentran entre sí ambos satélites? \solucion{$351,72\text{ km}$}
+
+  \item Un estanque tiene forma triangular delimitado por dos orillas que miden $200\text{ m}$ y $250\text{ m}$, y que forman un ángulo de $52^\circ$. ¿Qué longitud tiene el lado opuesto del estanque? \solucion{$202,32\text{ m}$}
+
+  \item Calcula la altura de un árbol, sabiendo que desde un punto del terreno se observa su copa bajo un ángulo de $30^\circ$, y si nos acercamos $10\text{ m}$ hacia el árbol, se observa bajo un ángulo de $60^\circ$. \solucion{$5\sqrt{3}\text{ m} \approx 8,66\text{ m}$}
+
+  \item Para medir la altura de una nube se han hecho dos observaciones simultáneas desde los puntos $A$ y $B$, situados al nivel del mar y distantes $1\text{ km}$ entre sí. La inclinación de la visual desde $A$ a la nube respecto de la horizontal es de $47^\circ$. Los ángulos que forman las visuales horizontales desde $A$ y $B$ con la recta $AB$ son $38^\circ$ y $53^\circ$, respectivamente. Calcula la altura de la nube respecto del nivel del mar. \solucion{$0,57\text{ km} = 570\text{ m}$}
+
+  \item Dos exploradores perdidos deciden seguir caminos rectilíneos distintos para conseguir ayuda, formando sus trayectorias un ángulo de $54^\circ$. Si uno camina a $5\text{ km/h}$ y el otro a $4\text{ km/h}$, ¿a qué distancia se encuentran al cabo de $2$ horas? ¿Y después de $6$ horas? \solucion{\text{A las } 2\text{ h: } 8,36\text{ km};\ \text{a las } 6\text{ h: } 25,08\text{ km}}
+
+  \item Una antena de altura $h$ está situada sobre el tejado de un edificio de $30\text{ metros}$ de altura. Desde un punto del suelo situado a $51\text{ m}$ de la base se observa el pie de la antena bajo $30^\circ$ y el extremo superior bajo $45^\circ$. Calcula la altura $h$ de la antena. \solucion{$h = 16,76\text{ m}$}
+
+  \item Para hallar la altura de una torre situada sobre una colina inclinada $20^\circ$, se mide desde una distancia de $50\text{ m}$ sobre la ladera el ángulo de elevación a su cúspide, resultando $48^\circ$ respecto a la horizontal, y desde la base de la colina $30^\circ$. Halla la altura de la torre. \solucion{$79,84\text{ m}$}
+
+  \item Dos puentes levadizos de igual longitud tienen una elevación máxima de $33^\circ$ y salvan un vano de $18\text{ m}$. ¿Cuál es la distancia entre sus extremos cuando están totalmente levantados? \solucion{$2,9\text{ m}$}
+
+  \item Desde lo alto de una torre se observa la cúspide de otra más alta con un ángulo de elevación de $70^\circ$. Si la primera torre mide $40\text{ m}$ de altura y ambas están separadas $20\text{ m}$ horizontalmente, ¿qué longitud tiene la pasarela que conecta sus cúspides? ¿Qué altura tiene la torre más alta? \solucion{\text{Pasarela: } 58,5\text{ m};\ \text{Torre alta: } 94,95\text{ m}}
+
+  \item Una persona de $2\text{ m}$ de estatura está situada a $10\text{ m}$ de un pedestal de altura $p$ sobre el que se apoya una estatua de altura $m$. Desde la altura de sus ojos, los ángulos de elevación a la base y a la cúspide de la estatua son $\alpha = 10^\circ$ y $\beta = 15^\circ$. Calcula la altura del pedestal y de la estatua. \solucion{$p = 3,76\text{ m};\ m = 2,9\text{ m}$}
+
+  \item En una figura geométrica formada por dos triángulos adyacentes, con base total $18$, ángulos interiores $72^\circ$ y $42^\circ$, calcula las incógnitas $x$ y $h$. \solucion{$h = 6\sqrt{3};\ x = 14,6$}
+
+  \item Para calcular la altura de la torre Eiffel sin acceder a su base, un ingeniero mide desde dos puntos alineados con la base separados $180\text{ m}$, obteniendo los ángulos de visual horizontal $70^\circ$ y $85^\circ$, y elevación correspondiente. ¿Cuál es su altura? \solucion{$276,1\text{ m}$}
+\end{enumerate}

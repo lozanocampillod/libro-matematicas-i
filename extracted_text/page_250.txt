@@ -1,0 +1,50 @@
+    Tema 13: LUGARES GEOMÉTRICOS                    La hipérbola                                            250
+
+
+
+      al igual que o urre on la ir unferen ia (ver ejemplo 13.295), no toda e ua ión uadráti a omo
+      la de arriba orresponde on una elipse, pues algunas no tienen solu ión.
+
+             Pin ha aquí para ver ómo ambia una elipse al variar los parámetros de su
+             e ua ión redu ida.
+
+             Pin ha aquí para ver ómo ambia una elipse al variar los oe ientes de su
+             e ua ión general.
+
+
+4      La hipérbola
+    Fijados dos puntos llamados fo os, F y F ′ , la hipérbola es el lugar geométri o de los puntos uya
+diferen ia de distan ias, en valor absoluto, a los fo os es onstante. Esta onstante es 2a, según se puede
+observar en la grá a.
+
+
+
+
+                                                                                   c       b
+          2a: distan ia entre los vérti es.
+                                                                                       a                F
+          2c: distan ia fo al.
+                                                                                               A
+          c2 = a2 + b2 ⇒ c > a (los vérti es                   F
+                                                                   ′          A′   C
+          son interiores a los fo os).
+          A y A′ vérti es, C (punto medio entre los
+          fo os) entro.                                                                                 P
+
+
+
+
+    La e ua ión que nos quedaría al apli ar la deni ión a un punto de la hipérbola P (x, y) sería
+
+                                               |d(P, F ) − d(P, F ′ )| = 2a
+                p                         q                                                        ..
+                 (x − f1 )2 − (y − f2 )2 − (x − f1′ )2 + (y − f2′ )2 = ±2a                          .
+
+
+    lo que nos llevaría otra vez a una e ua ión uadráti a general de la forma
+
+                                  Ax2 + Bx2 + Cx + Dy + Exy + F = 0
+
+Como on la elipse, por razones de omplejidad, vamos a estudiar sólo las situadas en ejes horizontales o
+verti ales.
+

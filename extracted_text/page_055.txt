@@ -1,0 +1,61 @@
+ Tema 3: RAZONES TRIGONOMÉTRICAS                                            Ejer i ios propuestos                                                                                          55
+
+
+12. Sin usar la al uladora, al ula seno y oseno de:
+
+      a) 105◦            b) 67◦ 30′                  ) 285◦                             d) 165◦
+                                √  √        √        √             p        √           p        √                 √        √        √        √           √        √             √        √
+                                 6+ 2           2−    6                2+       2           2−       2                 6+    2           6−    2              6−       2             6+       2
+                         → a)           ;                 ; , b)                    ;                    ,   ) −                 ;                 , d)                    ; −
+                                  4              4                      2                    2                          4                 4                    4                      4
+
+13. Si cos α = a y sen α = b, al ula:                                                                                                                     → a) b, b) −3a,                 ) a
+
+
+
+
+     a ) sen α + sen(π − α) − cos( π2 − α) + sen(π + α) + cos( 3π
+                                                                2 + α)
+     b ) cos α + cos(π − α) − sen( π2 − α) + cos(π + α) + sen( 3π
+                                                                2 + α)
+       ) cos α + sen( 3π             π
+                       2 − α) − sen( 2 + α) + cos(−α) − cos(π − α)
+
+14. Comprueba que si A, B y C son los ángulos de un triángulo, enton es
+      a) sen(A + B) − sen C = 0                                                         b) cos(A + B) + cos C = 0
+       ) tg(A + B) + tg C = 0                                                           d) tg A + tg B + tg C = tg A · tg B · tg C
+15. Demuestra que sen 3x = 3 sen x − 4 sen3 x                                                                                                             →Pista: 3x = 2x + x                 .
+16. Demuestra las igualdades:
+                                 1                                                           1 + tg α   cos α + sen α
+      a) tg α + ctg α =                                                                 b)            =
+                            sen α cos α                                                      1 − tg α   cos α − sen α
+                                                                                              sen α + ctg α
+       ) ctg2 α − cos2 α = ctg2 α cos2 α                                                d)                  = cos α
+                                                                                             tg α + cosec α
+           1 + tg2 α    tg α
+      e)             =                                                                  f) sec2 α − cos2 α = sen2 α + tg2 α
+             ctg α     cos2 α
+17. Demuestra las siguientes identidades:
+
+      a) sec α − cos α = tg α sen α                                                     b) tg α + ctg α = sec α cosec α
+                         ctg2 α                                                              cos(x − y) − cos(x + y)
+       ) cos2 α =                                                                       d)                           = tg y
+                       1 + ctg2 α                                                            sen(x − y) + sen(x + y)
+      e) cos4 x − sen4 x = cos 2x                                                       f) sen(x + y) sen(x − y) = sen2 x − sen2 y
+
+18. Demuestra las siguientes identidades:
+         1 − sen α      cos α                                                                  1 + ctg α
+      a)           =                                                                    b)                 = cosec α
+           cos α      1 + sen α                                                              sen α + cos α
+           1 − tg α
+       )               = sec α                                                          d) sec2 α + cosec2 α = sec2 α · cosec2 α
+         cos α − sen α
+           3 sen x cos2 x − sen3 x
+      e)                           =1
+           4 sen x cos2 x − sen x
+19. Simpli a las expresiones:
+
+             cos2 x
+      a)                                                                                b) (sen x + cos x)2 + (sen x − cos x)2
+           1 − sen x
+

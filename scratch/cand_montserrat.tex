@@ -1,0 +1,178 @@
+\documentclass[11pt,a4paper,openany]{book}
+\input{config/packages.tex}
+\input{config/styles.tex}
+
+\usepackage{montserrat}
+\begin{document}
+\thispagestyle{empty}
+
+\begin{tikzpicture}[remember picture, overlay]
+
+  % --- 1. CABECERA Y BLOQUE DE TÍTULO ---
+  \node[anchor=north west, inner sep=0] at ([xshift=28mm, yshift=-27mm]current page.north west) {
+    \begin{minipage}{154mm}
+      % Micro-etiqueta superior de serie curricular
+      {\fontsize{7.5}{9}\selectfont\fontfamily{Montserrat-LF}\fontseries{m}\selectfont\color{black!55}\textls[180]{1º DE BACHILLERATO \textbullet\ CIENCIAS Y TECNOLOGÍA}}
+      \hfill
+      {\fontsize{7.5}{9}\selectfont\fontfamily{Montserrat-LF}\fontseries{m}\selectfont\color{black!45}\textls[100]{CURSO 2026--2027}}
+
+      \vspace{0.75em}
+
+      % Título principal monumental
+      {\fontsize{37}{40}\selectfont\fontfamily{Montserrat-LF}\fontseries{eb}\selectfont\color{black!95}\textls[90]{MATEMÁTICAS}\hspace{0.6em}\fontfamily{Montserrat-LF}\fontseries{el}\selectfont\textls[30]{I}}
+
+      \vspace{0.45em}
+      {\color{black!90}\rule{\linewidth}{1.2pt}}\\[0.22em]
+      {\color{black!25}\rule{\linewidth}{0.4pt}}
+    \end{minipage}
+  };
+
+  % --- 2. ILUSTRACIÓN MATEMÁTICA CENTRAL (CENTRO GEOMÉTRICO Y ÓPTICO EXACTO) ---
+  \begin{scope}[shift={([xshift=0mm, yshift=-9mm]current page.center)}]
+
+    % Retícula ortogonal técnica suave
+    \draw[black!4, step=5mm] (-6.0,-6.0) grid (6.0,6.0);
+    \draw[black!12, step=20mm] (-6.0,-6.0) grid (6.0,6.0);
+
+    % Ejes cartesianos principales con graduación
+    \draw[black!30, line width=0.5pt, -{Latex[scale=0.8]}] (-6.0, 0) -- (6.3, 0) node[right, font=\tiny\sffamily\color{black!50}] {$x$};
+    \draw[black!30, line width=0.5pt, -{Latex[scale=0.8]}] (0, -6.0) -- (0, 6.3) node[above, font=\tiny\sffamily\color{black!50}] {$y$};
+
+    \foreach \x in {-5,-4,-3,-2,-1,1,2,3,4,5} {
+      \draw[black!30, line width=0.35pt] (\x, -0.07) -- (\x, 0.07);
+      \draw[black!30, line width=0.35pt] (-0.07, \x) -- (0.07, \x);
+    }
+
+    % Cónicas (Bloque IV): Elipses canónicas ortogonales (arquetipo geométrico)
+    \draw[black!15, line width=0.45pt, dashed] (0,0) ellipse (4.5cm and 2.7cm);
+    \draw[black!10, line width=0.35pt, dashed] (0,0) ellipse (2.7cm and 4.5cm);
+
+    % Círculo goniométrico exterior principal (R = 4.5 cm) y círculos concéntricos
+    \draw[black!45, line width=0.8pt] (0,0) circle (4.5cm);
+    \draw[black!12, line width=0.4pt, dashed] (0,0) circle (3.0cm);
+    \draw[black!10, line width=0.4pt, dashed] (0,0) circle (1.5cm);
+
+    % Graduación angular radial cada 15 grados con ticks
+    \foreach \a in {0,15,...,345} {
+      \draw[black!10, line width=0.25pt] (0,0) -- (\a:4.5cm);
+      \draw[black!35, line width=0.5pt] (\a:4.36cm) -- (\a:4.5cm);
+    }
+    % Ticks mayores cada 30 grados
+    \foreach \a in {0,30,...,330} {
+      \draw[black!55, line width=0.7pt] (\a:4.25cm) -- (\a:4.5cm);
+    }
+
+    % Etiquetas de ángulos notables en radianes
+    \node[font=\fontsize{6.5}{7}\selectfont\sffamily\color{black!50}, anchor=west] at (0:4.65cm) {$0$};
+    \node[font=\fontsize{6.5}{7}\selectfont\sffamily\color{black!50}, anchor=south west] at (30:4.65cm) {$\frac{\pi}{6}$};
+    \node[font=\fontsize{6.5}{7}\selectfont\sffamily\color{black!50}, anchor=south west] at (60:4.65cm) {$\frac{\pi}{3}$};
+    \node[font=\fontsize{6.5}{7}\selectfont\sffamily\color{black!50}, anchor=south] at (90:4.65cm) {$\frac{\pi}{2}$};
+    \node[font=\fontsize{6.5}{7}\selectfont\sffamily\color{black!50}, anchor=south east] at (120:4.65cm) {$\frac{2\pi}{3}$};
+    \node[font=\fontsize{6.5}{7}\selectfont\sffamily\color{black!50}, anchor=south east] at (150:4.65cm) {$\frac{5\pi}{6}$};
+    \node[font=\fontsize{6.5}{7}\selectfont\sffamily\color{black!50}, anchor=east] at (180:4.65cm) {$\pi$};
+    \node[font=\fontsize{6.5}{7}\selectfont\sffamily\color{black!50}, anchor=north east] at (210:4.65cm) {$\frac{7\pi}{6}$};
+    \node[font=\fontsize{6.5}{7}\selectfont\sffamily\color{black!50}, anchor=north east] at (240:4.65cm) {$\frac{4\pi}{3}$};
+    \node[font=\fontsize{6.5}{7}\selectfont\sffamily\color{black!50}, anchor=north] at (270:4.65cm) {$\frac{3\pi}{2}$};
+    \node[font=\fontsize{6.5}{7}\selectfont\sffamily\color{black!50}, anchor=north west] at (300:4.65cm) {$\frac{5\pi}{3}$};
+    \node[font=\fontsize{6.5}{7}\selectfont\sffamily\color{black!50}, anchor=north west] at (330:4.65cm) {$\frac{11\pi}{6}$};
+
+    % Polígono regular de raíces 8-ésimas de la unidad (Bloque II: Complejos)
+    \draw[black!20, line width=0.4pt, dotted]
+      (0:4.5cm) \foreach \k in {1,...,7} { -- (\k*45:4.5cm) } -- cycle;
+    \foreach \k in {0,1,...,7} {
+      \fill[black!40] (\k*45:4.5cm) circle (1.2pt);
+    }
+
+    % Envolvente cáustica de cuerdas (Cardioide de reflexión: t -> 2t)
+    % 144 cuerdas ultrafinas generando gradiente óptico de sombra pura
+    \foreach \k in {1,2,...,144} {
+      \pgfmathsetmacro{\angA}{\k * 2.5}
+      \pgfmathsetmacro{\angB}{mod(\k * 5, 360)}
+      \draw[black!15, line width=0.22pt] (\angA:4.5cm) -- (\angB:4.5cm);
+    }
+    % Refuerzo de contraste en la cúspide
+    \foreach \k in {1,2,...,48} {
+      \pgfmathsetmacro{\angA}{\k * 7.5}
+      \pgfmathsetmacro{\angB}{mod(\k * 15, 360)}
+      \draw[black!28, line width=0.35pt] (\angA:4.5cm) -- (\angB:4.5cm);
+    }
+
+    % Construcción trigonométrica en el primer cuadrante (Punto P a 45 grados)
+    \coordinate (P) at (45:4.5cm);
+    \coordinate (Px) at ({4.5*cos(45)}, 0);
+    \coordinate (Py) at (0, {4.5*sin(45)});
+
+    % Proyecciones ortogonales (coseno y seno)
+    \draw[black!35, line width=0.45pt, dash pattern=on 2pt off 2pt] (P) -- (Px);
+    \draw[black!35, line width=0.45pt, dash pattern=on 2pt off 2pt] (P) -- (Py);
+
+    % Segmentos proyectados sobre los ejes
+    \draw[black!85, line width=1.2pt] (0,0) -- (Px) node[midway, below, font=\fontsize{7}{8}\selectfont\sffamily\bfseries\color{black!80}] {$\cos\theta$};
+    \draw[black!70, line width=1.2pt] (Px) -- (P) node[midway, right, font=\fontsize{7}{8}\selectfont\sffamily\bfseries\color{black!80}] {$\sin\theta$};
+
+    % Radiovector / Número complejo z = e^{i\theta}
+    \draw[black!95, line width=1.3pt, -{Latex[scale=1.0]}] (0,0) -- (P)
+      node[midway, above left, font=\scriptsize\sffamily\bfseries\color{black!95}] {$z = e^{i\theta}$};
+
+    % Arco de ángulo theta
+    \draw[black!65, line width=0.5pt] (0.9, 0) arc (0:45:0.9) node[midway, right=1pt, font=\tiny\sffamily\color{black!75}] {$\theta$};
+    \fill[black!95] (P) circle (2.4pt) node[above right=2pt, font=\fontsize{7}{8}\selectfont\sffamily\bfseries\color{black!90}] {$P(\cos\theta, \sin\theta)$};
+
+    % Recta tangente en P (Bloque III: Cálculo y Análisis infinitesimal)
+    \draw[black!55, line width=0.65pt] 
+      ($(P) + ({-sin(45)*1.6}, {cos(45)*1.6})$) -- 
+      ($(P) + ({sin(45)*1.6}, {-cos(45)*1.6})$)
+      node[above right, font=\fontsize{6.5}{7.5}\selectfont\sffamily\color{black!60}] {tangente $\tau$};
+
+    % --- FÓRMULAS ESTRUCTURADAS DE LOS 4 BLOQUES (CON AMPLIO CORREDOR CENTRAL) ---
+    % Bloque I: Números y Álgebra (arriba izquierda)
+    \node[anchor=south west, align=left, inner sep=0] at (-5.8, 5.15) {
+      {\fontsize{6.5}{8}\selectfont\sffamily\bfseries\color{black!45}\textls[60]{BLOQUE I \textbar\ NÚMEROS Y ÁLGEBRA}}\\[0.25em]
+      {\fontsize{8.5}{11}\selectfont\sffamily\color{black!75}%
+        $\displaystyle \Phi = \frac{1+\sqrt{5}}{2} \approx 1{,}618 \quad\text{\textbullet}\quad \log(xy) = \log x + \log y$}\\[0.3em]
+      {\color{black!20}\rule{4.6cm}{0.35pt}}
+    };
+
+    % Bloque II: Trigonometría y Números Complejos (arriba derecha)
+    \node[anchor=south east, align=right, inner sep=0] at (5.8, 5.15) {
+      {\fontsize{6.5}{8}\selectfont\sffamily\bfseries\color{black!45}\textls[60]{BLOQUE II \textbar\ TRIGONOMETRÍA Y COMPLEJOS}}\\[0.25em]
+      {\fontsize{8.5}{11}\selectfont\sffamily\color{black!75}%
+        $\displaystyle e^{i\pi} + 1 = 0 \quad\text{\textbullet}\quad z = a + bi$}\\[0.3em]
+      {\color{black!20}\rule{4.6cm}{0.35pt}}
+    };
+
+    % Bloque III: Análisis (abajo izquierda)
+    \node[anchor=north west, align=left, inner sep=0] at (-5.8, -5.15) {
+      {\color{black!20}\rule{4.6cm}{0.35pt}}\\[0.35em]
+      {\fontsize{8.5}{11}\selectfont\sffamily\color{black!75}%
+        $\displaystyle f'(x) = \lim_{h\to 0}\frac{f(x+h)-f(x)}{h}$}\\[0.28em]
+      {\fontsize{6.5}{8}\selectfont\sffamily\bfseries\color{black!45}\textls[60]{BLOQUE III \textbar\ ANÁLISIS}}
+    };
+
+    % Bloque IV: Geometría del Plano (abajo derecha)
+    \node[anchor=north east, align=right, inner sep=0] at (5.8, -5.15) {
+      {\color{black!20}\rule{4.6cm}{0.35pt}}\\[0.35em]
+      {\fontsize{8.5}{11}\selectfont\sffamily\color{black!75}%
+        $\displaystyle \vec{u}\cdot\vec{v} = |\vec{u}||\vec{v}|\cos\theta \quad\text{\textbullet}\quad \frac{x^2}{a^2} + \frac{y^2}{b^2} = 1$}\\[0.28em]
+      {\fontsize{6.5}{8}\selectfont\sffamily\bfseries\color{black!45}\textls[60]{BLOQUE IV \textbar\ GEOMETRÍA DEL PLANO}}
+    };
+
+  \end{scope}
+
+  % --- 3. PIE DE PÁGINA EDITORIAL E INSTITUCIONAL ---
+  \node[anchor=south west, inner sep=0] at ([xshift=28mm, yshift=26mm]current page.south west) {
+    \begin{minipage}{154mm}
+      {\color{black!25}\rule{\linewidth}{0.4pt}}\\[0.22em]
+      {\color{black!90}\rule{\linewidth}{1.0pt}}\\[0.8em]
+      
+      \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lr@{}}
+        {\fontsize{8.5}{11}\selectfont\sffamily\bfseries\color{black!85}\textls[50]{DEPARTAMENTO DE MATEMÁTICAS}} & 
+        {\fontsize{8.5}{11}\selectfont\sffamily\bfseries\color{black!85}\textls[50]{IES FELIPE DE BORBÓN}} \\
+        {\fontsize{7.5}{10}\selectfont\sffamily\color{black!50}CURSO ACADÉMICO 2026--2027}
+      \end{tabular*}
+    \end{minipage}
+  };
+
+\end{tikzpicture}
+
+\end{document}

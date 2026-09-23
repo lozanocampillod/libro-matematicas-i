@@ -1,0 +1,78 @@
+    Tema 12: GEOMETRÍA MÉTRICA                       Distan ias                                       230
+
+
+
+
+          Ejemplo 12.281
+
+        Cal ula las re tas que pasan por el punto (1, 2) y forman un ángulo de 45◦ on la bise triz del
+    segunto uadrante.
+                                          (
+                                            Ar = (1, 2)
+    Solu ión: Sea r la re ta bus ada: r :
+                                            mr
+
+         Bise triz del segundo uadrante: y = −x =⇒ m = −1
+                                                                             r
+                       mr − m          mr − (−1)
+         tg(45◦ ) =            =⇒ 1 =             =⇒
+                      1 + mr m        1 + mr (−1)
+                                           mr + 1
+                                      
+                    mr + 1             1 = 1 − mr
+                                      
+         =⇒ 1 =            =⇒                          =⇒
+                    1 − mr    
+                               −1 = mr + 1
+                              
+                                     1 − mr
+                                                                                                  r
+                                                                (
+                                                            
+                                                                  Ar = (1, 2)
+                                                            
+                                                             r:                   =⇒ r : y = 2
+              (                                             
+                                                                  mr = 0 (Horiz.)
+                                                            
+                                                            
+                  1 − mr = mr + 1 =⇒ mr = 0
+         =⇒                                            =⇒
+                  −1 + mr = mr + 1 =⇒ mr = 20               
+                                                            
+                                                                (
+                                                            
+                                                                  Ar = (1, 2)
+                                                            
+                                                            
+                                                             r:   m = 2 (Vert.)
+                                                                                 =⇒ r : x = 1
+                                                                     r   0
+           hapuza
+                                                         ◭
+
+
+
+6       Distancias
+6 1       Entre dos puntos
+
+    Sean A(a1 , a2 ) y B(b1 , b2 );                                                               B
+
+              −−→ p
+    d(A, B) = AB = (b1 − a1 )2 + (b2 − a2 )2
+                                                                             A
+
+
+          Ejemplo 12.282
+
+         Cal ula la distan ia entre los puntos A(−2, 1) y B(3, 0).
+
+    Solu ión:
+                                                                         A
+         Sean A(a1 , a2 ) y B(b1 , b2 );
+
+                                  p            √
+         d(A, B) = |(5, −1)| =     52 + (−1)2 = 26                                                    B
+           hapuza
+                                                         ◭
+

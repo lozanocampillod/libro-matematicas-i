@@ -1,0 +1,66 @@
+Tema 7: LÍMITES DE FUNCIONES                 Límites en infinito                     113
+
+
+
+
+    Ejemplo 7.138
+
+
+
+
+                                                                    lı́m f (x) = 0
+                                                                   x→−∞
+
+                                                                   lı́m f (x) =6 ∃
+                                                                   x→∞
+
+
+
+
+     hapuza
+                                                 ◭
+
+    Ejemplo 7.139
+
+
+
+              
+              
+              2
+                x+1        si x < 0
+   Sea f (x) = 1           si x = 0
+              
+              √
+                 x         si x > 0
+
+
+     f (0) = 1
+
+      lı́m f (x) = lı́m 2x+1 = 20+1 = 2
+     x→0−          x→0−
+                          √        √
+      lı́m f (x) = lı́m       x=       0=0
+     x→0+          x→0+
+
+     lı́m f (x) =6 ∃ (no oin iden los laterales)
+     x→0
+                          √   √ 
+      lı́m f (x) = lı́m    x=   ∞ =∞
+     x→∞          x→∞
+
+       x 100 10000 1000000 → ∞
+      √
+        x 10  100    1000  → ∞
+                                   
+      lı́m f (x) = lı́m 2x+1 = 2−∞+1 = 0
+     x→−∞           x→−∞
+
+      −∞ ←                −1000                 −100               −10         x
+        0     ←   1,866527 · 10−301      1,5777218 · 10−30     0,001953125   2x+1
+
+      lı́m f (x) = lı́m 2x+1 = 2−1+1 = 20 = 1
+     x→−1          x→−1
+
+     hapuza
+                                                 ◭
+

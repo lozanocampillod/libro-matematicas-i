@@ -1,0 +1,66 @@
+   Tema 7: LÍMITES DE FUNCIONES                         Cál ulo del límite de algunas fun iones                118
+
+
+
+5 2      Límites de funciones polinómicas
+
+                                       f (x) = P (x) = pxn + . . .          (n ≥ 0)
+
+5 2 1      Constantes
+
+                                                        lı́m    k=k
+                                                      x→a,±∞
+
+
+
+
+                                                            k
+
+
+
+
+                                                                    x=a
+
+
+               x    a − 0,1   a − 0,01      a − 0,1     →       a   ←   a + 0,001         a + 0,01   a + 0,1
+               k        k          k          k         →       k   ←         k              k           k
+
+
+                   −∞   ←     −1000     −100      −10       x           x    10   100       1000     →   ∞
+                   k    ←      k          k        k        k           k     k       k      k       →   k
+
+         Ejemplo 7.146
+
+
+            √ π = π;
+         lı́m                 lı́m e = e;              lı́m −7 = −7.
+        x→ 2                  x→∞                 x→−∞
+          hapuza
+                                                                ◭
+
+
+5 2 2      De grado mayor o igual que 1
+En un punto
+   Sea P (x) = pxn + . . . , grado de P = n ≥ 1. Como Dom(P ) = R,
+
+                                                  lı́m P (x) = P (a)
+                                                  x→a
+
+
+         Ejemplo 7.147
+
+         lı́m (2 − 2x + x2 ) = 2 − 2 · (−3) + (−3)2 = 17
+        x→−3
+          hapuza
+                                                                ◭
+
+
+En innito
+   Si intentamos por los pro edimientos habituales al ular, por ejemplo
+
+        lı́m (−2x3 + 5x2 + 20x − 1) = −2∞3 + 5∞2 + 20∞ − 1 = −∞ + ∞ + ∞ − 1 = [∞ − ∞]
+       x→∞
+
+   llegamos a una indetermina ión. Habrá que apoyarse en las ara terísti as espe iales de los polinomios
+para resolverla:
+

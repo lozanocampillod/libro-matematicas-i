@@ -1,0 +1,68 @@
+    Tema 7: LÍMITES DE FUNCIONES                          Límites en infinito                                         112
+
+
+
+3      Límites en infinito
+    De manera análoga a omo hi imos en el apartado anterior,
+                      
+                       L∈R
+Deni ión 15. Sea L =  ∞ , an ualquier su esión de números que tienda a ∞ o a −∞.
+                        −∞
+
+
+                                 x       a1          a2        a3        ··· → ∞
+    lı́m f (x) = L ⇐⇒
+    x→∞                         f (x) f (a1 ) f (a2 ) f (a3 ) · · · →              L
+
+
+                                 −∞ ← · · ·               a3        a2       a1        x
+     lı́m f (x) = L ⇐⇒
+    x→−∞                          L      ← · · · f (a3 ) f (a2 ) f (a1 ) f (x)
+
+
+
+          Ejemplo 7.136
+
+
+                    1                                                              x+1
+       a) lı́m          =0                                               b) lı́m       =1
+           x→∞ x                                                           x→−∞     x
+
+            x       10    100     1000    → ∞                               −∞ ← −1000 −100 −10                   x
+            1                                                                                                     x+1
+            x       0,1 0,01 0,001 →             0                            1    ←       0,999    0,99    0,9    x
+
+
+
+
+               x2 + 1                                                           x2 + 1
+        ) lı́m        =∞                                                 d) lı́m       = −∞
+           x→∞   x                                                         x→−∞   x
+
+                x        10      100          1000        → ∞               −∞ ←            −1000          −100    −10       x
+            x2 +1                                                                                                           x2 +1
+              x          10,1 100,01 1000,001 → ∞                           −∞ ← −1000,001 −100,01 −10,1                      x
+          hapuza
+                                                               ◭
+
+    Grá amente, estos límites nos informan de a qué altura tiende f (x) uando se aleja ha ia
+la dere ha (x → ∞) o ha ia la izquierda (x → −∞).
+
+
+          Ejemplo 7.137
+
+
+
+
+                                                                                       lı́m f (x) = 2
+                                                                                    x→−∞
+
+                                                                                       lı́m f (x) = −∞
+                                                                                    x→∞
+
+
+
+
+          hapuza
+                                                               ◭
+

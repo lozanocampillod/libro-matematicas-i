@@ -1,0 +1,100 @@
+    Tema 4: RESOLUCIÓN DE TRIÁNGULOS                    Ejer i ios propuestos                                           62
+
+
+
+4       Ejercicios propuestos
+                                                     → a) c = 10,93; A = 59,3; B = 50,7, b) b = 23,63; c = 18,38; C = 50,
+    1. Cal ula los ángulos y lados que faltan:
+                                                                             ◦             ◦
+                                                      ) c = 10,64; A = 18,74 ; C = 121,25 ,
+                                                                  ◦
+                                                     d) A = 46,56   ; B = 57,9◦ ; C = 75,5◦ , e) 6 ∃, f ) 6 ∃,
+                                                                                     ◦                         ◦  ◦
+                                                     g) b = 12,24; c = 13,66; B = 60 , h) b = 1; A = 30 ; C = 120
+
+
+
+          a) a = 10, b = 9, C = 70                         b) a = 12, A = 30◦ , B = 100◦
+           ) a = 4, b = 8, B = 40◦                         d) a = 6, b = 7, c = 8
+          e) a = 8, b = 12, c = 20                         f) b = 10, c = 6, C = 45◦
+                                                                               √
+          g) a = 10, A = 45◦ , C = 75◦                     h) a = 1, c =           3, B = 30◦
+    2. Halla la altura y el área de un triángulo equilátero de 2, 5 m de lado.                       → 2, 2 m; 2, 75 m2
+
+
+    3. En un triángulo isós eles el lado orrespondiente al ángulo desigual mide 7, 4 m y uno de
+       los ángulos iguales mide 63◦ . Halla la altura y el área.           → h = 7, 26 S = 26, 86 2    m;               m
+
+
+
+    4. Halla el área de un triángulo isós eles sabiendo que su base mide 4 m y el ángulo opuesto
+       45◦ .                                                                            → 9,66 2
+                                                                                                                        m
+
+
+
+
+    5. El perímetro de un rombo es de 28 m y sus ángulos agudos miden 40◦ . ¾Cuánto miden
+       sus diagonales?                                                       → 4,79 13,16                    m;         m
+
+
+
+
+    6. Cal ula los ángulos de un rombo uyo perímetro es 10 m y su diagonal mayor 4 m.
+                                                                                                     → 73,74◦ ; 106,26◦
+
+
+    7. Cal ula los ángulos de un rombo uyas diagonales miden 12 m y 6 m.
+                                                                                            → 126◦ 52′ 12′′ ; 53◦ 7′ 48′′
+
+
+    8. Cal ula el área del de ágono regular de 8 m de lado.                                                 →
+                                                                                                                  160
+                                                                                                                tg 18
+                                                                                                                        m
+                                                                                                                         2
+
+
+
+
+    9. Obtén el área de un pentágono regular ins rito en una ir unferen ia de 30 m de diámetro.
+                                                                                                                         2
+                                                                                                            → 534,97    m
+
+
+
+10. Halla el área de un o tógono regular que está ins rito en una ir unferen ia de 20 m de
+    radio.                                                                       → 1131,44 2                            m
+
+
+
+
+11. Cal ula el área de un pentágono regular de 30 m de perímetro.                                            → 61,94 m2
+
+
+12. Desde un punto distante 25 m del entro de una ir unferen ia de radio 10 m, se trazan
+    las dos tangentes a ella. Determina el ángulo que forman esas tangentes.      → 47,16◦
+
+
+13. Desde un punto A del suelo se observa el punto más alto de una torre, bajo un ángulo de
+    31◦ . Se avanza 40 m en dire ión a la torre, se mira y se la ve, ahora, bajo un ángulo 58◦ .
+    Halla la altura de la torre y la distan ia de A a su pie.                  → h = 38,4 d = 64             m;         m
+
+
+
+14. Un poste estaba sujeto on un able tensado de a ero de 12, 3 m de longitud y formando
+    un ángulo de 60◦ on el suelo. El able se ha roto pero se puede aprove har si el an laje al
+    suelo se mueve 1, 2 m ha ia la base del poste. ¾Cuáles son las longitudes de los dos trozos
+    del able roto? Haz un dibujo.                                               → 11,746 0, 554               m;        m
+
+
+
+
+15. Un poste está sujeto on dos ables omo se
+    muestra en el dibujo. Cal ula la altura del poste
+                                                                               ◦
+    y las longitudes de los ables.                                           46
+                                                                                                            63◦
+       → Poste: 8,5 m;   ables: 9,5403 m; 11,817 m
+                                                                                        12, 54 m
+

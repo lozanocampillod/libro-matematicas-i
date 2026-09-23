@@ -1,0 +1,433 @@
+\chapter{Límites de funciones}
+
+\section{Introducción}
+Aunque la idea intuitiva de límite ya se conoce desde tiempos de los antiguos griegos, no fue hasta comienzos del siglo XX cuando se introdujo la notación formal que hoy utilizamos. El concepto de límite permite describir con precisión matemática cómo se comportan las imágenes de una función en el entorno de una abscisa o cuando la variable independiente $x$ se aleja indefinidamente hacia $+\infty$ o hacia $-\infty$.
+
+Los límites constituyen la base rigurosa sobre la que se asientan el estudio de la continuidad, las asíntotas y el cálculo diferencial e integral.
+
+\section{Límites en un punto}
+En los alrededores de un punto, las imágenes de una función pueden aproximarse a un valor finito o crecer/decrecer indefinidamente. Por ejemplo, para $f(x) = \frac{1}{x}$:
+\begin{itemize}
+  \item En $x = 0$, $f(0)$ no existe en $\mathbb{R}$. Cuando $x \to 0^-$ (por la izquierda), $f(x) \to -\infty$; cuando $x \to 0^+$ (por la derecha), $f(x) \to +\infty$.
+  \item En $x = 2$, tanto por la izquierda ($x \to 2^-$) como por la derecha ($x \to 2^+$), las imágenes se aproximan a $f(2) = 0,5$.
+\end{itemize}
+
+\begin{observacion}{19 y 20}
+El valor al que tienden las imágenes no depende de los primeros términos de la sucesión de aproximación, sino exclusivamente de los infinitos valores cada vez más próximos al punto.
+\end{observacion}
+
+\begin{definicion}[Límites laterales y límite en un punto]
+\begin{itemize}
+  \item \textbf{Límite por la izquierda:} $\lim_{x \to a^-} f(x) = L$ si para cualquier sucesión $x_n \to a$ con $x_n < a$, se tiene $f(x_n) \to L$.
+  \item \textbf{Límite por la derecha:} $\lim_{x \to a^+} f(x) = L$ si para cualquier sucesión $x_n \to a$ con $x_n > a$, se tiene $f(x_n) \to L$.
+\end{itemize}
+El límite global existe si y solo si ambos límites laterales existen y coinciden:
+\begin{cajadestacada}
+$$\lim_{x \to a} f(x) = L \iff \lim_{x \to a^-} f(x) = \lim_{x \to a^+} f(x) = L$$
+\end{cajadestacada}
+\end{definicion}
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[
+    width=8cm, height=6cm,
+    axis lines=middle,
+    xmin=-1, xmax=5,
+    ymin=-1, ymax=4.5,
+    xtick={2}, xticklabels={$a$},
+    ytick={1,3}, yticklabels={$L_1$, $L_2$},
+    xlabel={$x$},
+    ylabel={$y$},
+    thick,
+    tick label style={font=\footnotesize}
+  ]
+    \addplot[color=colorPrimario, line width=1.2pt, domain=-0.5:1.93] {1 + 0.3*(x-2)^2};
+    \addplot[color=colorSecundario, line width=1.2pt, domain=2.07:4.5] {3 - 0.2*(x-2)^2};
+    
+    \draw[dashed, color=gray] (axis cs: 2,0) -- (axis cs: 2,3);
+    \draw[dashed, color=gray] (axis cs: 0,1) -- (axis cs: 2,1);
+    \draw[dashed, color=gray] (axis cs: 0,3) -- (axis cs: 2,3);
+    
+    \addplot[only marks, mark=*, fill=white, draw=colorPrimario, mark size=2pt] coordinates {(2,1)};
+    \addplot[only marks, mark=*, fill=colorSecundario, draw=colorSecundario, mark size=2pt] coordinates {(2,3)};
+    
+    \draw[->, color=colorPrimario, thick] (axis cs: 1.3, -0.2) -- (axis cs: 1.9, -0.2) node[midway, below] {$x \to a^-$};
+    \draw[->, color=colorSecundario, thick] (axis cs: 2.7, -0.2) -- (axis cs: 2.1, -0.2) node[midway, below] {$x \to a^+$};
+  \end{axis}
+\end{tikzpicture}
+\end{center}
+
+\begin{ejemplo}{7.130}
+\begin{itemize}
+  \item $\lim_{x \to 0} \frac{1}{x} = \not\exists$, ya que $\lim_{x \to 0^-} \frac{1}{x} = -\infty \neq \lim_{x \to 0^+} \frac{1}{x} = +\infty$.
+  \item $\lim_{x \to 2} \frac{1}{x} = \frac{1}{2}$, puesto que $\lim_{x \to 2^-} \frac{1}{x} = \lim_{x \to 2^+} \frac{1}{x} = 0,5$.
+\end{itemize}
+\end{ejemplo}
+
+\begin{observacion}{21}
+El valor de $\lim_{x \to a} f(x)$ es totalmente independiente de si $f(a)$ existe o no. Para cualquier función elemental compuesta por sumas, productos, cocientes o composiciones continuas en su dominio, si $a \in \operatorname{Dom}(f)$ se tiene directamente:
+$$\lim_{x \to a} f(x) = f(a)$$
+Los límites no inmediatos aparecen en puntos fuera del dominio o en puntos de ruptura de funciones a trozos.
+\end{observacion}
+
+\begin{ejemplo}{7.134}
+Sea $f(x) = \begin{cases} \frac{x^2 - 4}{x + 2} & \text{si } x \neq -2 \\ 0 & \text{si } x = -2 \end{cases}$:
+$$\lim_{x \to -2} f(x) = \lim_{x \to -2} \frac{x^2 - 4}{x + 2} = \left[\frac{0}{0}\right] = \lim_{x \to -2} \frac{(x+2)(x-2)}{x+2} = \lim_{x \to -2} (x - 2) = -4$$
+Nótese que $\lim_{x \to -2} f(x) = -4 \neq f(-2) = 0$.
+\end{ejemplo}
+
+\section{Límites en el infinito}
+\begin{definicion}[Límites en infinito]
+\begin{itemize}
+  \item $\lim_{x \to +\infty} f(x) = L \iff$ para toda sucesión $x_n \to +\infty$, $f(x_n) \to L$.
+  \item $\lim_{x \to -\infty} f(x) = L \iff$ para toda sucesión $x_n \to -\infty$, $f(x_n) \to L$.
+\end{itemize}
+\end{definicion}
+
+\begin{ejemplo}{7.136}
+\begin{itemize}
+  \item $\lim_{x \to \infty} \frac{1}{x} = 0, \qquad \lim_{x \to -\infty} \frac{x+1}{x} = 1$
+  \item $\lim_{x \to \infty} \frac{x^2+1}{x} = +\infty, \qquad \lim_{x \to -\infty} \frac{x^2+1}{x} = -\infty$
+\end{itemize}
+\end{ejemplo}
+
+\section{Álgebra de ceros e infinitos}
+\subsection{Operaciones determinadas}
+\begin{center}
+\small
+\begin{tabular}{|c|c|c|c|}
+\hline
+\textbf{Sumas} & \textbf{Productos} & \textbf{Cocientes} & \textbf{Potencias} \\ \hline
+$\infty + k = \infty$ & $\infty \cdot \infty = \infty$ & $\frac{\pm k}{\pm\infty} = 0$ & $\infty^k = \infty$ \\
+$\infty - k = \infty$ & $\infty \cdot k = \infty$ & $\frac{k}{0^+} = +\infty, \quad \frac{k}{0^-} = -\infty$ & $\infty^{-k} = \frac{1}{\infty^k} = 0$ \\
+$-\infty + k = -\infty$ & $\infty \cdot (-k) = -\infty$ & $\frac{-k}{0^+} = -\infty, \quad \frac{-k}{0^-} = +\infty$ & $k^\infty = \begin{cases} \infty & k > 1 \\ 0 & 0 < k < 1 \end{cases}$ \\
+$-\infty - \infty = -\infty$ & $(-\infty) \cdot (-\infty) = \infty$ & $\frac{\pm\infty}{0^+} = \pm\infty$ & $k^{-\infty} = \begin{cases} 0 & k > 1 \\ \infty & 0 < k < 1 \end{cases}$ \\
+$\infty + \infty = \infty$ & $-\infty \cdot \infty = -\infty$ & $\frac{0^\pm}{\pm\infty} = 0$ & $\infty^\infty = \infty, \quad \infty^{-\infty} = 0$ \\ \hline
+\end{tabular}
+\end{center}
+
+\begin{center}
+\small
+\begin{tabular}{|c|c|}
+\hline
+\textbf{Razones Trigonométricas} & \textbf{Logaritmos ($k > 0$)} \\ \hline
+$\not\exists \operatorname{sen}(\pm\infty), \quad \not\exists \cos(\pm\infty), \quad \not\exists \operatorname{tg}(\pm\infty)$ & $k > 1 \implies \log_k(0^+) = -\infty, \quad \log_k(\infty) = \infty$ \\
+(oscilantes entre $-1$ y $1$) & $0 < k < 1 \implies \log_k(0^+) = \infty, \quad \log_k(\infty) = -\infty$ \\ \hline
+\end{tabular}
+\end{center}
+
+\subsection{Determinaciones con denominador cero y estudio lateral}
+Cuando la sustitución directa produce $\frac{k}{0}$ ($k \neq 0$), el resultado es $\pm\infty$ o $\not\exists$. Es imprescindible estudiar los límites laterales examinando el signo del denominador.
+
+\begin{ejemplo}{7.143}
+\begin{itemize}
+  \item $\lim_{x \to 1} \frac{3x}{(x-1)^2} = \frac{3}{0^+} = +\infty$ (el denominador siempre es positivo al estar elevado al cuadrado).
+  \item $\lim_{x \to -2} \frac{x-1}{x+2} = \left[\frac{-3}{0}\right] \implies \begin{cases} \lim_{x \to -2^-} \frac{x-1}{x+2} = \frac{-3}{0^-} = +\infty \\ \lim_{x \to -2^+} \frac{x-1}{x+2} = \frac{-3}{0^+} = -\infty \end{cases} \implies \not\exists \lim_{x \to -2} \frac{x-1}{x+2}$.
+\end{itemize}
+\end{ejemplo}
+
+\subsection{Las siete indeterminaciones}
+No se puede predecir el límite sin transformar la expresión algebraica:
+\begin{cajadestacada}
+$$[\infty - \infty], \qquad \left[\frac{\pm\infty}{\pm\infty}\right], \qquad \left[\frac{0}{0}\right], \qquad [0 \cdot (\pm\infty)], \qquad [1^{\pm\infty}], \qquad [0^0], \qquad [\infty^0]$$
+\end{cajadestacada}
+
+\section{Métodos de resolución de límites}
+
+\subsection{Límites en menos infinito}
+Se reducen a límites en $+\infty$ sustituyendo $x$ por $-x$:
+\begin{cajadestacada}
+$$\lim_{x \to -\infty} f(x) = \lim_{x \to +\infty} f(-x)$$
+\end{cajadestacada}
+
+\begin{ejemplo}{7.145}
+$$\lim_{x \to -\infty} \sqrt{1 - x} = \lim_{x \to \infty} \sqrt{1 - (-x)} = \lim_{x \to \infty} \sqrt{1 + x} = \sqrt{\infty} = \infty$$
+\end{ejemplo}
+
+\subsection{Límites de polinomios en el infinito}
+El comportamiento en el infinito de un polinomio está determinado exclusivamente por su término de mayor grado (término principal):
+\begin{cajadestacada}
+$$\lim_{x \to \pm\infty} (p x^n + \dots + a_1 x + a_0) = \lim_{x \to \pm\infty} p x^n$$
+\end{cajadestacada}
+
+\begin{ejemplo}{7.148 y 7.149}
+\begin{itemize}
+  \item $\lim_{x \to \infty} (-2x^3 - 5x^2 - 20x + 1) = \lim_{x \to \infty} (-2x^3) = -\infty$.
+  \item $\lim_{x \to -\infty} (5x^3 - x^2 + x) = \lim_{x \to \infty} 5(-x)^3 = \lim_{x \to \infty} (-5x^3) = -\infty$.
+\end{itemize}
+\end{ejemplo}
+
+\subsection{Cocientes de polinomios}
+\begin{itemize}
+  \item \textbf{En el infinito $\left[\frac{\infty}{\infty}\right]$:}
+  $$\lim_{x \to \infty} \frac{p x^n + \dots}{q x^m + \dots} = \lim_{x \to \infty} \frac{p x^n}{q x^m} = \begin{cases} \pm\infty & \text{si } n > m \\ \frac{p}{q} & \text{si } n = m \\ 0 & \text{si } n < m \end{cases}$$
+  \begin{ejemplo}{7.156}
+  $\lim_{x \to \infty} \frac{2-3x^3}{2x^2-x+1} = -\infty, \quad \lim_{x \to \infty} \frac{5x^2-3x}{1-3x^2} = -\frac{5}{3}, \quad \lim_{x \to \infty} \frac{1-x}{x^2} = 0$.
+  \end{ejemplo}
+
+  \item \textbf{En un punto con indeterminación $\left[\frac{0}{0}\right]$:} Se factorizan numerador y denominador por Ruffini o identidades notables dividiendo entre $(x - a)$.
+  \begin{ejemplo}{7.155}
+  $$\lim_{x \to 2} \frac{x^2 - 4x + 4}{x^2 - 5x + 6} = \left[\frac{0}{0}\right] = \lim_{x \to 2} \frac{(x-2)^2}{(x-2)(x-3)} = \lim_{x \to 2} \frac{x-2}{x-3} = \frac{0}{-1} = 0$$
+  \end{ejemplo}
+\end{itemize}
+
+\subsection{Límites con radicales y conjugado}
+Cuando aparece una indeterminación $[\infty - \infty]$ con raíces cuadradas, o $\left[\frac{0}{0}\right]$ con raíces, se multiplica y divide por la expresión conjugada:
+
+\begin{ejemplo}{7.159}[Conjugado en un punto]
+$$\lim_{x \to 6} \frac{2 - \sqrt{x-2}}{x - 6} = \lim_{x \to 6} \frac{(2 - \sqrt{x-2})(2 + \sqrt{x-2})}{(x - 6)(2 + \sqrt{x-2})}$$
+$$= \lim_{x \to 6} \frac{4 - (x-2)}{(x-6)(2+\sqrt{x-2})} = \lim_{x \to 6} \frac{-(x-6)}{(x-6)(2+\sqrt{x-2})} = -\frac{1}{4}$$
+\end{ejemplo}
+
+\begin{ejemplo}{7.161}[Conjugado en el infinito]
+$$\lim_{x \to \infty} \left(\sqrt{x^2 - 2x} - \sqrt{x^2 + 1}\right) = [\infty - \infty] = \lim_{x \to \infty} \frac{(x^2 - 2x) - (x^2 + 1)}{\sqrt{x^2 - 2x} + \sqrt{x^2 + 1}} = \lim_{x \to \infty} \frac{-2x - 1}{x + x} = -1$$
+\end{ejemplo}
+
+\subsection{Indeterminaciones de tipo potencial-exponencial y el número e}
+A partir de la definición fundamental: $\lim_{x \to \pm\infty} \left(1 + \frac{1}{g(x)}\right)^{g(x)} = e$ cuando $|g(x)| \to \infty$, se deduce la fórmula general:
+\begin{cajadestacada}
+$$\lim_{x \to a} [g(x)]^{h(x)} = [1^\infty] = e^k, \qquad \text{donde } k = \lim_{x \to a} h(x)[g(x) - 1]$$
+\end{cajadestacada}
+
+\begin{ejemplo}{7.164}
+\begin{itemize}
+  \item $\lim_{x \to 1} \left(\frac{2x+1}{x+2}\right)^{\frac{1}{x-1}} = [1^\infty] = e^k$:
+  $$k = \lim_{x \to 1} \frac{1}{x-1}\left(\frac{2x+1}{x+2} - 1\right) = \lim_{x \to 1} \frac{1}{x-1} \cdot \frac{x-1}{x+2} = \lim_{x \to 1} \frac{1}{x+2} = \frac{1}{3} \implies \text{Límite} = e^{1/3} = \sqrt[3]{e}$$
+  \item $\lim_{x \to \infty} \left(\frac{x+1}{x}\right)^{\frac{1-x^2}{x}} = [1^\infty] = e^k$:
+  $$k = \lim_{x \to \infty} \frac{1-x^2}{x}\left(\frac{x+1}{x} - 1\right) = \lim_{x \to \infty} \frac{1-x^2}{x^2} = -1 \implies \text{Límite} = e^{-1} = \frac{1}{e}$$
+\end{itemize}
+\end{ejemplo}
+
+\section{Definición formal de límite}
+\begin{definicion}[Definición rigurosa de Cauchy-Weierstrass]
+Sean $a, L \in \mathbb{R}$ y $f$ una función. Decimos que $\lim_{x \to a} f(x) = L$ si y solo si:
+$$\forall \varepsilon > 0, \quad \exists \delta > 0 \quad / \quad \text{si } 0 < |x - a| < \delta \implies |f(x) - L| < \varepsilon$$
+\end{definicion}
+
+\section{Ejercicios propuestos}
+\begin{enumerate}[label=\textbf{\arabic*.}, leftmargin=*]
+  \item Utiliza una tabla para averiguar los siguientes límites:
+  \begin{enumerate}[label=\alph*)]
+    \item $\lim_{x \to 3} \frac{x-3}{x^2-9}$ \solucion{$1/6$}
+    \item $\lim_{x \to -2} \frac{x^2+2x}{x^2+4x+4}$ \solucion{$\not\exists$}
+    \item $\lim_{x \to 0} \frac{\operatorname{sen}(-3x)}{x}$ \solucion{$-3$}
+    \item $\lim_{x \to 1} \frac{\ln x}{x-1}$ \solucion{$1$}
+    \item $\lim_{x \to \infty} (\sqrt{x^2+x} - \sqrt{x^2-3x})$ \solucion{$2$}
+    \item $\lim_{x \to -\infty} (\sqrt{x^2+x} - \sqrt{x^2-3x})$ \solucion{$-2$}
+  \end{enumerate}
+
+  \item Representa la función y encuentra el límite (si existe) cuando $x \to 2$:
+  \begin{enumerate}[label=\alph*)]
+    \item $f(x) = \begin{cases} 2x+1 & x \le 2 \\ 6-x & x > 2 \end{cases}$ \solucion{$\not\exists \text{ (laterales } 5 \neq 4)$}
+    \item $f(x) = \begin{cases} 8-x^2 & x < 2 \\ x+2 & x \ge 2 \end{cases}$ \solucion{$4$}
+  \end{enumerate}
+
+  \item A la vista de la gráfica de $y = f(x)$, contesta:
+  \begin{multicols}{3}
+  \begin{enumerate}[label=\alph*)]
+    \item $f(0)$
+    \item $f(2)$
+    \item $f(3)$
+    \item $f(-1)$
+    \item $\lim_{x \to -1} f(x)$
+    \item $\lim_{x \to 0} f(x)$
+    \item $\lim_{x \to 2} f(x)$
+    \item $\lim_{x \to \infty} f(x)$
+    \item $\lim_{x \to -\infty} f(x)$
+  \end{enumerate}
+  \end{multicols}
+
+  \item Para gráficas dadas, determina $\lim_{x \to 2^-} f(x)$, $\lim_{x \to 2^+} f(x)$, $\lim_{x \to -\infty} f(x)$, $\lim_{x \to \infty} f(x)$.
+
+  \item Dibuja la gráfica de una función continua que satisfaga:
+  \begin{enumerate}[label=\alph*)]
+    \item $\lim_{x \to 1^+} f(x) = -\infty, \ \lim_{x \to 1^-} f(x) = -\infty, \ f(2) = 0, \ \lim_{x \to \infty} f(x) = 0$
+    \item $f(0) = 1, \ \lim_{x \to -\infty} f(x) = 3, \ \lim_{x \to \infty} f(x) = -2$
+    \item $\lim_{x \to 2} f(x) = \infty, \ \lim_{x \to -\infty} f(x) = \infty, \ \lim_{x \to \infty} f(x) = 1$
+    \item $\lim_{x \to 1^-} f(x) = 2, \ \lim_{x \to 1^+} f(x) = -\infty, \ f(3/2) = 0, \ f(3) = 0$
+  \end{enumerate}
+
+  \item Esboza una gráfica que cumpla simultáneamente:
+  \begin{itemize}
+    \item $\lim_{x \to -\infty} f(x) = 2, \quad \lim_{x \to -1^-} f(x) = \infty, \quad \lim_{x \to -1^+} f(x) = -\infty$
+    \item $\lim_{x \to 0^-} f(x) = 0, \quad \lim_{x \to 0^+} f(x) = -4, \quad f(0) = 1$
+    \item $\lim_{x \to 2} f(x) = 0, \quad f(2) = -1, \quad \lim_{x \to \infty} f(x) = 2$
+  \end{itemize}
+
+  \item Rodea la respuesta correcta: $\lim_{x \to 0} \sqrt{-x^2}$: \solucion{$\not\exists$ (el radicando solo existe en $x=0$, sin entorno)}
+
+  \item Calcula el límite cuando $x \to 2$:
+  \begin{enumerate}[label=\alph*)]
+    \item $f(x) = \begin{cases} \frac{x^2-4}{x-2} & x \neq 2 \\ 5x & x = 2 \end{cases}$ \solucion{$4$}
+    \item $g(x) = \begin{cases} 3x-1 & x < 2 \\ 2 & x \ge 2 \end{cases}$ \solucion{$\not\exists$}
+    \item $h(x) = \begin{cases} 3-x & x > 4 \\ x+2 & x \le 2 \end{cases}$ \solucion{$4 \text{ (por la izquierda)}$}
+    \item $i(x) = \begin{cases} \frac{x}{x-2} & x < 3 \\ x^2 & x \ge 3 \end{cases}$ \solucion{$\not\exists$}
+  \end{enumerate}
+
+  \item Para $f(t) = \begin{cases} t^2 & t < -2 \\ \frac{t+6}{t^2-t} & -1 < t < 2 \\ 3t-2 & t \ge 2 \end{cases}$, calcula:
+  \begin{enumerate}[label=\alph*)]
+    \item $f(-3/2), \quad f(2), \quad f(3/2)$
+    \item $\lim_{t \to -2^-} f(t), \quad \lim_{t \to -1^+} f(t), \quad \lim_{t \to 1} f(t), \quad \lim_{t \to 2} f(t), \quad \lim_{t \to 0} f(t)$
+  \end{enumerate}
+
+  \item Calcula los siguientes límites:
+  \begin{multicols}{2}
+  \begin{enumerate}[label=\alph*)]
+    \item $\lim_{x \to \infty} (x+7)$ \solucion{$\infty$}
+    \item $\lim_{x \to -\infty} (x+7)$ \solucion{$-\infty$}
+    \item $\lim_{x \to \infty} (2x-5)$ \solucion{$\infty$}
+    \item $\lim_{x \to -\infty} (2x-5)$ \solucion{$-\infty$}
+    \item $\lim_{x \to \infty} (-3x+1)$ \solucion{$-\infty$}
+    \item $\lim_{x \to -\infty} (-3x+1)$ \solucion{$\infty$}
+    \item $\lim_{x \to \infty} (x^3+5x+6)$ \solucion{$\infty$}
+    \item $\lim_{x \to -\infty} (x^3+5x+6)$ \solucion{$-\infty$}
+    \item $\lim_{x \to \infty} (-3x^2+x-3)$ \solucion{$-\infty$}
+    \item $\lim_{x \to -\infty} (-3x^2+x-3)$ \solucion{$-\infty$}
+    \item $\lim_{x \to \infty} (x+1)^4$ \solucion{$\infty$}
+    \item $\lim_{x \to -\infty} (x+1)^4$ \solucion{$\infty$}
+    \item $\lim_{x \to \infty} (x-2)(x^2+4)$ \solucion{$\infty$}
+    \item $\lim_{x \to -\infty} (x-2)(x^2+4)$ \solucion{$-\infty$}
+    \item $\lim_{x \to \infty} (5x+1/2)^2$ \solucion{$\infty$}
+    \item $\lim_{x \to -\infty} (5x+1/2)^2$ \solucion{$\infty$}
+    \item $\lim_{x \to \infty} (5x+1/2)^{-2}$ \solucion{$0$}
+    \item $\lim_{x \to -\infty} (5x+1/2)^{-2}$ \solucion{$0$}
+  \end{enumerate}
+  \end{multicols}
+
+  \item Calcula:
+  \begin{enumerate}[label=\alph*)]
+    \item $\lim_{x \to \infty} \sqrt{x^3+x^2-1}$ \solucion{$\infty$}
+    \item $\lim_{x \to -\infty} \sqrt{x^3+x^2-1}$ \solucion{$\not\exists$}
+    \item $\lim_{x \to \infty} \sqrt{3-5x^3}$ \solucion{$\not\exists$}
+    \item $\lim_{x \to -\infty} \sqrt{3-5x^3}$ \solucion{$\infty$}
+    \item $\lim_{x \to \infty} \sqrt{3-2x}$ \solucion{$\not\exists$}
+    \item $\lim_{x \to -\infty} \sqrt{3-2x}$ \solucion{$\infty$}
+  \end{enumerate}
+
+  \item Calcula:
+  \begin{enumerate}[label=\alph*)]
+    \item $\lim_{x \to \infty} (3-x)^{x-2}$ \solucion{$\not\exists$}
+    \item $\lim_{x \to -\infty} (3-x)^{x-2}$ \solucion{$0$}
+    \item $\lim_{x \to \infty} (3-x)^{2-x}$ \solucion{$\not\exists$}
+    \item $\lim_{x \to -\infty} (3-x)^{2-x}$ \solucion{$\infty$}
+    \item $\lim_{x \to \infty} (x^2-2x+3)^{1-x}$ \solucion{$0$}
+    \item $\lim_{x \to -\infty} (x^2-2x+3)^{1-x}$ \solucion{$\infty$}
+    \item $\lim_{x \to \infty} \frac{x^4-2x+5}{x^2-5x+3}$ \solucion{$\infty$}
+    \item $\lim_{x \to -\infty} \frac{x^4-2x+5}{x^2-5x+3}$ \solucion{$\infty$}
+    \item $\lim_{x \to \infty} \frac{-2x^3+x-2}{x^2-5x+3}$ \solucion{$-\infty$}
+    \item $\lim_{x \to -\infty} \frac{-2x^3+x-2}{x^2-5x+3}$ \solucion{$\infty$}
+    \item $\lim_{x \to \infty} \frac{5x^3-4x+7}{3x^3+x^2-1}$ \solucion{$5/3$}
+    \item $\lim_{x \to -\infty} \frac{5x^3-4x+7}{3x^3+x^2-1}$ \solucion{$5/3$}
+  \end{enumerate}
+
+  \item Calcula:
+  \begin{enumerate}[label=\alph*)]
+    \item $\lim_{x \to \infty} \frac{x^2-5x+3}{x^4-2x+5}$ \solucion{$0$}
+    \item $\lim_{x \to \infty} \frac{x^2-5x+3}{-2x^3+x-2}$ \solucion{$0$}
+    \item $\lim_{x \to \infty} \frac{x+3}{-5x^3+2x}$ \solucion{$0$}
+    \item $\lim_{x \to \infty} \frac{(x-3)(x^2+x-2)}{(3-2x)(x^2+5)}$ \solucion{$-1/2$}
+    \item $\lim_{x \to \infty} \frac{x^2-3x^4}{x^4-3x^3}$ \solucion{$-3$}
+    \item $\lim_{x \to \infty} \left(\frac{x^3}{x^2+1} - \frac{3x^2}{x-3}\right)$ \solucion{$-\infty$}
+    \item $\lim_{x \to -\infty} \left(\frac{x^3}{x^2+1} - \frac{3x^2}{x-3}\right)$ \solucion{$\infty$}
+    \item $\lim_{x \to \infty} \left(\frac{x-1}{x^2+3} - \frac{x^2+5}{x-1}\right)$ \solucion{$-\infty$}
+    \item $\lim_{x \to \infty} \frac{2x^3-3x^2+5}{5x^3+7x-3}$ \solucion{$2/5$}
+    \item $\lim_{x \to \infty} \left(\frac{x+3}{x-2}\right)^{3x+5}$ \solucion{$e^{15}$}
+    \item $\lim_{x \to \infty} \left(\frac{x-2}{x+3}\right)^{3x+5}$ \solucion{$e^{-15}$}
+    \item $\lim_{x \to \infty} \frac{\sqrt{x+\sqrt{2x}}}{\sqrt{x-\sqrt{2x}}}$ \solucion{$1$}
+    \item $\lim_{x \to \infty} \frac{\sqrt{x^2+\sqrt{2x^2}}}{\sqrt{x^2-\sqrt{2x^2}}}$ \solucion{$1$}
+    \item $\lim_{x \to \infty} \left(\frac{2x+1}{x}\right)^{-x}$ \solucion{$0$}
+    \item $\lim_{x \to -\infty} \left(\frac{2x+1}{x}\right)^{-x}$ \solucion{$\infty$}
+  \end{enumerate}
+
+  \item Calcula:
+  \begin{enumerate}[label=\alph*)]
+    \item $\lim_{x \to \infty} \frac{5^x}{4^x}$ \solucion{$\infty$}
+    \item $\lim_{x \to \infty} \left(\frac{2x+3}{2x}\right)^{3x-2}$ \solucion{$e^{9/2}$}
+    \item $\lim_{x \to \infty} \left(\frac{2x}{2x}\right)^x$ \solucion{$1$}
+    \item $\lim_{x \to \infty} \left(\frac{4x^3-6x^2}{4x^3-1}\right)^{\frac{x^2+1}{x}}$ \solucion{$e^{-3/2}$}
+    \item $\lim_{x \to \infty} (\sqrt{2x} - \sqrt{x})$ \solucion{$\infty$}
+    \item $\lim_{x \to \infty} (\sqrt{x^2+x} - \sqrt{x^2-1})$ \solucion{$1/2$}
+  \end{enumerate}
+
+  \item Calcula:
+  \begin{enumerate}[label=\alph*)]
+    \item $\lim_{x \to 5} (x^2-4x+5)$ \solucion{$10$}
+    \item $\lim_{x \to 7} \sqrt{x-3}$ \solucion{$2$}
+    \item $\lim_{x \to 2} \frac{x-3}{x^2+2x+1}$ \solucion{$-1/9$}
+    \item $\lim_{x \to 4} \frac{x(x-3)}{x^2-4x}$ \solucion{$\not\exists$}
+  \end{enumerate}
+
+  \item Calcula:
+  \begin{enumerate}[label=\alph*)]
+    \item $\lim_{x \to 2} \frac{x-2}{x^2-4}$ \solucion{$1/4$}
+    \item $\lim_{x \to 3} \frac{x-3}{x^2-9}$ \solucion{$1/6$}
+    \item $\lim_{x \to 1} \frac{x^2-1}{x^2+2x+1}$ \solucion{$0$}
+    \item $\lim_{x \to 4} \frac{x^2-5x+4}{x^3-7x^2+12x}$ \solucion{$3/4$}
+  \end{enumerate}
+
+  \item Calcula:
+  \begin{enumerate}[label=\alph*)]
+    \item $\lim_{x \to -1} \frac{x^2-1}{x+1}$ \solucion{$-2$}
+    \item $\lim_{x \to 2} \sqrt{\frac{x^2-7x+10}{x-2}}$ \solucion{$\not\exists$}
+    \item $\lim_{x \to 4} \sqrt{\frac{x-4}{x^2+x-20}}$ \solucion{$1/3$}
+    \item $\lim_{x \to 3} \left(\frac{5}{x-3} - \frac{4}{x^2-8x+15}\right)$ \solucion{$\not\exists$}
+    \item $\lim_{x \to 1} \left(\frac{4}{x^2-8x+15} - \frac{7}{x-1}\right)$ \solucion{$\not\exists$}
+  \end{enumerate}
+
+  \item Calcula:
+  \begin{enumerate}[label=\alph*)]
+    \item $\lim_{x \to 2} \left(\frac{6}{x-2} - \frac{4}{x^2-8x+12}\right)$ \solucion{$\not\exists$}
+    \item $\lim_{x \to 3} \frac{x^2-3x}{2-\sqrt{2x-2}}$ \solucion{$-6$}
+    \item $\lim_{x \to 0} \frac{x^5-7x^3+2x^2}{3x^4+6x^2}$ \solucion{$1/3$}
+    \item $\lim_{x \to 5} \frac{1-\sqrt{x-4}}{x^2-7x+10}$ \solucion{$-1/6$}
+    \item $\lim_{x \to 4} \frac{3-\sqrt{x^2-7}}{x-4}$ \solucion{$-4/3$}
+    \item $\lim_{x \to 1} \frac{x^3+x^2-5x+3}{x^4-x^3-x^2+x}$ \solucion{$2$}
+  \end{enumerate}
+
+  \item Calcula:
+  \begin{enumerate}[label=\alph*)]
+    \item $\lim_{x \to 1} \frac{\sqrt{3x-2}-\sqrt{4x-3}}{x-1}$ \solucion{$-1/2$}
+    \item $\lim_{x \to 2} (1-\sqrt{3-x})$ \solucion{$0$}
+    \item $\lim_{x \to 1} \left(\frac{3x+4}{2x+5}\right)^{\frac{3}{x-1}}$ \solucion{$e^{3/7}$}
+    \item $\lim_{x \to 4} \left(\frac{2x-3}{4x+2}\right)^{\frac{5}{x-4}}$ \solucion{$\not\exists$}
+    \item $\lim_{x \to 0} (x+1)^{\frac{2}{x}}$ \solucion{$e^2$}
+  \end{enumerate}
+
+  \item Para $f(x) = \frac{x^3-1}{x^2-1}$, se cumple: \solucion{$\not\exists f(1), \quad \lim_{x \to 1} f(x) = \frac{3}{2}$}
+
+  \item Encuentra $k$ para que $\lim_{x \to 5} \frac{x^2+kx-20}{x-5}$ exista y sea finito. ¿Cuál es su límite? \solucion{$k = -1; \quad \text{Límite} = 9$}
+
+  \item Para $f(x) = \begin{cases} \frac{1}{x+2} & x < -2 \\ \frac{3x+6}{x^2+x-2} & -2 \le x < 1 \\ \operatorname{tg}\frac{\pi x}{2} & x > 1 \end{cases}$, calcula los límites e imágenes en $x = -2, 0, 1, 3, \pm\infty$.
+
+  \item Encuentra $k$ para que existan los límites de $f(x) = \frac{kx^3+4x-3}{x^2-4x+3}$:
+  \begin{enumerate}[label=\alph*)]
+    \item $\lim_{x \to -\infty} f(x) = -3$ \solucion{$\not\exists k$}
+    \item $\lim_{x \to \infty} f(x) = 0$ \solucion{$k = 0$}
+    \item $\lim_{x \to 3} f(x) \in \mathbb{R}$ \solucion{$k = -1/3; \quad \text{Límite} = -5/2$}
+    \item $\lim_{x \to -\infty} f(x) = \infty$ \solucion{$k < 0$}
+  \end{enumerate}
+
+  \item Un tanque contiene $5000\text{ litros}$ de agua pura. Se le bombea disolución salina con $30\text{ g/l}$ a $25\text{ l/min}$. La concentración tras $t$ minutos es $C(t) = \frac{30t}{200+t}$. ¿Qué ocurre con la concentración indefinidamente? \solucion{$\lim_{t \to \infty} C(t) = 30\text{ g/l}$}
+
+  \item La recaudación de una película se modela por $T(t) = \frac{120t^2}{t^2+4}$ (millones de dólares tras $t$ meses):
+  \begin{enumerate}[label=\alph*)]
+    \item Recaudación tras el 1º, 2º y 3º mes: \solucion{$24; \ 60; \ \approx 83\text{ millones}$}
+    \item Recaudación si se exhibe indefinidamente: \solucion{$\lim_{t \to \infty} T(t) = 120\text{ millones}$}
+  \end{enumerate}
+
+  \item Calcula:
+  \begin{multicols}{2}
+  \begin{enumerate}[label=\alph*)]
+    \item $\lim_{x \to 2} \frac{x^2-2x}{x^2+2x-8}$ \solucion{$1/3$}
+    \item $\lim_{x \to a} \frac{x^2-ax}{x^2+ax-2a^2}$ \solucion{$1/3$}
+    \item $\lim_{x \to 3} \frac{x^3-27}{x-3}$ \solucion{$27$}
+    \item $\lim_{x \to a} \frac{x^3-a^3}{x-a}$ \solucion{$3a^2$}
+    \item $\lim_{x \to a} \frac{x^5-a^5}{x-a}$ \solucion{$5a^4$}
+    \item $\lim_{x \to 2} \left(\frac{x+2}{4}\right)^{\frac{1}{x-2}}$ \solucion{$\sqrt[4]{e}$}
+    \item $\lim_{x \to a} \left(\frac{x+a}{2a}\right)^{\frac{1}{x-a}}$ \solucion{$e^{\frac{1}{2a}}$}
+    \item $\lim_{x \to \infty} (\sqrt{x-5} - \sqrt{x+5})$ \solucion{$0$}
+    \item $\lim_{x \to \infty} (\sqrt{x-a} - \sqrt{x+a})$ \solucion{$0$}
+    \item $\lim_{x \to \infty} \left(\frac{x+a}{x-a}\right)^{ax}$ \solucion{$e^{2a^2}$}
+  \end{enumerate}
+  \end{multicols}
+\end{enumerate}

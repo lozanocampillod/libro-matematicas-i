@@ -1,0 +1,67 @@
+Tema 9: DERIVADAS                Cál ulo de derivadas                                                        163
+
+
+
+
+     Ejemplo 9.202
+
+    Demuestra que si y = f · g enton es y ′ = f ′ · g + f · g ′
+                         [f · g](x + h) − [f · g](x)        [f (x + h) · g(x + h) − f (x) · g(x)
+Solu ión: y ′ (x) = lı́m                             = lı́m                                         =
+                    h→0               h                 h→0                    h
+           f (x + h) · g(x + h)−f (x) · g(x + h) + f (x) · g(x + h) − f (x) · g(x)
+    = lı́m                                                                             =
+      h→0                                       h
+           [f (x + h) − f (x)] · g(x + h) + f (x) · [g(x + h) − g(x)]
+    = lı́m                                                             =
+      h→0                               h
+                                                                    
+             f (x + h) − f (x)                       g(x + h) − g(x)
+    = lı́m                      · g(x + h) + f (x) ·                    = f ′ (x) · g(x) + f (x) · g ′ (x)
+      h→0            h                                      h
+     hapuza
+                                                     ◭
+
+
+     Ejemplo 9.203
+
+
+   1. y = 32    =⇒      y′ = 0
+   2. y = 4x3      =⇒      y ′ = 4 · 3x2 = 12x2
+   3. y = 2x3 − 5x2 + 4x − 6          =⇒      y ′ = 6x2 − 10x + 4
+   4. Derivadas su esivas del polinomio y = x4 − 3x3 + 5x2 − 7x + 6:
+
+      y ′ = 4x3 − 9x2 + 10x − 7
+      y ′′ = 12x2 − 18x + 10
+      y ′′′ = 24x − 18                               y (n) = 0, ∀n ≥ 5
+      y iv = 24
+      yv = 0
+   5. y = 43 x4 − 21 x2 + 57     =⇒      y ′ = 12  3  2       3
+                                                4 x − 2 x = 3x − x
+     hapuza
+                                                      ◭
+
+
+     Ejemplo 9.204
+
+
+                       √    3                                         1      −1                2  3
+   1. y = 2x5 − 3x2 + 4 x −              =⇒     y ′ = 10x4 − 6x + 4 · √ − 3 · 2 = 10x4 − 6x + √ + 2
+                            x                                        2 x     x                  x x
+   2. y = 7 + 3ex − 2 · 5x + 4 ln x − 3 log2 x
+
+                                        1       1                         4   3
+      y ′ = 3ex − 2 · 5x · ln 5 + 4 ·     −3·        = 3ex − 2 ln 5 · 5x + −
+                                        x     x ln 2                      x x ln 2
+   3. y = sen x − 2 cos x + 5 tg x
+
+      y ′ = cos x − 2 · (− sen x) + 5 · (1 + tg2 x) = cos x + 2 sen x + 5 tg2 x + 5
+                                                     1      −1        2
+   4. y = arc sen x − arc cos x         =⇒    y′ = √     −√      =√
+                                                    1−x2   1−x 2    1 − x2
+                                                       1     1 + x2 − 1     x2
+   5. y = 3 + x − arc tg x       =⇒      y′ = 1 −          =            =
+                                                    1 + x2     1 + x2     1 + x2
+      hapuza
+                                                      ◭
+

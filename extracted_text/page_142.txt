@@ -1,0 +1,73 @@
+Tema 8: ASÍNTOTAS. CONTINUIDAD                       Continuidad                    142
+
+
+
+
+      Ejemplo 8.176
+
+                   x                             √
+       f (x) =            =⇒ f es ontinua en R − ± 2
+                 x2 − 2
+              √
+       g(x) = 4 6 − 2x =⇒ g es ontinua en (−∞, 3]
+       h(x) polinomio =⇒ h es ontinua en R
+       i(x) = ln(9 − x2 ) =⇒ i es ontinua en (−3, 3)
+                 log(x + 1)
+       j(x) =               =⇒ j es ontinua en (−1, ∞) − {0}
+                     x
+      hapuza
+                                                     ◭
+
+
+                  Comprueba los resultados anteriores: introdu e las fun iones en
+                  www.desmos. om/ al ulator y verás su grá a.
+
+
+
+      Ejemplo 8.177
+                                       
+                                       
+                                       0                si x = 2
+     ¾Es ontinua la fun ión f (x) =        x−2                       ?
+                                       
+                                               1        si x 6= 2
+                                         1 + e x−2
+ Solu ión:
+
+     Dom(f ) = R =⇒ f sólo puede ser dis ontinua en x = 2 (punto de ruptura)
+                                                          
+      • f (2) = 0                                         
+                                                          
+                                                          
+                                                          
+                        0           0         0           
+                                                          
+      • lı́m f (x) =          =          =       = 0      
+                                                          
+                            1         −∞
+        x→2  −
+                     1 + e 0−   1+e         1+0              =⇒ f es ontinua
+                                                          
+                                                          
+                                                          
+                                                          
+                        0          0         0     0      
+                                                          
+      • lı́m f (x) =        1 =         =        =    = 0 
+                                                          
+        x→2+                    1 + e ∞   1 +  ∞   ∞
+                     1 + e0 +
+
+      hapuza
+                                               ◭
+
+
+
+                    
+                    
+                    0            si x = 2
+Grá a de f (x) =       x−2                   −→
+                    
+                            1    si x 6= 2
+                      1 + e x−2
+

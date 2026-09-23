@@ -1,0 +1,65 @@
+    Tema 5: NÚMEROS COMPLEJOS                     Paso de forma polar a binómi a                      73
+
+
+
+5      Paso de forma polar a binómica
+                         (cos 120◦ , sen 120◦ )
+                                          Bien mirado, ualquier ve tor, y por tanto ualquier número
+                                           omplejo, se puede entender omo un múltiplo de un ve tor de
+                                          módulo 1 (unitario, es de ir, on extremo en la ir unferen ia
+               b
+
+
+
+
+                                          de radio 1). El omplejo antes men ionado, por ejemplo, es
+
+                                          2120◦ = 2 · 1120◦ = 2 · (cos 120◦ + i sen 120◦ ) =
+                                                           √            √
+                                          = 2 · (− 21 + i 23 ) = −1 +       3i
+
+
+    En general, enton es, ualquier omplejo en forma polar es
+
+                   z = mα = m · (cos α + sen α · i) = m cos α + i · m sen α
+
+en forma binómi a.
+Observa ión 13. Para evitar onfusiones, mayormente al utilizar expresiones trigonométri as,
+se suele es ribir i omo primer fa tor de la parte imaginaria: 3 + sen π · i se onfunde fá ilmente
+ on 3 + sen(πi); mejor, por esta razón, es ribirlo omo 3 + i sen π
+
+Deni ión 10. A la expresión z = m · (cos α + i sen α) se le llama forma trigonométri a
+de z , y desde el punto de vista grá o expresa z omo múltiplo (m) de un omplejo unitario
+(cos α + i sen α)
+
+        Ejemplo 5.87
+
+
+          z1 = 2 π4 = 2 (cos π4 + i sen π4 ) =
+               √      √         √     √
+          = 2 ( 22 + 22 i) = 2 + 2 i
+
+          z2 = 3 π2 = 3 (cos π2 + i sen π2 ) = 3 (0 + 1i) = 3i
+               √          √
+                                                                                           z2
+
+
+
+
+          z3 = 3210◦ = 3 (cos 210◦ + i sen 210◦ ) =
+                                                                                                 z1
+             √      √                       √
+          = 3 ( −2 3 + −1 2   i) = −  3
+                                      2 −     3
+                                             2 i
+                                                                                      z3
+          z4 = 1270◦ = 1 (cos 270◦ + i sen 270◦ ) =
+                                                                                                z4
+
+
+
+
+          = 1 (0 − 1i) = −i
+         hapuza
+                                                       ◭
+

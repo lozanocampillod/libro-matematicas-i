@@ -1,0 +1,60 @@
+    Tema 3: RAZONES TRIGONOMÉTRICAS                       E ua iones trigonométri as          52
+
+
+
+7      Ecuaciones trigonométricas
+   Así se les llama a las e ua iones on alguna in ógnita dentro de una razón trigonométri a.
+Puede ser una e ua ión simple, de resolu ión inmediata:
+        Ejemplo 3.66
+
+
+        Resuelve cos x = 12
+    Solu ión: Cono emos dos ángulos en la primera vuelta uyo oseno es 12 , uno en ada ua-
+    drante en que el oseno es positivo: 60◦ y −60. Además, para es ribir todas las solu iones,
+    debemos tener en uenta todas las posibles vueltas a partir de estos ángulos; la forma más
+    e onómi a de expresar todas las solu iones es:
+                                 (
+                                  60◦ + k · 360◦
+                              x=                              ,   k ∈ Z (k entero).
+                                  −60◦ + k · 360◦
+
+         hapuza
+                                                      ◭
+
+    Si no re ono emos el ángulo utilizamos la al uladora, dando una aproxima ión, on la inversa
+de la razón que intervenga:
+        Ejemplo 3.67
+
+        Resuelve tg x = −2
+    Solu ión: La al uladora nos da la solu ión x1 = −63′ 435◦ (en el uarto uadrante). Sabemos
+    que también hay otra solu ión en el segundo, que se obtiene prolongando el ángulo, es de ir,
+    sumándole 180◦ : x2 = −63′ 435◦ + 180◦ = 116′ 565◦ ; la solu ión ompleta, por tanto, será:
+                                        (
+                                            −63′ 435◦ + k · 360◦
+                                   x=                                    ,   k∈Z
+                                            116′ 565◦ + k · 360◦
+
+         hapuza
+                                                      ◭
+
+    Se puede ompli ar un po o más omo en el siguiente ejemplo:
+        Ejemplo 3.68
+                               √
+        Resuelve sen 2x = − 23
+    Solu ión:                           (
+                                         240◦ + k · 360◦
+                                   2x =                              ,       k∈Z
+                                         −60◦ + k · 360◦
+    Despejando la in ógnita,
+                           
+                            240◦ + k · 360◦              (
+                           
+                                  2                          120◦ + k · 180◦
+                      x=                             =                             ,   k∈Z
+                           
+                               ◦         ◦                   −30◦ + k · 180◦
+                            −60 + k · 360
+                                  2
+         hapuza
+                                                      ◭
+

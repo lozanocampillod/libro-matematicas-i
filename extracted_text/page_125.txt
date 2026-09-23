@@ -1,0 +1,88 @@
+   Tema 7: LÍMITES DE FUNCIONES                                         Cál ulo del límite de algunas fun iones                 125
+
+
+
+5 5            Límites de funciones potenciales–exponenciales
+    Son fun iones de la forma f (x) = g(x)h(x) , es de ir, fun iones en forma de poten ia en lasque tanto
+la base omo el exponente son variables, a diferen ia de las poten iales f (x) = g(x)k , k 6= 0 y las ex-
+                                          
+ponen iales f (x) = k h(x) , k > 0, k 6= 1 .
+
+
+               Ejemplo 7.162
+
+                               3−x      − 12        21   r
+                        2x + 1 x−2          9           16       16   4
+                lı́m                  =             =        =      =
+                x→4 3x + 4                 16            9        9   3
+                                3−x          1       ∞
+                            2x    x−2
+                                             4 0+       4
+                 lı́m+                 =            =        =0
+                x→2      3x − 1              5          5
+                                x−2
+                                  3−x        1−      −∞
+                            2x               4 0        4
+                 lı́m                  =            =         =∞
+                x→2−     3x − 1              5          5
+                                     3−x
+                             x2         2x
+                                                  1
+                 lı́m     2
+                                            = 1− 2 = 1
+                x→∞ x − x + 2
+                                     3−x           1
+                 lı́m (3x + 2) 2x = ∞− 2 = 0
+                x→∞
+
+               hapuza
+                                                                           ◭
+
+    Algunas de ellas nos llevan a la indetermina ión [1∞ ]; para resolverla, ne esitamos la deni ión ge-
+neralizada del número e:
+
+   Si      lı́m       g(x) = ±∞, enton es
+        x→a,±∞
+
+                                                                                  g(x)
+                                                                             1
+                                                             lı́m    1+                    =e
+                                                        x→a,±∞              g(x)
+
+               Ejemplo 7.163
+
+                                            !      x3
+                                                2x2 +x−3
+                                     1
+               lı́m       1+       x3
+                                                           =e
+           x→±∞
+                               2x2 +x−3
+               hapuza
+                                                                           ◭
+
+    La resolu ión onsiste en, a través de un pro eso algebrai o, onseguir que la fun ión ini ial pase a on-
+tener la expresión dada en la deni ión. Como es análogo para ualquier fun ión poten ialexponen ial,
+lo vamos a ha er de forma general y luego apli amos su resultado:
+                                                                                                                  !h(x)
+                       h(x)          ∞                                      h(x)                           1
+        lı́m      g(x)         = [1 ] =          lı́m      (1 + g(x) − 1)          =    lı́m        1+      1             =
+   x→a,±∞                                    x→a,±∞                                    x→a,±∞
+                                                                                                         g(x)−1
+
+                                         ! g(x)−1
+                                              1                                                     ! g(x)−1
+                                                                                                          1   [g(x)−1]h(x)
+                                                  ·[g(x)−1]h(x)
+                                 1                                                  1+         1             
+   =       lı́m        1+         1                                 =     lı́m                1                             =
+        x→a,±∞                                                          x→a,±∞
+                               g(x)−1                                                      g(x)−1
+
+
+         lı́m h(x)[g(x) − 1]
+   = e x→a,±∞
+
+
+Observa ión 24. ½CUIDADO! Éste pro eso sólo es apli able a límites de la forma [1∞ ].
+

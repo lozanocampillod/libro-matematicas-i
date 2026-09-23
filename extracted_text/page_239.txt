@@ -1,0 +1,89 @@
+ Tema 12: GEOMETRÍA MÉTRICA                     Ejer i ios propuestos                                             239
+
+
+                                 (
+                                   x = 4 + 3λ
+26. Determina a para que r :                        y s : 4x − 3ay + 6 = 0 sean paralelas y halla, en ese
+                                   y = −1 + aλ
+     aso, la distan ia que las separa.                                                         14
+                                                                                 → a = 2; d = √ , a = −2; d = √8
+                                                                                                               13
+                                                                                                13
+
+27. Cal ula k para que r : y = 2x + 1 y s : 3x + ky + 3 = 0 sean perpendi ulares.                            → k=6
+                                                 (
+                                                    x = −6λ + k
+28. Cal ula k para que r : 2x + 3y + 5 = 0 y s :                  sean oin identes.                       → k = −11
+                                                                                                                 2
+                                                    y = 4λ + 2
+                                                           x+1   y−5
+29. En uentra la e ua ión de una re ta paralela a r :          =     y que se halle a 8 unidades de
+                                                            −3    4
+    distan ia de ella.                                                          → 4x + 3y + 29 = 0; 4x + 3y − 51 = 0
+
+                                                        x−6   y+3
+30. La re ta que pasa por (2, 3) y es paralela a            =              forma un triángulo on los ejes
+                                                         4     −6
+     artesianos. Cal ula su área.                                                                               → 12
+
+31. Dadas r : 5x − 2y − 12 = 0 , s : x + 6y + 4 = 0 y t : −2x + y + 1 = 0, halla la re ta que pasa por el
+    punto de interse ión de r y s y es paralela a t.                                           → y = 2x − 5
+
+32. Dados los puntos A(−2, 5), B(6, 7) y C(3, −1),
+      a ) Es ribe la e ua ión general de la re ta que pasa por los puntos A y B .                  → x − 4y + 22 = 0
+
+      b ) Cal ula la distan ia del punto C a la re ta que pasa por los puntos A y B .
+                                                                                                                 √
+                                                                                                            → 291717
+
+        ) Halla el área del triángulo ABC .                                                                     → 29
+
+      d ) Es ribe la e ua ión de la mediatriz del segmento de extremos A y B .                     → 4x + y − 14 = 0
+
+      e ) Cal ula el ángulo que forma la mediatriz anterior on el eje de abs isas.                   → 75◦ 57′ 49,52′′
+
+
+33. Halla las e ua iones de las bise tri es que determinan las re tas r : 3x+2y −6 = 0 y s : 2x+3y +6 =
+    0.                                                                             → x − y − 12 = 0; x + y = 0
+                                                    (
+                                                      x = 7 − 4t
+34. Dadas las re tas r : 4x − 3y − 9 = 0 y s :
+                                                      y = 4 − 3t
+
+      a ) Es ribe las e ua iones de las bise tri es de r y s.                 → x + y − 4 = 0; x − y − 2 = 0
+
+      b ) ¾Qué ángulo forman las re tas bise tri es al uladas en el apartado anterior?                → 90           o
+
+
+
+
+35. Dada la re ta r : 4x − 3y − 6 = 0 y el punto P (3, −1)
+      a ) En uentra las dos re tas paralelas a r que disten 2 unidades del punto P.
+                                                                                 → 4x − 3y − 25 = 0; 4x − 3y − 5 = 0
+
+      b ) Cal ula la distan ia entre las dos re tas del apartado anterior.                                       → 4
+
+
+36. En uentra las re tas perpendi ulares a r : 6x + 8y − 1 = 0 que disten 5 unidades del punto
+    P (1, −2).                                                     → 4x − 3y + 15 = 0; 4x − 3y − 35 = 0
+
+37. Sean A, B , C y D los puntos de orte de las re tas r : x − 2y + 2 = 0 y s : 2x − y − 2 = 0 on
+    los ejes. Demuestra que ABCD es un trape io isós eles y halla su área.                    → 4,5
+
+38. Un vérti e de un uadrado es A(3, 11) y una diagonal está sobre r : x − 2y + 4 = 0. En uentra los
+    otros tres vérti es.                                                      → B(12, 8); C(9, −1); D(0, 2)
+                       (
+                         x = 8 + 4λ
+39. Dada la re ta r :                y el punto P (−1, 6)
+                         y = −7 − 3λ
+
+      a ) Obtén la e ua ión general de r. Es ribe la e ua ión de la re ta s que es paralela a r y pasa
+          por P .                                                          → r : 3x + 4y + 4 = 0; s : 3x + 4y − 21 = 0
+
+      b ) Cal ula la distan ia que separa P de r. Obtén los dos puntos de la re ta s que están a la
+          misma distan ia de r que de P .                                                  → d = 5, Q(3, 3); R(−5, 9)
+
+
+40. Obtén la e ua ión general de las re tas r que pasan por el punto P (5, 4) y forman un ángulo de
+    45◦ on la re ta s : 3x − y − 5 = 0.                                  → 2x + y − 14 = 0; −x + 2y − 3 = 0
+

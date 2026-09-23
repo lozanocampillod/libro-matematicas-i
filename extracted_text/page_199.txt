@@ -1,0 +1,92 @@
+Tema 10: APLICACIONES DE LAS DERIVADAS                                       Representa ión de fun iones                  199
+
+
+
+
+      Ejemplo 10.241
+
+                                            1
+    Dada la fun ión f (x) = e x , al ula: a) dominio y puntos de orte on los ejes, b) asíntotas
+(verti ales, horizontales y obli uas), ) intervalos de monotonía y extremos relativos y d) intervalos
+de urvatura y puntos de inexión. Haz una representa ión grá a aproximada.
+
+Solu ión:
+                                                
+                                                 OX: e x1 = 0 =⇒ 1 = ln 0 6∈ R (No tiene)
+                                                                    x
+a) D(f ) = R − {0}; Cortes on
+                                                 OY: −→ (0, f (0)) = (0, 6 ∃) (No tiene)
+                                             1      1
+                                                                 
+                                    
+                                     lı́m− e x = e 0− = e
+                                                           −∞
+                                                              =0 
+                                                                 
+b) A.V.: lı́m e x = e[ 0 ] =
+                1      1                x→0
+                                                                               −→ x = 0+ (Por la dere ha)
+            x→0                     
+                                     lı́m e x = e 0+ = e∞ = ∞ 
+                                             1      1
+                                                               
+                                          +
+                                        x→0
+
+                       1       1
+     A.H.: lı́m e x = e ±∞ = e0 = 1 −→ y = 1 (Ha ia ∞ y −∞)
+            x→±∞
+
+
+
+     A.O.: No tiene (ya tiene A.H. ha ia ±∞)
+                                                               
+                                                    1
+                                                                    1         1
+                                                                −e x = 0 ⇒ e x = 0 ⇒ x1 = ln 0 6∈ R (No)
+                           1           −1           −ex
+ ) Signo de f ′ (x) = e x ·                     =       :
+                                       x2            x2         x2 = 0 ⇒ x = 0
+
+                  0
+
+      y′   −      6∃   −                De re iente en todo su dominio. No tiene extremos relativos
+
+      y    ց      6∃   ց
+                                                      1
+                                1       −1
+                           −e   x                · x2 − −e x · 2x        1            1       1
+                                        x2                              e x + 2xe x   e x · (1 + 2x)
+d) Signo de f ′′ (x) =                                              =               =                :
+                                   x4                                        x4              x4
+                          1
+     
+                         
+                           e x = 0 ⇒ x1 = ln 0 6∈ R (No)
+     
+                                                                                                −1
+                                                                                                            0
+     
+        1                                                                                         2
+      e x (1 + 2x) = 0 ⇒                        −1
+                          
+                          
+                           1 + 2x = 0 ⇒ x =          −→                         y ′′     −       0    +    6∃   +
+     
+                                                 2
+     
+     
+     
+                                                                                 y       ⌢     PI ⌣ 6 ∃ ⌣
+      4
+       x =0⇒ x=0
+                                                                                              PI ( −1     −1       −1 −2
+                                                                                                   2 , f ( 2 )) = ( 2 , e )
+e)
+
+
+
+
+       hapuza
+                                                              ◭
+

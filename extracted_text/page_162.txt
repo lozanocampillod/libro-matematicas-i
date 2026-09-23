@@ -1,0 +1,58 @@
+   Tema 9: DERIVADAS              Cál ulo de derivadas                                                162
+
+
+
+4 1     Reglas de derivación
+   Sean f , g fun iones, k, a ∈ R onstantes.
+
+
+
+                                           REGLAS DE DERIVACIÓN
+
+              DERIVADAS ELEMENTALES                    ARITMÉTICA DE LAS DERIVADAS
+
+           y=k             y′ = 0                      y =f ±g     y′ = f ′ ± g′
+
+
+           y = xk          y ′ = kxk−1                 y =f ·g     y′ = f ′ · g + f · g′
+
+                1                 −1
+           y=              y′ =                        y =k·f      y′ = k · f ′
+                x                 x2
+                √               1                           f             f′
+           y=    x         y′ = √                      y=          y′ =
+                               2 x                          k             k
+                                  1                         f             f ′ · g − f · g′
+           y = ln x        y′ =                        y=          y′ =
+                                  x                         g                     g2
+                                     1                                                    (Regla de
+           y = loga x      y′ =                        y = g(f )   y ′ = g ′ (f ) · f ′
+                                  x ln a                                                  la adena)
+
+           y = ex          y ′ = ex
+
+
+           y = ax          y ′ = ax · ln a
+
+
+           y = sen x       y ′ = cos x
+
+
+           y = cos x       y ′ = − sen x
+
+                                    1
+           y = tg x        y′ =          = 1 + tg2 x
+                                  cos2 x
+                                   1
+           y = arc sen x   y′ = √
+                                 1 − x2
+                                  −1
+           y = arc cos x   y′ = √
+                                 1 − x2
+                                     1
+           y = arc tg x    y′ =
+                                  1 + x2
+
+    No tenemos tiempo y en algunos asos, ien ia para demostrar estas reglas; baste el siguiente
+ejemplo:
+

@@ -1,0 +1,80 @@
+\documentclass[11pt,a4paper,openany]{book}
+
+% Configuraciones
+\input{config/packages.tex}
+\input{config/styles.tex}
+\input{config/environments.tex}
+
+\begin{document}
+
+% Portada Minimalista Monocromática de Alta Precisión Editorial
+\begin{titlepage}
+  \thispagestyle{empty}
+  \begin{tikzpicture}[remember picture, overlay]
+
+    % --- 1. CABECERA Y BLOQUE DE TÍTULO ---
+    \node[anchor=north west, inner sep=0] at ([xshift=28mm, yshift=-28mm]current page.north west) {
+      \begin{minipage}{154mm}
+        % Micro-etiqueta superior de serie curricular
+        {\fontsize{8.5}{11}\selectfont\fontfamily{Montserrat-LF}\fontseries{m}\selectfont\color{black!55}\textls[110]{1º DE BACHILLERATO \textbullet\ CIENCIAS Y TECNOLOGÍA}}
+
+        \vspace{0.85em}
+
+        % Título principal monumental
+        {\fontsize{37}{42}\selectfont\fontfamily{Montserrat-LF}\fontseries{eb}\selectfont\color{black!95}\textls[75]{MATEMÁTICAS I}}
+
+        \vspace{0.65em}
+
+        % Autoría docente
+        {\fontsize{10.5}{13}\selectfont\fontfamily{Montserrat-LF}\fontseries{m}\selectfont\color{black!60}Profesor: \fontseries{sb}\selectfont\color{black!85}David Lozano Campillo}
+      \end{minipage}
+    };
+
+    % --- 2. ILUSTRACIÓN CENTRAL: CURVA DEL DRAGÓN (ESTILO MINIMALISTA TIPO SPIVAK) ---
+    \node at ([xshift=0mm, yshift=-10mm]current page.center) {
+      \includegraphics[width=135mm]{dragon_curve_12_cropped.pdf}
+    };
+
+    % --- 3. PIE DE PÁGINA EDITORIAL E INSTITUCIONAL ---
+    \node[anchor=south west, inner sep=0] at ([xshift=28mm, yshift=26mm]current page.south west) {
+      \begin{minipage}{154mm}
+        \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lr@{}}
+          {\fontsize{9}{12}\selectfont\fontfamily{Montserrat-LF}\fontseries{sb}\selectfont\color{black!75}\textls[60]{DEPARTAMENTO DE MATEMÁTICAS}} & 
+          {\fontsize{9}{12}\selectfont\fontfamily{Montserrat-LF}\fontseries{sb}\selectfont\color{black!75}\textls[60]{IES FELIPE DE BORBÓN}} \\
+          {\fontsize{8}{11}\selectfont\fontfamily{Montserrat-LF}\fontseries{m}\selectfont\color{black!45}\textls[40]{CURSO ACADÉMICO 2026--2027}} &
+        \end{tabular*}
+      \end{minipage}
+    };
+
+  \end{tikzpicture}
+\end{titlepage}
+
+% \tableofcontents
+% \cleardoublepage
+
+% Bloque I: Números y Álgebra
+% \part{Números y álgebra}
+\input{bloques/bloque1_algebra/tema01_reales.tex}
+\input{bloques/bloque1_algebra/tema02_algebra.tex}
+
+% Bloque II: Trigonometría y Complejos
+% \part{Trigonometría y números complejos}
+% \input{bloques/bloque2_trigonometria_complejos/tema03_razones.tex}
+% \input{bloques/bloque2_trigonometria_complejos/tema04_triangulos.tex}
+% \input{bloques/bloque2_trigonometria_complejos/tema05_complejos.tex}
+
+% Bloque III: Análisis
+% \part{Análisis}
+% \input{bloques/bloque3_analisis/tema06_funciones.tex}
+% \input{bloques/bloque3_analisis/tema07_limites.tex}
+% \input{bloques/bloque3_analisis/tema08_asintotas_continuidad.tex}
+% \input{bloques/bloque3_analisis/tema09_derivadas.tex}
+% \input{bloques/bloque3_analisis/tema10_aplicaciones.tex}
+
+% Bloque IV: Geometría del Plano
+% \part{Geometría del plano}
+% \input{bloques/bloque4_geometria/tema11_vectores.tex}
+% \input{bloques/bloque4_geometria/tema12_geometria_metrica.tex}
+% \input{bloques/bloque4_geometria/tema13_lugares_geometricos.tex}
+
+\end{document}

@@ -1,0 +1,22 @@
+                                                         6
+
+                                                  TEMA
+                                             I
+                                             M
+                                          TE
+                                        MA
+             FUNCIONES ELEMENTALES
+Índi e
+         1    Introdu ión . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 86
+         2    Terminología y representa ión grá a . . . . . . . . . . . . . . . . . . . . . . . 86
+              1       Cortes on los ejes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 87
+         3    Grá as de algunas fun iones elementales . . . . . . . . . . . . . . . . . . . . . 88
+         4    Algunas transforma iones elementales . . . . . . . . . . . . . . . . . . . . . . . 92
+              1       Trasla iones verti ales y horizontales . . . . . . . . . . . . . . . . . . . 92
+              2       Simetría respe to al eje de ab isas . . . . . . . . . . . . . . . . . . . . 93
+         5    Opera iones on fun iones . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 94
+         6    Fun ión inversa . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 95
+         7    Fun iones denidas a trozos . . . . . . . . . . . . . . . . . . . . . . . . . . . . 97
+         8    Cál ulo de dominios . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 99
+         9    Ejer i ios propuestos . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 101
+

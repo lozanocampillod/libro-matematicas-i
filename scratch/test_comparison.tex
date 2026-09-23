@@ -1,0 +1,75 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[spanish,es-nodecimaldot]{babel}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{geometry}
+\geometry{a4paper, margin=18mm}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{xcolor}
+\usepackage{tcolorbox}
+\tcbuselibrary{skins}
+
+\definecolor{colorPrimario}{HTML}{14365D}
+\definecolor{colorSecundario}{HTML}{007A78}
+\definecolor{colorAcento}{HTML}{D97706}
+
+\newtcolorbox{cajaejemplo}[1]{
+  enhanced, colback=colorPrimario!4!white, colframe=colorPrimario,
+  arc=3pt, boxrule=0.7pt, leftrule=3.5pt,
+  fonttitle=\bfseries\small, coltitle=colorPrimario,
+  title={#1}, colbacktitle=colorPrimario!10!white,
+  attach boxed title to top left={yshift=-2mm, xshift=2mm},
+  boxed title style={boxrule=0.4pt, colframe=colorPrimario!60, arc=2pt}
+}
+
+\newcommand{\sampleblock}[2]{
+  \begin{minipage}{\linewidth}
+    {\fontsize{14}{17}\selectfont\bfseries\color{colorPrimario} #1}\\[0.4em]
+    {\color{colorSecundario}\rule{\linewidth}{1pt}}\\[0.6em]
+    #2
+    \begin{cajaejemplo}{DEFINICIÓN 1.1 \textbar\ Número real}
+      Llamamos \textbf{números reales} al conjunto $\mathbb{R} = \mathbb{Q} \cup \mathbb{I}$ formado por la unión de los números racionales e irracionales. Cumple que $\mathbb{N} \subset \mathbb{Z} \subset \mathbb{Q} \subset \mathbb{R} \subset \mathbb{C}$.
+    \end{cajaejemplo}
+    Para toda función $f(x)$ derivable en $x_0$, su derivada viene dada por:
+    \[
+      f'(x_0) = \lim_{h\to 0}\frac{f(x_0+h)-f(x_0)}{h} \qquad\text{con}\quad z = e^{i\theta} = \cos\theta + i\sin\theta
+    \]
+    \vspace{1.2em}
+  \end{minipage}
+}
+
+\begin{document}
+
+% 1. ACTUAL: Latin Modern
+\begingroup
+\fontfamily{lmr}\selectfont
+\sampleblock{1. Actual: Latin Modern (lmodern) — Tradicional / Académico fino}{
+  Texto base con Latin Modern Roman. Los trazos son finos y recuerdan a los artículos clásicos de investigación de los años 90.
+}
+\endgroup
+
+% 2. Palatino (TeX Gyre Pagella / newpx)
+\begingroup
+\fontfamily{qpl}\selectfont
+\sampleblock{2. Palatino / TeX Gyre Pagella (newpx) — Editorial Clásico Cálido y Robusto}{
+  Texto base con Palatino (Hermann Zapf). Muy legible, trazos consistentes y proporciones nobles para manuales educativos de prestigio.
+}
+\endgroup
+
+% 3. Charter (XCharter / Bitstream Charter)
+\begingroup
+\fontfamily{bch}\selectfont
+\sampleblock{3. Charter (Bitstream Charter) — Editorial Contemporáneo y Contundente}{
+  Diseñado por Matthew Carter para máxima legibilidad. Trazos sólidos, esquinas limpias, estilo técnico moderno y de gran firmeza.
+}
+\endgroup
+
+% 4. Sans-Serif Moderno (TeX Gyre Heros / Helvetica)
+\begingroup
+\fontfamily{qhv}\selectfont
+\sampleblock{4. Sans-Serif Moderno (TeX Gyre Heros) — Estilo Libro de Texto Español (Anaya / SM)}{
+  Texto base sans-serif moderno. Es el estándar mayoritario en los libros de texto escolares actuales de 1º de Bachillerato en España.
+}
+\endgroup
+
+\end{document}

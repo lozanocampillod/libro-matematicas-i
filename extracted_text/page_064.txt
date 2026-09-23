@@ -1,0 +1,65 @@
+ Tema 4: RESOLUCIÓN DE TRIÁNGULOS                  Ejer i ios propuestos                                64
+
+
+23. Dos exploradores se han perdido y de iden seguir aminos distintos para onseguir ayuda.
+    Para saber dónde está el otro en ada momento mantienen el rumbo jo y sus traye torias
+    forman un ángulo de 54◦ . Si uno amina a 5 km/h y el otro lo ha e a 4 km/h, ¾a qué
+    distan ia se en uentran al abo de 2 horas? ¾Y después de 6 horas? →    8,36     25,08
+                                                                                2 h.:    km; 6 h.:      km
+
+
+
+
+                                                                                                             h
+24. En la gura adjunta h representa la altura de una
+
+
+
+
+                                                                                                             30 m
+    antena sobre un edi io de 30 metros de altura.
+
+
+
+
+                                                                                                 45 ◦
+    Cal ula la altura h de la antena.                                ◦
+                                                                    30
+    → 16,76 m
+
+                                                                         51 m
+
+
+
+
+25. Halla la altura de la torre:
+
+    → 79,84 m
+
+
+
+
+                                                              48◦                              30◦
+                                                            20◦                         50 m
+
+
+
+
+26. Dos puente levadizos tienen la misma longitud
+    y eleva ión de 33◦ . ¾Cuál es la distan ia de A a
+    B?
+
+    → 2,9 m
+
+
+
+
+27. Desde lo alto de una torre se puede ver el tope
+    de otra mas alta, on un ángulo de eleva ión de
+    70◦ . Si estás a 40 m de altura y las torres están
+    separadas 20 m, ¾qué longitud tiene la es ale-
+    ra que one ta los topes de ambas torres? ¾Qué
+    altura tiene la torre más alta?
+
+    → Es alera: 58,5 m; torre alta: 94,95 m
+

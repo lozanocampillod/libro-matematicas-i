@@ -1,0 +1,82 @@
+Tema 10: APLICACIONES DE LAS DERIVADAS                                      Problemas de optimiza ión                 194
+
+
+
+
+    Ejemplo 10.236
+
+   Se pretende fabri ar una lata de onserva ilíndri a ( on tapa) de 1 litro de apa idad. ¾Cuáles
+deben ser sus dimensiones para que se utili e el mínimo posible de metal?
+
+Solu ión:
+
+
+                                                                     r
+
+
+
+
+            1 litro = 1 dm3 h
+
+                            r                                                   2πr
+
+
+                                                                                                            r
+            MÍN A = 2πr · h + 2 · πr2
+
+            s.a. πr2 h = 1
+
+                                                                                       1
+   Claramente, es mejor despejar en la e ua ión de ligadura h =                           . Así,
+                                                                                      πr2
+                  1                         2
+        ✟·
+   A = 2✟
+        πr              + 2 · πr2 =           + 2πr2
+                 ✚
+                 πr✄2                       r
+
+            −2         −2 + 4πr3                               2
+   A′ =        + 4πr =           = 0 =⇒ −2 + 4πr3 = 0 =⇒ r3 =    =⇒
+            r2            r2                                  4π
+              r
+                   1     1
+   =⇒ r = 3          = √
+                  2π   3
+                         2π
+                                                                                                                         
+                              1                                                                      1
+   Signo de A′ alrededor de √
+                            3
+                                 :                                                                 √
+                                                                                                   3
+                                                                                                        ≈ 0,54192607013
+                              2π                                                                     2π
+
+                       1                                          −2 + 4π(0,5)3
+                     √                             A′ (0,5) =                   <0
+                     3
+                       2π                                            (0,5)2                 A tiene un mínimo
+      A′     −         0        +                                                                    1
+                                                                                            en r = √    dm
+                                                              −2 + 4π(0,6)3                        3
+                                                                                                     2π
+      A      ց       MÍN        ր                  A′ (0,6) =               >0
+                                                                 (0,6)2
+
+
+                                                                       √
+                                                                       3
+                                                                                r        r
+                                                                                     2
+                                             1                1          4π 2   3 4π     3 4
+                          h=                      2 =       π      =        =        =     dm
+                                              1           √              π        π3       π
+                                    π       √
+                                            3
+                                                          3
+                                                              4π 2
+                                              2π
+     hapuza
+                                                                     ◭
+

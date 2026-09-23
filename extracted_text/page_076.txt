@@ -1,0 +1,82 @@
+   Tema 5: NÚMEROS COMPLEJOS                     Opera iones on omplejos en forma polar                        76
+
+
+   De forma análoga al produ to, sólo hay que dividir los módulos y restar los ángulos.
+         Ejemplo 5.91
+
+        6180◦               12180◦
+              = 3180◦ ,            = 40◦
+         20◦                 3180◦
+                                                        −6          −12
+        Es la división de enteros ya ono ida:   = −3,                   =4
+                                              2                     −3
+         hapuza
+                                                        ◭
+
+
+7 3      Potencia. Fórmula de Moivre
+    [mα ]n = [mα ] · · · [mα ] = [m   · · m}] (α + · · · + α) = [mn ] nα
+                                  | ·{z
+             |      {z      }                  |   {z      }
+                     n               n              n
+
+
+   Es de ir, elevamos el módulo al exponente y multipli amos éste por el ángulo
+         Ejemplo 5.92
+
+
+                  z = [0,9]45◦
+                                                                                                   b
+
+
+                  z 2 = [0,92 ]2·45◦ = 0,8190◦                                        b
+                                                                                                           b
+
+
+
+                                                                                                       z
+
+
+
+
+                                                                                              z2
+                  z 3 = [0,93 ]3·45◦ = 0,729135◦                                          z3
+                                                                                  b
+
+
+                  z 4 = [0,94 ]4·45◦ = 0,6561180◦
+                                                                                          z4
+                                                                                               z
+                                                                                               5
+                                                                                          b
+
+
+                  z 5 = [0,95 ]5·45◦ = 0,59049225◦
+
+           Observa que los ajos de las poten ias de z se sitúan
+           en una espiral entrada en el origen
+          hapuza
+                                                        ◭
+
+   Una apli a ión dire ta del resultado anterior es la ono ida omo Fórmula de Moivre, si
+tenemos en uenta la versión trigonométri a de un omplejo unitario:
+
+   si z = 1α = cos α + i sen α,
+
+                                                    )
+      z n = [1n ]nα = 1nα = cos nα + i sen nα
+                                                        =⇒ (cos α + i sen α)n = cos nα + i sen nα
+      z n = (cos α + i sen α)n
+
+
+7 4 Raíz
+Deni ión 11. Llamamos raíz nésima de un omplejo mα a                     ualquier otro omplejo uya
+poten ia nésima sea igual que mα
+
+Observa ión 14. El símbolo √
+                           n      para omplejos representa todas las raí es distintas, a di-
+feren ia de omo se apli a para números reales, que es sólo la raíz positiva si hay más de un
+número ( aso n par) que umpla la ondi ión de raíz.
+
+Observa ión 15. Tengamos en uenta que mα = mα+k·360◦ , k ∈ Z
+

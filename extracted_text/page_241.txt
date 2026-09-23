@@ -1,0 +1,25 @@
+                                                         13
+                                                  TEMA
+                                             I
+                                            M
+                                         TE
+                                       MA
+  LUGARES GEOMÉTRICOS EN EL
+           PLANO
+Índi e
+         1   Introdu ión . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 242
+         2   La ir unferen ia . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 242
+             1       E ua iones de la ir unferen ia . . . . . . . . . . . . . . . . . . . . . . 243
+             2       Posi ión relativa de un punto respe to a una ir unferen ia . . . . . . 245
+         3   La elipse . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 246
+             1       E ua ión redu ida de la elipse entrada en el origen . . . . . . . . . . . 247
+             2       E ua ión redu ida de la elipse no entrada en el origen . . . . . . . . . 249
+         4   La hipérbola . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 250
+             1       E ua ión redu ida de la hipérbola entrada en el origen . . . . . . . . 251
+             2       E ua ión redu ida de la hipérbola no entrada en el origen . . . . . . . 252
+         5   La parábola . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 254
+             1       E ua ión redu ida de la parábola on vérti e en el origen . . . . . . . 255
+             2       E ua ión redu ida de la parábola on vérti e fuera del origen . . . . . 257
+         6   Interse iones óni asre tas . . . . . . . . . . . . . . . . . . . . . . . . . . . . 259
+         7   Ejer i ios propuestos . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 261
+

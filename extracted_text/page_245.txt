@@ -1,0 +1,57 @@
+   Tema 13: LUGARES GEOMÉTRICOS                    La ir unferen ia                                           245
+
+
+
+2 2       Posición relativa de un punto respecto a una circunferencia
+                                                                                       P (Contenido)
+
+
+
+
+                                                                               r
+                                                                              d=
+   Respe to a una ir unferen ia c, un punto P pue-                                 d<r
+   de ser ontenido, interior o exterior a ella. Depen-                  C                      P (Interior)
+   derá de la distan ia d = d(P, C)
+
+
+
+
+                                                                                       d
+                                                                                       >
+                                                                                           r
+                                                                                                  P (Exterior)
+
+    Es ojamos un punto ualquiera P (α, β) y c una ir unferen ia; on las nota iones del apartado ante-
+rior,                                          p
+                               d = d(P, C) = (α − a)2 + (β − b)2
+
+Deni ión 33. Llamamos Poten ia del punto P respe to a la ir unferen ia c al número
+                P(P, c) = d2 − r2 = (α − a)2 + (β − b)2 − r2 = α2 + β 2 + Aα + Bβ + C
+
+   Según di ha poten ia, enton es:
+      P es interior a c ⇐⇒ d < r ⇐⇒ d2 < r2 ⇐⇒ P(P, c) < 0
+
+      P es ontenido en c ⇐⇒ d = r ⇐⇒ d2 = r2 ⇐⇒ P(P, c) = 0
+
+      P es exterior a c ⇐⇒ d > r ⇐⇒ d2 > r2 ⇐⇒ P(P, c) > 0
+
+         Ejemplo 13.296
+
+         En uentra la posi ión relativa de los puntos P (−1, −1), Q(3, −1) y R(5′ 775, −4′5) respe to a la
+      ir unferen ia c : x2 + y 2 − 4x + 9y + 10 = 0
+
+    Solu ión:
+
+                                                                                   P
+           P(P, c) = (−1)2 + (−1)2 − 4(−1) + 9(−1) + 10 = 7 > 0 ⇒                                      Q
+           ⇒ P es exterior a c.
+           P(Q, c) = (3)2 + (−1)2 − 4(3) + 9(−1) + 10 = −1 > 0 ⇒
+                                                                                                              R
+           ⇒ Q es interior a c.                                                                    C
+           P(R, c) = (5′ 775)2 + (−4′ 5)2 − 4(5′ 775) + 9(−4′ 5) + 10 = 0 ⇒
+           ⇒ R ∈ c.
+
+          hapuza
+                                                     ◭
+

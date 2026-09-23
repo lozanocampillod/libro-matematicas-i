@@ -1,0 +1,117 @@
+Tema 5: NÚMEROS COMPLEJOS                                                    Opera iones on omplejos en forma polar                   79
+
+
+
+    Ejemplo 5.94
+
+
+   Cal ula las raí es uartas de z = 1. Es de ir, resuelve en C la e ua ión x4 − 1 = 0
+                            √     √
+Solu ión: x4 − 1 = 0 =⇒ x = 4 1 = 4 10◦ .
+                                                                                                
+                   √                                                                          
+                                                                                                 10◦ +0·90◦ = 10◦ = 1
+                    4                                                                           
+                                                                                                
+   √           r =   1=1                                                                       10◦ +1·90◦ = 190◦ = i
+   4
+        10◦ =        ◦         ◦                 =
+               β = 0 + k · 360 = 0◦ + k · 90◦    10◦ +2·90◦ = 1180◦ = −1
+                         4                         
+                                                   
+                                                    1◦       ◦ = 1   ◦ = −i                         0 +3·90     270
+
+                          b
+                   190◦
+
+
+
+
+                                                                                  Los ajos de las uatro solu iones son los
+    b
+                                      10◦
+                                                     b
+                                                                                  vérti es de un uadrado. Tiene dos raí es
+           1180◦                      10◦                                         reales, 1 y −1, y otras dos imaginarias pu-
+                                                                                  ras, i y −i
+                              1270◦
+
+
+
+
+                          b
+
+
+
+
+    hapuza
+                                                                                       ◭
+
+    Ejemplo 5.95
+
+
+   Resuelve en C la e ua ión x6 + 64 = 0.
+                             √       √
+Solu ión: x6 + 64 = 0 =⇒ x = 6 −64 = 6 64180◦ .
+                                                     
+                                                      230◦ +0·60◦ = 230◦
+                                                     
+                                                     
+                                                     
+                   √                              
+                                                     
+                                                       230◦ +1·60◦ = 290◦ = 2i
+               r = 6
+                      64 = 2                         
+                                                    2 ◦
+   √
+   6                                                    30 +2·60◦ = 2150◦
+     64180◦ =          ◦         ◦                 =
+               β = 180 + k · 360 = 30◦ + k · 60◦   230◦ +3·60◦ = 2210◦
+                           6                         
+                                                     
+                                                     
+                                                      230◦ +4·60◦ = 2270◦ = −2i
+                                                     
+                                                     
+                                                     
+                                                       230◦ +5·60◦ = 2330◦
+
+                                                            b
+                                                     290◦
+
+
+
+
+                                      b                                            b
+
+
+                                                                    2 30
+                                                                         ◦
+                                                                                           Los ajos de las seis solu iones son los vér-
+             64180◦                       50 ◦
+                                                21                                         ti es de un hexágono regular. No tiene raí-
+                                                                        23
+                                                                           30 ◦             es reales. Tiene dos raí es imaginarias pu-
+                                                                                           ras, 2i y −2i
+                                                 2 21
+                                                                2270◦
+
+
+
+
+                                             0
+                                            ◦
+                                      b                                            b
+
+
+
+
+                                                            b
+
+
+
+
+    hapuza
+                                                                                       ◭
+

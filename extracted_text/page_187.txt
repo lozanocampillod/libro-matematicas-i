@@ -1,0 +1,64 @@
+   Tema 10: APLICACIONES DE LAS DERIVADAS                            Curvatura y puntos de inflexión       187
+
+
+
+          Si f ′′ (b) = (f ′ )′ (b) > 0 =⇒ f ′ es re iente en x = b;
+          es de ir, al pasar por a las pendientes van de menos a más (situa ión onvexa).
+
+     Igual que pasaba on la primera derivada, no podemos asegurar nada sobre la urvatura en x = a
+si f ′′ (a) = 0: puede que en sea ón ava, onvexa o tenga un punto de inexión. Tendremos que estudiar
+ ómo es el signo en un entorno de a para de idir qué tipo de urvatura tiene.
+
+
+                  a                           a                         a                        a
+
+   f ′′      −    0     +        f ′′     +   0   −       f ′′   +      0    +        f ′′   −   0     −
+
+    f       ⌢ PI ⌣               f      ⌣ PI ⌢             f     ⌣ ⌣ ⌣                f      ⌢ ⌢ ⌢
+
+
+             Ejemplo 10.229
+
+            Estudia la urvatura y puntos de inexión de y = x4 − 6x2
+
+    Solu ión:
+
+            D(y) = R;
+
+            y ′ = 4x3 − 12x
+
+            Signo de y ′′ = 12x2 − 12 :
+
+                                                                       −1         1
+
+            12x2 − 12 = 0 =⇒ x2 = 1 =⇒ x = ±1 −→          y ′′   +     0    −     0    +
+
+                                                           y     ⌣     PI   ⌢ PI ⌣
+
+
+
+             
+              y onvexa en (−∞, −1) ∪ (1, ∞)
+             
+             
+             
+             
+             
+              y ón ava en (−1, 1)
+             
+
+             
+              PI (−1, y(−1)) = (−1, −5)
+             
+             
+             
+             
+             
+              PI (1, y(1)) = (1, −5)
+
+
+
+
+             hapuza
+                                                      ◭
+

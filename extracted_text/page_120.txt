@@ -1,0 +1,68 @@
+  Tema 7: LÍMITES DE FUNCIONES                     Cál ulo del límite de algunas fun iones                        120
+
+
+
+  Así que, a partir de ahora,
+
+         Ejemplo 7.151
+
+                  √                     1
+            lı́m ( x − x + 2) = lı́m (x 2 − x + 2) = lı́m (−x) = −∞
+           x→∞                 x→∞                  x→∞
+                      √                        √                      3
+                                                                                     3
+            lı́m (−2x x + 5x + 1) = lı́m (−2 x3 + 5x + 1) = lı́m −2x 2 + x = lı́m −2x 2 = −∞
+           x→∞                        x→∞                      x→∞          x→∞
+                  √     √                √     √           √    √ √ 
+            lı́m    x − 2x + 2 = lı́m        x − 2x = lı́m       x− 2 x =
+           x→∞                        x→∞                        x→∞
+                    √ √                          √
+           = lı́m 1 − 2   x = −∞            (1 −       2 < 0)
+             x→∞
+
+          hapuza
+                                                          ◭
+
+  Un aso ex ep ional es uando oin iden los oe ientes prin ipales dentro de los radi ales,
+
+
+         Ejemplo 7.152
+              p          p             √     √ 
+         lı́m    x2 − 2x − x2 + 1 = lı́m   x2 − x2
+        x→∞                        x→∞
+           hapuza
+                                              ◭
+
+   en el que se pierde el término prin ipal de la expresión. Veremos ómo resolverlo (utilizando el
+onjugado) más adelante, en los límites de fun iones on radi ales.
+
+
+5 3      Límites de cocientes de polinomios
+  Si P (x) = pxn + . . . ;   Q(x) = qxm + . . . son polinomios,
+
+                                                            P (x)
+                                               f (x) =
+                                                            Q(x)
+
+En un punto
+                                                                                  P (x)       P (a)
+  Como siempre, empezamos intentando al ular la imagen de a: lı́m                         =         . Puede o urrir:
+                                                                               x→a Q(x)       Q(a)
+
+      Q(a) 6= 0 (ese es el límite).
+
+         Ejemplo 7.153
+
+
+                   x+3        −3 + 3    0                            x+2        0+2   2
+            lı́m         =             = = 0;                 lı́m         =         = .
+           x→−3 x2 − 1       (−3)2 − 1  8                   x→0 3 − 2x         3−2·0  3
+            hapuza
+                                                          ◭
+
+      Q(a) = 0. Puede, a su vez, o urrir:
+                         
+                          k
+        • P (a) 6= 0 −→      , k 6= 0 (el límite depende de los laterales).
+                          0
+

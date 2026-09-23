@@ -1,0 +1,57 @@
+    Tema 6: FUNCIONES ELEMENTALES                            Opera iones on fun iones       94
+
+
+
+5      Operaciones con funciones
+   La gran mayoría de las fun iones on las que vamos a trabajar se obtienen sumando, restando,
+multipli ando, dividiendo o `enlazando' ( omponiendo) alguna de las elementales anteriores.
+            Ejemplo 6.113
+
+
+           Sean f y g dos fun iones tales que f (x) = x2 y g(x) = x + 1.
+                                                        f
+           Las fun iones f + g, f − g, f · g,             y f ◦ g se denen así:
+                                                        g
+
+           1. [f + g](x) = f (x) + g(x) = x2 + (x + 1) = x2 + x + 1
+           2. [f − g](x) = f (x) − g(x) = x2 − (x + 1) = x2 − x − 1
+           3. [f · g](x) = f (x) · g(x) = x2 · (x + 1) = x3 + x2
+                f               f (x)    x2
+           4. [ ](x) =                =
+                g               g(x)    x+1
+           5. [f ◦ g](x) = f (g(x)) = f (x + 1) = (x + 1)2
+
+               hapuza
+                                                                 ◭
+
+   Para entender ómo fun iona la omposi ión, pensemos las fun iones omo si se apli aran a
+una aja que se puede llenar on lo que quieras: que la fun ión f se dena omo
+                                                                 x2 + x
+                                                       f (x) =
+                                                                 x+2
+quiere de ir que
+                                                                     2
+                                                                         +
+                                                       f( ) =
+                                                                         +2
+haya lo que haya en el paréntesis de f . Así, por ejemplo,
+
+                                2
+                            −1        + −1       1−1     0
+    a) f       −1       =                    =          = =0
+                                −1 + 2           −1 + 2  1
+
+                       a 2+ a
+    b) f a =
+                         a +2
+
+                                     2
+                                a+2        + a+2       a2 + 4a + 4 + a + 2   a2 + 5a + 6
+    ) f        a+2          =                      =                       =
+                                      a+2 +2                a+2+2               a+4
+
+                            √ 2  √   √
+         √                 x + x     x+x
+    d) f   x =               √     = √
+                              x +2     x+2
+

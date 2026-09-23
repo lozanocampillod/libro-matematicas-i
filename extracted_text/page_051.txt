@@ -1,0 +1,66 @@
+    Tema 3: RAZONES TRIGONOMÉTRICAS                   Manejando expresiones trigonométri as   51
+
+
+
+6     Manejando expresiones trigonométricas
+   Utilizando las identidades que a abamos de estudiar, podremos simpli ar expresiones y
+demostrar igualdades trigonométri as. Para esto último, en general, tendremos que partir de
+ ada una de ellas y simpli arlas para llegar a la misma expresión.
+        Ejemplo 3.63
+
+
+       (sen α + cos α)2 + (sen α − cos α)2 =
+
+                         ✭    ✭                          ✭       ✭
+       = sen2 α + ✭ ✭✭α✭
+                  2 sen cos α + cos2 α + sen2 α − ✭ ✭✭α✭
+                                                  2 sen cos α + cos2 α =
+
+       = sen2 α + cos2 α + sen2 α + cos2 α = 1 + 1 = 2
+         hapuza
+                                                  ◭
+
+        Ejemplo 3.64
+
+                          1
+       Demuestra que           = sen2 a · cos2 a + cos4 a
+                        sec2 a
+    Solu ión: Empezamos por el lado más omplejo:
+
+         sen2 a · cos2 a + cos4 a = cos2 a · (sen2 a + cos2 a) = cos2 a · 1 = cos2 a
+           1      1
+            2
+               = 1 = cos2 a
+         sec a  cos2 a
+
+
+         hapuza
+                                                  ◭
+
+        Ejemplo 3.65
+
+                        cos x + sen x
+       Demuestra que                  · cos 2x = 1 + sen 2x
+                        cos x − sen x
+    Solu ión: Empezamos por el lado más omplejo:
+         cos x + sen x            cos x + sen x
+                       · cos 2x =               (cos2 x − sen2 x) =
+         cos x − sen x            cos x − sen x
+             cos x + sen x                           ✭✭
+         =         ✭  ✭ ✭ · (cos x + sen x)✭
+                        ✭                    ✭✭
+                                           (cos  −✭
+                                                x✭ sen x) = (cos x + sen x)2 =
+                 ✭
+               ✭x − sen x
+             cos
+             ✭
+
+         = cos2 x + 2 · cos x · sen x+ sen2 x = 1 + 2 cos x sen x
+
+         1 + sen 2x = 1 + 2 cos x sen x
+
+
+         hapuza
+                                                  ◭
+

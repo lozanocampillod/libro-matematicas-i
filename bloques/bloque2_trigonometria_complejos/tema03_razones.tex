@@ -1,0 +1,397 @@
+\chapter{Razones trigonométricas}
+
+\section{Introducción}
+La palabra \textit{trigonometría}, etimológicamente, significa \textit{medida de triángulos} (del griego $\tau\rho\acute{\iota}\gamma\omega\nu\mathrm{o}\nu$, triángulo, y $\mu\acute{\epsilon}\tau\rho\mathrm{o}\nu$, medida). Designaba a la parte de las matemáticas que resolvía triángulos (dados suficientes elementos de un triángulo ---lados, ángulos--- calcular los restantes). Actualmente ampliamos su significado al estudio de los ángulos y sus aplicaciones en ciencias y tecnología.
+
+\section{Ángulos}
+\begin{definicion}[Ángulo y orientación]
+Sean dos semirrectas con origen común y superpuestas. Al giro producido al desplazarse una de ellas a partir de la otra se le llama \textbf{ángulo}.
+\begin{itemize}
+  \item \textbf{Ángulo positivo:} Si el giro que lo define es en sentido contrario al de las agujas del reloj (antihorario).
+  \item \textbf{Ángulo negativo:} Si el giro es en el sentido de las agujas del reloj (horario).
+\end{itemize}
+\end{definicion}
+
+\subsection{Medida de ángulos: grados y radianes}
+\begin{itemize}
+  \item \textbf{Grados sexagesimales:} Herencia del sistema sexagesimal babilonio. La circunferencia completa se divide en $360^\circ$, un ángulo llano mide $180^\circ$ y un ángulo recto $90^\circ$.
+  \item \textbf{Radianes:}
+  \begin{definicion}[Radián]
+  Inscribiendo un ángulo en una circunferencia, decimos que mide \textbf{1 radián} si la longitud del arco que delimita coincide exactamente con el radio de la circunferencia.
+  \end{definicion}
+\end{itemize}
+
+Como una circunferencia de radio $1$ tiene longitud $2\pi$, una vuelta completa ($360^\circ$) equivale a $2\pi\text{ rad}$, y media vuelta ($180^\circ$) a $\pi\text{ rad}$:
+\begin{cajadestacada}
+$$\pi\text{ rad} = 180^\circ \implies 1\text{ rad} = \left(\frac{180}{\pi}\right)^\circ \approx 57^\circ 17' 45''$$
+$$\alpha\text{ (rad)} = \frac{\alpha^\circ \cdot \pi}{180^\circ}, \qquad \alpha^\circ = \frac{\alpha\text{ (rad)} \cdot 180^\circ}{\pi}$$
+\end{cajadestacada}
+
+\begin{ejemplo}{3.53 y 3.54}
+Equivalencias notables entre grados y radianes:
+\begin{center}
+\small
+\begin{tabular}{|c|c|c|c|c|c|c|c|c|}
+\hline
+\textbf{Grados} & $0^\circ$ & $30^\circ$ & $45^\circ$ & $60^\circ$ & $90^\circ$ & $120^\circ$ & $180^\circ$ & $360^\circ$ \\ \hline
+\textbf{Radianes} & $0$ & $\frac{\pi}{6}$ & $\frac{\pi}{4}$ & $\frac{\pi}{3}$ & $\frac{\pi}{2}$ & $\frac{2\pi}{3}$ & $\pi$ & $2\pi$ \\ \hline
+\end{tabular}
+\end{center}
+\end{ejemplo}
+
+\subsection{Reducción a la primera vuelta positiva}
+Las razones trigonométricas de ángulos coincidentes (que difieren en un múltiplo entero de $360^\circ$ o $2\pi$) son iguales.
+\begin{ejemplo}{3.55 y 3.56}
+\begin{itemize}
+  \item Ángulo negativo: se suma $360^\circ$: $-30^\circ + 360^\circ = 330^\circ$.
+  \item Ángulo $> 360^\circ$: se efectúa la división entera entre $360^\circ$:
+  $$765^\circ = 2 \cdot 360^\circ + 45^\circ \implies 765^\circ \equiv 45^\circ$$
+\end{itemize}
+\end{ejemplo}
+
+\section{Razones trigonométricas}
+\subsection{En un triángulo rectángulo}
+Para cualquier ángulo agudo $\alpha$ en un triángulo rectángulo de cateto opuesto, cateto contiguo e hipotenusa:
+\begin{cajadestacada}
+$$\operatorname{sen}\alpha = \frac{\text{Cateto opuesto}}{\text{Hipotenusa}}, \quad \cos\alpha = \frac{\text{Cateto contiguo}}{\text{Hipotenusa}}, \quad \operatorname{tg}\alpha = \frac{\text{Cateto opuesto}}{\text{Cateto contiguo}} = \frac{\operatorname{sen}\alpha}{\cos\alpha}$$
+$$\operatorname{cosec}\alpha = \frac{1}{\operatorname{sen}\alpha}, \quad \sec\alpha = \frac{1}{\cos\alpha}, \quad \operatorname{ctg}\alpha = \frac{1}{\operatorname{tg}\alpha}$$
+\end{cajadestacada}
+
+\subsection{Identidades fundamentales}
+\begin{cajadestacada}
+$$\operatorname{sen}^2\alpha + \cos^2\alpha = 1$$
+$$1 + \operatorname{tg}^2\alpha = \frac{1}{\cos^2\alpha} = \sec^2\alpha, \qquad 1 + \operatorname{ctg}^2\alpha = \frac{1}{\operatorname{sen}^2\alpha} = \operatorname{cosec}^2\alpha$$
+\end{cajadestacada}
+
+\subsection{Razones de ángulos notables ($30^\circ, 45^\circ, 60^\circ$)}
+A partir del triángulo rectángulo isósceles de catetos 1 (hipotenusa $\sqrt{2}$) y de la mitad de un triángulo equilátero de lado 1 (altura $\frac{\sqrt{3}}{2}$):
+\begin{center}
+\small
+\begin{tabular}{|c|c|c|c|}
+\hline
+$\alpha$ & $\operatorname{sen}\alpha$ & $\cos\alpha$ & $\operatorname{tg}\alpha$ \\ \hline
+$30^\circ \ (\pi/6)$ & $1/2$ & $\sqrt{3}/2$ & $1/\sqrt{3} = \sqrt{3}/3$ \\ \hline
+$45^\circ \ (\pi/4)$ & $1/\sqrt{2} = \sqrt{2}/2$ & $1/\sqrt{2} = \sqrt{2}/2$ & $1$ \\ \hline
+$60^\circ \ (\pi/3)$ & $\sqrt{3}/2$ & $1/2$ & $\sqrt{3}$ \\ \hline
+\end{tabular}
+\end{center}
+
+\subsection{Razones en la circunferencia goniométrica}
+Inscribiendo el ángulo en una circunferencia de radio 1 centrada en $(0, 0)$:
+\begin{cajadestacada}
+$$P_\alpha = (\cos\alpha, \quad \operatorname{sen}\alpha)$$
+$$-1 \le \operatorname{sen}\alpha \le 1, \qquad -1 \le \cos\alpha \le 1$$
+\end{cajadestacada}
+
+\begin{center}
+\begin{tikzpicture}[scale=3, >=Stealth, thick]
+  % Ejes
+  \draw[->, color=gray!80] (-1.2, 0) -- (1.2, 0) node[right, color=black] {$x$};
+  \draw[->, color=gray!80] (0, -1.2) -- (0, 1.2) node[above, color=black] {$y$};
+  
+  % Círculo unitario
+  \draw[color=black] (0,0) circle (1cm);
+  
+  % Ángulo y líneas
+  \def\angle{40}
+  \coordinate (O) at (0,0);
+  \coordinate (A) at (1,0);
+  \coordinate (P) at (\angle:1cm);
+  
+  % Ángulo arco
+  \draw[fill=colorAcento!20, draw=colorAcento] (0,0) -- (0.3,0) arc (0:\angle:0.3) -- cycle;
+  \node[color=colorAcento!80!black] at (\angle/2:0.4) {$\alpha$};
+  
+  % Seno
+  \draw[color=colorPrimario, line width=1.2pt] (P) -- (P |- O) node[midway, left] {$\operatorname{sen}\alpha$};
+  
+  % Coseno
+  \draw[color=colorSecundario, line width=1.2pt] (O) -- (P |- O) node[midway, below] {$\cos\alpha$};
+  
+  % Tangente
+  \coordinate (T) at (1, {tan(\angle)});
+  \draw[color=orange!80!black, line width=1.2pt] (A) -- (T) node[midway, right] {$\operatorname{tg}\alpha$};
+  
+  % Línea del radio y secante
+  \draw (O) -- (P) node[midway, above left] {$1$};
+  \draw[dashed] (P) -- (T);
+  
+  % Puntos
+  \filldraw[black] (P) circle (0.5pt) node[above right] {$P(\cos\alpha, \operatorname{sen}\alpha)$};
+  \filldraw[black] (A) circle (0.5pt) node[below right] {$(1,0)$};
+\end{tikzpicture}
+\end{center}
+
+\begin{ejemplo}{3.57 y 3.58}
+\begin{itemize}
+  \item $90^\circ$: $P_{90^\circ} = (0, 1) \implies \operatorname{sen} 90^\circ = 1, \ \cos 90^\circ = 0, \ \not\exists \operatorname{tg} 90^\circ$.
+  \item $180^\circ$: $P_{180^\circ} = (-1, 0) \implies \operatorname{sen} 180^\circ = 0, \ \cos 180^\circ = -1, \ \operatorname{tg} 180^\circ = 0$.
+  \item $270^\circ$: $P_{270^\circ} = (0, -1) \implies \operatorname{sen} 270^\circ = -1, \ \cos 270^\circ = 0, \ \not\exists \operatorname{tg} 270^\circ$.
+  \item $\operatorname{sen} 630^\circ = \operatorname{sen} 270^\circ = -1; \quad \operatorname{tg}(-300^\circ) = \operatorname{tg} 60^\circ = \sqrt{3}; \quad \cos 360^\circ = \cos 0^\circ = 1$.
+\end{itemize}
+\end{ejemplo}
+
+\begin{ejemplo}{3.59}
+Calcula las razones trigonométricas de $\alpha$ con $\frac{\pi}{2} < \alpha < \pi$ sabiendo que $\operatorname{sen}\alpha = \frac{3}{7}$:
+$$\cos^2\alpha = 1 - \operatorname{sen}^2\alpha = 1 - \frac{9}{49} = \frac{40}{49} \implies \cos\alpha = -\sqrt{\frac{40}{49}} = -\frac{\sqrt{40}}{7} \quad (\text{por estar en el II cuadrante})$$
+$$\operatorname{tg}\alpha = \frac{\operatorname{sen}\alpha}{\cos\alpha} = \frac{3/7}{-\sqrt{40}/7} = -\frac{3}{\sqrt{40}} = -\frac{3\sqrt{10}}{20}$$
+\end{ejemplo}
+
+\begin{center}
+\begin{tikzpicture}[scale=1.5, >=Stealth]
+  \draw[->, color=gray] (-2,0) -- (2,0) node[right, color=black] {$x$};
+  \draw[->, color=gray] (0,-2) -- (0,2) node[above, color=black] {$y$};
+  
+  \node[color=colorPrimario!80!black] at (1,1) {\begin{tabular}{c} \textbf{I} \\ $\operatorname{sen} > 0$ \\ $\cos > 0$ \\ $\operatorname{tg} > 0$ \end{tabular}};
+  \node[color=colorSecundario!80!black] at (-1,1) {\begin{tabular}{c} \textbf{II} \\ $\operatorname{sen} > 0$ \\ $\cos < 0$ \\ $\operatorname{tg} < 0$ \end{tabular}};
+  \node[color=colorAcento!80!black] at (-1,-1) {\begin{tabular}{c} \textbf{III} \\ $\operatorname{sen} < 0$ \\ $\cos < 0$ \\ $\operatorname{tg} > 0$ \end{tabular}};
+  \node[color=orange!80!black] at (1,-1) {\begin{tabular}{c} \textbf{IV} \\ $\operatorname{sen} < 0$ \\ $\cos > 0$ \\ $\operatorname{tg} < 0$ \end{tabular}};
+\end{tikzpicture}
+\end{center}
+
+\section{Relación entre razones en diferentes cuadrantes}
+\begin{itemize}
+  \item \textbf{Complementarios ($90^\circ - \alpha$):} $\operatorname{sen}(90^\circ - \alpha) = \cos\alpha, \quad \cos(90^\circ - \alpha) = \operatorname{sen}\alpha, \quad \operatorname{tg}(90^\circ - \alpha) = \operatorname{ctg}\alpha$.
+  \item \textbf{Difieren en $90^\circ$ ($90^\circ + \alpha$):} $\operatorname{sen}(90^\circ + \alpha) = \cos\alpha, \quad \cos(90^\circ + \alpha) = -\operatorname{sen}\alpha, \quad \operatorname{tg}(90^\circ + \alpha) = -\operatorname{ctg}\alpha$.
+  \item \textbf{Suplementarios ($180^\circ - \alpha$):} $\operatorname{sen}(180^\circ - \alpha) = \operatorname{sen}\alpha, \quad \cos(180^\circ - \alpha) = -\cos\alpha, \quad \operatorname{tg}(180^\circ - \alpha) = -\operatorname{tg}\alpha$.
+  \item \textbf{Difieren en $180^\circ$ ($180^\circ + \alpha$):} $\operatorname{sen}(180^\circ + \alpha) = -\operatorname{sen}\alpha, \quad \cos(180^\circ + \alpha) = -\cos\alpha, \quad \operatorname{tg}(180^\circ + \alpha) = \operatorname{tg}\alpha$.
+  \item \textbf{Opuestos ($-\alpha$ o $360^\circ - \alpha$):} $\operatorname{sen}(-\alpha) = -\operatorname{sen}\alpha, \quad \cos(-\alpha) = \cos\alpha, \quad \operatorname{tg}(-\alpha) = -\operatorname{tg}\alpha$.
+\end{itemize}
+
+\begin{ejemplo}{3.60}
+\begin{itemize}
+  \item $\cos 120^\circ = -\cos 60^\circ = -1/2$
+  \item $\operatorname{sen} 225^\circ = -\operatorname{sen} 45^\circ = -1/\sqrt{2}$
+  \item $\operatorname{tg} 510^\circ = \operatorname{tg} 150^\circ = -\operatorname{tg} 30^\circ = -1/\sqrt{3}$
+  \item $\cos 330^\circ = \cos(-30^\circ) = \cos 30^\circ = \sqrt{3}/2$
+\end{itemize}
+\end{ejemplo}
+
+\section{Fórmulas de suma, diferencia, ángulo doble y mitad}
+\begin{cajadestacada}
+$$\operatorname{sen}(\alpha \pm \beta) = \operatorname{sen}\alpha \cos\beta \pm \cos\alpha \operatorname{sen}\beta$$
+$$\cos(\alpha \pm \beta) = \cos\alpha \cos\beta \mp \operatorname{sen}\alpha \operatorname{sen}\beta$$
+$$\operatorname{tg}(\alpha \pm \beta) = \frac{\operatorname{tg}\alpha \pm \operatorname{tg}\beta}{1 \mp \operatorname{tg}\alpha \operatorname{tg}\beta}$$
+$$\operatorname{sen}(2\alpha) = 2\operatorname{sen}\alpha\cos\alpha, \qquad \cos(2\alpha) = \cos^2\alpha - \operatorname{sen}^2\alpha$$
+$$\operatorname{tg}(2\alpha) = \frac{2\operatorname{tg}\alpha}{1 - \operatorname{tg}^2\alpha}$$
+$$\cos^2\alpha = \frac{1 + \cos 2\alpha}{2}, \qquad \operatorname{sen}^2\alpha = \frac{1 - \cos 2\alpha}{2}$$
+$$\operatorname{sen}\frac{\alpha}{2} = \pm\sqrt{\frac{1 - \cos\alpha}{2}}, \quad \cos\frac{\alpha}{2} = \pm\sqrt{\frac{1 + \cos\alpha}{2}}, \quad \operatorname{tg}\frac{\alpha}{2} = \pm\sqrt{\frac{1 - \cos\alpha}{1 + \cos\alpha}}$$
+\end{cajadestacada}
+
+\begin{ejemplo}{3.61 y 3.62}
+\begin{itemize}
+  \item $\operatorname{sen} 75^\circ = \operatorname{sen}(45^\circ + 30^\circ) = \operatorname{sen} 45^\circ \cos 30^\circ + \cos 45^\circ \operatorname{sen} 30^\circ = \frac{\sqrt{2}}{2}\frac{\sqrt{3}}{2} + \frac{\sqrt{2}}{2}\frac{1}{2} = \frac{\sqrt{6}+\sqrt{2}}{4}$.
+  \item $\operatorname{sen} 15^\circ = \operatorname{sen}(45^\circ - 30^\circ) = \frac{\sqrt{6}-\sqrt{2}}{4}$.
+\end{itemize}
+\end{ejemplo}
+
+\begin{ejemplo}{3.63 a 3.65}[Demostración de identidades]
+\begin{itemize}
+  \item $(\operatorname{sen}\alpha + \cos\alpha)^2 + (\operatorname{sen}\alpha - \cos\alpha)^2 = (\operatorname{sen}^2\alpha + 2\operatorname{sen}\alpha\cos\alpha + \cos^2\alpha) + (\operatorname{sen}^2\alpha - 2\operatorname{sen}\alpha\cos\alpha + \cos^2\alpha) = 1 + 1 = 2$.
+  \item $\frac{\cos x + \operatorname{sen} x}{\cos x - \operatorname{sen} x} \cdot \cos 2x = \frac{\cos x + \operatorname{sen} x}{\cos x - \operatorname{sen} x}(\cos^2 x - \operatorname{sen}^2 x) = (\cos x + \operatorname{sen} x)^2 = 1 + \operatorname{sen} 2x$.
+\end{itemize}
+\end{ejemplo}
+
+\section{Ecuaciones trigonométricas}
+\begin{ejemplo}{3.66 a 3.69}
+\begin{itemize}
+  \item $\cos x = 1/2 \implies x = \pm 60^\circ + 360^\circ k \quad (k \in \mathbb{Z})$.
+  \item $\operatorname{tg} x = -2 \implies x = -63^\circ 26' + 180^\circ k \quad (k \in \mathbb{Z})$.
+  \item $\operatorname{sen} 2x = -\sqrt{3}/2 \implies 2x = \begin{cases} 240^\circ + 360^\circ k \implies x = 120^\circ + 180^\circ k \\ -60^\circ + 360^\circ k \implies x = -30^\circ + 180^\circ k \end{cases}$.
+  \item $\cos 2x = \operatorname{sen} x \iff 1 - 2\operatorname{sen}^2 x = \operatorname{sen} x \iff 2\operatorname{sen}^2 x + \operatorname{sen} x - 1 = 0 \implies \operatorname{sen} x = 1/2$ o $\operatorname{sen} x = -1$.
+  Soluciones: $x = 30^\circ + 360^\circ k, \ x = 150^\circ + 360^\circ k, \ x = 270^\circ + 360^\circ k$.
+\end{itemize}
+\end{ejemplo}
+
+\section{Ejercicios propuestos}
+\begin{enumerate}[label=\textbf{\arabic*.}, leftmargin=*]
+  \item Expresa en grados o radianes, según corresponda:
+  \begin{multicols}{2}
+  \begin{itemize}
+    \item $\frac{3\pi}{4} = 135^\circ$
+    \item $\frac{4\pi}{3} = 240^\circ$
+    \item $\frac{3\pi}{2} = 270^\circ$
+    \item $\frac{3\pi}{5} = 108^\circ$
+    \item $\frac{\pi}{6} = 30^\circ$
+    \item $\frac{5\pi}{6} = 150^\circ$
+    \item $\frac{5\pi}{3} = 300^\circ$
+    \item $\frac{10\pi}{3} = 600^\circ$
+    \item $135^\circ = \frac{3\pi}{4}$
+    \item $315^\circ = \frac{7\pi}{4}$
+    \item $240^\circ = \frac{4\pi}{3}$
+    \item $120^\circ = \frac{2\pi}{3}$
+    \item $60^\circ = \frac{\pi}{3}$
+    \item $260^\circ = \frac{13\pi}{9}$
+    \item $45^\circ = \frac{\pi}{4}$
+    \item $90^\circ = \frac{\pi}{2}$
+    \item $180^\circ = \pi$
+    \item $70^\circ = \frac{7\pi}{18}$
+    \item $230^\circ = \frac{23\pi}{18}$
+  \end{itemize}
+  \end{multicols}
+
+  \item Reduce a la primera vuelta:
+  \begin{multicols}{2}
+  \begin{itemize}
+    \item $1360^\circ \equiv 280^\circ$
+    \item $-45^\circ \equiv 315^\circ$
+    \item $715^\circ \equiv 355^\circ$
+    \item $400^\circ \equiv 40^\circ$
+    \item $-120^\circ \equiv 240^\circ$
+    \item $3600^\circ \equiv 0^\circ$
+    \item $-200^\circ \equiv 160^\circ$
+    \item $430^\circ \equiv 70^\circ$
+    \item $-500^\circ \equiv 220^\circ$
+  \end{itemize}
+  \end{multicols}
+
+  \item ¿Puede ocurrir que $2\cos\alpha = 3$? \solucion{No ($\cos\alpha = 1,5 > 1$)}
+
+  \item ¿Puede ser $\operatorname{tg}\alpha = -7$? ¿Existe la tangente de todos los ángulos? \solucion{Sí ($\alpha \approx -81,87^\circ$); No ($\not\exists \operatorname{tg}(\pi/2)$)}
+
+  \item Calcula exactamente seno y coseno de:
+  \begin{multicols}{2}
+  \begin{itemize}
+    \item $\frac{13\pi}{6} \implies \operatorname{sen} = \frac{1}{2}, \ \cos = \frac{\sqrt{3}}{2}$
+    \item $750^\circ \implies \operatorname{sen} = \frac{1}{2}, \ \cos = \frac{\sqrt{3}}{2}$
+    \item $1920^\circ \implies \operatorname{sen} = \frac{\sqrt{3}}{2}, \ \cos = -\frac{1}{2}$
+    \item $-300^\circ \implies \operatorname{sen} = \frac{\sqrt{3}}{2}, \ \cos = \frac{1}{2}$
+    \item $\frac{5\pi}{3} \implies \operatorname{sen} = -\frac{\sqrt{3}}{2}, \ \cos = \frac{1}{2}$
+    \item $120^\circ \implies \operatorname{sen} = \frac{\sqrt{3}}{2}, \ \cos = -\frac{1}{2}$
+    \item $\frac{4\pi}{3} \implies \operatorname{sen} = -\frac{\sqrt{3}}{2}, \ \cos = -\frac{1}{2}$
+    \item $315^\circ \implies \operatorname{sen} = -\frac{\sqrt{2}}{2}, \ \cos = \frac{\sqrt{2}}{2}$
+    \item $-210^\circ \implies \operatorname{sen} = \frac{1}{2}, \ \cos = -\frac{\sqrt{3}}{2}$
+    \item $135^\circ \implies \operatorname{sen} = \frac{\sqrt{2}}{2}, \ \cos = -\frac{\sqrt{2}}{2}$
+  \end{itemize}
+  \end{multicols}
+
+  \item Sabiendo que $\cos\alpha = \frac{4}{5}$ con $\frac{3\pi}{2} < \alpha < 2\pi$, calcula las restantes razones: \solucion{$\operatorname{sen}\alpha = -\frac{3}{5}; \quad \operatorname{tg}\alpha = -\frac{3}{4}$}
+
+  \item Si $\operatorname{tg}\alpha = 2$ con $\pi < \alpha < \frac{3\pi}{2}$, calcula las restantes razones: \solucion{$\operatorname{sen}\alpha = -\frac{2\sqrt{5}}{5}; \quad \cos\alpha = -\frac{\sqrt{5}}{5}$}
+
+  \item Si $\sec\alpha = 2$ con $\alpha \in \text{IV}$, calcula las restantes razones: \solucion{$\operatorname{sen}\alpha = -\frac{\sqrt{3}}{2}; \quad \cos\alpha = \frac{1}{2}; \quad \operatorname{tg}\alpha = -\sqrt{3}$}
+
+  \item Sabiendo que $\operatorname{sen}\alpha = -\frac{1}{3}$ con $\alpha \in \text{III}$, calcula:
+  \begin{multicols}{2}
+  \begin{enumerate}[label=\alph*)]
+    \item $\cos\alpha$ \solucion{$-\sqrt{8}/3$}
+    \item $\operatorname{tg}\alpha$ \solucion{$\sqrt{2}/4$}
+    \item $\cos(\pi/2 - \alpha)$ \solucion{$-1/3$}
+    \item $\cos(\pi + \alpha)$ \solucion{$\sqrt{8}/3$}
+    \item $\operatorname{sen}(\pi/2 + \alpha)$ \solucion{$-\sqrt{8}/3$}
+    \item $\cos(\pi - \alpha)$ \solucion{$\sqrt{8}/3$}
+    \item $\operatorname{sen}(-\alpha)$ \solucion{$1/3$}
+  \end{enumerate}
+  \end{multicols}
+
+  \item Sabiendo que $\cos x = \frac{3}{4}$ con $x \in \text{I}$, calcula:
+  \begin{multicols}{2}
+  \begin{enumerate}[label=\alph*)]
+    \item $\operatorname{sen}(\pi/2 - x)$ \solucion{$3/4$}
+    \item $\cos(\pi/2 + x)$ \solucion{$-\sqrt{7}/4$}
+    \item $\operatorname{sen}(\pi + x)$ \solucion{$-\sqrt{7}/4$}
+    \item $\operatorname{tg}(-x)$ \solucion{$-\sqrt{7}/3$}
+    \item $\cos(\pi - x)$ \solucion{$-3/4$}
+  \end{enumerate}
+  \end{multicols}
+
+  \item Calcula $\operatorname{sen} x$ y $\cos x$ en los siguientes casos:
+  \begin{enumerate}[label=\alph*)]
+    \item $x \in \text{I}, \quad \operatorname{sen}(\pi - x) = 1/5$ \solucion{$\operatorname{sen} x = 1/5; \quad \cos x = \sqrt{24}/5$}
+    \item $x \in \text{II}, \quad \operatorname{tg}(\pi + x) = -2$ \solucion{$\operatorname{sen} x = 2\sqrt{5}/5; \quad \cos x = -\sqrt{5}/5$}
+    \item $x \in \text{III}, \quad \cos(-x) = -1/3$ \solucion{$\operatorname{sen} x = -\sqrt{8}/3; \quad \cos x = -1/3$}
+    \item $x \in \text{IV}, \quad \operatorname{cosec}(\pi/2 - x) = 2\sqrt{2}$ \solucion{$\operatorname{sen} x = -\sqrt{14}/4; \quad \cos x = \sqrt{2}/4$}
+  \end{enumerate}
+
+  \item Sin usar la calculadora, calcula seno y coseno de:
+  \begin{enumerate}[label=\alph*)]
+    \item $105^\circ$ \solucion{$\frac{\sqrt{6}+\sqrt{2}}{4}; \quad \frac{\sqrt{2}-\sqrt{6}}{4}$}
+    \item $67^\circ 30'$ \solucion{$\frac{\sqrt{2+\sqrt{2}}}{2}; \quad \frac{\sqrt{2-\sqrt{2}}}{2}$}
+    \item $285^\circ$ \solucion{$-\frac{\sqrt{6}+\sqrt{2}}{4}; \quad \frac{\sqrt{6}-\sqrt{2}}{4}$}
+    \item $165^\circ$ \solucion{$\frac{\sqrt{6}-\sqrt{2}}{4}; \quad -\frac{\sqrt{6}+\sqrt{2}}{4}$}
+  \end{enumerate}
+
+  \item Si $\cos\alpha = a$ y $\operatorname{sen}\alpha = b$, calcula:
+  \begin{enumerate}[label=\alph*)]
+    \item $\operatorname{sen}\alpha + \operatorname{sen}(\pi-\alpha) - \cos(\pi/2-\alpha) + \operatorname{sen}(\pi+\alpha) + \cos(3\pi/2+\alpha)$ \solucion{$b$}
+    \item $\cos\alpha + \cos(\pi-\alpha) - \operatorname{sen}(\pi/2-\alpha) + \cos(\pi+\alpha) + \operatorname{sen}(3\pi/2+\alpha)$ \solucion{$-3a$}
+    \item $\cos\alpha + \operatorname{sen}(3\pi/2-\alpha) - \operatorname{sen}(\pi/2+\alpha) + \cos(-\alpha) - \cos(\pi-\alpha)$ \solucion{$a$}
+  \end{enumerate}
+
+  \item Comprueba que si $A, B$ y $C$ son los ángulos de un triángulo:
+  \begin{multicols}{2}
+  \begin{enumerate}[label=\alph*)]
+    \item $\operatorname{sen}(A+B) - \operatorname{sen} C = 0$
+    \item $\cos(A+B) + \cos C = 0$
+    \item $\operatorname{tg}(A+B) + \operatorname{tg} C = 0$
+    \item $\operatorname{tg} A + \operatorname{tg} B + \operatorname{tg} C = \operatorname{tg} A \cdot \operatorname{tg} B \cdot \operatorname{tg} C$
+  \end{enumerate}
+  \end{multicols}
+
+  \item Demuestra que $\operatorname{sen} 3x = 3\operatorname{sen} x - 4\operatorname{sen}^3 x$. \textit{(Pista: $3x = 2x + x$)}.
+
+  \item Demuestra las siguientes igualdades:
+  \begin{multicols}{2}
+  \begin{enumerate}[label=\alph*)]
+    \item $\operatorname{tg}\alpha + \operatorname{ctg}\alpha = \frac{1}{\operatorname{sen}\alpha\cos\alpha}$
+    \item $\frac{1+\operatorname{tg}\alpha}{1-\operatorname{tg}\alpha} = \frac{\cos\alpha+\operatorname{sen}\alpha}{\cos\alpha-\operatorname{sen}\alpha}$
+    \item $\operatorname{ctg}^2\alpha - \cos^2\alpha = \operatorname{ctg}^2\alpha\cos^2\alpha$
+    \item $\frac{\operatorname{sen}\alpha+\operatorname{ctg}\alpha}{\operatorname{tg}\alpha+\operatorname{cosec}\alpha} = \cos\alpha$
+    \item $\frac{1+\operatorname{tg}^2\alpha}{\operatorname{ctg}\alpha} = \frac{\operatorname{tg}\alpha}{\cos^2\alpha}$
+    \item $\sec^2\alpha - \cos^2\alpha = \operatorname{sen}^2\alpha + \operatorname{tg}^2\alpha$
+  \end{enumerate}
+  \end{multicols}
+
+  \item Demuestra las identidades:
+  \begin{multicols}{2}
+  \begin{enumerate}[label=\alph*)]
+    \item $\sec\alpha - \cos\alpha = \operatorname{tg}\alpha\operatorname{sen}\alpha$
+    \item $\operatorname{tg}\alpha + \operatorname{ctg}\alpha = \sec\alpha\operatorname{cosec}\alpha$
+    \item $\cos^2\alpha = \frac{\operatorname{ctg}^2\alpha}{1+\operatorname{ctg}^2\alpha}$
+    \item $\frac{\cos(x-y)-\cos(x+y)}{\operatorname{sen}(x-y)+\operatorname{sen}(x+y)} = \operatorname{tg} y$
+    \item $\cos^4 x - \operatorname{sen}^4 x = \cos 2x$
+    \item $\operatorname{sen}(x+y)\operatorname{sen}(x-y) = \operatorname{sen}^2 x - \operatorname{sen}^2 y$
+  \end{enumerate}
+  \end{multicols}
+
+  \item Demuestra las identidades:
+  \begin{enumerate}[label=\alph*)]
+    \item $\frac{1-\operatorname{sen}\alpha}{\cos\alpha} = \frac{\cos\alpha}{1+\operatorname{sen}\alpha}$
+    \item $\frac{1+\operatorname{ctg}\alpha}{\operatorname{sen}\alpha+\cos\alpha} = \operatorname{cosec}\alpha$
+    \item $\frac{1-\operatorname{tg}\alpha}{\cos\alpha-\operatorname{sen}\alpha} = \sec\alpha$
+    \item $\sec^2\alpha + \operatorname{cosec}^2\alpha = \sec^2\alpha \cdot \operatorname{cosec}^2\alpha$
+    \item $\frac{3\operatorname{sen} x\cos^2 x - \operatorname{sen}^3 x}{4\operatorname{sen} x\cos^2 x - \operatorname{sen} x} = 1$
+  \end{enumerate}
+
+  \item Simplifica las expresiones:
+  \begin{enumerate}[label=\alph*)]
+    \item $\frac{\cos^2 x}{1 - \operatorname{sen} x}$ \solucion{$1 + \operatorname{sen} x$}
+    \item $(\operatorname{sen} x + \cos x)^2 + (\operatorname{sen} x - \cos x)^2$ \solucion{$2$}
+  \end{enumerate}
+
+  \item Resuelve las siguientes ecuaciones trigonométricas:
+  \begin{multicols}{2}
+  \begin{enumerate}[label=\alph*)]
+    \item $\operatorname{sen}\left(x + \frac{\pi}{4}\right) = \frac{\sqrt{3}}{2}$ \solucion{$\frac{\pi}{12}, \frac{5\pi}{12} + 2k\pi$}
+    \item $\operatorname{sen}\left(2x + \frac{\pi}{4}\right) = \frac{\sqrt{3}}{2}$ \solucion{$\frac{\pi}{24}, \frac{5\pi}{24} + k\pi$}
+    \item $\operatorname{sen} x = \cos x$ \solucion{$45^\circ, 225^\circ + 360^\circ k$}
+    \item $\operatorname{sen} x = \operatorname{tg} x$ \solucion{$0^\circ, 180^\circ + 360^\circ k$}
+    \item $\operatorname{sen}^2 x - 1 = 2\cos^2 x$ \solucion{$90^\circ + 180^\circ k$}
+    \item $\operatorname{sen} 2x = \cos x$ \solucion{$30^\circ, 90^\circ, 150^\circ, 270^\circ + 360^\circ k$}
+    \item $\cos 2x + 6\cos^2 x = 1$ \solucion{$60^\circ, 120^\circ, 240^\circ, 300^\circ + 360^\circ k$}
+    \item $\operatorname{sen} x \cdot \cos x = \frac{1}{2}$ \solucion{$45^\circ + 180^\circ k$}
+    \item $\cos^2 x - \cos x = 0$ \solucion{$0^\circ, 90^\circ, 270^\circ + 360^\circ k$}
+    \item $\cos 2x + 5\cos x + 3 = 0$ \solucion{$120^\circ, 240^\circ + 360^\circ k$}
+    \item $-3\operatorname{sen} x + \cos^2 x = 3$ \solucion{$270^\circ + 360^\circ k$}
+    \item $\operatorname{sen} x - 2\cos 2x = -\frac{1}{2}$ \solucion{$30^\circ, 150^\circ, 228,6^\circ, 311,4^\circ + 360^\circ k$}
+    \item $4\cos 2x + 3\cos x = 1$ \solucion{$51,32^\circ, 180^\circ, 308,68^\circ + 360^\circ k$}
+    \item $8\operatorname{sen} x = 2 + \frac{4}{\operatorname{cosec} x} \quad (x \in [0, 360^\circ))$ \solucion{$30^\circ, 150^\circ$}
+    \item $\cos x(\cos x + 5) = 2 + \operatorname{sen}^2 x \quad (x \in [0, 2\pi))$ \solucion{$\pi/3, \ 5\pi/3$}
+    \item $\operatorname{sen} 2x = 2\operatorname{sen} x \quad (x \in [0, 360^\circ))$ \solucion{$0^\circ, 180^\circ$}
+    \item $\sqrt{3}\operatorname{sen} x + \cos x = 1$ \solucion{$0^\circ, 120^\circ + 360^\circ k$}
+    \item $2\cos x + \operatorname{sen} x = 1$ \solucion{$90^\circ, 323^\circ 7' 48'' + 360^\circ k$}
+    \item $\operatorname{sen}\left(\frac{\pi}{6} - x\right) + \cos\left(\frac{\pi}{3} - x\right) = \frac{1}{2}$ \solucion{$\frac{\pi}{3}, \frac{5\pi}{3} + 2k\pi$}
+    \item $\cos\left(x + \frac{\pi}{3}\right) - \cos\left(x + \frac{2\pi}{3}\right) = 0$ \solucion{$\frac{\pi}{2}, \frac{3\pi}{2} + 2k\pi$}
+  \end{enumerate}
+  \end{multicols}
+\end{enumerate}

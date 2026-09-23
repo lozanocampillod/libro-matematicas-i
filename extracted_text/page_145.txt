@@ -1,0 +1,50 @@
+   Tema 8: ASÍNTOTAS. CONTINUIDAD                  Continuidad                                     145
+
+
+
+2 1      Tipos de discontinuidad
+    Supuesto que falla alguna de las ondi iones de ontinuidad, podemos espe i ar el tipo de dis onti-
+nuidad según sea:
+
+2 1 1        Evitable
+   f presenta una dis ontinuidad evitable en x = a si lı́m f (x) = k ∈ R
+                                                          x→a
+                                                          
+                                                              6 ∃ f (a)
+   Para ello, laro, tiene que o urrir una de estas dos:
+                                                              ∃ f (a) 6= k
+
+
+                          k                                         k
+
+                                                                f (a)
+
+
+                                      a                                       a
+
+
+
+
+         Ejemplo 8.182
+
+                                           x2 − 3x + 2
+        Estudia la ontinuidad de f (x) =                  en x = 1
+                                              x−1
+    Solu ión:
+                                                 
+                    0                            
+         • f (1) =    =6 ∃                       
+                    0                            =⇒         f presenta una dis ontinuidad
+                           0                                  evitable en x = 1
+         • lı́m f (x) =      = lı́m (x − 2) = −1 
+                                                 
+           x→1             0   x→1
+
+
+              1   −3  2
+         1         1 −2
+              1   −2 0
+
+         hapuza
+                                                   ◭
+

@@ -1,0 +1,64 @@
+  Tema 13: LUGARES GEOMÉTRICOS                    La hipérbola                                                      252
+
+
+
+4 1 2     Con eje focal vertical
+  Si C(0, 0) y la hipérbola tiene eje verti al, enton es
+                                                                                           F                    P
+         A(0, a), A (0, −a)
+                     ′
+
+
+         F (0, c), F ′ (0, −c)                                                         b               A
+                                                                                               a
+         y = ab x, y = − ab x asíntotas.                                           c                   C
+  La onstru ión es análoga a la anterior, pero on los ejes in-
+  ter ambiados; si inter ambiamos, por tanto, las in ógnitas de la                                     A′
+  e ua ión redu ida, queda:
+
+                                  y2   x2
+                             e:      −    =1                                               F′
+                                  a2   b2
+
+
+         Ejemplo 13.302
+
+        Halla la e ua ión redu ida de la hipérbola verti al entrada en el origen on asíntotas y = ± 43 x
+
+  Solu ión:
+           
+           
+            Verti al                                                 4
+           
+             C(0, 0)                                                      3
+        e:            ; 3 2 + 4 2 = c2 ⇒ c = 5                       5
+           
+            a=3
+           
+             b=4
+
+                                  y2   x2
+                             h:      −    =1
+         hapuza                   9    16
+                                                    ◭
+
+
+4 2      Ecuación reducida de la hipérbola no centrada en el origen
+
+  Si C(α, β) y la hipérbola es horizontal o verti al,
+  enton es la e ua ión que nos queda es una trasla ión
+  ha ia el nuevo entro de la que estuviera en el origen                                    c
+   on las mismas medidas. Quedan, por tanto, las                                                   b
+  e ua iones redu idas                                                                      a
+                                                           β         F′                                     F
+                                                                              A′                   A
+       (x − α)2   (y − β)2
+  h:            −          = 1 (horizontal)
+          a2         b2
+                                                                                                            P
+     (y − β)2   (x − α)2
+  h:      2
+              −          = 1 (verti al)
+        a          b2
+                                                                                       α
+

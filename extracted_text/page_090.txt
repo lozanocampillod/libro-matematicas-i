@@ -1,0 +1,78 @@
+Tema 6: FUNCIONES ELEMENTALES                    Gráfi as de algunas fun iones elementales                                90
+
+
+
+    Ejemplo 6.104
+
+
+   Para   representar   y = log 1 x          (logarítmi a,
+                                 2
+
+   0 < base < 1), onstruimos una tabla a partir
+   de la ab isa 0: (mejor elegimos ab isas uyas
+   imágenes sean exa tas)                                                 b
+
+
+                                                                              b
+
+                        x    y                                                    b
+                        1
+                        8    3                                                        b
+                        1
+                        4    2                                                                b
+
+                        1
+                        2    1                                                                            b
+
+
+                        1    0                                                                                            b
+
+
+                        2   −1
+                        4   −2
+                        8   −3
+
+    hapuza
+                                                 ◭
+
+    Ejemplo 6.105
+
+
+                                                                                                      b
+
+                          1
+   Para representar y = , onstruimos una tabla
+                          x                                                                                   b
+
+   alrededor de la ab isa 0:
+                x    y           x       y                                                                        b
+
+
+
+               −3 − 13               1
+                                     3   3                                                                            b
+                                                                                                                               b
+
+
+               −2 − 12               1
+                                     2   2                      b
+                                                                      b
+               −1 −1                 1   1
+                                                                                          b
+
+               − 12 −2               2   1
+                                         2
+               − 13 −3               3   1
+                                         3                                                    b
+
+
+
+
+                                                                                                  b
+
+
+
+
+    hapuza
+                                                 ◭
+

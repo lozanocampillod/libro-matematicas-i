@@ -1,0 +1,89 @@
+ Tema 8: ASÍNTOTAS. CONTINUIDAD                     Ejer i ios propuestos                                                     151
+
+
+
+ 7. Halla el valor de a para que las fun iones sean ontinuas.
+                  (
+                    a + ln(1 − x) si x < 0
+      a) f (x) =                                                                                                      →a=0
+                    x2 e−x          si x ≥ 0
+                  (
+                    x+1         si x ≥ 4
+      b) f (x) = √                                                                                                  → a = ±3
+                      x + a si x < 4
+                        2    2
+
+                  (       √        √
+                    (x + 3)(x − 3) si x ≤ 2
+       ) f (x) =                                                                                                      →a=8
+                    log(a + x)           si x > 2
+                                                                                                        → No, en x = π dis .
+ 8. ¾Existe algún valor de a que haga que f (x) ontinua en R? Justifí alo.                                           6
+                                                                                                        inevitable de salto
+                                                                                                                              1
+                                                                                                                              2
+
+                                               
+                                               
+                                                sen x   si x < π6
+                                               
+                                        f (x) = a        si x = π6
+                                               
+                                               
+                                               
+                                                 cos(3x) si x > π6
+
+ 9. Determina a y b para que f sea ontinua en R.                                                             → a = 1, b = −1
+
+                                           2
+                                          
+                                           ax + b si x < 0
+                                          
+                                   f (x) = x − a   si 0 ≤ x < 1
+                                          
+                                           a
+                                           +b     si x ≥ 1
+                                            x
+
+10. Determina a para que f sea ontinua en R.                                                                 → a = 0, a = −2
+
+                                            
+                                            ex−1                si x < 1
+                                    f (x) =
+                                            (x + a)2            si x ≥ 1
+
+                                                                                                                              √
+11. Determina a y b para que f sea ontinua en R.                                                                1, b =
+                                                                                                            →a= 3              3
+                                                                                                                                2
+
+
+                                       
+                                       
+                                        x+a                        si x ≤ 0
+                                       
+                                       √        √
+                               f (x) =    1+x− 1−x
+                                                                   si 0 < x < 1
+                                       
+                                             3x
+                                       bx                          si x ≥ 1
+
+12. Estudia la ontinuidad de f :            → a) Continua en R − {2}; x = 2 dis . evitable, b) Continua en R,      ) Continua
+                                            en R − {1}; x = 1 dis . evitable, d) Continua en R − {0}; x = 0 dis . de salto 2
+
+
+                 2                                                    2
+                x − 4                                                x − 4
+                            si x 6= 2                                                       si x 6= 2
+      a) f (x) = x − 2                                      b) f (x) = x − 2
+                                                                     
+                  0         si x = 2                                    4                   si x = 2
+                 2                                                        (
+                x − 1                                                         x2 − 1        si x ≤ 0
+                            si x 6= 1
+       ) f (x) = x − 1                                      d) f (x) =
+                                                                              (x − 1)  2
+                                                                                             si x > 0
+                  0         si x = 1
+

@@ -1,0 +1,89 @@
+ Tema 7: LÍMITES DE FUNCIONES                         Ejer i ios propuestos                                                           129
+
+
+
+ 5. Dibuja la grá a de una fun ión, lo más sen illa y ontinua posible, que satisfaga las ondi iones:
+
+      a ) lı́m+ f (x) = −∞, lı́m− f (x) = −∞, f (2) = 0, lı́m f (x) = 0.
+           x→1                 x→1                                     x→∞
+
+      b ) f (0) = 1, lı́m f (x) = 3, lı́m f (x) = −2.
+                     x→−∞                x→∞
+
+       ) lı́m f (x) = ∞, lı́m f (x) = ∞, lı́m f (x) = 1.
+           x→2               x→−∞                   x→∞
+
+      d ) lı́m− f (x) = 2, lı́m+ f (x) = −∞, f ( 23 ) = 0, f (3) = 0
+           x→1               x→1
+
+ 6. Esboza una grá a, lo más sen illa posible, que umpla:
+
+     lı́m f (x) = 2;           lı́m f (x) = ∞;                   lı́m f (x) = −∞;                   lı́m f (x) = 0;
+    x→−∞                     x→−1−                          x→−1+                                  x→0−
+
+     lı́m f (x) = −4;         f (0) = 1;            lı́m f (x) = 0;                 f (2) = −1;           lı́m f (x) = 2.
+    x→0+                                            x→2                                                  x→∞
+                                                                 p
+ 7. Rodea on un ír ulo la respuesta orre ta. lı́m                 −x2
+                                                           x→0
+
+      a) sólo existe por la izquierda.                                 b) = 0
+       ) Es indeterminado                                              d) 6 ∃
+ 8. Cal ula el límite uando x tiende a 2.                                                             → a) 4, b) 6 ∃,   ) 4(izq), d) 6 ∃.
+
+
+                   2                                                                  (
+                   x − 4 si x 6= 2                                                        3x − 1 si x < 2
+      a) f (x) = x − 2                                                 b) g(x) =
+                                                                                          2      si x ≥ 2
+                    5x      si x = 2
+                  (                                                              x
+                    3 − x si x > 4                                                                si x < 3
+       ) h(x) =                                                        d) i(x) = x − 2
+                    x + 2 si x ≤ 2                                              x2                si x ≥ 3
+                         2
+                         
+                          t            si t < −2
+                         
+                         t+6
+ 9. Cal ula para f (t) =                si − 1 < t < 2
+                         
+                          t2 − t
+                         
+                         
+                           3t − 2       si t ≥ 2
+
+      a) f ( −3
+             2 )                    b) f (2)                            ) f ( 32 )                       d)    lı́m f (t)
+                                                                                                              t→−2−
+
+      e)    lı́m f (t)              f) lı́m f (t)                      g) lı́m f (t)                     h) lı́m f (t)
+           t→−1+                       t→1                                 t→2                                t→0
+
+
+10. Cal ula:                                                     → a) ∞, b) −∞, ) ∞, d) −∞, e) −∞, f ) ∞, g) ∞, h) −∞, i) −∞,
+                                                                 j) −∞, k) ∞, l) ∞, m) ∞, n) −∞, ñ) ∞, o) ∞, p) 0, q) 0.
+
+
+
+      a) lı́m (x + 7)                          b)   lı́m (x + 7)                               ) lı́m (2x − 5)
+           x→∞                                      x→−∞                                           x→∞
+
+      d)    lı́m (2x − 5)                      e) lı́m (−3x + 1)                              f)   lı́m (−3x + 1)
+           x→−∞                                     x→∞                                            x→−∞
+                                                                                                                            
+      g) lı́m x3 + 5x + 6                      h)   lı́m    x3 + 5x + 6                       i) lı́m −3x2 + x − 3
+           x→∞                                      x→−∞                                           x→∞
+                                                                  4                                                4
+      j)    lı́m         2
+                   −3x + x − 3                 k) lı́m (x + 1)                                l)   lı́m (x + 1)
+           x→−∞                                     x→∞                                            x→−∞
+                                                                                                             2
+                                                                                                            1
+      m) lı́m (x − 2)(x2 + 4)                  n)   lı́m (x − 2)(x2 + 4)                      ñ) lı́m  5x +
+           x→∞                                      x→−∞                                        x→∞         2
+                     2                                     −2                                              −2
+                    1                                       1                                                 1
+      o) lı́m  5x +                            p) lı́m 5x +                                   q) lı́m   5x +
+        x→−∞        2                             x→∞       2                                   x→−∞          2
+

@@ -1,0 +1,59 @@
+    Tema 12: GEOMETRÍA MÉTRICA                       Posi ión relativa entre dos re tas                                225
+
+
+
+4      Posición relativa entre dos rectas
+
+           Paralelas                             Coin identes                                       Se antes
+                                r                                          r=s                                     s   r
+
+                                     s
+               ~vr                                        ~vr         As                               ~vr
+
+                                As                                                                           ~vs
+     Ar                                        Ar
+
+                                                    ~vs
+
+               ~vs
+
+
+                 rks                                       r=s                                           r"s
+                       −−−→                                       −−−→                                  ~vr ∦ ~vs
+           ~vr k ~vs ∦ Ar As                          ~vr k ~vs k Ar As
+              r∩s=∅                                 r ∩ s = ∞ puntos                                r ∩ s = 1 punto
+
+          mr = ms , nr 6=s                       mr = ms , n r = n s                                   mr 6= ms
+
+    Como puede verse, hay varias formas de al ular la posi ión relativa entre dos re tas.
+
+
+           Ejemplo 12.272
+
+                                                                (                               (
+                                                                      x = 1 + 3λ                    x=µ
+          Cal ula la posi ión relativa entre las re tas r :                            y   s:
+                                                                      y =2−λ                        y=3
+
+    Solu ión: Se ortan en los puntos que son solu ión onjunta de ambas e ua iones.
+          (
+              1 + 3λ = µ
+                               =⇒ [eq2] λ = −1 =⇒ [eq1] 1 + 3(−1) = µ =⇒ µ = −2
+              2−λ=3
+          Sólo tenemos un valor para el parámetro =⇒ hay un punto en la interse ión; por ejemplo,
+                        (
+                           x = 1 + 3(−1) = −2
+          λ = −1 =⇒ r :                          =⇒ r ∩ s = (−2, 3) =⇒ r " s
+                           y=3
+           hapuza
+                                                   ◭
+
+
+
+                                                    As          ~vs
+                                                                                   s
+
+                                                          Ar
+
+                                                                            ~vr    r
+

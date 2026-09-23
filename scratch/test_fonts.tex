@@ -1,0 +1,30 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[spanish,es-nodecimaldot]{babel}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{geometry}
+\geometry{a4paper, margin=20mm}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{xcolor}
+\usepackage{tcolorbox}
+\tcbuselibrary{skins}
+
+\definecolor{colorPrimario}{HTML}{14365D}
+\definecolor{colorSecundario}{HTML}{007A78}
+
+% TEST TEXT
+\newcommand{\testcontent}[1]{
+  \section*{Opción: #1}
+  Los distintos conjuntos de números surgieron a lo largo de la historia para responder a necesidades progresivamente más complejas:
+  \begin{itemize}
+    \item \textbf{Números racionales} ($\mathbb{Q} = \{p/q \mid p,q \in \mathbb{Z}, q \neq 0\}$): surgen de la necesidad de medir magnitudes continuas. Expresión decimal:
+    \[ 2{,}56 = \frac{256}{100} = \frac{64}{25} \qquad f'(x) = \lim_{h\to 0}\frac{f(x+h)-f(x)}{h} \]
+    \item \textbf{Cálculo y trigonometría}: $\displaystyle z = e^{i\theta} = \cos\theta + i\sin\theta, \quad \sqrt{21}, \quad \Phi = \frac{1+\sqrt{5}}{2} \approx 1{,}618$.
+    \[ \mathbb{N} \subset \mathbb{Z} \subset \mathbb{Q} \subset \mathbb{R} \subset \mathbb{C} \]
+  \end{itemize}
+  \vspace{1em}
+}
+
+\begin{document}
+\testcontent{Prueba base}
+\end{document}

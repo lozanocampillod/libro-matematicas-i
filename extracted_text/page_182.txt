@@ -1,0 +1,57 @@
+    Tema 10: APLICACIONES DE LAS DERIVADAS                          Monotonía y extremos relativos           182
+
+
+
+
+D   os son las apli a iones más inmediatas de las derivadas desde el punto de vista matemáti o: Optimi-
+     za ión ( ál ulo del máximo y el mínimo) y Representa ión grá a de fun iones. Estas apli a iones,
+a su vez, tienen multitud de onse uen ias en mu has otras dis iplinas, ientí as y no ientí as.
+
+
+1         Monotonía y extremos relativos
+Deni ión 24.
+         f es re iente en x = a si, en algún entorno de a, las imágenes a la izquierda de quedan por debajo
+         de la de a y las de la dere ha por en ima.
+         f es re iente en x = a si, en algún entorno de a, las imágenes a la izquierda de quedan por en ima
+         de la de a y las de la dere ha por debajo.
+         f tiene un mínimo relativo en x = a si, en algún entorno de a, la fun ión es de re iente en los
+         puntos de su izquierda y re iente en los de su dere ha. (Todas las imágenes quedan por en ima de
+         la de a)
+         f tiene un máximo relativo en x = a si, en algún entorno de a, la fun ión es re iente en los puntos
+         de su izquierda y de re iente en los de su dere ha. (Todas las imágenes quedan por debajo de la de a)
+
+
+     Cre iente en x = a            De re iente en x = a         Mínimo en x = a             Máximo en x = a
+
+
+
+ f (a)                         f (a)                        f (a)                       f (a)
+
+
+
+
+                   a                           a                            a                           a
+
+    Desde el punto de vista grá o, las siguientes proposi iones son inmediatas:
+
+                                   Si f ′ (a) > 0 =⇒ f es re iente en x = a
+
+                                  Si f ′ (a) < 0 =⇒ f es de re iente en x = a
+
+
+
+                                 m = f ′ (a) > 0
+
+
+
+
+f (a)                                                           f (a)
+
+
+
+                                                                                           m = f ′ (a) < 0
+                       a                                                          a
+
+    Sin embargo, si f ′ (a) = 0 (derivada horizontal) no podemos extraer ninguna on lusión en uanto
+a su monotonía. Puede o urrir ualquier posibilidad:
+

@@ -1,0 +1,74 @@
+   Tema 13: LUGARES GEOMÉTRICOS                            La hipérbola                                                     251
+
+
+
+4 1      Ecuación reducida de la hipérbola centrada en el origen
+4 1 1     Con eje focal horizontal
+
+
+
+
+   Si C(0, 0) y la hipérbola es horizontal (el
+                                                                                               c
+   eje fo al es horizontal), enton es                                                                  b
+                                                                                                   a
+         A(a, 0), A′ (−a, 0)                                              F′          ′
+                                                                                                                        F
+                                                                                      A                A
+         F (c, 0), F ′ (−c, 0)
+         P (x, y)
+         y = ab x, y = − ab x asíntotas.
+                                                                                                                    P
+
+
+
+    La e ua ión que nos queda al apli ar la deni ión a un punto P (x, y) de la hipérbola h es, por un
+pro eso análogo al efe tuado on la elipse,
+
+                                     |d(P, F ) − d(P, F ′ )| = 2a
+             p                      p
+              (x − c)2 − (y − 0)2 − (x + c)2 + (y − 0)2 = ±2a
+                                                            ..
+                                                             .
+                                     2                                
+                              (−1) · (a − c2 )x2 + a2 y 2 = a2 (a2 − c2 ) · (−1)
+                                           (c2 − a2 )x2 − a2 y 2 = a2 (c2 − a2 )          ←− [c2 − a2 = b2 ]
+
+                                                 b2 x2           a2 y 2        a2✟
+                                                                               ✟ b2
+                                                             −            =
+                                                    a2 b   2
+                                                                 a2 b 2        a2✟
+                                                                               ✟ b2
+
+                                                      x2   y2
+                                               h:       2
+                                                          − 2 =1
+                                                      a    b
+
+
+
+         Ejemplo 13.301
+
+        Halla la e ua ión redu ida de la hipérbola horizontal entrada en el origen uya distan ia fo al
+    es 6 y la distan ia entre sus vérti es es 4.
+
+    Solu ión:
+           
+           
+            Horizontal
+           
+             C(0, 0)                                                                                       3√
+        e:              ; b 2 = c2 − a2 = 3 2 − 2 2 = 5                                                         5
+           
+            a=2
+           
+             c=3
+                                                                                                           2
+                                      2    2
+                                      x   y
+                                 h:     −   =1
+                                      4   5
+         hapuza
+                                                             ◭
+

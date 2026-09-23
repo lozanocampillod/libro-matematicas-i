@@ -1,0 +1,57 @@
+   Tema 2: ÁLGEBRA         E ua iones                                                         20
+
+
+
+2 1     Polinómicas de grado mayor que 2
+    Además de las bi uadradas, que ya ono es, y las del tipo xn = a que resuelves despejando
+x según n sea par o impar, habrá que fa torizarlas para resolverlas.
+
+        Ejemplo 2.30
+
+
+
+         x2 + 4 = 0 =⇒ x2 = −4 (no sol.)
+                                        √
+         x4 − 81 = 0 =⇒ x4 = 81 =⇒ x = ± 4 81 = ±3
+                                      √
+         x3 + 8 = 0 =⇒ x3 = −8 =⇒ x = 3 −8 = −2
+
+         hapuza
+                                               ◭
+
+        Ejemplo 2.31
+
+
+       2x3 − 3x2 − 9x = −10 =⇒ 2x3 − 3x2 − 9x + 10 = 0 =⇒ (x − 1)(2x2 − x − 10) = 0 =⇒
+           (
+              x − 1 = 0 =⇒ x = 1
+       =⇒
+              2x2 − x − 10 = 0
+
+
+                                                             Raí es de 2x2 − x − 10:
+                       2      −3        −9         10
+    (x − 1)                                                  ∆ = (−1)2 − 4 · 2 · (−10) = 81
+
+                                                                     
+                                                                      10  5
+                  1             2       −1     −10              1±9  4 = 2
+                                                             x=    =
+                                                                 4   
+                                                                     
+                       2      −1        −10        0                      −2
+
+
+    Observa ión 3. Podíamos haber ontinuado utilizando Runi ( on x − 2 en el divisor) y
+    fa torizar ompletamente el polinomio, resultando la e ua ión (x − 1)(x + 2)(2x − 5), que da
+    las solu iones indi adas.
+
+         hapuza
+                                               ◭
+
+
+2 2     Irracionales (radicales)
+    Método: aislar el término que ontiene el radi al y elevar al uadrado los dos miembros de
+la e ua ión. Habrá, nalmente, que omprobar las solu iones, pues a ve es al elevar al uadrado
+las e ua iones posteriores añaden solu iones a la original.
+

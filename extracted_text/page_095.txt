@@ -1,0 +1,60 @@
+    Tema 6: FUNCIONES ELEMENTALES                  Fun ión inversa                                    95
+
+
+
+         Ejemplo 6.114
+
+
+        Sean f (x) = sen x, g(x) = x2 − 3
+       1. [f ◦ g](x) = f (g(x)) = f (x2 − 3) = sen(x2 − 3)
+       2. [g ◦ f ](x) = g(f (x)) = g(sen x) = sen2 x − 3
+       3. [g ◦ f ◦ g](x) = g(f (g(x))) = g(f (x2 − 3)) = g(sen(x2 − 3)) = sen2 (x2 − 3) − 3
+         hapuza
+                                                   ◭
+
+Observa ión 17. La omposi ión de fun iones no es onmutativa, omo se puede dedu ir de los
+dos primeros apartados del ejemplo anterior.
+    Vemos, en este último ejemplo, el pro eso:
+                2                                                    2
+               −3             sen                     −3
+        x −−−−−−−−−→ x2 − 3 −−−−−−−→ sen(x2 − 3) −−−−−−−−−→ sen2 (x2 − 3) − 3
+
+         Ejemplo 6.115
+
+       Las siguientes fun iones se pueden expresar mediante opera iones on otras dos o más
+    fun iones:
+                             √                                             √
+       1. f (x) = (x + 1) x −→ f = g · h, siendo g(x) = x + 1 y h(x) =         x
+                    √
+                   x          g                 √
+       2. f (x) =     −→ f = , siendo g(x) = x y h(x) = x + 1
+                 x+1          h
+                 √                                 √
+       3. f (x) = x + 1 −→ f = g ◦ h, siendo g(x) = x y h(x) = x + 1
+       4. f (x) = sen2 x2 −→ f = g ◦ h ◦ g, siendo g(x) = x2 y h(x) = sen x
+                                      
+                    3x                h
+       5. f (x) = e x+1 −→ f = g ◦       , siendo g(x) = ex , h(x) = 3x i i(x) = x + 1
+                                      i
+                         √                                                                        √
+       6. f (x) = cos2 ( 2x + 1) −→ f = g ◦ h ◦ i ◦ j , siendo g(x) = x2 , h(x) = cos x, i(x) =       x
+          y j(x) = 2x + 1
+
+         hapuza
+                                                   ◭
+
+
+6      Función inversa
+   Pensemos,
+        √
+             por ejemplo, en la fun ión y = x2 . La fun ión que `desha e' los ambios que ha e
+f es y = x, ya que
+                                         2       √
+                                 3 −−−−−−→ 9 −−−−−−−−−−→ 3
+                                        2           √
+                                                        √
+                                               2
+                                 x −−−−→ x         −−−−→ x2 = x
+   Así, en términos oloquiales, la fun ión inversa de f es aquella que desha e los ambios que
+produ e f , y se denota on f −1
+

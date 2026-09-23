@@ -1,0 +1,1092 @@
+\chapter{Álgebra}
+
+\section{Introducción}
+El álgebra es la herramienta que nos permite modelizar problemas, simplificar expresiones y resolver ecuaciones de forma sistemática. Tras haber trabajado en la ESO las operaciones básicas con polinomios y las ecuaciones de primer y segundo grado, en 1º de Bachillerato daremos un salto cualitativo: aprenderemos a descomponer expresiones complejas de forma rápida, a entender de dónde proceden las fórmulas que utilizamos y a resolver con soltura ecuaciones racionales, irracionales, exponenciales y logarítmicas.
+
+\section{Polinomios}
+
+\subsection{Conceptos básicos}
+\begin{definicion}[Polinomio y raíces]
+Un \textbf{polinomio en la variable $x$} es una expresión de la forma:
+\begin{cajadestacada}
+$$P(x) = a_n x^n + a_{n-1}x^{n-1} + \dots + a_1 x + a_0$$
+\end{cajadestacada}
+donde los números $a_k$ son los \textbf{coeficientes}, $n$ es el \textbf{grado} del polinomio (si $a_n \neq 0$) y $a_0$ es el \textbf{término independiente}.
+
+Decimos que un número $r$ es una \textbf{raíz} o \textbf{cero} de $P(x)$ si al sustituir $x = r$ el resultado es cero:
+$$P(r) = 0$$
+\end{definicion}
+
+Un polinomio de grado $n$ tiene como máximo $n$ raíces reales.
+
+\subsection{Factorización de polinomios}
+Factorizar un polinomio significa escribirlo como un producto de polinomios más sencillos que ya no se pueden descomponer más (factores \textbf{irreducibles}). En los números reales, los factores irreducibles son:
+\begin{itemize}
+  \item Polinomios de grado 1: de la forma $(ax + b)$ o $(x - r)$.
+  \item Polinomios de grado 2 sin raíces reales: trinomios $ax^2 + bx + c$ cuyo discriminante es negativo ($b^2 - 4ac < 0$), como por ejemplo $x^2 + 4$ o $x^2 + x + 1$.
+\end{itemize}
+
+Para factorizar cualquier polinomio, seguimos un orden claro y sistemático:
+
+\subsubsection{Extracción de factor común}
+Es siempre el primer paso obligado. Si todos los términos comparten algún número o potencia de $x$, lo extraemos fuera multiplicando al resto:
+
+\begin{ejemplo}{2.1}[Extracción de factor común]
+Descomponer extrayendo factores comunes:
+\begin{enumerate}[label=\alph*)]
+  \item $P(x) = 6x^5 - 18x^3 + 12x^2$:
+  
+  El máximo común divisor de los coeficientes es $6$ y la menor potencia de $x$ común es $x^2$:
+  $$P(x) = 6x^2(x^3 - 3x + 2)$$
+
+  \item $Q(x) = 3x^3(x - 2) - 12x(x - 2)$:
+  
+  Sacamos de factor común el monomio $3x$ y el binomio $(x - 2)$:
+  $$Q(x) = 3x(x - 2)\left(x^2 - 4\right) = 3x(x - 2)(x - 2)(x + 2) = 3x(x - 2)^2(x + 2)$$
+\end{enumerate}
+\end{ejemplo}
+
+\subsubsection{Productos notables}
+Memorizar y reconocer las identidades notables nos ahorra mucho tiempo de cálculo:
+
+\begin{cajadestacada}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{@{}ll@{}}
+  \textbf{Cuadrado de una suma:} & $(a + b)^2 = a^2 + 2ab + b^2 \iff a^2 + 2ab + b^2 = (a+b)^2$ \\
+  \textbf{Cuadrado de una diferencia:} & $(a - b)^2 = a^2 - 2ab + b^2 \iff a^2 - 2ab + b^2 = (a-b)^2$ \\
+  \textbf{Suma por diferencia:} & $(a + b)(a - b) = a^2 - b^2 \iff a^2 - b^2 = (a+b)(a-b)$ \\
+  \textbf{Suma de cubos:} & $a^3 + b^3 = (a + b)(a^2 - ab + b^2)$ \\
+  \textbf{Diferencia de cubos:} & $a^3 - b^3 = (a - b)(a^2 + ab + b^2)$
+\end{tabular}
+\end{cajadestacada}
+
+\begin{ejemplo}{2.2}[Factorización mediante productos notables]
+\begin{enumerate}[label=\alph*)]
+  \item $4x^2 - 25 = (2x - 5)(2x + 5)$ \quad (diferencia de cuadrados).
+  \item $9x^2 + 12x + 4 = (3x + 2)^2$ \quad (cuadrado de una suma).
+  \item $x^4 - 16 = (x^2 - 4)(x^2 + 4) = (x - 2)(x + 2)(x^2 + 4)$ \quad ($x^2+4$ no tiene raíces reales).
+  \item $x^3 - 8 = (x - 2)(x^2 + 2x + 4)$ \quad (diferencia de cubos; $x^2+2x+4$ no se puede descomponer más).
+\end{enumerate}
+\end{ejemplo}
+
+\subsubsection{Regla de Ruffini}
+Cuando no podemos aplicar directamente factor común ni productos notables, buscamos raíces enteras para dividir entre $(x - a)$.
+
+\begin{teorema}[Teorema del resto y teorema del factor]
+\begin{itemize}
+  \item \textbf{Teorema del resto:} El resto de dividir un polinomio $P(x)$ entre $(x - a)$ coincide con el valor numérico $P(a)$.
+  
+  \textit{Demostración:} Al dividir, tenemos $P(x) = (x - a) \cdot Q(x) + R$. Sustituyendo $x = a$:
+  $$P(a) = (a - a) \cdot Q(a) + R = 0 + R = R$$
+  
+  \item \textbf{Teorema del factor:} Un número $a$ es raíz de $P(x)$ (es decir, $P(a) = 0$) si y solo si la división entre $(x - a)$ es exacta ($R = 0$). En tal caso:
+  $$P(x) = (x - a) \cdot Q(x)$$
+\end{itemize}
+\end{teorema}
+
+\begin{cajadestacada}
+\textbf{Regla para buscar raíces enteras:}
+Las posibles raíces enteras de un polinomio con coeficientes enteros son siempre los \textbf{divisores del término independiente} $a_0$.
+\end{cajadestacada}
+
+\begin{ejemplo}{2.3}[Factorización de grado 3 con Ruffini]
+Factorizar el polinomio $P(x) = x^3 - 4x^2 + x + 6$.
+
+\begin{enumerate}
+  \item Divisores del término independiente $6$: $\{\pm 1, \pm 2, \pm 3, \pm 6\}$.
+  
+  \item Probamos con $x = -1$:
+  $$\begin{array}{r|rrrr}
+    & 1 & -4 & 1 & 6 \\
+    -1 & & -1 & 5 & -6 \\ \hline
+    & 1 & -5 & 6 & \multicolumn{1}{|r}{0}
+  \end{array} \implies P(x) = (x + 1)(x^2 - 5x + 6)$$
+
+  \item Factorizamos el trinomio $x^2 - 5x + 6$. Buscamos dos números que sumen $5$ y multipliquen $6$, que son $2$ y $3$:
+  $$x^2 - 5x + 6 = (x - 2)(x - 3)$$
+
+  \item Por tanto: $P(x) = (x + 1)(x - 2)(x - 3)$.
+\end{enumerate}
+\end{ejemplo}
+
+\begin{ejemplo}{2.4}[Factorización sucesiva de grado 4 con Ruffini]
+Factorizar $Q(x) = x^4 - 2x^3 - 7x^2 + 8x + 12$.
+
+\begin{enumerate}
+  \item Divisores de $12$: $\{\pm 1, \pm 2, \pm 3, \pm 4, \pm 6, \pm 12\}$.
+  
+  \item Probamos con $x = -1$:
+  $$\begin{array}{r|rrrrr}
+    & 1 & -2 & -7 & 8 & 12 \\
+    -1 & & -1 & 3 & 4 & -12 \\ \hline
+    & 1 & -3 & -4 & 12 & \multicolumn{1}{|r}{0}
+  \end{array} \implies Q(x) = (x + 1)(x^3 - 3x^2 - 4x + 12)$$
+
+  \item Probamos ahora con $x = 2$ en el cociente resultante:
+  $$\begin{array}{r|rrrr}
+    & 1 & -3 & -4 & 12 \\
+    2 & & 2 & -2 & -12 \\ \hline
+    & 1 & -1 & -6 & \multicolumn{1}{|r}{0}
+  \end{array} \implies Q(x) = (x + 1)(x - 2)(x^2 - x - 6)$$
+
+  \item Para $x^2 - x - 6$, buscamos dos números que sumen $1$ y multipliquen $-6$: son $3$ y $-2$:
+  $$x^2 - x - 6 = (x - 3)(x + 2)$$
+
+  \item Resultado final factorizado:
+  $$Q(x) = (x + 1)(x - 2)(x + 2)(x - 3)$$
+\end{enumerate}
+\end{ejemplo}
+
+\begin{ejemplo}{2.5}[Factorización con coeficiente principal distinto de 1]
+Factorizar $R(x) = 2x^3 - 5x^2 - 4x + 3$.
+
+\begin{enumerate}
+  \item Divisores de $3$: $\{\pm 1, \pm 3\}$. Probamos con $x = -1$:
+  $$\begin{array}{r|rrrr}
+    & 2 & -5 & -4 & 3 \\
+    -1 & & -2 & 7 & -3 \\ \hline
+    & 2 & -7 & 3 & \multicolumn{1}{|r}{0}
+  \end{array} \implies R(x) = (x + 1)(2x^2 - 7x + 3)$$
+
+  \item Resolvemos la ecuación de segundo grado $2x^2 - 7x + 3 = 0$:
+  $$x = \frac{7 \pm \sqrt{49 - 4(2)(3)}}{4} = \frac{7 \pm 5}{4} \implies x_1 = 3, \quad x_2 = \frac{1}{2}$$
+  Por tanto: $2x^2 - 7x + 3 = 2(x - 3)\left(x - \frac{1}{2}\right) = (x - 3)(2x - 1)$.
+
+  \item Descomposición final:
+  $$R(x) = (x + 1)(x - 3)(2x - 1)$$
+\end{enumerate}
+\end{ejemplo}
+
+\subsection{Fracciones algebraicas}
+
+\begin{definicion}[Fracción algebraica]
+Una \textbf{fracción algebraica} es el cociente de dos polinomios:
+$$\frac{P(x)}{Q(x)}, \qquad \text{con } Q(x) \neq 0$$
+Solo está definida para aquellos valores de $x$ que no anulan el denominador.
+\end{definicion}
+
+\subsubsection{Simplificación y factores opuestos}
+Para simplificar una fracción algebraica factorizamos el numerador y el denominador y cancelamos los factores comunes que aparezcan en ambos.
+
+Un caso muy habitual donde surgen errores ocurre cuando aparecen factores con la resta cambiada de orden, como $(a - b)$ y $(b - a)$:
+
+\begin{cajadestacada}
+\textbf{Propiedad de los factores opuestos:}
+$$(a - b) = -(b - a) \implies \frac{a - b}{b - a} = \frac{-(b - a)}{b - a} = -1$$
+\end{cajadestacada}
+
+Al sacar factor común $-1$ en uno de los binomios, los términos se invierten y podemos simplificar dejando un signo negativo global.
+
+\begin{ejemplo}{2.6}[Simplificación con factores comunes y opuestos]
+Simplificar las siguientes expresiones:
+\begin{enumerate}[label=\alph*)]
+  \item $\dfrac{9 - x^2}{x^2 - 3x} = \dfrac{(3 - x)(3 + x)}{x(x - 3)} = \dfrac{-(x - 3)(3 + x)}{x(x - 3)} = -\dfrac{3 + x}{x} = \dfrac{-x - 3}{x}$
+
+  \item $\dfrac{4 - x^2}{x^2 - 4x + 4} = \dfrac{(2 - x)(2 + x)}{(x - 2)^2} = \dfrac{-(x - 2)(x + 2)}{(x - 2)^2} = -\dfrac{x + 2}{x - 2} = \dfrac{x + 2}{2 - x}$
+
+  \item $\dfrac{x^3 - x^2 - 12x}{16x - x^3} = \dfrac{x(x^2 - x - 12)}{x(16 - x^2)} = \dfrac{\cancel{x}(x - 4)(x + 3)}{\cancel{x}(4 - x)(4 + x)} = \dfrac{-(4 - x)(x + 3)}{(4 - x)(x + 4)} = -\dfrac{x + 3}{x + 4}$
+\end{enumerate}
+\end{ejemplo}
+
+\subsubsection{Suma y resta con mínimo común múltiplo}
+Para sumar o restar fracciones algebraicas necesitamos un común denominador, que calculamos mediante el $\operatorname{m.c.m.}$ de los denominadores:
+
+\begin{cajadestacada}
+\textbf{¿Cómo se calcula el $\operatorname{m.c.m.}$ de varios polinomios?}
+\begin{enumerate}
+  \item Factorizamos cada denominador en polinomios irreducibles.
+  \item Tomamos todos los \textbf{factores comunes y no comunes con su mayor exponente}.
+\end{enumerate}
+\end{cajadestacada}
+
+\begin{ejemplo}{2.7}[Cálculo del m.c.m. de denominadores polinómicos]
+Hallar el $\operatorname{m.c.m.}$ de los siguientes polinomios:
+\begin{enumerate}[label=\alph*)]
+  \item $D_1(x) = x^2 - 4$ y $D_2(x) = 2x - 4$:
+  
+  Factorizamos: $D_1(x) = (x - 2)(x + 2)$ y $D_2(x) = 2(x - 2)$.
+  
+  Factores distintos: $2$, $(x - 2)$ y $(x + 2) \implies \operatorname{m.c.m.} = 2(x - 2)(x + 2) = 2(x^2 - 4)$.
+
+  \item $D_1(x) = x^2 - 2x + 1$, $D_2(x) = x^2 - 1$ y $D_3(x) = 3x + 3$:
+  
+  Factorizamos: $D_1(x) = (x - 1)^2$, $D_2(x) = (x - 1)(x + 1)$ y $D_3(x) = 3(x + 1)$.
+  
+  Mayor exponente de cada factor: $3$, $(x - 1)^2$, $(x + 1) \implies \operatorname{m.c.m.} = 3(x - 1)^2(x + 1)$.
+\end{enumerate}
+\end{ejemplo}
+
+\begin{ejemplo}{2.8}[Suma y resta de fracciones algebraicas]
+Efectuar y simplificar:
+$$\frac{3}{x - 1} - \frac{2x}{x^2 - 1} + \frac{1}{x + 1}$$
+
+\textbf{Paso a paso:}
+\begin{enumerate}
+  \item Factorizamos los denominadores: $x^2 - 1 = (x - 1)(x + 1)$.
+  \item El $\operatorname{m.c.m.}$ es $(x - 1)(x + 1)$.
+  \item Reducimos a común denominador:
+  $$\frac{3(x + 1) - 2x + 1(x - 1)}{(x - 1)(x + 1)} = \frac{3x + 3 - 2x + x - 1}{(x - 1)(x + 1)} = \frac{2x + 2}{(x - 1)(x + 1)}$$
+  \item Factorizamos el numerador y simplificamos:
+  $$\frac{2(x + 1)}{(x - 1)(x + 1)} = \frac{2}{x - 1}$$
+\end{enumerate}
+\end{ejemplo}
+
+\subsubsection{Multiplicación y división}
+Para multiplicar o dividir fracciones algebraicas se factorizan primero todos los numeradores y denominadores para simplificar antes de operar:
+
+\begin{ejemplo}{2.9}[Operaciones combinadas con fracciones algebraicas]
+Calcular y simplificar:
+$$A(x) = \left(\frac{2x}{x^2 - 4} - \frac{1}{x + 2}\right) : \left(1 - \frac{2}{x}\right)$$
+
+\textbf{Paso a paso:}
+\begin{enumerate}
+  \item Primer paréntesis: como $x^2 - 4 = (x-2)(x+2)$, el $\operatorname{m.c.m.}$ es $(x-2)(x+2)$:
+  $$\frac{2x}{(x-2)(x+2)} - \frac{1}{x+2} = \frac{2x - (x - 2)}{(x-2)(x+2)} = \frac{x + 2}{(x-2)(x+2)} = \frac{1}{x - 2}$$
+  
+  \item Segundo paréntesis:
+  $$1 - \frac{2}{x} = \frac{x - 2}{x}$$
+
+  \item Dividimos (multiplicando en cruz):
+  $$A(x) = \frac{1}{x - 2} : \frac{x - 2}{x} = \frac{x}{(x - 2)^2}$$
+\end{enumerate}
+\end{ejemplo}
+
+\section{Ecuaciones}
+
+\subsection{Resolución mediante factorización}
+La estrategia más potente y general para resolver una ecuación consiste en transformar la expresión en un producto igualado a cero:
+
+\begin{cajadestacada}
+$$\text{Si } A \cdot B = 0 \iff A = 0 \quad \text{o bien} \quad B = 0$$
+\end{cajadestacada}
+
+\textbf{Procedimiento general:}
+\begin{enumerate}
+  \item Pasamos todos los términos al miembro de la izquierda para que a la derecha quede un cero: $P(x) = 0$.
+  \item Factorizamos el polinomio de la izquierda (sacando factor común, con productos notables o por Ruffini).
+  \item Igualamos cada uno de los factores a cero y resolvemos cada ecuación resultante por separado.
+\end{enumerate}
+
+\begin{observacion}{1}[¡Nunca dividas entre la incógnita!]
+En una ecuación como $x^3 = 9x$, si divides ambos miembros entre $x$ obtienes $x^2 = 9 \implies x = \pm 3$, y habrás perdido la solución $x = 0$. 
+
+Lo correcto es pasar todo a un miembro y sacar factor común:
+$$x^3 - 9x = 0 \iff x(x^2 - 9) = 0 \iff x(x - 3)(x + 3) = 0 \implies x = 0, \ x = 3, \ x = -3$$
+\end{observacion}
+
+\begin{ejemplo}{2.10}[Resolución de ecuaciones por factorización]
+Resolver las siguientes ecuaciones pasando términos a un lado y factorizando:
+\begin{enumerate}[label=\alph*)]
+  \item $x^3 - 3x^2 = 4x - 12$:
+  
+  Pasamos todo al miembro izquierdo:
+  $$x^3 - 3x^2 - 4x + 12 = 0$$
+  Agrupamos por parejas:
+  $$x^2(x - 3) - 4(x - 3) = 0 \iff (x - 3)(x^2 - 4) = 0 \iff (x - 3)(x - 2)(x + 2) = 0$$
+  Igualando cada factor a cero:
+  $$x - 3 = 0 \implies x = 3; \quad x - 2 = 0 \implies x = 2; \quad x + 2 = 0 \implies x = -2$$
+  Soluciones: $S = \{-2, 2, 3\}$.
+
+  \item $(x - 1)(x + 3) = 5$:
+  
+  \textit{¡Cuidado!} No podemos igualar cada factor a $5$. Primero debemos desarrollar y pasar el 5 restando para obtener cero a la derecha:
+  $$x^2 + 2x - 3 = 5 \iff x^2 + 2x - 8 = 0 \iff (x + 4)(x - 2) = 0 \implies x = -4, \quad x = 2$$
+
+  \item $(x^2 - 5)(e^x - 1) = 0$:
+  
+  Ya está factorizada e igualada a cero:
+  \begin{itemize}
+    \item $x^2 - 5 = 0 \implies x = \pm\sqrt{5}$
+    \item $e^x - 1 = 0 \implies e^x = 1 \implies x = 0$
+  \end{itemize}
+  Soluciones: $S = \{-\sqrt{5}, 0, \sqrt{5}\}$.
+\end{enumerate}
+\end{ejemplo}
+
+\subsection{Ecuaciones de segundo grado}
+
+\subsubsection{Completación de cuadrados: método gráfico y numérico}
+En una ecuación de primer grado como $2x + 4 = 10$, la incógnita $x$ aparece en un único término y se despeja de forma directa. En cambio, en una ecuación cuadrática como $x^2 + 6x = 16$, la incógnita figura con dos potencias distintas ($x^2$ y $x$), lo que impide aislarla directamente.
+
+La técnica de la \textbf{completación de cuadrados} (utilizada históricamente por matemáticos como Al-Juarismi en el siglo IX) resuelve este obstáculo transformando la suma $x^2 + 6x$ en un \textbf{único cuadrado perfecto}: $(x + 3)^2$. Al agrupar la incógnita en un solo bloque, podemos despejarla simplemente extrayendo una raíz cuadrada.
+
+\textbf{El proceso geométrico paso a paso con un ejemplo numérico:}
+Consideremos la ecuación $x^2 + 6x = 16$. Interpretamos algebraicamente cada término como una superficie o área:
+
+\begin{enumerate}
+  \item \textbf{Construcción de las áreas iniciales:}
+  \begin{itemize}
+    \item $x^2$ representa el área de un cuadrado de lado $x$.
+    \item $6x$ representa el área de un rectángulo de lados $6$ y $x$.
+    \item La suma de ambas áreas es igual a $16$.
+  \end{itemize}
+
+  \item \textbf{División simétrica (reparto en dos mitades):}
+  Para rodear el cuadrado $x^2$ de forma equilibrada, cortamos el rectángulo de $6x$ longitudinalmente en dos tiras iguales de ancho $3$ y altura $x$ (cada una de área $3x$). Colocamos una tira a la derecha del cuadrado y la otra en la parte superior.
+  
+  La figura resultante tiene forma de «L» (gnomon) y su área sigue siendo $x^2 + 3x + 3x = x^2 + 6x = 16$.
+
+  \item \textbf{Identificación de la esquina que falta:}
+  Para completar la figura y transformarla en un \textbf{cuadrado grande de lado $(x + 3)$}, observamos que le falta únicamente rellenar la esquina superior derecha: un cuadradito de dimensiones $3 \times 3$, cuya área es $3^2 = 9$.
+
+  \item \textbf{Completación aritmética del cuadrado:}
+  Añadimos la pieza que falta sumando $9$ a ambos miembros de la ecuación para no alterar la igualdad:
+  $$\underbrace{x^2 + 6x + 9}_{\text{Área del cuadrado grande de lado } (x + 3)} = 16 + 9 \iff (x + 3)^2 = 25$$
+
+  \item \textbf{Despeje directo:}
+  Como el cuadrado grande tiene área $25$, la longitud de su lado $(x + 3)$ debe ser $\pm\sqrt{25} = \pm 5$:
+  $$x + 3 = \pm 5 \implies \begin{cases} x = -3 + 5 = 2 \\ x = -3 - 5 = -8 \end{cases}$$
+  Soluciones: $S = \{-8, 2\}$.
+\end{enumerate}
+
+\begin{center}
+\begin{tikzpicture}[scale=0.95, >=latex]
+  % Panel 1: Reparto de áreas x^2 + 3x + 3x = 16
+  \begin{scope}[shift={(0,0)}]
+    % Cuadrado principal x * x
+    \draw[thick, fill=colorPrimario!15, draw=colorPrimario] (0,0) rectangle (2.6,2.6);
+    \node[font=\bfseries\color{colorPrimario}] at (1.3,1.3) {Área $x^2$};
+    \node[left, font=\small] at (0,1.3) {$x$};
+    \node[below, font=\small] at (1.3,0) {$x$};
+
+    % Tira derecha 3 * x
+    \draw[thick, fill=colorSecundario!20, draw=colorSecundario] (2.6,0) rectangle (3.7,2.6);
+    \node[font=\bfseries\color{colorSecundario}, rotate=90] at (3.15,1.3) {$3x$};
+    \node[below, font=\small] at (3.15,0) {$3$};
+
+    % Tira superior x * 3
+    \draw[thick, fill=colorSecundario!20, draw=colorSecundario] (0,2.6) rectangle (2.6,3.7);
+    \node[font=\bfseries\color{colorSecundario}] at (1.3,3.15) {$3x$};
+    \node[left, font=\small] at (0,3.15) {$3$};
+
+    % Esquina vacía (marcada sutilmente)
+    \draw[thick, dotted, draw=black!30] (2.6,2.6) rectangle (3.7,3.7);
+    \node[font=\footnotesize\itshape\color{black!50}] at (3.15,3.15) {¿?};
+
+    \node[below, font=\small\montserratsemi, align=center] at (1.85,-0.6) {1. Reparto simétrico:\\Área en «L» $= x^2 + 6x = 16$};
+  \end{scope}
+
+  % Flecha de transición
+  \draw[->, very thick, colorPrimario!60] (4.2,1.85) -- node[above, font=\scriptsize\montserratsemi, align=center] {Completar\\esquina} (5.4,1.85);
+
+  % Panel 2: Cuadrado completado de (x+3)^2 = 25
+  \begin{scope}[shift={(5.9,0)}]
+    % Cuadrado principal x * x
+    \draw[thick, fill=colorPrimario!15, draw=colorPrimario] (0,0) rectangle (2.6,2.6);
+    \node[font=\bfseries\color{colorPrimario}] at (1.3,1.3) {Área $x^2$};
+    \node[left, font=\small] at (0,1.3) {$x$};
+    \node[below, font=\small] at (1.3,0) {$x$};
+
+    % Tira derecha 3 * x
+    \draw[thick, fill=colorSecundario!20, draw=colorSecundario] (2.6,0) rectangle (3.7,2.6);
+    \node[font=\bfseries\color{colorSecundario}, rotate=90] at (3.15,1.3) {$3x$};
+    \node[below, font=\small] at (3.15,0) {$3$};
+
+    % Tira superior x * 3
+    \draw[thick, fill=colorSecundario!20, draw=colorSecundario] (0,2.6) rectangle (2.6,3.7);
+    \node[font=\bfseries\color{colorSecundario}] at (1.3,3.15) {$3x$};
+    \node[left, font=\small] at (0,3.15) {$3$};
+
+    % Esquina completada 3^2 = 9
+    \draw[thick, dashed, fill=colorAcento!25, draw=colorAcento] (2.6,2.6) rectangle (3.7,3.7);
+    \node[font=\bfseries\fontsize{7.5}{9}\selectfont\color{colorAcento}, align=center] at (3.15,3.15) {$+3^2$\\$= 9$};
+
+    % Cotas exteriores del cuadrado grande
+    \draw[<->, thick, colorPrimario!80] (-0.45,0) -- node[left, font=\small\bfseries] {$x + 3$} (-0.45,3.7);
+    \draw[<->, thick, colorPrimario!80] (0,-0.45) -- node[below, font=\small\bfseries] {$x + 3$} (3.7,-0.45);
+
+    \node[below, font=\small\montserratsemi, align=center] at (1.85,-0.6) {2. Cuadrado perfecto grande:\\Área $(x + 3)^2 = 16 + 9 = 25$};
+  \end{scope}
+\end{tikzpicture}
+\end{center}
+
+\begin{ejemplo}{2.11}[Resolución gráfica y numérica completando el cuadrado]
+Resolver la ecuación $x^2 + 8x = 20$ siguiendo el razonamiento geométrico:
+\begin{enumerate}
+  \item \textbf{Dividir el término lineal:} El término $8x$ se reparte en dos tiras iguales de área $4x$ (ancho $\frac{8}{2} = 4$).
+  \item \textbf{Calcular la esquina que falta:} Para cerrar el cuadrado de lado $(x + 4)$, el área de la esquina es $4^2 = 16$.
+  \item \textbf{Sumar la esquina a ambos miembros:}
+  $$x^2 + 8x + 16 = 20 + 16 \iff (x + 4)^2 = 36$$
+  \item \textbf{Extraer la raíz cuadrada y despejar:}
+  $$x + 4 = \pm\sqrt{36} = \pm 6 \implies \begin{cases} x = -4 + 6 = 2 \\ x = -4 - 6 = -10 \end{cases}$$
+\end{enumerate}
+Soluciones: $S = \{-10, 2\}$.
+\end{ejemplo}
+
+\begin{cajadestacada}
+\textbf{Regla práctica para completar el cuadrado de $x^2 + bx = c$:}
+\begin{enumerate}
+  \item Calculamos la \textbf{mitad del coeficiente lineal}: $\dfrac{b}{2}$.
+  \item Elevamos esa mitad al \textbf{cuadrado}: $\left(\dfrac{b}{2}\right)^2$.
+  \item Sumamos esa cantidad a \textbf{ambos lados} de la ecuación:
+  $$x^2 + bx + \left(\frac{b}{2}\right)^2 = c + \left(\frac{b}{2}\right)^2 \iff \left(x + \frac{b}{2}\right)^2 = c + \left(\frac{b}{2}\right)^2$$
+\end{enumerate}
+\end{cajadestacada}
+
+\begin{ejemplo}{2.12}[Completación de cuadrados con término lineal negativo]
+Resolver $x^2 - 10x - 24 = 0$:
+\begin{enumerate}
+  \item Pasamos el término independiente a la derecha:
+  $$x^2 - 10x = 24$$
+  \item La mitad de $-10$ es $-5$, y su cuadrado es $(-5)^2 = 25$. Sumamos $25$ a ambos miembros:
+  $$x^2 - 10x + 25 = 24 + 25 \iff (x - 5)^2 = 49$$
+  \item Extraemos la raíz cuadrada y despejamos:
+  $$x - 5 = \pm\sqrt{49} = \pm 7 \implies \begin{cases} x = 5 + 7 = 12 \\ x = 5 - 7 = -2 \end{cases}$$
+\end{enumerate}
+Soluciones: $S = \{-2, 12\}$.
+\end{ejemplo}
+
+\textbf{Deducción algebraica de la fórmula general ($ax^2 + bx + c = 0$):}
+Al aplicar este mismo procedimiento sistemático a la ecuación cuadrática general con coeficientes cualesquiera:
+\begin{enumerate}
+  \item Dividimos toda la ecuación entre $a$ para que el coeficiente principal sea $1$, y pasamos el término independiente a la derecha:
+  $$x^2 + \frac{b}{a}x = -\frac{c}{a}$$
+  \item La mitad del coeficiente de $x$ es $\frac{b}{2a}$, y su cuadrado es $\left(\frac{b}{2a}\right)^2 = \frac{b^2}{4a^2}$. Sumamos esta cantidad en ambos miembros:
+  $$x^2 + \frac{b}{a}x + \frac{b^2}{4a^2} = \frac{b^2}{4a^2} - \frac{c}{a}$$
+  \item El miembro izquierdo es el cuadrado perfecto $\left(x + \frac{b}{2a}\right)^2$. Operamos a la derecha con común denominador:
+  $$\left(x + \frac{b}{2a}\right)^2 = \frac{b^2 - 4ac}{4a^2}$$
+  \item Extrayendo la raíz cuadrada a ambos lados:
+  $$x + \frac{b}{2a} = \pm \frac{\sqrt{b^2 - 4ac}}{2a} \implies x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}$$
+\end{enumerate}
+
+\subsubsection{Relaciones de Cardano-Vieta}
+Las fórmulas de Cardano-Vieta establecen una conexión directa e inmediata entre las \textbf{raíces} (soluciones $x_1, x_2$) de un polinomio y sus \textbf{coeficientes}.
+
+En las ecuaciones de segundo grado mónicas ($a = 1$, de la forma $x^2 + bx + c = 0$), estas relaciones permiten:
+\begin{enumerate}
+  \item \textbf{Calcular mentalmente las soluciones enteras en cuestión de segundos}, sin necesidad de recurrir a la fórmula general.
+  \item \textbf{Construir la ecuación original} a partir de unas soluciones dadas.
+  \item \textbf{Comprobar de inmediato} si las soluciones obtenidas por cualquier método son correctas.
+\end{enumerate}
+
+\textbf{¿De dónde procede el patrón?}
+Supongamos que una ecuación cuadrática mónica tiene como soluciones $x = x_1$ y $x = x_2$. Por el teorema del factor, la ecuación puede escribirse de forma equivalente como el producto de dos factores igualado a cero:
+$$(x - x_1)(x - x_2) = 0$$
+
+Al desarrollar este producto multiplicando todos los términos (propiedad distributiva):
+$$(x - x_1)(x - x_2) = x^2 - x_2 x - x_1 x + x_1 x_2 = x^2 - (x_1 + x_2)x + (x_1 \cdot x_2) = 0$$
+
+Si comparamos esta expresión término a término con la ecuación cuadrática estándar $x^2 + bx + c = 0$:
+$$\begin{array}{rcccl}
+  x^2 & \mathbf{- (x_1 + x_2)} x & \mathbf{+ (x_1 \cdot x_2)} & = & 0 \\
+  \updownarrow & \updownarrow & \updownarrow & & \\
+  x^2 & \mathbf{+\ b} x & \mathbf{+\ c} & = & 0
+\end{array}$$
+
+Definiendo la \textbf{suma} de las raíces como $S = x_1 + x_2$ y el \textbf{producto} como $P = x_1 \cdot x_2$, llegamos al siguiente resultado fundamental:
+
+\begin{cajadestacada}
+Toda ecuación cuadrática mónica se escribe en función de la suma ($S$) y el producto ($P$) de sus raíces:
+$$\mathbf{x^2 - S x + P = 0}$$
+\begin{itemize}
+  \item $\mathbf{S = x_1 + x_2 = -b}$ \quad (\textbf{la suma es el coeficiente de $x$ con el signo cambiado}).
+  \item $\mathbf{P = x_1 \cdot x_2 = c}$ \quad (\textbf{el producto es el término independiente con su propio signo}).
+\end{itemize}
+\end{cajadestacada}
+
+\begin{observacion}{2}[¡Atención al signo de la suma!]
+El término central lleva un signo menos delante de la suma ($-Sx$). Por tanto:
+\begin{itemize}
+  \item Si en la ecuación leemos $x^2 \mathbf{- 7}x + 10 = 0$, la suma de las raíces es $\mathbf{S = +7}$.
+  \item Si en la ecuación leemos $x^2 \mathbf{+ 5}x + 6 = 0$, la suma de las raíces es $\mathbf{S = -5}$.
+\end{itemize}
+\end{observacion}
+
+\textbf{Estrategia para el cálculo mental de raíces:}
+Para resolver mentalmente una ecuación de segundo grado mónica $x^2 + bx + c = 0$:
+\begin{enumerate}
+  \item \textbf{Identificar el producto $P = c$ y la suma $S = -b$ (cambiando el signo al término central).}
+  \item \textbf{Analizar los signos de las raíces según el producto $P$:}
+  \begin{itemize}
+    \item \textbf{Si $P > 0$:} las dos raíces tienen el \textbf{mismo signo}.
+      \begin{itemize}
+        \item Si $S > 0 \implies$ ambas raíces son \textbf{positivas} ($+$ y $+$).
+        \item Si $S < 0 \implies$ ambas raíces son \textbf{negativas} ($-$ y $-$).
+      \end{itemize}
+    \item \textbf{Si $P < 0$:} las dos raíces tienen \textbf{signos contrarios} ($+$ y $-$).
+      \begin{itemize}
+        \item La raíz de mayor valor absoluto tiene el mismo signo que la suma $S$.
+      \end{itemize}
+  \end{itemize}
+  \item \textbf{Buscar parejas de divisores de $|P|$ cuya suma algebraica coincida con $S$.}
+\end{enumerate}
+
+\begin{ejemplo}{2.13}[Cálculo mental de raíces mediante Cardano-Vieta]
+Hallar mentalmente las soluciones de las siguientes ecuaciones según sus signos:
+\begin{enumerate}[label=\alph*)]
+  \item $x^2 - 7x + 10 = 0$ \quad ($P > 0, \ S > 0 \implies$ dos raíces positivas):
+  
+  Suma $S = 7$, Producto $P = 10$.
+  
+  Buscamos dos números positivos que multipliquen $10$: $1 \times 10$ (suman $11$), $2 \times 5$ (suman $7$).
+  
+  Solución inmediata: $\mathbf{x_1 = 2, \ x_2 = 5}$.
+
+  \item $x^2 + 8x + 15 = 0$ \quad ($P > 0, \ S < 0 \implies$ dos raíces negativas):
+  
+  Suma $S = -8$, Producto $P = 15$.
+  
+  Buscamos dos números negativos que multipliquen $15$: $(-1) \times (-15)$ (suman $-16$), $(-3) \times (-5)$ (suman $-8$).
+  
+  Solución inmediata: $\mathbf{x_1 = -3, \ x_2 = -5}$.
+
+  \item $x^2 - 3x - 10 = 0$ \quad ($P < 0, \ S > 0 \implies$ signos contrarios, la mayor positiva):
+  
+  Suma $S = 3$, Producto $P = -10$.
+  
+  Buscamos números con signo opuesto que multipliquen $-10$ y cuya diferencia sea $3$: $(+5, -2)$.
+  
+  Solución inmediata: $\mathbf{x_1 = 5, \ x_2 = -2}$.
+
+  \item $x^2 + 2x - 24 = 0$ \quad ($P < 0, \ S < 0 \implies$ signos contrarios, la mayor en módulo negativa):
+  
+  Suma $S = -2$, Producto $P = -24$.
+  
+  Buscamos números con signo opuesto que multipliquen $-24$ y cuya diferencia sea $2$: $(-6, +4)$.
+  
+  Solución inmediata: $\mathbf{x_1 = -6, \ x_2 = 4}$.
+\end{enumerate}
+\end{ejemplo}
+
+\begin{ejemplo}{2.14}[Construcción y operaciones con relaciones de Cardano-Vieta]
+\begin{enumerate}[label=\alph*)]
+  \item \textbf{Reconstrucción de una ecuación a partir de sus raíces:}
+  Escribir una ecuación de segundo grado que tenga como soluciones $x_1 = -4$ y $x_2 = 9$.
+  
+  Calculamos la suma y el producto:
+  $$S = (-4) + 9 = 5, \quad P = (-4) \cdot 9 = -36$$
+  Aplicando $x^2 - Sx + P = 0$:
+  $$x^2 - 5x - 36 = 0$$
+
+  \item \textbf{Ecuaciones con soluciones fraccionarias:}
+  Hallar una ecuación con coeficientes enteros cuyas raíces sean $x_1 = \frac{2}{3}$ y $x_2 = 5$.
+  $$S = \frac{2}{3} + 5 = \frac{17}{3}, \quad P = \frac{2}{3} \cdot 5 = \frac{10}{3} \implies x^2 - \frac{17}{3}x + \frac{10}{3} = 0$$
+  Multiplicamos por $3$ para obtener coeficientes enteros:
+  $$3x^2 - 17x + 10 = 0$$
+
+  \item \textbf{Ecuaciones no mónicas ($a \neq 1$):}
+  Para resolver mentalmente una ecuación como $2x^2 - 14x + 20 = 0$, dividimos primero toda la ecuación entre $a = 2$:
+  $$x^2 - 7x + 10 = 0 \implies S = 7, \ P = 10 \implies \mathbf{x_1 = 2, \ x_2 = 5}$$
+  En general, para $ax^2 + bx + c = 0$, se cumple $S = -\dfrac{b}{a}$ y $P = \dfrac{c}{a}$.
+\end{enumerate}
+\end{ejemplo}
+
+\begin{observacion}{3}[¿Cuándo no es práctico el tanteo mental de Vieta?]
+Las relaciones de Cardano-Vieta son siempre rigurosamente ciertas para toda ecuación cuadrática. Sin embargo, si el discriminante no es un cuadrado perfecto (como en $x^2 - 6x + 2 = 0$, cuyas soluciones son $x = 3 \pm \sqrt{7}$), las raíces son números irracionales. Aunque su suma sea $S = 6$ y su producto sea $P = 2$, resulta inviable descubrirlas buscando divisores enteros, por lo que en estos casos se debe aplicar directamente la fórmula cuadrática general.
+\end{observacion}
+
+\subsection{Ecuaciones polinómicas de grado superior}
+
+\subsubsection{Ecuaciones bicuadradas}
+Son ecuaciones de cuarto grado que contienen únicamente potencias pares de $x$: $ax^4 + bx^2 + c = 0$.
+Se resuelven aplicando el \textbf{cambio de variable} $t = x^2$ (con la condición $t \ge 0$), resolviendo la cuadrática $at^2 + bt + c = 0$ y calculando finalmente $x = \pm\sqrt{t}$.
+
+\begin{ejemplo}{2.15}[Ecuaciones bicuadradas]
+\begin{enumerate}[label=\alph*)]
+  \item $x^4 - 13x^2 + 36 = 0$:
+  
+  Con $t = x^2$: $t^2 - 13t + 36 = 0 \implies t_1 = 9, \ t_2 = 4$.
+  Deshacemos el cambio: $x = \pm\sqrt{9} = \pm 3$ y $x = \pm\sqrt{4} = \pm 2$. Soluciones: $S = \{-3, -2, 2, 3\}$.
+
+  \item $x^4 - 3x^2 - 4 = 0$:
+  
+  Con $t = x^2$: $t^2 - 3t - 4 = 0 \implies t_1 = 4, \ t_2 = -1$.
+  \begin{itemize}
+    \item $t = 4 \implies x^2 = 4 \implies x = \pm 2$
+    \item $t = -1 \implies x^2 = -1 \implies$ Sin solución real.
+  \end{itemize}
+  Soluciones reales: $S = \{-2, 2\}$.
+\end{enumerate}
+\end{ejemplo}
+
+\subsubsection{Ecuaciones sin término independiente}
+Si el término independiente es cero ($a_0 = 0$), se extrae factor común la menor potencia de $x$, obteniendo de forma inmediata la raíz $x = 0$ y reduciendo el grado:
+
+\begin{ejemplo}{2.16}[Ecuaciones sin término independiente]
+Resolver $2x^4 - 8x^2 = 0$:
+$$2x^2(x^2 - 4) = 0 \iff 2x^2(x - 2)(x + 2) = 0 \implies x = 0 \text{ (raíz doble)}, \quad x = 2, \quad x = -2$$
+\end{ejemplo}
+
+\subsubsection{Ecuaciones de grado superior por factorización}
+Pasamos todos los términos al miembro izquierdo para tener $P(x) = 0$, buscamos raíces enteras mediante Ruffini y resolvemos la ecuación cuadrática final.
+
+\begin{ejemplo}{2.17}[Ecuación de grado 3 por factorización]
+Resolver $2x^3 - 3x^2 - 8x - 3 = 0$.
+
+Probamos los divisores de $-3$ en Ruffini. Con $x = -1$:
+$$\begin{array}{r|rrrr}
+  & 2 & -3 & -8 & -3 \\
+  -1 & & -2 & 5 & 3 \\ \hline
+  & 2 & -5 & -3 & \multicolumn{1}{|r}{0}
+\end{array} \implies (x + 1)(2x^2 - 5x - 3) = 0$$
+Resolvemos el factor cuadrático:
+$$2x^2 - 5x - 3 = 0 \implies x = \frac{5 \pm \sqrt{25 - 4(2)(-3)}}{4} = \frac{5 \pm 7}{4} \implies x_1 = 3, \quad x_2 = -\frac{1}{2}$$
+Soluciones: $S = \left\{-1, -\frac{1}{2}, 3\right\}$.
+\end{ejemplo}
+
+\subsection{Ecuaciones racionales}
+Son aquellas en las que la incógnita figura en los denominadores.
+
+\textbf{Pasos para resolverlas:}
+\begin{enumerate}
+  \item Factorizar los denominadores y calcular su $\operatorname{m.c.m.}$
+  \item Multiplicar toda la ecuación por el $\operatorname{m.c.m.}$ para eliminar todas las fracciones.
+  \item Resolver la ecuación polinómica resultante.
+  \item \textbf{Comprobación obligatoria:} descartar cualquier solución que anule algún denominador original (soluciones falsas).
+\end{enumerate}
+
+\begin{ejemplo}{2.18}[Ecuaciones racionales]
+\begin{enumerate}[label=\alph*)]
+  \item $\dfrac{x + 4}{x - 4} - \dfrac{x - 4}{x + 4} = \dfrac{24}{x^2 - 16}$:
+  
+  Denominadores: $x^2 - 16 = (x - 4)(x + 4)$. Multiplicamos por el $\operatorname{m.c.m.} = (x - 4)(x + 4)$:
+  $$(x + 4)^2 - (x - 4)^2 = 24 \iff 16x = 24 \implies x = \frac{24}{16} = \frac{3}{2}$$
+  Como no anula ningún denominador, $x = 3/2$ es una \textbf{solución válida}.
+
+  \item $\dfrac{x}{x - 2} - \dfrac{2}{x + 1} = \dfrac{6}{x^2 - x - 2}$:
+  
+  Multiplicamos por el $\operatorname{m.c.m.} = (x - 2)(x + 1)$:
+  $$x(x + 1) - 2(x - 2) = 6 \iff x^2 - x - 2 = 0 \implies x_1 = 2, \quad x_2 = -1$$
+  \textbf{Comprobación:} Tanto $x = 2$ como $x = -1$ anulan denominadores originales. Por tanto, ambas se descartan y la ecuación \textbf{no tiene solución}.
+\end{enumerate}
+\end{ejemplo}
+
+\subsection{Ecuaciones irracionales}
+Son aquellas ecuaciones en las que la incógnita figura bajo el signo radical, como por ejemplo $\sqrt{2x + 1} + 1 = x$.
+
+\subsubsection{Origen de las soluciones falsas}
+Para resolver una ecuación con raíces es necesario elevar ambos miembros al cuadrado. Sin embargo, esta operación \textbf{no es una transformación de equivalencia}.
+
+\begin{observacion}{4}[¿Por qué aparecen soluciones falsas al elevar al cuadrado?]
+Consideremos la ecuación elemental:
+$$x - 3 = 0 \iff x = 3$$
+Esta ecuación tiene una \textbf{única solución}: $x = 3$.
+
+Si elevamos al cuadrado ambos miembros:
+$$x^2 = 3^2 \iff x^2 = 9 \implies x = \pm 3 \implies \begin{cases} x = 3 \\ x = -3 \quad \text{\textbf{(¡Solución falsa!)}} \end{cases}$$
+Al elevar al cuadrado ha aparecido una segunda solución, $x = -3$, que \textbf{no cumple} la igualdad original ($(-3) - 3 = -6 \neq 0$).
+
+\textbf{Justificación matemática:}
+Elevar al cuadrado destruye el signo de las expresiones:
+$$A = B \implies A^2 = B^2$$
+Sin embargo, el recíproco \textbf{no es cierto en general}:
+$$A^2 = B^2 \iff A^2 - B^2 = 0 \iff (A - B)(A + B) = 0 \iff \mathbf{A = B \quad \text{o bien} \quad A = -B}$$
+La ecuación cuadrática resultante $A^2 = B^2$ contiene \textbf{tanto} las soluciones de la ecuación original ($A = B$) \textbf{como} las soluciones de la ecuación opuesta ($A = -B$).
+
+\textbf{Conclusión pedagógica:} En las ecuaciones irracionales, \textbf{la comprobación final de todas las soluciones en la ecuación original es un paso algebraico estrictamente obligatorio} para descartar las raíces extrañas que pertenecen en realidad a $A = -B$.
+\end{observacion}
+
+\subsubsection{Método general de resolución}
+\textbf{Pasos sistemáticos:}
+\begin{enumerate}
+  \item \textbf{Aislar el radical:} Dejamos la raíz sola en uno de los miembros y pasamos los términos restantes al otro.
+  \item \textbf{Elevar ambos miembros al cuadrado:} Eliminamos la raíz cuidando de desarrollar correctamente los productos notables.
+  \item \textbf{Repetir si quedan más raíces:} Si la ecuación tenía dos radicales, tras el primer paso quedará uno; lo volvemos a aislar y elevamos de nuevo al cuadrado.
+  \item \textbf{Resolver la ecuación polinómica resultante.}
+  \item \textbf{Comprobación obligatoria:} Sustituimos cada solución candidata en la ecuación inicial para descartar las falsas.
+\end{enumerate}
+
+\begin{ejemplo}{2.19}[Ecuación irracional con un radical]
+Resolver la ecuación $\sqrt{2x + 1} + 1 = x$.
+
+\textbf{Paso a paso:}
+\begin{enumerate}
+  \item \textbf{Aislamos el radical:}
+  $$\sqrt{2x + 1} = x - 1$$
+  
+  \item \textbf{Elevamos al cuadrado ambos miembros:}
+  $$\left(\sqrt{2x + 1}\right)^2 = (x - 1)^2 \iff 2x + 1 = x^2 - 2x + 1$$
+
+  \item \textbf{Ordenamos y resolvemos la ecuación cuadrática:}
+  $$x^2 - 4x = 0 \iff x(x - 4) = 0 \implies x_1 = 0, \quad x_2 = 4$$
+
+  \item \textbf{Comprobación obligatoria en la ecuación original $\sqrt{2x + 1} + 1 = x$:}
+  \begin{itemize}
+    \item Para $x = 0$: $\sqrt{2(0) + 1} + 1 = \sqrt{1} + 1 = 1 + 1 = 2 \neq 0 \implies \mathbf{x = 0 \text{ es FALSA}}$ (cumple $\sqrt{2x+1} = -(x-1)$).
+    \item Para $x = 4$: $\sqrt{2(4) + 1} + 1 = \sqrt{9} + 1 = 3 + 1 = 4 = 4 \implies \mathbf{x = 4 \text{ es VÁLIDA}}$.
+  \end{itemize}
+\end{enumerate}
+Solución única: $S = \{4\}$.
+\end{ejemplo}
+
+\begin{ejemplo}{2.20}[Ecuación irracional con dos radicales]
+Resolver $\sqrt{2x + 5} - \sqrt{x + 2} = 1$.
+
+\textbf{Paso a paso:}
+\begin{enumerate}
+  \item \textbf{Separamos los radicales} pasando uno al segundo miembro:
+  $$\sqrt{2x + 5} = 1 + \sqrt{x + 2}$$
+
+  \item \textbf{Elevamos al cuadrado ambos miembros:}
+  $$\left(\sqrt{2x + 5}\right)^2 = \left(1 + \sqrt{x + 2}\right)^2$$
+  $$2x + 5 = 1 + 2\sqrt{x + 2} + (x + 2) \iff 2x + 5 = x + 3 + 2\sqrt{x + 2}$$
+
+  \item \textbf{Aislamos la raíz que queda y volvemos a elevar al cuadrado:}
+  $$x + 2 = 2\sqrt{x + 2} \implies (x + 2)^2 = (2\sqrt{x + 2})^2$$
+  $$x^2 + 4x + 4 = 4(x + 2) \iff x^2 + 4x + 4 = 4x + 8 \implies x^2 = 4 \implies x = \pm 2$$
+
+  \item \textbf{Comprobación en la ecuación original $\sqrt{2x + 5} - \sqrt{x + 2} = 1$:}
+  \begin{itemize}
+    \item Para $x = 2$: $\sqrt{2(2) + 5} - \sqrt{2 + 2} = \sqrt{9} - \sqrt{4} = 3 - 2 = 1 \implies \mathbf{x = 2 \text{ es válida}}$.
+    \item Para $x = -2$: $\sqrt{2(-2) + 5} - \sqrt{-2 + 2} = \sqrt{1} - \sqrt{0} = 1 - 0 = 1 \implies \mathbf{x = -2 \text{ es válida}}$.
+  \end{itemize}
+\end{enumerate}
+Soluciones: $S = \{-2, 2\}$.
+\end{ejemplo}
+
+\subsection{Ecuaciones logarítmicas}
+Son aquellas en las que la incógnita se encuentra dentro de un logaritmo.
+
+\textbf{Propiedades que utilizaremos para agrupar términos:}
+\begin{cajadestacada}
+$$\log_a(u) + \log_a(v) = \log_a(u \cdot v), \qquad \log_a(u) - \log_a(v) = \log_a\left(\frac{u}{v}\right), \qquad k \log_a(u) = \log_a(u^k)$$
+\end{cajadestacada}
+
+\textbf{Estrategias de resolución:}
+\begin{itemize}
+  \item Si conseguimos un único logaritmo a cada lado con la misma base: $\log_a A = \log_a B \implies A = B$.
+  \item Si tenemos un logaritmo igualado a un número: $\log_a A = k \implies A = a^k$.
+  \item Si aparece $(\log x)^2$, aplicamos un cambio de variable $t = \log x$.
+  \item \textbf{Comprobación obligatoria:} descartamos cualquier solución que haga negativo o cero el argumento de algún logaritmo.
+\end{itemize}
+
+\begin{ejemplo}{2.21}[Ecuaciones logarítmicas]
+\begin{enumerate}[label=\alph*)]
+  \item $2\log x - \log(10 - 3x) = 0 \implies \log(x^2) = \log(10 - 3x) \implies x^2 = 10 - 3x \implies x^2 + 3x - 10 = 0$.
+  
+  Resolviendo: $x_1 = 2, \ x_2 = -5$.
+  
+  \textit{Comprobación:} Para $x = -5$, el logaritmo $\log(-5)$ no existe. La única solución válida es $x = 2$.
+
+  \item $\log_2(x - 1) + \log_2(x + 2) = 2 \implies \log_2[(x - 1)(x + 2)] = 2 \implies (x - 1)(x + 2) = 2^2 = 4$.
+  
+  Desarrollando: $x^2 + x - 6 = 0 \implies x_1 = 2, \ x_2 = -3$.
+  
+  \textit{Comprobación:} $x = -3$ produce argumentos negativos. La única solución válida es $x = 2$.
+\end{enumerate}
+\end{ejemplo}
+
+\begin{ejemplo}{2.22}[Ecuación logarítmica con cambio de variable]
+Resolver $(\ln x)^2 - 3\ln x + 2 = 0$.
+
+Hacemos $t = \ln x$:
+$$t^2 - 3t + 2 = 0 \implies t_1 = 1, \quad t_2 = 2$$
+Deshacemos el cambio:
+\begin{itemize}
+  \item $t = 1 \implies \ln x = 1 \implies x = e^1 = e$
+  \item $t = 2 \implies \ln x = 2 \implies x = e^2$
+\end{itemize}
+Ambas soluciones son positivas, luego $S = \{e, e^2\}$.
+\end{ejemplo}
+
+\subsection{Ecuaciones exponenciales}
+Son aquellas ecuaciones en las que la incógnita figura en el exponente de una o varias potencias. Para resolverlas, identificamos la estructura de la ecuación y aplicamos el método correspondiente:
+
+\subsubsection{Método 1: Expresar ambos miembros en la misma base}
+Cuando ambos lados de la igualdad se pueden escribir como potencias de una misma base, igualamos directamente los exponentes:
+$$a^{f(x)} = a^{g(x)} \iff f(x) = g(x)$$
+
+\begin{ejemplo}{2.23}[Ecuaciones exponenciales con la misma base]
+Resolver las siguientes ecuaciones reduciendo a base común:
+\begin{enumerate}[label=\alph*)]
+  \item $2^{x+3} = 32 \implies 2^{x+3} = 2^5 \implies x + 3 = 5 \implies x = 2$
+  \item $3^{x^2 - 1} = 27 \implies 3^{x^2 - 1} = 3^3 \implies x^2 - 1 = 3 \implies x^2 = 4 \implies x = \pm 2$
+  \item $4^{x-1} = \frac{1}{8} \implies (2^2)^{x-1} = 2^{-3} \implies 2^{2x-2} = 2^{-3} \implies 2x - 2 = -3 \implies x = -\frac{1}{2}$
+\end{enumerate}
+\end{ejemplo}
+
+\subsubsection{Método 2: Bases distintas (resolución mediante logaritmos)}
+Cuando las bases no se pueden igualar fácilmente (por ejemplo en $2^x = 7$), tomamos logaritmos en ambos miembros para «bajar» la incógnita del exponente multiplicando:
+$$a^{f(x)} = b \implies \log(a^{f(x)}) = \log b \implies f(x) \cdot \log a = \log b \implies f(x) = \frac{\log b}{\log a}$$
+
+\begin{ejemplo}{2.24}[Ecuaciones exponenciales resolviendo mediante logaritmos]
+\begin{enumerate}[label=\alph*)]
+  \item $2^x = 7$:
+  
+  Tomamos logaritmos en ambos miembros:
+  $$\log(2^x) = \log 7 \implies x \log 2 = \log 7 \implies x = \frac{\log 7}{\log 2} \approx 2{,}807$$
+
+  \item $3^{x+1} = 5^x$:
+  
+  Tomamos logaritmos a ambos lados y aplicamos la propiedad de la potencia:
+  $$\log(3^{x+1}) = \log(5^x) \implies (x + 1)\log 3 = x \log 5$$
+  $$x \log 3 + \log 3 = x \log 5 \iff \log 3 = x(\log 5 - \log 3) \implies x = \frac{\log 3}{\log 5 - \log 3} \approx 2{,}15$$
+\end{enumerate}
+\end{ejemplo}
+
+\subsubsection{Método 3: Sumas y restas de potencias (cambio de variable)}
+Cuando en la ecuación aparecen sumas o restas de términos exponenciales, no es posible igualar exponentes directamente. En su lugar, utilizamos las propiedades de las potencias para aislar la potencia fundamental $a^x$:
+\begin{cajadestacada}
+$$a^{x+k} = a^x \cdot a^k, \qquad a^{x-k} = \frac{a^x}{a^k}, \qquad a^{2x} = (a^x)^2, \qquad a^{-x} = \frac{1}{a^x}$$
+\end{cajadestacada}
+
+A continuación, aplicamos el \textbf{cambio de variable} $\mathbf{t = a^x}$ (con la condición imprescindible $\mathbf{t > 0}$, ya que una potencia de base positiva nunca puede ser negativa ni cero). Esto transforma la expresión en una ecuación algebraica en $t$.
+
+Dentro de este método distinguimos dos situaciones habituales:
+
+\textbf{A) Ecuaciones lineales en $t$ (términos de primer grado o factor común):}
+
+Al sustituir $t = a^x$ obtenemos una ecuación de primer grado en $t$ (lo que equivale a extraer factor común $a^x$):
+
+\begin{ejemplo}{2.25}[Sumas de exponenciales con cambio de variable lineal]
+Resolver las siguientes ecuaciones exponenciales:
+\begin{enumerate}[label=\alph*)]
+  \item $2^{x-1} + 2^x + 2^{x+1} = 7$:
+  
+  Separamos las potencias:
+  $$\frac{2^x}{2} + 2^x + 2 \cdot 2^x = 7$$
+  Hacemos el cambio $t = 2^x$ ($t > 0$):
+  $$\frac{t}{2} + t + 2t = 7 \iff t\left(\frac{1}{2} + 1 + 2\right) = 7 \iff \frac{7}{2}t = 7 \implies t = 2$$
+  Deshacemos el cambio:
+  $$2^x = 2^1 \implies x = 1$$
+
+  \item $3^{x+1} + 3^x - 3^{x-1} = 33$:
+  
+  Separamos potencias: $3 \cdot 3^x + 3^x - \frac{3^x}{3} = 33$.
+  
+  Haciendo $t = 3^x$:
+  $$3t + t - \frac{t}{3} = 33 \iff \frac{11}{3}t = 33 \implies t = 33 \cdot \frac{3}{11} = 9$$
+  Deshacemos el cambio:
+  $$3^x = 9 = 3^2 \implies x = 2$$
+\end{enumerate}
+\end{ejemplo}
+
+\textbf{B) Ecuaciones con estructura de segundo grado en $t$:}
+
+Cuando interviene el término $a^{2x} = (a^x)^2 = t^2$, la ecuación se convierte en una cuadrática $A t^2 + B t + C = 0$. Resolvemos en $t$, descartamos las soluciones $t \le 0$ y despejamos $x$.
+
+\begin{ejemplo}{2.26}[Ecuaciones exponenciales con estructura cuadrática]
+Resolver mediante cambio de variable:
+\begin{enumerate}[label=\alph*)]
+  \item $4^x - 5 \cdot 2^x + 4 = 0$:
+  
+  Como $4^x = (2^2)^x = (2^x)^2$, hacemos el cambio $t = 2^x$ con $t > 0$:
+  $$t^2 - 5t + 4 = 0 \implies (t - 1)(t - 4) = 0 \implies t_1 = 1, \quad t_2 = 4$$
+  Ambas son positivas. Deshacemos el cambio:
+  \begin{itemize}
+    \item $t_1 = 1 \implies 2^x = 1 = 2^0 \implies x = 0$
+    \item $t_2 = 4 \implies 2^x = 4 = 2^2 \implies x = 2$
+  \end{itemize}
+  Soluciones: $S = \{0, 2\}$.
+
+  \item $9^x - 2 \cdot 3^x - 3 = 0$:
+  
+  Escribimos $9^x = (3^x)^2$ y hacemos $t = 3^x$ ($t > 0$):
+  $$t^2 - 2t - 3 = 0 \implies t_1 = 3, \quad t_2 = -1$$
+  Como $3^x$ no puede ser negativo, descartamos $t_2 = -1$.
+  $$t_1 = 3 \implies 3^x = 3^1 \implies x = 1$$
+  Solución: $x = 1$.
+
+  \item $2^x + 2^{1-x} = 3$:
+  
+  Separamos $2^{1-x} = \frac{2}{2^x}$. Con $t = 2^x$ ($t > 0$):
+  $$t + \frac{2}{t} = 3 \xrightarrow{\cdot t} t^2 + 2 = 3t \iff t^2 - 3t + 2 = 0 \implies t_1 = 1, \quad t_2 = 2$$
+  Deshacemos el cambio:
+  \begin{itemize}
+    \item $t_1 = 1 \implies 2^x = 1 \implies x = 0$
+    \item $t_2 = 2 \implies 2^x = 2 \implies x = 1$
+  \end{itemize}
+  Soluciones: $S = \{0, 1\}$.
+\end{enumerate}
+\end{ejemplo}
+
+\section{Ejercicios propuestos}
+\begin{enumerate}[label=\textbf{\arabic*.}, leftmargin=*]
+  \item Factoriza los siguientes polinomios:
+  \begin{enumerate}[label=\alph*)]
+    \item $2x^3 - 2x^2 - 2x + 2$ \solucion{$2(x-1)^2(x+1)$}
+    \item $x^3 + 3x^2 - 4x - 12$ \solucion{$(x-2)(x+2)(x+3)$}
+    \item $-3x^3 - 6x^2 - 6x - 3$ \solucion{$-3(x+1)(x^2+x+1)$}
+    \item $x^4 - 25x^2 + 144$ \solucion{$(x-4)(x-3)(x+3)(x+4)$}
+    \item $x^4 + 2x^3 - 3x^2 - 4x + 4$ \solucion{$(x-1)^2(x+2)^2$}
+    \item $8x^4 + 2x^3 - 13x^2 + 3x$ \solucion{$x(x-1)(2x+3)(4x-1)$}
+    \item $6x^2 + 7x + 2$ \solucion{$(2x+1)(3x+2)$}
+    \item $x^3 - 2x^2 + x$ \solucion{$x(x-1)^2$}
+  \end{enumerate}
+
+  \item Opera simplificando el resultado:
+  \begin{enumerate}[label=\alph*)]
+    \item $\frac{1}{x-1} + \frac{2x}{x^2-2x+1} - \frac{1}{x^2-1}$ \solucion{$\frac{x(3x+1)}{(x-1)^2(x+1)}$}
+    \item $\frac{1}{x^2+x} - \frac{1}{x^2-x} + \frac{2x}{x^2-1}$ \solucion{$\frac{2}{x}$}
+    \item $\frac{x}{x-3} \cdot \frac{x^2-4}{x+3} \cdot \frac{x^2-9}{x+2}$ \solucion{$x(x-2)$}
+    \item $\left(\frac{2x}{x^2-4} - \frac{1}{x+2}\right) \cdot \left(1 - \frac{2}{x}\right)$ \solucion{$\frac{1}{x}$}
+    \item $\frac{24x-12}{5x^2-5} : \frac{6x-3}{x-1}$ \solucion{$\frac{4}{5(x+1)}$}
+    \item $\left(\frac{x}{1-x} + \frac{1}{1+x}\right) : \left(\frac{1}{1-x} - \frac{x}{1+x}\right)$ \solucion{$1$}
+  \end{enumerate}
+
+  \item Resuelve las siguientes ecuaciones racionales:
+  \begin{enumerate}[label=\alph*)]
+    \item $\frac{x+4}{x-4} - \frac{x-4}{x+4} = \frac{24}{x^2-16}$ \solucion{$x = 3/2$}
+    \item $15 - \frac{8}{5-x} = \frac{12}{9-x} + 9$ \solucion{$x = 23/3;\ x = 3$}
+    \item $\frac{5}{x^2-x-6} = \frac{3}{x^2-4} + \frac{3}{2x^2-10x+12}$ \solucion{$x = 8$}
+    \item $\frac{x+1}{3x-6} - \frac{x-1}{2x+4} = \frac{10-x^2}{6x^2-24}$ \solucion{$x = 4/5$}
+    \item $\left(1 - \frac{2}{3-x}\right)\left(\frac{1}{2x} + 1\right) = 0$ \solucion{$x = 1;\ x = -1/2$}
+    \item $(x^2-4)(x+1) = (x+7)(x^2-1)$ \solucion{$x = 1/2;\ x = -1$}
+  \end{enumerate}
+
+  \item Resuelve las ecuaciones con radicales:
+  \begin{enumerate}[label=\alph*)]
+    \item $\sqrt{x-2} = 7$ \solucion{$x = 51$}
+    \item $\sqrt{x} - 2 = 7$ \solucion{$x = 81$}
+    \item $\sqrt{x+2} - x = -4$ \solucion{$x = 7$}
+    \item $x - \sqrt{x+1} = 5$ \solucion{$x = 8$}
+    \item $\sqrt{x-5} + \sqrt{x} = 5$ \solucion{$x = 9$}
+    \item $\sqrt{7-x} - \sqrt{5-x} = \sqrt{2}$ \solucion{$x = 5$}
+  \end{enumerate}
+
+  \item Resuelve las ecuaciones polinómicas:
+  \begin{enumerate}[label=\alph*)]
+    \item $x^4 - 81x^2 = 0$ \solucion{$x = 0;\ x = \pm 9$}
+    \item $x^2(x^2+1) = 12$ \solucion{$x = \pm \sqrt{3}$}
+    \item $x^4 - 1 = 0$ \solucion{$x = \pm 1$}
+    \item $(x-4)^2 = 20 - 8x$ \solucion{$x = \pm 2$}
+    \item $\frac{3}{4}x - \left(2x + \frac{3}{5}\right) = x - \frac{7}{10} - \left(2 - \frac{2}{3}x\right)$ \solucion{$x = 18/25$}
+  \end{enumerate}
+
+  \item Resuelve por factorización:
+  \begin{enumerate}[label=\alph*)]
+    \item $2x^4 + x^3 - 8x^2 - x + 6 = 0$ \solucion{$x = 1;\ -1;\ -2;\ 3/2$}
+    \item $2x^3 - 7x^2 + 8x = 3$ \solucion{$x = 1;\ 3/2$}
+    \item $x^3 = x^2 + 4$ \solucion{$x = 2$}
+    \item $6x^3 + 7x^2 - 9x + 2 = 0$ \solucion{$x = -2;\ 1/2;\ 1/3$}
+    \item $x^3 + 3x^2 - 4x - 12 = 0$ \solucion{$x = 2;\ -2;\ -3$}
+  \end{enumerate}
+
+  \item Resuelve ecuaciones exponenciales simples:
+  \begin{enumerate}[label=\alph*)]
+    \item $2e^{x-4} = 3$ \solucion{$x \approx 4,41$}
+    \item $25 \cdot 5^{x+1} = \frac{1}{125}$ \solucion{$x = -6$}
+    \item $\sqrt{3}^{3x^2-2} = 9$ \solucion{$x = \pm \sqrt{2}$}
+    \item $7 \cdot 6^{x+2} = 32$ \solucion{$x \approx -1,15$}
+    \item $2^{(x^2)} \cdot 2^{2x} - 256 = 0$ \solucion{$x = 2;\ x = -4$}
+  \end{enumerate}
+
+  \item Resuelve sumas de potencias exponenciales:
+  \begin{enumerate}[label=\alph*)]
+    \item $2^{x-1} + 2^x + 2^{x+1} = 7$ \solucion{$x = 1$}
+    \item $3^{x-1} + 3^x + 3^{x+1} = 117$ \solucion{$x = 3$}
+    \item $2^{x+3} + 2^x + 2^{x+1} + 2^{x+2} = 480$ \solucion{$x = 5$}
+    \item $2^{x-1} + 2^{x-2} + 2^{x-3} + 2^{x-4} = 240$ \solucion{$x = 8$}
+    \item $5^{2x} - 30 \cdot 5^x + 125 = 0$ \solucion{$x = 2;\ x = 1$}
+    \item $8^{2x} - 3 \cdot 8^x + 2 = 0$ \solucion{$x = 1/3;\ x = 0$}
+    \item $3^{2x+2} - 28 \cdot 3^x + 3 = 0$ \solucion{$x = -2;\ x = 1$}
+  \end{enumerate}
+
+  \item Resuelve por cambio de variable:
+  \begin{enumerate}[label=\alph*)]
+    \item $4^x - 5 \cdot 2^x + 4 = 0$ \solucion{$x = 2;\ x = 0$}
+    \item $5^x + 5^{x+1} + 5^{x+2} = \frac{31}{25}$ \solucion{$x = -2$}
+    \item $4^x + 2^{2x-1} - 24 = 0$ \solucion{$x = 2$}
+    \item $3^{x+3} + 9^{x+2} - 4 = 0$ \solucion{$x = -2$}
+    \item $4^{2x} - 6 \cdot 4^x + 8 = 0$ \solucion{$x = 1;\ x = 1/2$}
+  \end{enumerate}
+
+  \item Resuelve ecuaciones logarítmicas:
+  \begin{enumerate}[label=\alph*)]
+    \item $\log(2x-5) = 0$ \solucion{$x = 3$}
+    \item $\log x - \log 3 = 2$ \solucion{$x = 300$}
+    \item $\log_2(x-1) + \log_2(x+2) = 2$ \solucion{$x = 2$}
+    \item $2\log_7 x - \log_7(x+6) = 3\log_7 2$ \solucion{$x = 12$}
+  \end{enumerate}
+
+  \item Resuelve aplicando propiedades logarítmicas:
+  \begin{enumerate}[label=\alph*)]
+    \item $\log 4 - 2\log 5 + \log(x+1) - \frac{1}{3}\log 8 = 1$ \solucion{$x = 124$}
+    \item $\log x^3 - \log\frac{7x+8}{2} = \log 2x$ \solucion{$x = 8$}
+    \item $3\ln(x-1) - \ln(x^2-1) = -\ln 3$ \solucion{$x = 2$}
+    \item $2\log x = \log(4x+12)$ \solucion{$x = 6$}
+    \item $\log x^3 = \log 6 + 2\log x$ \solucion{$x = 6$}
+    \item $2\log x - \log(x-16) = 2$ \solucion{$x = 20;\ x = 80$}
+  \end{enumerate}
+
+  \item Resuelve los siguientes sistemas no lineales:
+  \begin{multicols}{2}
+  \begin{enumerate}[label=\alph*)]
+    \item $\begin{cases} 3x - y^2 = 5 \\ 2x - y^2 = 2 \end{cases}$ \solucion{$\{(3, 2), (3, -2)\}$}
+    \item $\begin{cases} y - x^2 = 6 \\ x^2 = 2y - 21 \end{cases}$ \solucion{$\{(3, 15), (-3, 15)\}$}
+    \item $\begin{cases} y + x^2 = -4 \\ 3x^2 + 2y = 1 \end{cases}$ \solucion{$\{(3, -13), (-3, -13)\}$}
+    \item $\begin{cases} x - 3 = y^2 \\ y^2 = 2x - 22 \end{cases}$ \solucion{$\{(19, 4), (19, -4)\}$}
+    \item $\begin{cases} 2x - y = 6 \\ x^2 - 3xy + y^2 - 5y + 14 = 0 \end{cases}$ \par \solucion{$\{(4, 2), (-20, -46)\}$}
+    \item $\begin{cases} 3^{x+y} = 243 \\ 4x - y = 10 \end{cases}$ \solucion{$\{(3, 2)\}$}
+    \item $\begin{cases} \sqrt{y} + \sqrt{x} = 20 \\ 3x - y = 122 \end{cases}$ \solucion{$\{(81, 121)\}$}
+    \item $\begin{cases} 2^{\sqrt{x}} \cdot 2^y = 64 \\ x - 10y = 15 \end{cases}$ \solucion{$\{(25, 1)\}$}
+    \item $\begin{cases} 2^x = 4 \cdot 2^y \\ x + 3y = 14 \end{cases}$ \solucion{$\{(5, 3)\}$}
+    \item $\begin{cases} x^2 - y^2 = 11 \\ \log x - \log y = 1 \end{cases}$ \solucion{$\{(10/3, 1/3)\}$}
+  \end{enumerate}
+  \end{multicols}
+
+  \item El producto de dos números enteros es $750$. ¿Cuáles son los números si uno de ellos es $5$ unidades mayor que el otro? \solucion{$\{(25, 30), (-30, -25)\}$}
+
+  \item La suma de los cuadrados de tres números es $241$. ¿Cuáles son los números si el segundo es $5$ unidades mayor que el primero, y el tercero es el triple del primero? \solucion{$\{(4, 9, 12), (-54/11, 1/11, -162/11)\}$}
+
+  \item Calcula las dimensiones de un solar rectangular de superficie $1200\text{ m}^2$ y de diagonal $50\text{ m}$. \solucion{$40\text{ m} \times 30\text{ m}$}
+
+  \item Halla las dimensiones de un campo rectangular sabiendo que si aumenta la longitud en $10\text{ m}$ y la anchura $5\text{ m}$, el área aumenta en $2100\text{ m}^2$, mientras que si se disminuyen en $20\text{ m}$ y $8\text{ m}$, respectivamente, disminuye el área en $3440\text{ m}^2$. \solucion{$250\text{ m} \times 80\text{ m}$}
+
+  \item Resuelve los siguientes sistemas mediante el Método de Gauss:
+  \begin{multicols}{2}
+  \begin{enumerate}[label=\alph*)]
+    \item $\begin{cases} 2x - 3y + z = 3 \\ x - y - z = 1 \\ 3x + 2y - 5z = 11 \end{cases}$ \solucion{$(4, 2, 1)$}
+    \item $\begin{cases} 4x - y - z = 7 \\ 2x + y - 2z = 2 \\ x - 2y + z = 3 \end{cases}$ \solucion{$(2, 0, 1)$}
+    \item $\begin{cases} x + y + z = 0 \\ y + z = 0 \\ x + 2y + 1 = 1 + 5z \end{cases}$ \solucion{$(0, 0, 0)$}
+    \item $\begin{cases} 2x - y - z = 10 \\ 3x - 2y + z = 14 \\ x - y + 2z = 4 \end{cases}$ \solucion{$(6+3\alpha, 2+5\alpha, \alpha)$}
+    \item $\begin{cases} x + 5y - z = 0 \\ 2x + 3y + z = 0 \\ 3x + 8y = 0 \end{cases}$ \solucion{$(-8\alpha/7, 3\alpha/7, \alpha)$}
+    \item $\begin{cases} 2x - y + 3z = 1 \\ x + 2y + z = -2 \\ 3x - 4y + 5z = 3 \end{cases}$ \solucion{Sistema Incompatible (SI)}
+    \item $\begin{cases} x - 3y - z = -1 \\ x + 5y + 3z = 27 \\ -3x + 7y + 5z = 11 \end{cases}$ \solucion{$(7, 1, 5)$}
+    \item $\begin{cases} x - 3y + z = 0 \\ -2x + y = 0 \\ 6x + 3y - z = 0 \end{cases}$ \solucion{$(0, 0, 0)$}
+    \item $\begin{cases} 2x - y = 2 \\ x + y = 7 \\ -2x + 2y = 2 \\ 3x - 2y = 1 \end{cases}$ \solucion{$(3, 4)$}
+  \end{enumerate}
+  \end{multicols}
+
+  \item Una empresa cinematográfica dispone de tres salas, $A, B$ y $C$. Los precios de entrada a cada una de las salas son $2, 3$ y $4$ \euro\ respectivamente. Un día la recaudación conjunta de las tres salas fue de $625$ \euro\ y el número total de espectadores que acudieron fue de $200$. Si los espectadores de la sala $A$ hubiesen asistido a la sala $B$ y los de la sala $B$ a la sala $A$, se hubiese obtenido una recaudación de $600$ \euro. Calcula el número de espectadores que acudió a cada sala. \solucion{$A: 50, \quad B: 75, \quad C: 75$}
+
+  \item Los $24$ alumnos de una clase tienen $15, 16$ y $17$ años de edad. Si la media aritmética de sus edades es $16,25$ años y el número de estudiantes de $16$ años es igual al número de estudiantes de $15$ años más el número de estudiantes de $17$ años, ¿cuántos alumnos hay de cada edad? \solucion{$3 \text{ de } 15, \quad 12 \text{ de } 16, \quad 9 \text{ de } 17$}
+
+  \item Juan acertó cuatro números en la bonoloto, uno de los cuales era el $19$. Propuso a su hermana que si averiguaba los tres restantes le regalaba el premio: la suma del primero y del segundo es $3$ unidades menor que el tercero; el doble del primero más el tercero es igual al triple del segundo más $8$; y la suma de los tres es $73$. ¿Cuáles son los tres números? \solucion{$15, 20 \text{ y } 38$}
+
+  \item Un campesino tiene bueyes que comen la misma cantidad de pienso todos los días. Si vendiese $15$, el pienso duraría tres días más y si comprase $25$, el pienso duraría tres días menos. Halla el número de bueyes que tiene y los días que los puede alimentar. \solucion{$75 \text{ bueyes y } 12 \text{ días}$}
+
+  \item Un número $N$ de tres dígitos es igual a $28$ veces la suma de sus dígitos. Si restamos este número al obtenido escribiendo los dígitos en orden inverso, resulta $198$. El dígito de las unidades es igual a la suma de los otros dos. Determina $N$. \solucion{$N = 224$}
+
+  \item La edad de una madre es en la actualidad el triple que la de su hijo. La suma de las edades del padre, la madre y el hijo es de $80$ años y dentro de $5$ años, la suma de las edades de la madre y del hijo será $5$ años más que la del padre. ¿Cuántos años tienen cada uno? \solucion{Madre: $30$, padre: $40$, hijo: $10$}
+
+  \item En un centro escolar el presupuesto para mobiliario es cinco veces la suma del de libros más material de oficina. El de libros es el triple del de oficina, y la suma de mobiliario y oficina es siete veces libros. ¿Se puede saber lo presupuestado? \solucion{No, es un SCI}
+
+  \item La suma de las edades de padre, madre e hijo de una familia es $100$ años. La edad de la madre más la del hijo es la del padre y la del padre es $5/2$ de la diferencia entre madre e hijo. Halla las edades. \solucion{Madre: $35$, padre: $50$, hijo: $15$}
+
+  \item Resuelve las siguientes inecuaciones lineales:
+  \begin{enumerate}[label=\alph*)]
+    \item $3(2x - 5) - 4(x - 2) \le 2 - 4x$ \solucion{$(-\infty, 3/2]$}
+    \item $\frac{x}{2} - \frac{x - 1}{6} > 1 - \frac{2x - 5}{2}$ \solucion{$(5/2, \infty)$}
+  \end{enumerate}
+
+  \item Resuelve las siguientes inecuaciones de segundo grado:
+  \begin{multicols}{2}
+  \begin{enumerate}[label=\alph*)]
+    \item $x^2 + x - 12 \ge 0$ \solucion{$(-\infty, -4] \cup [3, \infty)$}
+    \item $4x^2 - 1 < 0$ \solucion{$(-1/2, 1/2)$}
+    \item $6 - x^2 < 2$ \solucion{$(-\infty, -2) \cup (2, \infty)$}
+    \item $(x - 2)^2 + 5 \le 2x$ \solucion{$x = 3$}
+    \item $\frac{3x - 6}{4} < \frac{4x - 2x^2}{10}$ \solucion{$(-15/4, 2)$}
+    \item $(x - 2)^2 + (x + 4)(x - 2) + 3x \ge -1$ \solucion{$(-\infty, -3/2] \cup [1, \infty)$}
+  \end{enumerate}
+  \end{multicols}
+
+  \item Resuelve las siguientes inecuaciones racionales y polinómicas:
+  \begin{multicols}{2}
+  \begin{enumerate}[label=\alph*)]
+    \item $x^3 - 4x > 0$ \solucion{$(-2, 0) \cup (2, \infty)$}
+    \item $x^4 - 1 \ge 0$ \solucion{$(-\infty, -1] \cup [1, \infty)$}
+    \item $\frac{x^2 - 1}{x + 2} < 0$ \solucion{$(-\infty, -2) \cup (-1, 1)$}
+    \item $\frac{x^2 - 5x + 4}{x^2 - 5x + 6} > 0$ \solucion{$(-\infty, 1) \cup (2, 3) \cup (4, \infty)$}
+    \item $\frac{5x - 2}{2x + 1} \ge 0$ \solucion{$(-\infty, -1/2) \cup [2/5, \infty)$}
+    \item $\frac{x^2}{x - 2} \le 2$ \solucion{$(-\infty, 2)$}
+  \end{enumerate}
+  \end{multicols}
+
+  \item Resuelve los siguientes sistemas de inecuaciones:
+  \begin{enumerate}[label=\alph*)]
+    \item $\begin{cases} 2x + 3(x - 1) < 12 \\ 3x + 2 \le x + 6 \end{cases}$ \solucion{$(-\infty, 2]$}
+    \item $\begin{cases} -3 < 2x + 5 \\ 3 > 2x + 5 \end{cases}$ \solucion{$(-4, -1)$}
+  \end{enumerate}
+\end{enumerate}

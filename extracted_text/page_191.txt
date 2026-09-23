@@ -1,0 +1,51 @@
+ Tema 10: APLICACIONES DE LAS DERIVADAS                          Curvatura y puntos de inflexión    191
+
+
+
+2 1      Otra caracterización de los extremos relativos
+ Podemos también aprove har la segunda derivada para ara terizar los extremos relativos:
+
+      Un máximo es un punto de la grá a on tangente horizontal y urvatura ón ava. Enton es,
+                      )
+       f ′ (a) = 0
+                          =⇒ f tiene un máximo en x = a
+       f ′′ (a) < 0
+      Un mínimo es un punto de la grá a on tangente horizontal y urvatura onvexa. Enton es,
+                      )
+       f ′ (a) = 0
+                          =⇒ f tiene un mínimo en x = a
+       f ′′ (a) > 0
+
+         Ejemplo 10.233
+
+        Cal ula los extremos relativos de y = x3 − 3x2 + 4
+
+  Solu ión:
+
+        D(y) = R;
+                                                 
+                                                  3x = 0 ⇒ x = 0
+        y ′ = 3x2 − 6x = 3x(x − 2) = 0 =⇒
+                                                 
+                                                     x−2=0⇒ x=2
+
+        y ′′ = 6x − 6
+
+                                        )
+         y ′ (0) = 0
+                                                  tiene un máximo en
+                                            =⇒                             MÁX (0, y(0)) = (0, 4)
+           ′′
+         y (0) = 6(0) − 6 = −6 < 0                x=0
+                                       )
+         y ′ (2) = 0
+                                                tiene un mínimo en
+                                           =⇒                            MÍN (2, y(2)) = (2, 0)
+         y ′′ (2) = 6(2) − 6 = 6 > 0            x=2
+
+
+
+
+          hapuza
+                                                       ◭
+

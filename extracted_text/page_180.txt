@@ -1,0 +1,17 @@
+ Tema 9: DERIVADAS            Ejer i ios propuestos                                                        180
+
+
+
+20. Halla la e ua ión de la tangente y normal a la urva en las ab isas indi adas.
+                                                                 x
+      a) y = x2 + 2x − 1 en x = 1.      → t : y = 4x − 2 b) y =      en x = 2.                 → t : y = x+4
+                                                                                                          9
+                                                                1+x
+       ) y = xex en x = 1.             → t : y = 2ex − e   d) y = x2 + 4 + ex en x = 0.       → t : y = x+5
+
+             1
+      e) y = √ en x = 1.                 → t : y = 3−x
+                                                    4
+            2 x
+21. Halla la tangente y la normal a la urva y = xx en el punto de ordenada 1.       → t : y = x; n : y = 2 − x
+

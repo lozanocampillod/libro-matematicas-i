@@ -1,0 +1,61 @@
+   Tema 4: RESOLUCIÓN DE TRIÁNGULOS                   Resolu ión de ualquier triángulo       60
+
+
+Observa ión 6. El teorema viene a de ir, en otras palabras, hay propor ionalidad dire ta entre
+los lados de ualquier triángulo y los senos de sus ángulos opuestos.
+
+            Ejemplo 4.72
+
+        Resuelve el triángulo b = 7, c = 5, B = 30◦
+    Solu ión: Utilizando la igualdad on b y c,
+
+           7        5              5 · sen 30◦   5 · 21    5                5
+              ◦
+                =       =⇒ sen C =             =        =    =⇒ C = arc sen    ≈ 20′ 925◦
+        sen 30    sen C                  7         7      14                14
+       [La solu ión del segundo uadrante (159,075◦ ) es imposible, pues ya tendríamos dos án-
+    gulos ( on B = 30◦ ) uya suma supera 180◦ ℄.
+
+         A ≈ 180◦ − 20′ 925◦ − 30◦ = 129′ 075◦
+
+           7            a               7 · sen 129′ 075◦
+              ◦
+                =         ′ 075◦
+                                 =⇒ a =            ◦
+                                                          ≈ 10′ 87
+        sen 30
+         hapuza   sen 129                    sen 30
+                                               ◭
+
+Observa ión 7. Puedes omprobar que si los datos de que disponemos son un ángulo y los dos
+lados ontiguos a él, o los tres lados y ningún ángulo, enton es el teorema del seno es inútil
+( ualquier igualdad ontiene dos in ógnitas). Ne esitaremos el teorema del oseno:
+
+3 2 El teorema del coseno
+Teorema 2 (Teorema del oseno). En ualquier triángulo se umple la igualdad:
+                                   a2 = b2 + c2 − 2 · b · c · cos A
+
+y las análogas para los otros dos lados:
+
+                                   b2 = a2 + c2 − 2 · a · c · cos B
+                                   c2 = a2 + b2 − 2 · a · b · cos C
+
+Demostra ión:
+Trazando la altura h que pasa por el vér-
+ti e del ángulo C ( on las otras dos altu-
+ras, las otras dos igualdades), onseguimos                            C
+dos triángulos re tángulos. En el azul, uti-
+lizando el Teorema de Pitágoras, y sabien-               b                         a
+do que m + n = c =⇒ n = c − m:                                        h
+
+       a2 = n2 + h2                                       m                   n
+        2
+       a = (c − m) + h2    2                    A                         c              B
+                                                                  H
+       a2 = c2 − 2 · c · m + m2 + h2
+En el triángulo naranja, m2 + h2 = b2 ; sustituyendo, a2 = c2 − 2 · c · m + b2 .
+                                m
+Finalmente, dado que cos A =      =⇒ m = b · cos A, podemos sustituir y quedaría
+                                b
+                                   a2 = c2 − 2 · c · b · cos A + b2
+

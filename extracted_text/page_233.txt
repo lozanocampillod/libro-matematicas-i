@@ -1,0 +1,59 @@
+    Tema 12: GEOMETRÍA MÉTRICA                          Algunos problemas geométri os               233
+
+
+
+7       Algunos problemas geométricos
+7 1       Bisectrices de dos rectas
+   Son las dos re tas formadas por los puntos que equidistan de ambas. Las dos bise tri es son, además,
+perpendi ulares.
+
+   Para al ularlas, basta on apli ar la ondi ión de igualdad de distan ias: un punto Pb (x, y) está en
+una bise triz de las re tas
+                                                                                  Pb                   r
+    r : Ax + By + c = 0         y   s : A′ x + B ′ y + C ′ = 0
+
+    si d(Pb , r) = d(Pb , s), es de ir, si
+                                                                      b
+                            ′        ′       ′                                                        Pb
+    |Ax + By + C|   |A x + B y + C |
+      √           = p
+        A2 + B 2       (A′ )2 + (B ′ )2
+                                                                                                          s
+                                                                                               b
+    Esa igualdad nos lleva a las e ua iones de ambas bise tri es.
+
+
+          Ejemplo 12.286
+
+         En uentra las bise tri es de las re tas r : y = 2x − 5           y   s : x − 2y + 4 = 0
+
+    Solu ión: r : 2x − y − 5 = 0
+                                                                  b
+
+
+
+                     |2x − y − 5|    |x − 2y + 4|
+                    p              =p
+                      (2)2 + (−1)2    (1)2 + (−2)2
+
+
+                        |2x − y − 5|   |x − 2y + 4|
+                            √        =     √
+                            ✚✚5            ✚✚5
+
+
+         (                                                        s
+             2x − y − 5 = x − 2y + 4
+                                                 =⇒
+             2x − y − 5 = −(x − 2y + 4)
+                                                                  b
+              (
+                  b:x+y−9=0
+         =⇒
+                  b : 3x − 3y − 1 = 0
+
+
+
+           hapuza                                                 r
+                                                             ◭
+

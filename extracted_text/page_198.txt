@@ -1,0 +1,82 @@
+Tema 10: APLICACIONES DE LAS DERIVADAS                    Representa ión de fun iones             198
+
+
+
+
+      Ejemplo 10.240
+
+                                 x2
+     Dada la fun ión f (x) =         , al ula: a) dominio y puntos de orte on los ejes, b) asíntotas
+                                x−2
+(verti ales, horizontales y obli uas), ) intervalos de re imiento y de re imiento, máximos y mínimos.
+d) Haz una representa ión grá a aproximada.
+
+Solu ión:
+                                 
+                                 
+                                  OX:    x2
+                                             = 0 =⇒ x2 = 0 =⇒ x = 0 −→ (0, 0)
+a) D(f ) = R − {2}; Cortes on            x−2
+                                 
+                                  OY: −→ (0, f (0)) = (0, 0)
+                                                   
+                             
+                                    x2      4      
+                                                    
+                             lı́m      =    = −∞ 
+              x2       4       x→2− x − 2   0−
+b) A.V.: lı́m      =       =                          −→ x = 2
+         x→2 x − 2     0              2            
+                              lı́m x = 4 = ∞ 
+                                                   
+                               x→2+ x − 2   0+
+
+                 x2
+     A.H.: lı́m       = ∞ (igual ha ia −∞) −→ No tiene.
+            x→∞ x − 2
+
+                                              
+                       x2                     
+           
+                                      2       
+                                               
+           
+                     x −  2          x        
+                                               
+            m = lı́m        = lı́m 2       =1 
+     A.O.:       x→∞    x     x→∞   x −  2x      −→ y = x + 2
+           
+                                              
+                                               
+           
+                       2                      
+                                               
+            n = lı́m x − 1 · x = lı́m 2x = 2 
+                                              
+                x→∞ x − 2           x→∞ x − 2
+
+                    2x · (x − 2) − x2 · 1   2x2 − 4x − x2   x2 − 4x
+ ) Signo de f ′ (x) =            2
+                                          =          2
+                                                          =          :
+                          (x − 2)             (x − 2)       (x − 2)2
+                                  
+                                   x=0                         0            2         4
+     
+      x2 − 4x = 0 ⇒ x(x − 4) = 0
+                                               −→ y ′ +         0     −      6∃   −    0     +
+     
+                                       x=4
+             2
+       (x − 2) = 0 ⇒ x = 2                              y ր MÁX ց             6∃   ց   MÍN    ր
+
+     MÁX (0, f (0)) = (0, 0) ;     MÍN (4, f (4)) = (4, 8)
+
+d)
+
+
+
+
+       hapuza
+                                               ◭
+

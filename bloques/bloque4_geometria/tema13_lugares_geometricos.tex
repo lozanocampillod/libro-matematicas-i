@@ -1,0 +1,439 @@
+\chapter{Lugares geométricos en el plano. Cónicas}
+
+\section{Introducción a los lugares geométricos}
+Un \textbf{lugar geométrico} es un conjunto de puntos del plano que cumplen una determinada propiedad geométrica común (por ejemplo, la mediatriz es el lugar de los puntos que equidistan de dos extremos, y la bisectriz el de los que equidistan de dos rectas).
+
+\subsection{Secciones cónicas}
+Si cortamos un cono circular recto (superficie reglada engendrada por una generatriz $g$ que gira alrededor de un eje $e$ formando un ángulo $\alpha$) con un plano $\pi$ que no pasa por el vértice, según el ángulo $\beta$ de inclinación del plano respecto al eje se obtienen las cuatro \textbf{secciones cónicas}:
+\begin{itemize}
+  \item $\beta = 90^\circ \implies \pi \cap \text{Cono} = \textbf{Circunferencia}$.
+  \item $90^\circ > \beta > \alpha > 0 \implies \pi \cap \text{Cono} = \textbf{Elipse}$ (sección cerrada).
+  \item $90^\circ > \beta = \alpha > 0 \implies \pi \cap \text{Cono} = \textbf{Parábola}$ (sección abierta, plano paralelo a una generatriz).
+  \item $90^\circ > \alpha > \beta > 0 \implies \pi \cap \text{Cono} = \textbf{Hipérbola}$ (dos ramas abiertas, corta ambas hojas del cono).
+\end{itemize}
+Algebraicamente, todas ellas corresponden a ecuaciones cuadráticas de la forma general:
+$$Ax^2 + By^2 + Cx + Dy + Exy + F = 0$$
+
+\section{La circunferencia}
+\begin{definicion}[Circunferencia]
+La circunferencia $c$ de centro $C(a, b)$ y radio $r > 0$ es el lugar geométrico de los puntos $X(x, y)$ cuya distancia al centro es igual a $r$:
+$$d(X, C) = r \iff \sqrt{(x - a)^2 + (y - b)^2} = r$$
+\end{definicion}
+
+\subsection{Ecuaciones de la circunferencia}
+Elevando al cuadrado obtenemos la \textbf{ecuación centro-radio}:
+\begin{cajadestacada}
+$$(x - a)^2 + (y - b)^2 = r^2$$
+\end{cajadestacada}
+Desarrollando los cuadrados y agrupando términos:
+$$x^2 - 2ax + a^2 + y^2 - 2by + b^2 = r^2 \iff x^2 + y^2 + Ax + By + C = 0 \quad \text{(\textbf{ecuación general})}$$
+donde $A = -2a$, $B = -2b$ y $C = a^2 + b^2 - r^2$. A la inversa:
+$$C\left(-\frac{A}{2}, \quad -\frac{B}{2}\right), \qquad r = \sqrt{a^2 + b^2 - C} = \sqrt{\left(\frac{A}{2}\right)^2 + \left(\frac{B}{2}\right)^2 - C}$$
+Para que represente una circunferencia real debe cumplirse $\left(\frac{A}{2}\right)^2 + \left(\frac{B}{2}\right)^2 - C > 0$.
+
+\begin{ejemplo}{13.291}
+Circunferencia con centro $C(-1, 2)$ y radio $r = 3$:
+$$(x + 1)^2 + (y - 2)^2 = 9 \implies x^2 + 2x + 1 + y^2 - 4y + 4 = 9 \implies x^2 + y^2 + 2x - 4y - 4 = 0$$
+\end{ejemplo}
+
+\begin{ejemplo}{13.292 y 13.293}[Completar cuadrados]
+\begin{itemize}
+  \item $x^2 + y^2 - 6x + 4y - 3 = 0$:
+  $$(x^2 - 6x + 9) - 9 + (y^2 + 4y + 4) - 4 - 3 = 0$$
+  $$(x - 3)^2 + (y + 2)^2 = 16 \implies C(3, -2), \quad r = 4$$
+  \item $x^2 + y^2 + x - 3y - 5 = 0$:
+  $$\left(x^2 + x + \frac{1}{4}\right) - \frac{1}{4} + \left(y^2 - 3y + \frac{9}{4}\right) - \frac{9}{4} - 5 = 0$$
+  $$\left(x + \frac{1}{2}\right)^2 + \left(y - \frac{3}{2}\right)^2 = \frac{30}{4} \implies C\left(-\frac{1}{2}, \frac{3}{2}\right), \quad r = \frac{\sqrt{30}}{2}$$
+\end{itemize}
+\end{ejemplo}
+
+\begin{ejemplo}{13.294 y 13.295}
+\begin{itemize}
+  \item Circunferencia con centro $C(1, -2)$ por $P(2, 0)$: $r = d(P, C) = \sqrt{(1-2)^2 + (-2-0)^2} = \sqrt{5} \implies (x - 1)^2 + (y + 2)^2 = 5$.
+  \item $x^2 + y^2 + x - 3y + 5 = 0 \implies \left(x + \frac{1}{2}\right)^2 + \left(y - \frac{3}{2}\right)^2 = -\frac{10}{4} < 0 \implies \text{\textbf{No representa ninguna circunferencia real}}$.
+\end{itemize}
+\end{ejemplo}
+
+\subsection{Posición relativa de un punto respecto a una circunferencia}
+\begin{definicion}[Potencia de un punto]
+Para un punto $P(\alpha, \beta)$ y una circunferencia $c : (x-a)^2 + (y-b)^2 = r^2$:
+\begin{cajadestacada}
+$$\mathcal{P}(P, c) = d(P, C)^2 - r^2 = (\alpha - a)^2 + (\beta - b)^2 - r^2 = \alpha^2 + \beta^2 + A\alpha + B\beta + C$$
+\end{cajadestacada}
+\begin{itemize}
+  \item $\mathcal{P}(P, c) < 0 \iff d(P, C) < r \iff P \text{ es \textbf{interior} a } c$.
+  \item $\mathcal{P}(P, c) = 0 \iff d(P, C) = r \iff P \text{ está \textbf{sobre} } c \ (P \in c)$.
+  \item $\mathcal{P}(P, c) > 0 \iff d(P, C) > r \iff P \text{ es \textbf{exterior} a } c$.
+\end{itemize}
+\end{definicion}
+
+\begin{ejemplo}{13.296}
+Puntos respecto a $c : x^2 + y^2 - 4x + 9y + 10 = 0$:
+\begin{itemize}
+  \item $P(-1, -1) \implies \mathcal{P} = 1 + 1 + 4 - 9 + 10 = 7 > 0 \implies \text{Exterior}$.
+  \item $Q(3, -1) \implies \mathcal{P} = 9 + 1 - 12 - 9 + 10 = -1 < 0 \implies \text{Interior}$.
+  \item $R(5,775; -4,5) \implies \mathcal{P} = 0 \implies \text{Contenido en } c$.
+\end{itemize}
+\end{ejemplo}
+
+\section{La elipse}
+\begin{definicion}[Elipse]
+Fijados dos puntos $F$ y $F'$ denominados \textbf{focos}, la elipse es el lugar geométrico de los puntos $P(x, y)$ cuya suma de distancias a los focos es constante e igual a $2a$:
+\begin{cajadestacada}
+$$d(P, F) + d(P, F') = 2a$$
+\end{cajadestacada}
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=1]
+  % Ejes
+  \draw[->, color=gray!80] (-4, 0) -- (4, 0) node[right, color=black] {$x$};
+  \draw[->, color=gray!80] (0, -2.5) -- (0, 2.5) node[above, color=black] {$y$};
+  
+  % Elipse a=3, b=2 => c=sqrt(5)=2.236
+  \draw[color=colorPrimario, line width=1pt] (0,0) ellipse (3cm and 2cm);
+  
+  % Focos
+  \coordinate (F1) at (-2.236, 0);
+  \coordinate (F2) at (2.236, 0);
+  \filldraw[black] (F1) circle (1.5pt) node[below] {$F'$};
+  \filldraw[black] (F2) circle (1.5pt) node[below] {$F$};
+  
+  % Punto P
+  \coordinate (P) at (1.5, 1.732);
+  \filldraw[color=colorAcento] (P) circle (1.5pt) node[above right] {$P(x,y)$};
+  
+  % Distancias
+  \draw[dashed, color=colorAcento, thick] (F1) -- (P) node[midway, above left] {$d(P,F')$};
+  \draw[dashed, color=colorAcento, thick] (F2) -- (P) node[midway, above right] {$d(P,F)$};
+  
+  % Vértices
+  \filldraw[black] (3,0) circle (1pt) node[below right] {$a$};
+  \filldraw[black] (-3,0) circle (1pt) node[below left] {$-a$};
+  \filldraw[black] (0,2) circle (1pt) node[above left] {$b$};
+  \filldraw[black] (0,-2) circle (1pt) node[below left] {$-b$};
+\end{tikzpicture}
+\end{center}
+\end{definicion}
+
+\subsection{Elementos de la elipse}
+\begin{itemize}
+  \item \textbf{Eje mayor:} longitud $2a$. Vértices principales $A, A'$.
+  \item \textbf{Eje menor:} longitud $2b$. Vértices secundarios $B, B'$.
+  \item \textbf{Distancia focal:} longitud $2c$ entre los focos $F$ y $F'$.
+  \item \textbf{Relación fundamental:} $a^2 = b^2 + c^2 \quad (a > b, \ a > c)$.
+  \item \textbf{Excentricidad:} $e = \frac{c}{a} < 1$ (mide el achatamiento; si $e=0$ es una circunferencia).
+\end{itemize}
+
+\subsection{Ecuación reducida con centro en el origen}
+\begin{enumerate}
+  \item \textbf{Con eje focal horizontal:} Focos en $F(c, 0)$ y $F'(-c, 0)$:
+  $$\sqrt{(x-c)^2 + y^2} + \sqrt{(x+c)^2 + y^2} = 2a \implies \sqrt{(x-c)^2 + y^2} = 2a - \sqrt{(x+c)^2 + y^2}$$
+  Elevando al cuadrado ambos miembros, aislando la raíz restante y simplificando:
+  $$(a^2 - c^2)x^2 + a^2 y^2 = a^2(a^2 - c^2)$$
+  Sustituyendo $a^2 - c^2 = b^2$ y dividiendo entre $a^2 b^2$:
+  \begin{cajadestacada}
+  $$\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1 \qquad (a > b)$$
+  \end{cajadestacada}
+  \item \textbf{Con eje focal vertical:} Focos en $F(0, c)$ y $F'(0, -c)$:
+  \begin{cajadestacada}
+  $$\frac{x^2}{b^2} + \frac{y^2}{a^2} = 1 \qquad (a > b)$$
+  \end{cajadestacada}
+\end{enumerate}
+
+\begin{ejemplo}{13.298 y 13.299}
+\begin{itemize}
+  \item Elipse horizontal centrada en el origen con $2c = 6 \implies c = 3$ y $2a = 8 \implies a = 4$:
+  $$b^2 = a^2 - c^2 = 16 - 9 = 7 \implies \frac{x^2}{16} + \frac{y^2}{7} = 1$$
+  \item Elipse vertical con ejes de longitudes $6$ y $10$: $a = 5, b = 3 \implies \frac{x^2}{9} + \frac{y^2}{25} = 1$; $c = \sqrt{25 - 9} = 4 \implies F(0, 4), F'(0, -4)$.
+\end{itemize}
+\end{ejemplo}
+
+\subsection{Elipse con centro desplazado}
+Mediante una traslación al nuevo centro $C(\alpha, \beta)$:
+\begin{cajadestacada}
+$$\text{Eje horizontal: } \frac{(x - \alpha)^2}{a^2} + \frac{(y - \beta)^2}{b^2} = 1, \qquad \text{Eje vertical: } \frac{(x - \alpha)^2}{b^2} + \frac{(y - \beta)^2}{a^2} = 1$$
+\end{cajadestacada}
+
+\begin{ejemplo}{13.300}
+Dada $\frac{(x+2)^2}{4} + y^2 = 1$: Centro $C(-2, 0)$, $a = 2, b = 1$, eje horizontal.
+$$c = \sqrt{a^2 - b^2} = \sqrt{4 - 1} = \sqrt{3} \implies F(-2+\sqrt{3}, 0), \ F'(-2-\sqrt{3}, 0)$$
+Ecuación general: $x^2 + 4x + 4 + 4y^2 = 4 \implies x^2 + 4y^2 + 4x = 0$.
+\end{ejemplo}
+
+\begin{observacion}{42}
+La ecuación general de una elipse con ejes paralelos a los coordenados es $Ax^2 + By^2 + Cx + Dy + F = 0$ con $A$ y $B$ del mismo signo ($A \cdot B > 0$). Si $A = B$, representa una circunferencia.
+\end{observacion}
+
+\section{La hipérbola}
+\begin{definicion}[Hipérbola]
+Fijados dos puntos $F$ y $F'$ (\textbf{focos}), la hipérbola es el lugar geométrico de los puntos $P(x, y)$ cuya diferencia de distancias en valor absoluto a los focos es constante e igual a $2a$:
+\begin{cajadestacada}
+$$|d(P, F) - d(P, F')| = 2a$$
+\end{cajadestacada}
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=0.9]
+  % Ejes
+  \draw[->, color=gray!80] (-5, 0) -- (5, 0) node[right, color=black] {$x$};
+  \draw[->, color=gray!80] (0, -3.5) -- (0, 3.5) node[above, color=black] {$y$};
+  
+  % Asíntotas a=2, b=1.5 => c=2.5
+  \draw[dashed, color=gray] (-4.5, -3.375) -- (4.5, 3.375) node[right] {$y = \frac{b}{a}x$};
+  \draw[dashed, color=gray] (-4.5, 3.375) -- (4.5, -3.375);
+  
+  % Ramas 
+  \draw[color=colorSecundario, line width=1pt, domain=-1.5:1.5, samples=50] plot ({2*cosh(\x)}, {1.5*sinh(\x)});
+  \draw[color=colorSecundario, line width=1pt, domain=-1.5:1.5, samples=50] plot ({-2*cosh(\x)}, {1.5*sinh(\x)});
+  
+  % Focos
+  \coordinate (F1) at (-2.5, 0);
+  \coordinate (F2) at (2.5, 0);
+  \filldraw[black] (F1) circle (1.5pt) node[below] {$F'$};
+  \filldraw[black] (F2) circle (1.5pt) node[below] {$F$};
+  
+  % Punto P
+  \coordinate (P) at ({2*cosh(1)}, {1.5*sinh(1)});
+  \filldraw[color=colorAcento] (P) circle (1.5pt) node[above right] {$P(x,y)$};
+  
+  % Distancias
+  \draw[dashed, color=colorAcento, thick] (F1) -- (P);
+  \draw[dashed, color=colorAcento, thick] (F2) -- (P);
+  
+  % Vértices
+  \filldraw[black] (2,0) circle (1pt) node[below right] {$a$};
+  \filldraw[black] (-2,0) circle (1pt) node[below left] {$-a$};
+\end{tikzpicture}
+\end{center}
+\end{definicion}
+
+\subsection{Elementos y ecuación reducida}
+\begin{itemize}
+  \item \textbf{Distancia entre vértices:} $2a$. \textbf{Distancia focal:} $2c$.
+  \item \textbf{Relación fundamental:} $c^2 = a^2 + b^2 \quad (c > a)$.
+  \item \textbf{Excentricidad:} $e = \frac{c}{a} > 1$.
+  \item \textbf{Ecuación reducida con centro en $(0, 0)$:}
+  \begin{cajadestacada}
+  $$\text{Eje focal horizontal: } \frac{x^2}{a^2} - \frac{y^2}{b^2} = 1 \quad \text{con asíntotas } y = \pm \frac{b}{a}x$$
+  $$\text{Eje focal vertical: } \frac{y^2}{a^2} - \frac{x^2}{b^2} = 1 \quad \text{con asíntotas } y = \pm \frac{a}{b}x$$
+  \end{cajadestacada}
+  \item \textbf{Hipérbola desplazada con centro en $(\alpha, \beta)$:}
+  $$\frac{(x - \alpha)^2}{a^2} - \frac{(y - \beta)^2}{b^2} = 1 \quad (\text{horizontal}), \qquad \frac{(y - \beta)^2}{a^2} - \frac{(x - \alpha)^2}{b^2} = 1 \quad (\text{vertical})$$
+\end{itemize}
+
+\begin{ejemplo}{13.301 y 13.302}
+\begin{itemize}
+  \item Hipérbola horizontal en el origen con $2c = 6 \implies c = 3$ y $2a = 4 \implies a = 2$:
+  $$b^2 = c^2 - a^2 = 9 - 4 = 5 \implies \frac{x^2}{4} - \frac{y^2}{5} = 1$$
+  \item Hipérbola vertical centrada en el origen con asíntotas $y = \pm \frac{3}{4}x$: $a = 3, b = 4 \implies c = \sqrt{9+16} = 5 \implies \frac{y^2}{9} - \frac{x^2}{16} = 1$.
+\end{itemize}
+\end{ejemplo}
+
+\begin{ejemplo}{13.304}[Completar cuadrados en hipérbola]
+$5x^2 - 9y^2 + 20x + 90y - 160 = 0$:
+$$5(x^2 + 4x + 4 - 4) - 9(y^2 - 10y + 25 - 25) = 160 \implies 5(x+2)^2 - 20 - 9(y-5)^2 + 225 = 160$$
+$$5(x+2)^2 - 9(y-5)^2 = -45 \implies \frac{(y-5)^2}{5} - \frac{(x+2)^2}{9} = 1$$
+Hipérbola vertical con centro $C(-2, 5)$, $a = \sqrt{5}, b = 3 \implies c = \sqrt{5+9} = \sqrt{14}$. Focos $F(-2, 5 \pm \sqrt{14})$, vértices $A(-2, 5 \pm \sqrt{5})$.
+\end{ejemplo}
+
+\section{La parábola}
+\begin{definicion}[Parábola]
+Es el lugar geométrico de los puntos $P(x, y)$ que equidistan de un punto fijo $F$ (\textbf{foco}) y de una recta fija $r$ (\textbf{directriz}):
+\begin{cajadestacada}
+$$d(P, F) = d(P, r)$$
+\end{cajadestacada}
+El parámetro $d$ es la distancia del foco a la directriz. El \textbf{vértice} $V$ es el punto medio entre el foco y la directriz.
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=0.9]
+  % Ejes
+  \draw[->, color=gray!80] (-1.5, 0) -- (5, 0) node[right, color=black] {$x$};
+  \draw[->, color=gray!80] (0, -3.5) -- (0, 3.5) node[above, color=black] {$y$};
+  
+  % Directriz x = -1
+  \draw[color=gray, thick] (-1, -3.5) -- (-1, 3.5) node[above right, black] {directriz $r$};
+  
+  % Foco (1, 0)
+  \coordinate (F) at (1, 0);
+  \filldraw[black] (F) circle (1.5pt) node[below right] {$F$};
+  
+  % Parábola
+  \draw[color=colorPrimario, line width=1pt, domain=-3.5:3.5, samples=50] plot ({\x*\x/4}, \x);
+  
+  % Punto P
+  \coordinate (P) at (2.25, 3);
+  \filldraw[color=colorAcento] (P) circle (1.5pt) node[above right] {$P(x,y)$};
+  
+  % Proyección a directriz
+  \coordinate (Pr) at (-1, 3);
+  \filldraw[black] (Pr) circle (1.5pt);
+  
+  % Distancias
+  \draw[dashed, color=colorAcento, thick] (F) -- (P) node[midway, right] {$d(P,F)$};
+  \draw[dashed, color=colorAcento, thick] (Pr) -- (P) node[midway, above] {$d(P,r)$};
+\end{tikzpicture}
+\end{center}
+\end{definicion}
+
+\subsection{Ecuaciones reducidas de la parábola}
+\begin{enumerate}
+  \item \textbf{Vértice en el origen $V(0, 0)$:}
+  \begin{itemize}
+    \item Eje horizontal: $y^2 = 2dx$ (ramas a la derecha) o $y^2 = -2dx$ (ramas a la izquierda).
+    \item Eje vertical: $x^2 = 2dy \iff y = \frac{1}{2d}x^2$ (ramas hacia arriba) o $x^2 = -2dy \iff y = -\frac{1}{2d}x^2$ (ramas hacia abajo).
+  \end{itemize}
+  \item \textbf{Vértice trasladado a $V(\alpha, \beta)$:}
+  \begin{cajadestacada}
+  $$\text{Eje horizontal: } (y - \beta)^2 = \pm 2d(x - \alpha), \qquad \text{Eje vertical: } (x - \alpha)^2 = \pm 2d(y - \beta)$$
+  \end{cajadestacada}
+\end{enumerate}
+
+\begin{ejemplo}{13.305 y 13.306}
+\begin{itemize}
+  \item Foco $F(2, 0)$, directriz $x = -2$: Vértice $V(0, 0)$, $d = d(F, r) = 4 \implies y^2 = 2(4)x = 8x$.
+  \item Foco $F(-1, 0)$, directriz $x = 1$: Vértice $V(0, 0)$, $d = 2$, ramas a la izquierda $\implies y^2 = -4x$.
+\end{itemize}
+\end{ejemplo}
+
+\begin{ejemplo}{13.309 y 13.310}
+\begin{itemize}
+  \item Foco $F(2, 2)$ y directriz eje $OY$ ($x = 0$): eje horizontal, vértice $V(1, 2)$, $d = 2 \implies (y - 2)^2 = 4(x - 1)$.
+  \item Vértice $V(-1, 2)$ y directriz eje $OX$ ($y = 0$): eje vertical, ramas arriba, $d/2 = 2 \implies d = 4 \implies (x + 1)^2 = 8(y - 2)$.
+\end{itemize}
+\end{ejemplo}
+
+\section{Intersecciones de cónicas y rectas}
+Para estudiar la posición relativa entre una cónica y una recta se plantea el sistema de ecuaciones:
+\begin{itemize}
+  \item Dos soluciones reales distintas $\iff$ Recta \textbf{secante}.
+  \item Una única solución real (doble) $\iff$ Recta \textbf{tangente}.
+  \item Ninguna solución real $\iff$ Recta \textbf{exterior}.
+\end{itemize}
+
+\begin{ejemplo}{13.312}[Circunferencia y recta secante]
+Puntos de intersección de $c : x^2 + y^2 = 5$ con $r : 3x - y - 1 = 0$:
+$$y = 3x - 1 \implies x^2 + (3x - 1)^2 = 5$$
+$$10x^2 - 6x - 4 = 0 \iff 5x^2 - 3x - 2 = 0 \implies x_1 = 1, \quad x_2 = -2/5$$
+Puntos de corte: $P(1, 2)$ y $Q(-2/5, -11/5) \implies$ La recta $r$ es secante a $c$.
+\end{ejemplo}
+
+\begin{ejemplo}{13.314}[Elipse y recta tangente]
+Sistema $\begin{cases} x^2 + 4y^2 - 2x + 8y - 3 = 0 \\ x + 2y - 3 = 0 \implies x = 3 - 2y \end{cases}$:
+$$(3 - 2y)^2 + 4y^2 - 2(3 - 2y) + 8y - 3 = 0$$
+$$8y^2 - 12y + 9 - 6 + 4y + 8y - 3 = 0 \implies 8y^2 = 0 \implies y = 0$$
+Solución única: $y = 0, x = 3 \implies P(3, 0)$. La recta es tangente a la elipse $\frac{(x-1)^2}{8} + \frac{(y+1)^2}{2} = 1$.
+\end{ejemplo}
+
+\section{Ejercicios propuestos}
+\begin{enumerate}[label=\textbf{\arabic*.}, leftmargin=*]
+  \item Halla la ecuación general de la circunferencia que tiene:
+  \begin{enumerate}[label=\alph*)]
+    \item El centro en el punto $(2, 5)$ y el radio es igual a 7. \solucion{$x^2 + y^2 - 4x - 10y - 20 = 0$}
+    \item Un diámetro con extremos los puntos $(8, -2)$ y $(2, 6)$. \solucion{$x^2 + y^2 - 10x - 4y + 4 = 0$}
+  \end{enumerate}
+
+  \item Calcula el centro y el radio de la circunferencia $2x^2 + 2y^2 + 3x + 5y - 5 = 0$. \solucion{$C\left(-\frac{3}{4}, -\frac{5}{4}\right); \quad r = \sqrt{\frac{37}{8}}$}
+
+  \item Estudia la posición relativa de los siguientes puntos respecto a la circunferencia $2x^2 + 2y^2 + 3x - 2y - 6 = 0$:
+  \begin{enumerate}[label=\alph*)]
+    \item $(-2, 2)$ \solucion{Punto sobre la circunferencia (contenido)}
+    \item $(1, 0)$ \solucion{Interior}
+    \item $(1, 1,5)$ \solucion{Exterior}
+  \end{enumerate}
+
+  \item Estudia la posición relativa del punto $P(0, 3)$ respecto a la circunferencia $(x - m)^2 + y^2 = 25$ en función del parámetro $m$.
+  $$\mathcal{P} = m^2 + 9 - 25 = m^2 - 16 \implies \begin{cases} \text{Interior} & \text{si } m \in (-4, 4) \\ \text{Contenido} & \text{si } m = \pm 4 \\ \text{Exterior} & \text{si } m \in (-\infty, -4) \cup (4, \infty) \end{cases}$$
+
+  \item Escribe la ecuación de la circunferencia de radio 5 concéntrica a $2x^2 + 2y^2 - 8x - 12y + 8 = 0$. \solucion{$x^2 + y^2 - 4x - 6y - 12 = 0$}
+
+  \item Halla la ecuación reducida de la elipse que verifica:
+  \begin{enumerate}[label=\alph*)]
+    \item Pasa por $(25, 0)$ y la distancia semifocal es $7$. \solucion{$\frac{x^2}{625} + \frac{y^2}{576} = 1$}
+    \item Pasa por $(4, 1)$ y por $(0, 3)$. \solucion{$\frac{x^2}{18} + \frac{y^2}{9} = 1$}
+  \end{enumerate}
+
+  \item En cada caso halla la ecuación de la elipse que satisface las condiciones:
+  \begin{enumerate}[label=\alph*)]
+    \item Focos $(\pm 3, 0)$; pasa por $(4, 1)$. \solucion{$\frac{x^2}{18} + \frac{y^2}{9} = 1$}
+    \item Vértices $A(2, 2)$ y $A'(-4, 2)$; eje menor igual a 2. \solucion{$x^2 + 9y^2 + 2x - 36y + 28 = 0$}
+    \item Vértices $A(1, 2), A'(1, -4)$ y $B(-1/2, -1)$. \solucion{$4x^2 + y^2 - 8x + 2y - 4 = 0$}
+  \end{enumerate}
+
+  \item Para cada una de las elipses, halla centro, semiejes y distancia semifocal:
+  \begin{enumerate}[label=\alph*)]
+    \item $9x^2 + 16y^2 = 144$ \solucion{$C(0, 0), \ a = 4, \ b = 3, \ c = \sqrt{7}$}
+    \item $3x^2 + 2y^2 = 6$ \solucion{$C(0, 0), \ a = \sqrt{3}, \ b = \sqrt{2}, \ c = 1$}
+    \item $2x^2 + 3y^2 = 11$ \solucion{$C(0, 0), \ a = \sqrt{11/2}, \ b = \sqrt{11/3}, \ c = \sqrt{11/6}$}
+    \item $x^2 + 2y^2 - 8x + 4y = 0$ \solucion{$C(4, -1), \ a = 3\sqrt{2}, \ b = 3, \ c = 3$}
+    \item $9x^2 + 8y^2 - 54x - 16y + 17 = 0$ \solucion{$C(3, 1), \ a = 3, \ b = 2\sqrt{2}, \ c = 1$}
+  \end{enumerate}
+
+  \item Halla la ecuación reducida de la hipérbola con focos en $(7, 0)$ y $(-7, 0)$ y que pasa por $(4, 0)$. \solucion{$\frac{x^2}{16} - \frac{y^2}{33} = 1$}
+
+  \item En cada uno de los casos, obtén la ecuación de la hipérbola que satisface:
+  \begin{enumerate}[label=\alph*)]
+    \item Vértices $(\pm 5, 0)$; focos $(\pm 7, 0)$. \solucion{$\frac{x^2}{25} - \frac{y^2}{24} = 1$}
+    \item Vértices $(\pm 2, 0)$; asíntotas $y = \pm 2x$. \solucion{$\frac{x^2}{4} - \frac{y^2}{16} = 1$}
+    \item Centro $C(-1, 4)$, foco $F'(-1, 2)$ y vértice $A'(-1, 3)$. \solucion{$x^2 - 3y^2 + 2x + 24y - 44 = 0$}
+  \end{enumerate}
+
+  \item Para cada una de las siguientes hipérbolas, halla los focos y los vértices:
+  \begin{enumerate}[label=\alph*)]
+    \item $16x^2 - 8y^2 = 144$ \solucion{$F(\pm 5, 0), \quad A(\pm 3, 0)$}
+    \item $25x^2 - 144y^2 + 3600 = 0$ \solucion{$F(0, \pm 13), \quad A(0, \pm 5)$}
+    \item $2x^2 - 3y^2 - 6 = 0$ \solucion{$F(\pm\sqrt{5}, 0), \quad A(\pm\sqrt{3}, 0)$}
+    \item $2x^2 - 3y^2 - 4x - 18y - 37 = 0$ \solucion{$F(1 \pm \sqrt{10}, -3), \quad A(1 \pm \sqrt{6}, -3)$}
+    \item $16y^2 - x^2 - 128y + 240 = 0$ \solucion{$F(0, 4 \pm \sqrt{17}), \quad A(0, 5) \text{ y } A'(0, 3)$}
+    \item $2x^2 - y^2 - 8x - 2y + 3 = 0$ \solucion{$F(2 \pm \sqrt{6}, -1), \quad A(2 \pm \sqrt{2}, -1)$}
+  \end{enumerate}
+
+  \item Halla la ecuación de los puntos del plano que equidistan de $(3, 0)$ y de la recta $x = -4$. \solucion{$y^2 = 14x + 7$}
+
+  \item Halla las ecuaciones de las parábolas que verifican:
+  \begin{enumerate}[label=\alph*)]
+    \item Su directriz es $y = -6$ y su foco $(0, 6)$. \solucion{$x^2 = 24y$}
+    \item Su vértice es $(2, 0)$ y su foco $(6, 0)$. \solucion{$y^2 = 16x - 32$}
+  \end{enumerate}
+
+  \item Halla la parábola vertical con vértice en $V(-1, -1)$ que pasa por $P(1, 6)$. \solucion{$(x + 1)^2 = \frac{4}{7}(y + 1)$}
+
+  \item Encuentra la ecuación de la parábola horizontal con foco $(-3, 5)$ y distancia a la directriz $5/3$. \solucion{$(y - 5)^2 = -\frac{10}{3}\left(x + \frac{13}{6}\right) \quad \text{ó} \quad (y - 5)^2 = \frac{10}{3}\left(x + \frac{23}{6}\right)$}
+
+  \item Determina la ecuación de una parábola con eje paralelo a $OY$, vértice en el eje $OX$ y que contiene a $A(2, 3)$ y $B(-1, 12)$. \solucion{$(x - 5)^2 = 3y \quad \text{ó} \quad (x - 1)^2 = \frac{1}{3}y$}
+
+  \item Dada la parábola $y^2 - 6y - 8x + 17 = 0$, calcula su vértice, foco y directriz. \solucion{$V(1, 3); \quad F(3, 3); \quad d : x = -1$}
+
+  \item Clasifica las cónicas que tienen las siguientes ecuaciones:
+  \begin{enumerate}[label=\alph*)]
+    \item $x^2 + y^2 + 2x + 6y + 1 = 0$ \solucion{Circunferencia con $C(-1, -3), \ r = 3$}
+    \item $2x^2 + 2y^2 - 4x + 4y + 19 = 0$ \solucion{No tiene solución real (conjunto vacío)}
+    \item $x^2 + 4y^2 - 100 = 0$ \solucion{Elipse horizontal con $C(0, 0), \ a = 10, \ b = 5$}
+    \item $8x^2 - 3y^2 - 120 = 0$ \solucion{Hipérbola horizontal con $C(0, 0), \ a = \sqrt{15}, \ b = \sqrt{40}$}
+    \item $y^2 - 36x = 0$ \solucion{Parábola horizontal con $V(0, 0), \ d = 18$}
+    \item $x^2 - y - 2x + 3 = 0$ \solucion{Parábola vertical con $V(1, 2), \ d = 1/2$}
+    \item $4y^2 - x + 16y + 17 = 0$ \solucion{Parábola horizontal con $V(1, -2), \ d = 1/8$}
+    \item $4x^2 + y^2 - 8x = 0$ \solucion{Elipse vertical con $C(1, 0), \ a = 2, \ b = 1$}
+    \item $3x^2 + 4y^2 - 18x + 40y + 103 = 0$ \solucion{Elipse horizontal con $C(3, -5), \ a = \sqrt{8}, \ b = \sqrt{6}$}
+  \end{enumerate}
+
+  \item Posición relativa de la recta $y = 3 - 2x$ respecto de las circunferencias:
+  \begin{enumerate}[label=\alph*)]
+    \item $x^2 + y^2 - 2x + 3y + 2 = 0$ \solucion{Tangente}
+    \item $x^2 + y^2 - 3x + 4y - 3 = 0$ \solucion{Secante}
+    \item $2x^2 + 2y^2 + 3x + 5y - 5 = 0$ \solucion{Exterior}
+  \end{enumerate}
+
+  \item Posición relativa de las siguientes rectas respecto a las elipses:
+  \begin{enumerate}[label=\alph*)]
+    \item $x + y = -3$ respecto a $9x^2 + 4y^2 = 36$. \solucion{Secante}
+    \item $3x + y = 2$ respecto a $x^2 + 8y^2 - 10x - 48y + 81 = 0$. \solucion{Exterior}
+    \item $16x + 15y = 100$ respecto a $16x^2 + 25y^2 = 400$. \solucion{Tangente}
+  \end{enumerate}
+
+  \item Para la circunferencia $x^2 + y^2 - 12x + 10y - 11 = 0$, calcula las rectas tangentes paralelas a $x + y + 4 = 0$. \solucion{$x + y + 11 = 0; \quad x + y - 13 = 0$}
+
+  \item Obtén el valor de $k$ para que la recta $s : x + y + k = 0$ sea tangente a la circunferencia $x^2 + y^2 + 6x + 2y + 6 = 0$. \solucion{$k = 4 \pm 2\sqrt{2}$}
+
+  \item Escribe la ecuación de la circunferencia con centro en $(2, -3)$ que es tangente a la recta $3x - 4y + 5 = 0$. \solucion{$25x^2 + 25y^2 - 100x + 150y - 204 = 0$}
+
+  \item ¿Cuál es la posición relativa entre las circunferencias $x^2 + y^2 - 8 = 0$ y $x^2 + y^2 - 8x - 8y + 24 = 0$? \solucion{Tangentes exteriores}
+\end{enumerate}

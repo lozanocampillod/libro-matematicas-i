@@ -1,0 +1,127 @@
+    Tema 5: NÚMEROS COMPLEJOS                   Introdu    ión                                        67
+
+
+
+1      Introducción
+
+H   asta ahora, nos hemos onformado on de ir que, por ejemplo, la e ua ión x2 + 1 = 0
+     `no tiene solu ión'. Eso también o urría en el siglo XVI, hasta que durante su segunda
+mitad algunos matemáti os in onformistas de idieron que era útil pensar en una solu ión de
+esa e ua ión, aunque no tuviera un sentido evidente, ya que, omo veremos, on ella se podían
+resolver todas las e ua iones de segundo grado. Fue un po o más tarde uando Des artes bautizó
+a estas solu iones on raí es uadradas de dis riminantes negativos omo `números imaginarios'.
+    Los números omplejos (C), in orporando a los reales los números imaginarios, son am-
+pliamente utilizados en ampos muy diversos, desde la ele tri idad ( orriente alterna) hasta la
+me áni a uánti a.
+    La lasi a ión de los números queda, enton es, según se muestra en el siguiente esquema:
+
+                                                                              
+                       
+                                                
+                                                              
+                                                                                  1
+             
+                       
+                                                             
+                                                               
+             
+             
+                       
+                        
+                                                 
+                                                 
+                                                              
+                                                                   N   Naturales    Primos → 2, 3 ,5...
+                       
+                                                
+                                                                                 
+             
+             
+                       
+                        
+                        
+                                                 
+                                                  Z Enteros                         Compuestos → 4, 6, 8, 9...
+             
+                                               
+                                                              
+                                                               
+             
+                       
+                                                                 0
+                       
+                                                              
+                                                               
+             
+             
+                       
+                          Q Ra ionales ( ab )                  Enteros negativos → −1, −2, −3...
+             
+                                                
+                                                 
+              R Reales 
+                                                
+                                                 
+                                                 
+                                                
+                                                                    (
+ C Complejos            
+                        
+                        
+                                                 
+                                                                        Exa tos → 21 =0,5, 154 =3,75...
+                                               
+                                                  Fra ionarios
+             
+                                               
+                                                 
+             
+                       
+                        
+             
+                       
+                        
+                                                                        Periódi os → 13 =0.3, 495
+                                                                                                 61
+                                                                                                    =0,123...
+             
+                       
+                        
+             
+                       
+                        
+             
+                       
+                        
+             
+                                                                        √
+                           I Irra ionales (✁ab✁) → 1,1010010001..., π, e, 2...
+             
+             
+             
+             
+             
+             
+             
+               Imaginarios (a + bi, b 6= 0) → i, −3i, 3−2i...
+
+
+2      El número i
+Deni ión 8. Llamamos i al número tal que i2 = −1
+                        √
+    Es de ir, que i =       −1, solu ión de la e ua ión x2 + 1 = 0
+
+2 1      Potencias de i
+    Sólo hay uatro poten ias distintas de i:
+                                         ..
+                                          .
+                                         i=i
+                                        i2 = −1
+                                        i3 = i2 · i = −1 · i = −i
+                                        i4 = i2 · i2 = −1 · −1 = 1
+                                        i5 = i4 · i = 1 · i = i
+                                         ..
+                                          .
+
+    Si seguimos, ualquier poten ia será una de estas uatro: {i, −1, −i, 1}
+

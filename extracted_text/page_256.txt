@@ -1,0 +1,60 @@
+   Tema 13: LUGARES GEOMÉTRICOS                        La parábola                                    256
+
+
+
+    Por simetría, si el fo o está en el semieje horizontal negativo, la e ua ión que nos queda será
+
+                                                 p : y 2 = −2dx
+
+
+          Ejemplo 13.306
+
+         Halla la e ua ión redu ida de la parábola on fo o F (−1, 0) y dire triz r : x = 1.
+
+    Solu ión:
+                                                                                Y
+                                                                      P
+             Horizontal
+            
+         p:   V (0, 0)
+            
+            
+              d = d(F, r) = 2
+                                                                                              X
+                                                                        F
+                                      2
+                                   p : y = −4x
+
+
+
+                                                                                    r
+          hapuza
+                                                        ◭
+
+
+5 1 2      Con eje focal vertical
+    Si V (0, 0) y la parábola tiene eje fo al verti al, enton es
+
+          V (0, 0)
+               d
+          F (0, )                                                           P
+               2
+          r : y = − d2 dire triz
+                                                                                         F
+    La onstru ión es análoga a la anterior, pero on los
+    ejes inter ambiados; si inter ambiamos, por tanto, las                                            d
+    in ógnitas de la e ua ión redu ida, queda:                                           V
+                                                                                                            r
+                          p : x2 = 2dy
+
+
+    Si despejamos y , tenemos
+                                                        1
+                                                   y = 2d x2
+o, si el fo o queda en el semieje verti al negativo,
+                                                         1
+                                                  y = − 2d x2
+
+que es la e ua ión de una fun ión parabóli a uyo vérti e está en el origen de oordenadas, ya ono ida
+desde ursos anteriores.
+

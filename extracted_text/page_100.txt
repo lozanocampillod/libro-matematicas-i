@@ -1,0 +1,73 @@
+   Tema 6: FUNCIONES ELEMENTALES                Cál ulo de dominios                            100
+
+
+
+        Ejemplo 6.127
+                 r
+                     x2 − 5x + 4                     x2 − 5x + 4
+       f (x) =                   =⇒ D(f ) = {x ∈ R /             ≥ 0} = (0, 1] ∪ [4, ∞)
+                          x                               x
+                                
+        x2 − 5x + 4                 +
+                    ≥ 0 −→
+             x                      0                                          0       1   4
+                                                 −→      x2 − 5x + 4
+                                        1                                  − 6∃ + 0 − 0 +
+        x2 − 5x + 4 = 0 =⇒ x =                                    x
+                                        4
+                                                                                   ↑   ↑   ↑    ↑
+        x= 0
+        hapuza
+                                                 ◭
+
+        Ejemplo 6.128
+
+
+                      x2                      x2
+       f (x) = ln        =⇒ D(f ) = {x ∈ R /     > 0} = (−3, 0) ∪ (0.∞)
+                     x+3                     x+3
+
+         x2
+            > 0 −→ +
+        x+3                                                               −3       0
+                                                  −→         x2
+                                                                      −   6∃   + 0 +
+        x2 = 0 =⇒ x = 0                                    x+3
+
+                                                                               ↑       ↑
+        x + 3 = 0 =⇒ x = −3
+        hapuza
+                                                 ◭
+
+    Si la fun ión está denida a trozos, habrá que al ular separadamente el dominio de ada
+trozo (restringido al intervalo en el que está denido).
+        Ejemplo 6.129
+               
+                  2
+               
+                           si x ≤ 1
+               
+                x + 1
+               
+               
+                   x
+       f (x) =
+                           si 1 < x < 2             =⇒      D(f ) = R − {−1, 2}
+               
+                x−1
+               
+               
+               
+               
+                 log(x − 2) si x ≥ 2
+
+
+       x ≤ 1 −→ x + 1 = 0 =⇒ x = −1 ∈ (−∞, 1] =⇒ −1 6∈ D(f )
+
+       1 < x < 2 −→ x − 1 = 0 =⇒ x = 1 6∈ (1, 2) =⇒ 1 ∈ D(f )
+
+       x ≥ 2 −→ x − 2 > 0 =⇒ x > 2 =⇒ 2 6∈ D(f )
+
+        hapuza
+                                                 ◭
+

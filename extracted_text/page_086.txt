@@ -1,0 +1,55 @@
+    Tema 6: FUNCIONES ELEMENTALES                            Introdu     ión                              86
+
+
+
+1       Introducción
+
+E   l on epto de fun ión omo un objeto matemáti o independiente no apare ió hasta los ini ios
+     del ál ulo en el siglo XVII. René Des artes, Isaa Newton y Gottfried Leibniz estable ieron
+la idea de fun ión omo dependen ia entre dos antidades variables. Leibniz en parti ular a uñó
+los términos fun ión, variable,  onstante y parámetro. La nota ión f (x) fue utilizada
+por primera vez por A.C. Clairaut, y por Leonhard Euler en 1736.
+    El primero en onstruir una fun ión fue Galileo (1564  1642). Desde lo alto de la torre
+in linada de Pisa tiró dos bolas, una de hierro y otra de madera y omprobó que a pesar de
+la diferen ia de peso, ambas llegaban al suelo a la vez, había des ubierto la ley de aída de
+los uerpos. Continuando su estudio y empleando un urioso artilugio, omprobó que el espa io
+re orrido depende del uadrado del tiempo, es ribiendo la primera fun ión de la historia:
+                                                     s(t) = k · t2
+
+   Donde s representa la distan ia re orrida, t el tiempo y k es una onstante que hoy sabemos
+que es k = 12 · g, la mitad de la a elera ión de la gravedad (k ≈ 5).
+
+
+2       Terminología y representación gráfica
+    En matemáti as se suelen utilizar las variables x (independiente) e y (dependiente de
+x) para darles un signi ado puramente numéri o y quitarles ualquier onnota ión físi a, e onó-
+mi a, so ial, et . para la que se pudiera apli ar. Así la fun ión que enun ió Galileo se expresaría
+                                 y = 5x2         o también f (x) = 5x2
+o, de forma más ompleta,
+                                                         f
+                                             R −−−−→                 R
+                                             x                    5x2
+   En donde se espe i a que se puede apli ar a ualquier número real (su dominio) para
+obtener otro número real. Si no se espe i a, el dominio será el más amplio posible. Otros
+ejemplos:
+                     √                                  x2 − 4
+            g(x) =       x               h(x) =                                   i(x) = ln(x − 3)
+                                                        x+1
+
+                g                            h                                          i
+       [0, ∞) −−−−→ R             R − {−1} −−−−→ R                             (3, ∞) −−−−→ R
+                    √                                              x2 −4
+            x         x                          x                 x+1
+                                                                                  x           ln(x − 3)
+
+   Sirvan también omo ejemplo el ál ulo de las siguientes imágenes, úni as para ada valor
+de x:
+                                         √
+    a) g(4) = 2              b) g(5) =       5                   ) i(4) = 0             d) h(0) = −4
+    e) h(−4) = −4            f) 6 ∃ h(−1)                       g) i(3 + e) = 1         h) 6 ∃ i(0)
+
+
+    Al onjunto de todas las imágenes de una fun ión se le llama Re orrido.
+    Los puntos uyas oordenadas son un valor de x y su imagen, (x, f (x)), forman la grá a
+de la fun ión.
+

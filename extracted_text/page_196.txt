@@ -1,0 +1,57 @@
+    Tema 10: APLICACIONES DE LAS DERIVADAS                          Regla de L'Hpital                    196
+
+
+
+
+         Ejemplo 10.238
+
+       Una huerta tiene a tualmente 25 árboles, que produ en 675 frutos ada uno. Se al ula que, por
+     ada árbol adi ional plantado, la produ ión de ada árbol disminuye en 15 frutos. Cal ula:
+
+    a) La produ ión a tual de la huerta.
+    b) La produ ión que se obtendría de ada árbol si se plantan x árboles más.
+     ) La produ ión a la que as endería el total de la huerta si se plantan x árboles más.
+    d) ¾Cuál debe ser el número total de árboles que debe tener la huerta para qué la produ ión sea
+       máxima?
+    e) ¾Cuántos frutos produ irá omo máximo?
+
+    Solu ión:
+
+    a) P (25) = 25 · 675 = 16875 frutos.
+    b) 675 − 15x frutos.
+     ) P (x) = (25 + x) · (675 − 15x) frutos.
+    d) MÁX P = 16875 − 375x + 675x − 15x2 = 16875 + 300x − 15x2 :
+
+
+                P ′ = 300 − 30x = 0 =⇒ x = 10            (                         )
+                                                             P ′ (10) = 0
+                                                                                            P dm dm dm tiene
+                                                    =⇒                                 =⇒
+                                                               ′′
+                                                             P (10) = −30 < 0               un máximo en x = 10
+                P ′′ = −30 =⇒ P ′′ (10) = −30 < 0
+
+       El número total de árboles debe ser 25 + 10 = 35 árboles
+
+    e) P (10) = (25 + 10) · (675 − 15 · 10) = 35 · 525 = 18375 frutos.
+         hapuza
+                                                      ◭
+
+
+
+4      Regla de L’Hôpital
+    Es una regla de mu ha utilidad para el ál ulo de límites y, por ende, para el ál ulo de asíntotas,
+ ontinuidad, derivabilidad, et ., ampliándolo a fun iones on las que, hasta ahora, no podíamos trabajar.
+Se anun ia así:
+
+                                                  
+                                                  0 
+                                               
+                                                      
+                                       f (x)       0           f ′ (x)
+                                  lı́m       =   h   i   = lı́m
+                                x→a±∞ g(x)             x→a±∞ g ′ (x)
+                                                ∞ 
+                                                      
+                                                   ∞
+

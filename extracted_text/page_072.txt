@@ -1,0 +1,66 @@
+    Tema 5: NÚMEROS COMPLEJOS               Forma polar                                               72
+
+
+Deni ión 9. Llamamos onjugado de z = a + bi al número z = a − bi; desde el punto de vista
+grá o, es su simétri o respe to al eje horizontal.
+
+
+         Ejemplo 5.86
+
+
+
+
+                                                                          i
+                                                                 4   +2
+                                                              z=
+                                        z = −2 = z
+                                                               z=
+                                                                     4−
+                                                                          2i
+
+
+
+
+          hapuza
+                                                 ◭
+
+    Es fá il omprobar que z = z , que un número real y su onjugado oin iden y que la suma y
+el produ to de dos onjugados es real.
+
+4      Forma polar
+
+                                      Un ve tor (y por tanto un número omplejo) queda om-
+                                      pletamente identi ado por su longitud (módulo) y el
+                      12 ◦
+                        0
+
+
+
+
+                                      ángulo de giro desde el semieje horizontal positivo
+                                      (argumento). Por ejemplo, el número omplejo z on mó-
+                                      dulo |z| = m = 2 y argumento Arg(z) = α = 120◦ , es de ir,
+                                       z = 2120◦ se representa omo en la izquierda. Veremos que,
+                                      para determinadas opera iones on omplejos, esta forma nos
+                                      fa ilita los á ulos y la omprensión visual de éstos.
+
+
+Observa ión 11.
+    En forma polar, no ne esitamos el signo negativo para
+    expresar un número omplejo, aunque éste sea un real
+    negativo. Basta on identi arlo on su módulo y un                               180◦
+    ángulo positivo de la primera vuelta. Así, por ejemplo,
+                                                                               −3 = 3180◦   1 = 10◦
+Observa ión 12. −3 = 3180◦ , 1 = 10◦
+
+
+    Si z = mα , enton es su onjugado (simétri o respe to
+                                                                                       α
+
+
+
+
+    al eje X) es
+                          z̄ = m−α
+                                                                                      −α
+

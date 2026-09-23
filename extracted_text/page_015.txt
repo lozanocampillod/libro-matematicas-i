@@ -1,0 +1,32 @@
+                                                         2
+
+                                                  TEMA
+                                             I
+                                            M
+                                         TE
+                                       MA
+                                     ÁLGEBRA
+Índi e
+         1   Polinomios y fra iones algebrai as . . . . . . . . . . . . . . . . . . . . . . . .       16
+             1       Fa toriza ión de polinomios . . . . . . . . . . . . . . . . . . . . . . . .      16
+             2       Fra iones algebrai as . . . . . . . . . . . . . . . . . . . . . . . . . . .      18
+         2   E ua iones . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   19
+             1       Polinómi as de grado mayor que 2 . . . . . . . . . . . . . . . . . . . .         20
+             2       Irra ionales (radi ales) . . . . . . . . . . . . . . . . . . . . . . . . . . .   20
+             3       Con valor absoluto . . . . . . . . . . . . . . . . . . . . . . . . . . . . .     21
+             4       Exponen iales . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .    21
+             5       Logarítmi as . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .     22
+         3   Sistemas de e ua iones . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .     23
+         4   Método de Gauss para sistemas lineales . . . . . . . . . . . . . . . . . . . . . .       24
+             1       Matriz aso iada a un sistema . . . . . . . . . . . . . . . . . . . . . . .       24
+             2       Sistemas es alonados . . . . . . . . . . . . . . . . . . . . . . . . . . . .     25
+             3       Opera iones on las que mantienen la equivalen ia . . . . . . . . . . .          25
+             4       Método de Gauss . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .      26
+             5       Clasi a ión de sistemas . . . . . . . . . . . . . . . . . . . . . . . . . .     26
+             6       Resolu ión de problemas . . . . . . . . . . . . . . . . . . . . . . . . . .      28
+         5   Ine ua iones . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   29
+             1       Ine ua iones lineales . . . . . . . . . . . . . . . . . . . . . . . . . . . .    29
+             2       Ine ua iones uadráti as . . . . . . . . . . . . . . . . . . . . . . . . . .      29
+             3       Ine ua iones ra ionales . . . . . . . . . . . . . . . . . . . . . . . . . . .    30
+         6   Ejer i ios propuestos . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .    32
+

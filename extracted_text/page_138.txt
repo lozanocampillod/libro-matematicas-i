@@ -1,0 +1,67 @@
+ Tema 8: ASÍNTOTAS. CONTINUIDAD                     Asíntotas                                   138
+
+
+
+   Las asíntotas horizontales son obli uas on pendiente 0.
+   Si una fun ión tiene una asíntota horizontal u obli ua ha ia la dere ha (izquierda), enton es no
+   puede tener otra horizontal u obli ua ha ia ese lado.
+   Si f no es o iente de polinomios o está denida a trozos, puede tener dos asíntotas horizontales
+   u obli uas distintas, o tenerla sólo ha ia un lado.
+
+
+      Ejemplo 8.171
+
+                                        x
+     Cal ula las asíntotas de f (x) = √
+                                        2
+                                       x +1
+  Solu ión:
+        VERTICALES: Dom(f ) = R =⇒ No tiene
+        HORIZONTALES:
+                       x             x         x
+              • lı́m √       = lı́m √ = lı́m      =1
+                x→∞    2
+                      x +1     x→∞   x 2   x→∞ x
+                         x              −x           −x      −x
+              • lı́m √        = lı́m √       = lı́m √ = lı́m    = −1
+                x→−∞   x2 + 1 x→∞ x2 + 1 x→∞ x2         x→∞ x
+
+
+        y = 1 e y = −1 A. H. (ha ia la dere ha e izquierda, respe tivamente)
+        OBLICUAS: No tiene (ya tiene horizontales a ambos lados)
+       hapuza
+                                             ◭
+
+
+
+
+                    x
+Grá a de f (x) = √     −→
+                    2
+                   x +1
+
+
+
+
+      Ejemplo 8.172
+
+     Cal ula las asíntotas de f (x) = x ln(x + 1)
+
+  Solu ión:
+        VERTICALES: Dom(f ) = (−1, ∞) =⇒ Sólo puede tener en x = −1 por la dere ha (en los
+        demás puntos fuera del dominio no tenemos imágenes a su alrededor para poder al ular sus
+        límites).
+        •     lı́m x ln(x + 1) = −1 · ln(0+ ) = −1 · (−∞) = ∞ =⇒ x = −1 A. V.
+            x→−1+
+
+        HORIZONTALES: (sólo puede tener ha ia la dere ha)
+        • lı́m x ln(x + 1) = ∞ · ln(∞) = ∞ · ∞ = ∞ =⇒ No tiene
+            x→∞
+
+        OBLICUAS: (sólo puede tener ha ia la dere ha)
+                   x ln(x + 1)
+        • m = lı́m             = lı́m ln(x + 1) = ln(∞) = ∞ =⇒ No tiene
+              x→∞       x       x→∞
+       hapuza
+                                                ◭
+

@@ -1,0 +1,57 @@
+        Tema 3: RAZONES TRIGONOMÉTRICAS                Rel. entre razones en dif. uadrantes   46
+
+
+
+    4          Relación entre las razones en diferentes cuadrantes
+       Todos los valores que re orren las razones trigonométri as, independientemente del signo,
+   se pueden obtener en un uadrante. En ontrar una razón de la primera vuelta es en ontrar la
+   del primer uadrante on la que está rela ionada, y añadirle el signo oportuno. Así, podremos
+   en ontrar las razones de ualquier ángulo a partir de sólo las del primer uadrante.
+
+    4 1         Ángulos complementarios
+        Aquellos que suman 90◦ ( π2 rad.) El omplementario de α es 90◦ − α ( π2 − α).
+
+                        b   P90◦ −α
+
+                                 b   Pα    
+                                                   ◦
+                                           sen (90 − α) = cos α
+                                             cos (90◦ − α) = sen α
+                                           
+                                           
+                                             tg (90◦ − α) = ctg α
+
+
+
+
+    4 2         Ángulos que difieren en 90◦
+        Aquellos uya resta es 90◦ ( π2 rad.) El que diere 90◦ on α es 90◦ + α ( π2 + α).
+        P90◦ +α   b
+
+
+
+
+                                 b   Pα   
+                                                  ◦
+                                          sen (90 + α) = cos α
+                                            cos (90◦ + α) = − sen α
+                                          
+                                          
+                                            tg (90◦ + α) = − ctg α
+
+
+
+
+    4 3         Ángulos suplementarios
+        Aquellos uya suma es 180◦ (π rad.) El suplementario de α es 180◦ − α (π − α).
+
+
+
+P180◦ −α   b                     b   Pα   
+                                                   ◦
+                                          sen (180 − α) = sen α
+                                            cos (180◦ − α) = − cos α
+                                          
+                                          
+                                            tg (180◦ − α) = − tg α
+

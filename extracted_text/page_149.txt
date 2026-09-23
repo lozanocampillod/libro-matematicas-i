@@ -1,0 +1,111 @@
+  Tema 8: ASÍNTOTAS. CONTINUIDAD                     Continuidad                                149
+
+
+
+
+                f puede presentar en x = a uno de los siguientes tipos de dis ontinuidad:
+
+
+ • Evitable: ∃ lı́m f (x) ∈ R
+
+                 x→a
+
+
+
+
+
+
+
+                              
+
+                                De salto nito: lı́m− f (x) = k 6= l = lı́m+ f (x), k, l ∈ R
+
+                              
+                               
+
+                              
+                                                x→a                   x→a
+                               
+                               
+                               
+                               
+                              
+                               
+
+                              
+
+ • Inevitable: 6 ∃ lı́m f (x)   Asintóti a: Algún lı́m± f (x) = ±∞
+
+
+
+                   x→a        
+                                                   x→a
+
+                              
+                               
+
+                              
+                               
+
+                              
+                               
+
+                              
+                               
+                               Esen ial: Algún lı́m f (x) =6 ∃
+                                                   x→a±
+
+
+
+
+        Ejemplo 8.188
+                                           
+                                            x12          si x < 1
+       Estudia la ontinuidad de f (x) =
+                                           √
+                                             x+1          si x ≥ 1
+
+   Solu ión: f puede ser dis ontinua sólo en los puntos de ruptura y en los que están fuera de
+   su dominio (no tienen imagen).
+
+       Dom(f ) = R − {0}
+
+
+          Continuidad en x = 0:     
+           • f (0) = 10 =6 ∃        
+                                    
+                                              f presenta una dis ontinuidad
+                             1       =⇒
+           • lı́m f (x) =       =∞ 
+                                             asintóti a en x = 0
+              x→0           0 +
+
+
+
+
+          Continuidad en el punto de ruptura: x = 1
+                    √         √        
+           • f (1) = 1 + 1 = 2         
+                                       
+                                       
+                                       
+                                       
+                           1                     f presenta
+                                                       √     una dis ontinuidad inevitable de
+           • lı́m f (x) = 2 = 1           =⇒
+             x→1−         1                     salto  2 − 1 en x = 1
+                          √        √  
+                                       
+           • lı́m f (x) = 1 + 1 = 2    
+              x→1+
+
+
+
+
+        f es ontinua en R − {0, 1}
+
+
+
+         hapuza
+                                                     ◭
+

@@ -1,0 +1,69 @@
+Tema 10: APLICACIONES DE LAS DERIVADAS                      Monotonía y extremos relativos     184
+
+
+
+
+       Ejemplo 10.224
+
+      Cal ula la monotonía y extremos relativos de y = 3x4 − 8x3 + 6x2 − 15
+
+Solu ión:
+
+      D(y) = R; Signo de y ′ = 12x3 − 24x2 + 12x :
+                                                          
+                                                          
+                                                           • 12x = 0 −→ x = 0
+                                                          
+      12x3 − 24x2 + 12x = 0 =⇒ 12x(x2 − 2x + 1) = 0 =⇒      • x2 − 2x + 1 = 0 =⇒ (x − 1)2 = 0 =⇒
+                                                          
+                                                          
+                                                          
+                                                            =⇒ x − 1 = 0 =⇒ x = 1
+
+
+
+
+                                            
+             0         1                    
+                                             f de re iente en (−∞, 0)
+                                            
+                                            
+ y′    −     0     +   0    +     Es de ir,   f re iente en (0, ∞)
+                                            
+                                            
+                                            
+                                            
+ y     ց    MÍN   ր    ր   ր                  MÍN = (0, y(0)) = (0, −15)
+
+
+       hapuza
+                                                  ◭
+
+
+       Ejemplo 10.225
+
+                                                          2x
+      Cal ula la monotonía y extremos relativos de y =
+                                                         x−1
+Solu ión:
+                                       2(x − 1) − 2x · 1   2x − 2 − 2x      −2
+      D(y) = R − {1}; Signo de y ′ =                     =             =          :
+                                           (x − 1)2         (x − 1)2     (x − 1)2
+
+                                                                    1
+       −2 = 0 (No)
+                                                −→         y′   −   6∃   −
+       (x − 1)2 = 0 ⇒ x − 1 = 0 ⇒ x = 1
+                                                            y   ց   6∃   ց
+
+
+
+
+      y de re iente en R − {1}
+
+
+
+
+       hapuza
+                                                  ◭
+

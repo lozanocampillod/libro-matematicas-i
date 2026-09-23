@@ -1,0 +1,68 @@
+   Tema 12: GEOMETRÍA MÉTRICA                        E ua iones de la re ta                              220
+
+
+
+Esta última e ua ión, ha iendo las opera iones on las oordenadas, queda de la forma
+
+                     Ax + By + C = 0                   [E ua ión general (implí ita)℄
+          
+           A = v2
+   siendo   B = −v1           , en donde se puede observar que los ve tores
+          
+            C = a2 v1 − a1 v2
+
+                     (v2 , −v1 ) = (A, B) ⊥ ~vr                 (v1 , v2 ) = (−B, A) = ~vr
+
+
+
+    formados a partir de los dos primeros oe ientes de la e ua ión general son, respe tivamente, un
+ve tor normal y otro perpendi ular a la re ta r.
+
+                                        B   )                         )
+                                     A,                             ,A
+                              ~n   r(                          −B           r : Ax + By + C = 0
+                                                          ~v r(
+
+
+
+
+   Reservaremos, a partir de aquí, la nota ión ~nr (A, B) para designar un ve tor normal a r.
+                                                                          −Ax − C
+   Despejando y en la e ua ión general (supuesto B 6= 0), y =                     y tenemos la ono ida
+                                                                            B
+
+                              y = mx + n                  [E ua ión explí ita℄
+
+
+               −A  −v2    v2
+                                  (pendiente)
+           m = B = −v1 = v1
+          
+   siendo
+          
+          
+           n = −C    (ordenada en el origen)
+                B
+
+         v2
+    m=      = tg α, donde α es el ángulo de in lina ión de r.
+         v1
+
+                                                                                       r : y = mx + n
+
+
+
+                                    ~v r
+                                                v2
+                                      α                    α
+                                     v1
+
+
+
+                                                      x − a1   y − a2
+   Por último, retomando la e ua ión ontinua                 =        para despejar y ,
+                                                        v1       v2
+                  v2
+       y = a2 +      (x − a1 ) =⇒ y = a2 + m(x − a1 )                     [E ua ión puntopendiente℄
+                  v1
+

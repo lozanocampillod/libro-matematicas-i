@@ -1,0 +1,55 @@
+   Tema 11: VECTORES                Produ to es alar                                               214
+
+
+
+
+         Ejemplo 11.258
+
+       Sobre un uerpo a túa una fuerza de 50 N , produ iendo un desplazamiento de 25 m on un
+    ángulo de 60◦ respe to a la dire ión de la fuerza. ¾Cuál es el trabajo produ ido?
+
+    Solu ión:
+
+        Como el trabajo T = F~ · ~r,
+
+        T = |F~ | · |~r| · cos 60◦ = 50 · 25 · 21 = 625 J
+
+         hapuza
+                                                             ◭
+
+
+4 2 1      Signo del producto escalar
+   El signo del produ to es alar oin ide on el del oseno del ángulo produ ido:
+
+                                                         +     +
+                                               ~a · ~b = |~a| · |~b| · cos α
+             
+                     ~                   c~
+              • ~a · b > 0 =⇒ 0 ≤ (~a, b) < 90 (agudo)
+                                 ◦                ◦
+
+   Enton es:                      c
+              • ~a · ~b = 0 =⇒ (~a, ~b) = 90◦ (re to)
+             
+                                          c
+               • ~a · ~b < 0 =⇒ 90◦ < (~a, ~b) ≤ 180◦ (obtuso)
+
+
+4 2 2      Vectores ortogonales
+Deni ión 31. Dos ve tores son ortogonales (normales, perpendi ulares),
+
+                                                ~a ⊥ ~b ⇐⇒ ~a · ~b = 0
+
+                              c
+   Está laro que ~a ⊥ ~b ⇐⇒ (~a, ~b) = 90◦
+
+         Ejemplo 11.259
+
+
+          (4, −6) ⊥ (3, 2), porque (4, −6) · (3, 2) = 12 − 12 = 0
+          Ya vimos en un ejemplo anterior que (a, b) ⊥ (b, −a). Para en ontrar un ve tor normal, basta
+           on inter ambiar las oordenadas y ambiar el signo a sólo una de ellas.
+
+         hapuza
+                                                             ◭
+

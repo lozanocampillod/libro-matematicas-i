@@ -1,0 +1,17 @@
+                                                        10
+                                                 TEMA
+                                            I
+                                            M
+                                         TE
+                                       MA
+               APLICACIONES DE LAS
+                    DERIVADAS
+Índi e
+         1   Monotonía y extremos relativos . . . . . . . . . . . . . . . . . . . . . . . . . . 182
+         2   Curvatura y puntos de inexión . . . . . . . . . . . . . . . . . . . . . . . . . . 186
+             1       Otra ara teriza ión de los extremos relativos . . . . . . . . . . . . . . 191
+         3   Problemas de optimiza ión . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 192
+         4   Regla de L'Hpital . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 196
+         5   Representa ión de fun iones . . . . . . . . . . . . . . . . . . . . . . . . . . . . 197
+         6   Ejer i ios propuestos . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 200
+

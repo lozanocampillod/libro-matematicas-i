@@ -1,0 +1,69 @@
+     Tema 2: ÁLGEBRA            Método de Gauss para sistemas lineales                        26
+
+
+
+4 4        Método de Gauss
+    Apli ando estas opera iones de manera ade uada, siempre podremos llegar a un sistema
+es alonado, del que es fá il extraer la solu ión. Este pro eso se ono e omo Método de Gauss.
+Veámoslo on un ejemplo:
+           Ejemplo 2.44
+                                                            
+            x − 2y       + z = 3               1 −2    1 3
+           2x            − z = 9          ∼ 2      0 −1 9 F2 −2F1 ∼
+                                       
+           3x + y        − 2z = 13              3   1 −2 13 F3 −3F1
+                                                           
+              1 −2        1 3                  1 −2    1    3
+          ∼  0  4      −3 3             ∼ 0     4 −3     3 . De esta última matriz,
+              0  7      −5 4 4F3 −7F2          0   0   1 −5
+                                                                              
+          [e 3℄: z = −5                                                       
+                                                                              
+                                                                              
+                                                                              
+                                                                              
+                                                                              
+                                                                              
+                                                                              
+                                                                              
+          [e 2℄: 4y − 3z = 3 =⇒ 4y − 3 · (−5) = 3 =⇒ 4y + 15 = 3 =⇒ y = −3
+                                                                                   Sol. :{(2,-3,-5)}
+                                                                              
+                                                                              
+                                                                              
+                                                                              
+                                                                              
+          [e 1℄: x + 2y = 5 =⇒ x − 2y + z = 3 =⇒ x − 2 · (−3) + (−5) = 3 =⇒  
+                                                                              
+                                                                              
+          x + 6 − 5 = 3 =⇒ x = 2
+           hapuza
+                                                    ◭
+
+    Para ha erlo más rápido, se suelen apli ar las opera iones II) y III) a la vez. Por ejemplo,
+al indi ar F2 − 2F1 señalamos que hemos multipli ado primero la F1 por −2 y después hemos
+sustituido F2 por la suma de F2 y −2F1 .
+
+    También aligera el pro eso el ha er sobre la misma matriz el primer ero de F3 on F3 − 3F1
+(eliminar la x de la ter era e ua ión).
+
+    Como a abas de ver, el método onsiste en ha er eros bajo el primer término (no nulo) de
+la primera olumna. Después, sin utilizar la primera la, ha emos un ero más en la ter era la
+de los que hay en la segunda (si hubiera más e ua iones, seguiríamos este pro eso; ya lo verás
+en próximo urso).
+
+4 5        Clasificación de sistemas
+   Una vez es alonado el sistema puede o urrir que la última e ua ión, al ha er un ero más
+desde la izquierda, sea:
+
+                                                          
+a) Como en los ejemplos anteriores, 0 0 6= 0 k , k ∈ R =⇒ Tiene una úni a solu ión,
+   es un Sistema Compatible Determinado (SCD).
+
+                        
+b)       0 0 0   6= 0        =⇒ No tiene solu ión, es un Sistema In ompatible (SI).
+
+                    
+ )       0 0 0 0        =⇒ Tiene innitas solu iones, es un Sistema Compatible Indetermi-
+     nado (SCI).
+

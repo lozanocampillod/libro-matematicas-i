@@ -1,0 +1,110 @@
+ Tema 7: LÍMITES DE FUNCIONES                                Ejer i ios propuestos                                                                    130
+
+
+
+11. Cal ula:                                                                                            → a) ∞, b) 6 ∃,       ) 6 ∃, d) ∞, e) 6 ∃, f ) ∞.
+
+             p                                                  p                                              p
+      a) lı́m x3 + x2 − 1                            b)    lı́m  x3 + x2 − 1                             ) lı́m 3 − 5x3
+           x→∞                                            x→−∞                                               x→∞
+                 p                                          √                                                            √
+      d)    lı́m  3 − 5x3                            e) lı́m 3 − 2x                                     f)    lı́m        3 − 2x
+           x→−∞                                           x→∞                                                x→−∞
+
+
+
+                                                                                                         → a) 6 ∃, b) 0, ) 6 ∃, d) ∞, e) 0, f ) ∞,
+12. Cal ula:                                                                                             g) ∞, h) ∞, i) −∞, j) ∞, k)
+                                                                                                                                        5 , l) 5 .
+                                                                                                                                        3      3
+
+                           x−2                                                 x−2                                               2−x
+      a) lı́m (3 − x)                                b)    lı́m (3 − x)                                  ) lı́m (3 − x)
+           x→∞                                            x→−∞                                               x→∞
+
+                             2−x                                                     1−x                                                     1−x
+      d)    lı́m (3 − x)                             e) lı́m x2 − 2x + 3                                f)    lı́m       x2 − 2x + 3
+           x→−∞                                           x→∞                                                x→−∞
+
+               x4 − 2x + 5                                     x4 − 2x + 5                                      −2x3 + x − 2
+      g) lı́m                                        h)    lı́m                                         i) lı́m
+           x→∞ x2 − 5x + 3                                x→−∞ x2 − 5x + 3                                   x→∞ x2 − 5x + 3
+
+               −2x3 + x − 2                                   5x3 − 4x + 7                                        5x3 − 4x + 7
+      j)    lı́m                                     k) lı́m                                            l)    lı́m
+           x→−∞ x2 − 5x + 3                               x→∞ 3x3 + x2 − 1                                   x→−∞ 3x3 + x2 − 1
+
+
+
+                                                                                     → a) 0, b) 0,                  1
+                                                                                                          ) 0, d) − , e) −3, f ) −∞, g) ∞, h) −∞,
+13. Cal ula:                                                                         i)
+                                                                                                                    2
+                                                                                          2 , j) e15 , k) e−15 , l) 1, m) 1, n) 0, ñ) ∞.
+                                                                                          5
+
+
+               x2 − 5x + 3                                    x2 − 5x + 3                                                 x+3
+      a) lı́m                                        b) lı́m                                             ) lı́m
+           x→∞ x4 − 2x + 5                                x→∞ −2x3 + x − 2                                   x→∞ −5x3 + 2x
+                                                                                                                                                 
+              (x − 3)(x2 + x − 2)                            x2 − 3x4                                                      x3   3x2
+      d) lı́m                                        e) lı́m                                            f) lı́m               −
+         x→∞ (3 − 2x)(x2 + 5)                           x→∞ x4 − 3x3                                         x→∞          2
+                                                                                                                         x +1 x−3
+                                                                            
+                   x3      3x2                                 x−1      x2 + 5                                  2x3 − 3x2 + 5
+      g) lı́m           −                            h) lı́m          −                                 i) lı́m
+         x→−∞ x2 + 1      x−3                           x→∞ x2 + 3      x−1                                x→∞ 5x3 + 7x − 3
+
+                    3x+5                                         3x+5                                       p     √
+                x+3                                            x−2                                                x + 2x
+      j) lı́m                                        k) lı́m                                            l) lı́m p     √
+         x→∞ x − 2                                      x→∞ x + 3                                          x→∞
+                                                                                                                  x − 2x
+              p       √                                                       −x                                       −x
+                x2 + 2x2                                              2x + 1                                       2x + 1
+      m) lı́m p       √                              n) lı́m                                            ñ) lı́m
+         x→∞
+                x2 − 2x2                                  x→∞           x                                  x→−∞      x
+
+
+14. Cal ula:
+                                                                                                                     9               −3
+                                                                                                      → a) ∞, b) e 2 ,     ) 1, d) e  2 , e) ∞, f ) 1 .
+                                                                                                                                                    2
+
+                                                                              3x−2                                         x
+               5x                                                     2x + 3                                             2x
+      a) lı́m                                        b) lı́m                                             ) lı́m
+           x→∞ 4x                                         x→∞           2x                                   x→∞         2x
+                                     x2 +1
+                                                                  √
+                       4x3 − 6x2         x                                     √                                    p                   p      
+      d) lı́m                                        e) lı́m           2x −     x                       f) lı́m            x2 + x −        x2 − 1
+           x→∞          4x3 − 1                           x→∞                                                x→∞
+
+15. Cal ula:                                                                                                          → a) 10, b) 2,      )
+                                                                                                                                              −1
+                                                                                                                                              9
+                                                                                                                                                 , d) 6 ∃.
+
+
+                                                     √                                          x−3                           x(x − 3)
+      a) lı́m (x2 − 4x + 5)               b) lı́m     x−3                      ) lı́m                                d) lı́m
+           x→5                                 x→7                               x→2 x2 + 2x + 1                          x→4 x2 − 4x
+
+16. Cal ula:                                                                                                              → a) 1
+                                                                                                                               4
+                                                                                                                                 , b)
+                                                                                                                                      1,
+                                                                                                                                      6
+                                                                                                                                              ) 0, d)
+                                                                                                                                                        3.
+                                                                                                                                                        4
+
+
+               x−2                                 x−3                                         x2 − 1                                x2 − 5x + 4
+      a) lı́m                             b) lı́m                              ) lı́m                                d) lı́m
+           x→2 x2 − 4                          x→3 x2 − 9                        x→1 x2 + 2x + 1                          x→4 x3 − 7x2 + 12x
+

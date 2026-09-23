@@ -1,0 +1,53 @@
+Tema 9: DERIVADAS               Fun ión derivada                                             160
+
+
+
+
+    Ejemplo 9.199
+
+   Si f (x) = ln x,
+                                                                             1
+                ln(x + h) − ln x    0         ln x+h
+                                                  x        1 x+h             x+h h
+   f ′ (x) = lı́m                =     = lı́m        = lı́m ln   = lı́m ln         =
+            h→0        h            0    h→0     h     h→0 h   x   h→0        x
+                            1       1
+   = ln [1∞ ] = ln ek = ln e x =
+                                    x
+                                                     
+                                     1       x+h                   1h            1       1
+                         k = lı́m                −1       = lı́m        = lı́m       =
+                                 h→0 h        x             h→0 h x       h→0 x          x
+
+     hapuza
+                                                   ◭
+
+
+    Ejemplo 9.200
+
+   ¾En qué ab isas tiene tangente horizontal la fun ión f (x) = x3 + 2x2 ?
+
+Solu ión:
+Que la tangente sea horizontal quiere de ir que la pendiente (derivada) en una ab isa es 0. Como
+hemos visto que f ′ (x) = 3x2 + 4x, la respuesta son las solu iones de la e ua ión
+                                                              
+                                                                 x=0
+                            3x2 + 4x = 0 ⇐⇒ x(3x + 4) = 0
+                                                                 x = −4
+                                                                      3
+
+
+
+
+                            m=0
+
+
+
+                                                                                     m=0
+
+
+
+
+     hapuza
+                                                   ◭
+

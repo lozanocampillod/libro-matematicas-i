@@ -1,0 +1,57 @@
+    Tema 11: VECTORES             Combina ión lineal                                                  206
+
+
+
+3      Combinación lineal
+    Se llama así a ualquier expresión de la forma
+
+                            t1 · ~v1 + t2 · ~v2 + · · · + tn · ~vn , ti ∈ R, ~vi ve tores
+
+    Desde el punto de vista geométri o onsiste en, a partir de un grupo ini ial de ve tores, alargarlos o
+redu irlos, pudiéndole ambiar el sentido, para después ir olo ándolos uno a ontinua ión del otro. El
+ve tor resultante de unir el origen del primero on el extremo del último es lo que llamamos ombina ión
+lineal ( . l.).
+
+         Ejemplo 11.246
+
+
+          −2(4, 5) es una . l. del ve tor (4, 5)
+          −(−1, 3) + 4(5, −2) es una . l. de los ve tores (−1, 3) y (5, −2)
+          7(−1, 3) − 3(5, −2) es otra . l. de los ve tores (−1, 3) y (5, −2)
+          2(1, −2) + 3(0, 3) − 4(2, 1) es una . l. del onjunto {(1, −2), (0, 3), (2, 1)}
+
+          hapuza
+                                                          ◭
+
+    En el anterior ejemplo, la última ombina ión da lugar al ve tor
+
+                   2(1, −2) + 3(0, 3) − 4(2, 1) = (2, −4) + (0, 9) + (−8, −4) = (−6, 1)
+
+
+
+
+                                                       (2   , 1)
+                                                    −4
+                                                                                   3(0, 3)
+
+
+
+
+                                                (−6, 1)
+                                                                     2(1
+                                                                      ,−
+                                                                         2)
+
+
+
+
+    Otra forma de des ribir esta situa ión es: el ve tor (6, −1) se puede expresar omo ombina ión de
+los ve tores {(1, −2), (0, 3), (2, 1)}
+
+
+3 1      Vectores paralelos
+Deni ión 25. Dos ve tores son paralelos si uno se puede expresar omo . l. del otro:
+                                               ~a k ~b ⇐⇒ ~a = t~b
+
+(el número t será el o iente de sus longitudes)
+

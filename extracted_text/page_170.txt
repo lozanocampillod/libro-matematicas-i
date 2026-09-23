@@ -1,0 +1,101 @@
+    Tema 9: DERIVADAS                  Derivabilidad                                                   170
+
+
+
+5      Derivabilidad
+5 1      Derivadas laterales
+    Por su deni ión omo límite, distinguiremos:
+
+Deni ión 22. Derivadas por la izquierda y por la dere ha de f (x) en x = a:
+
+                     ′                 f (x) − f (a)             ′               f (x) − f (a)
+                    f− (a) = lı́m−                      y       f+ (a) = lı́m+
+                                 x→a       x−a                          x→a          x−a
+
+                 ′                f (a + h) − f (a)              ′               f (a + h) − f (a)
+                f− (a) = lı́m−                          y       f+ (a) = lı́m+
+                         h→0              h                             h→0              h
+Deni ión 23. De imos que f es derivable en x = a si tiene derivada (es un número real) en esa ab isa.
+Es laro, por tanto, que o urrirá si f−′ (a) = f+′ (a) = f ′ (a) ∈ R
+
+         Ejemplo 9.218
+                                     
+                                     2 − x si x < 1
+        Estudia si la fun ión f (x) = √                            es derivable en x = 1
+                                      x    si x ≥ 1
+
+    Solu ión:
+                                                                            
+                                  2 −  x − 1          ✘
+                                                       1 ✘x
+                                                         − ✿ −1
+                                                           ✘                 
+                
+                    ′
+                  • f− (1) = lı́m             = lı́m         = −1            
+                                                                             
+                
+                
+                            x→1 −    x − 1      x→1 − ✘
+                                                       x  ✘
+                                                         ✘1
+                                                         −
+                                                                             
+                                                                             
+                                                                             
+                
+                                                                            
+                                                                             
+                
+                                                                            
+                                                                             
+                                  √                      √       √        
+         ′                           x−1        0            x−1      x+1
+        f (1) =      ′                                                         =6 ∃ =⇒
+                
+                 • f+ (1) = lı́m           =       = lı́m        ·        = 
+                                                                             
+                
+                            x→1 +  x  − 1      0     x→1 + x − 1    x + 1   
+                                                                             
+                
+                                                                            
+                                                                             
+                
+                
+                               ✘
+                                x −✘
+                                   ✘ 1         1
+                                                                             
+                                                                             
+                                                                             
+                
+                 = lı́m           √         =                               
+                                                                             
+                    x→1 ✘+   ✘ ✘✘
+                           (x − 1)( x + 1)     2
+
+
+                                             =⇒ f no es derivable en x = 1
+
+        Desde el punto de vista grá o, esto quiere de ir que la pendiente de las re tas tangentes, si nos
+    a er amos tanto por la dere ha omo por la izquierda, no oin ide; omo onse uen ia, en x = a la
+    fun ión tiene un `pi o' (punto anguloso).
+                     m
+                         =
+                         −
+                             1
+
+
+
+
+                          1
+                         = 2
+                     m
+
+          hapuza
+                                                         ◭
+
+   Hay una forma más rápida de estudiar la derivabilidad de las fun iones denidas a trozos, utilizando
+el ál ulo de derivadas, pero on la ondi ión de ontinuidad.
+

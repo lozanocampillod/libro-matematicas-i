@@ -1,0 +1,57 @@
+    Tema 10: APLICACIONES DE LAS DERIVADAS                   Curvatura y puntos de inflexión        186
+
+
+
+
+         Ejemplo 10.228
+
+         Cal ula a y b para que la fun ión f (x) = x3 − ax2 + b tenga un extremo relativo en el punto
+    (2, 4)
+
+    Solu ión:
+
+        Aunque pare e que nos dan sólo una ondi ión, en realidad son dos:
+
+           f pasa por (2, 4) =⇒ f (2) = 4 =⇒ (2)3 − a(2)2 + b = 4 =⇒ 8 − 4a + b = 4 =⇒ b = 4a − 4
+           f tiene en x = 2 un extremo relativo (tangente horizontal)=⇒ f ′ (2) = 0 =⇒
+                (
+                    f ′ (x) = 3x2 − 2ax
+           =⇒
+                    f ′ (2) = 3(2)2 − 2a(2) = 12 − 4a = 0 =⇒ a = 3 =⇒ b = 4(3) − 4 = 8
+          hapuza
+                                                   ◭
+
+
+
+2      Curvatura y puntos de inflexión
+    La urvatura de una fun ión en un punto puede ser de dos tipos: ón ava (si la grá a en un entorno
+del punto queda por debajo de la re ta tangente) o onvexa (si, por el ontrario, queda por en ima). El
+problema es que la anterior deni ión no está onsensuada, y se en uentra muy a menudo en la literatura
+matemáti a esta deni ión inter ambiada. En ualquiera de ellas, un punto de inexión es un punto de
+ ambio de urvatura (en el que la fun ión no es ni ón ava ni onvexa). Según la que seguiremos, enton es,
+
+
+
+
+                                                                                 PI (Punto de Inexión).
+                                                                                 Ni ón ava ni onvexa
+
+
+
+
+                                            a                b
+
+                                          f CÓNCAVA       f CONVEXA
+
+
+    De una forma totalmente análoga a f ′ on la monotonía y extremos, es f ′′ la que nos informa de la
+ urvatura y los puntos de inexión:
+
+                      Si f ′′ (a) < 0 (−) =⇒ f es ón ava en x = a −→   ⌢ (Triste)
+                     Si f ′′ (a) > 0 (+) =⇒ f es onvexa en x = a −→   ⌣ (Contento)
+
+    En efe to (ver grá a anterior),
+
+      Si f ′′ (a) = (f ′ )′ (a) < 0 =⇒ f ′ es de re iente en x = a;
+      es de ir, al pasar por a las pendientes van de más a menos (situa ión ón ava).
+

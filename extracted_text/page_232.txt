@@ -1,0 +1,55 @@
+   Tema 12: GEOMETRÍA MÉTRICA                    Distan ias                                                         232
+
+
+
+6 3      Entre dos rectas
+   Sean r y s dos re tas.
+
+   d(r, s) es la menor de las distan ias posibles entre los                                                         r
+   puntos de r y de s.
+                                                                                                               Ar
+                                                                                                          Ar
+          Es obvio que si r ∦ s =⇒ d(r, s) = 0
+          Si r k s =⇒ d(r, s) = d(Ar , s),                                s                          Ar
+          para ualquier punto Ar de r
+                                                                                              Ar
+    Para hallar la distan ia entre dos re tas es ne esario estudiar previamente su posi ión relativa: sería
+erróneo al ularla omo la distan ia desde un punto de una de ellas a la otra si no son paralelas.
+
+         Ejemplo 12.284
+                                                                                       (
+                                                  −x − 2                                   x = −3µ
+        Cal ula la distan ia entre las re tas r :        =y+1         y           s:
+                                                   −3                                      y =2+µ
+
+    Solu ión:
+             x+2                                                              s
+        r:       = y + 1 =⇒ ~vr (3, 1); ~vs (−3, 1)
+              3                                                                                                         r
+
+         3 1
+               = 6 6= 0 =⇒ ~vr ∦ ~vs =⇒ r " s =⇒ d(r, s) = 0
+         −3 1
+         hapuza
+                                                  ◭
+
+
+         Ejemplo 12.285
+
+        Halla la distan ia entre las re tas r : (x, y) = (−3, 2) + λ(2, −1)            y    s : 2x + 4y + 5 = 0
+
+    Solu ión:
+        ~vr (2, −1); ~vs (−4, 2)
+                                                                              r
+         2 −1
+              = 0 =⇒ ~vr k ~vs =⇒ r k s
+         −4 2
+                                                                              s
+        d(r, s) = d(Ar , s) = d((−3, 2), s) =
+
+           |(2)(−3) + (4)(2) + 5|   |7|  7
+        =       p                 = √ = √
+                 (2)2 + (4)2         20 2 5
+          hapuza
+                                                      ◭
+

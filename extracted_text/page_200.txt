@@ -1,0 +1,82 @@
+    Tema 10: APLICACIONES DE LAS DERIVADAS                          Ejer i ios propuestos                                 200
+
+
+
+6       Ejercicios propuestos
+     Las solu iones de bastantes de los siguientes ejer i ios las puedes obtener o ompletar representando
+     grá amente la fun ión en la apli a ión on el siguiente enla e: Desmos.
+
+    1. Halla la e ua ión de la urva que pasa por los puntos P (0, 3) y Q(−1, 4), sabiendo que su derivada
+       segunda es y ′′ = 6x − 2.                                                       → y = x3 − x2 − 3x + 3
+
+
+    2. Halla una fun ión polinómi a de ter er grado que orte al eje de ab isas en x = 4, tenga un máximo
+       en (1, 0) y pase por (0, −8).                                                → y = 2x3 − 12x2 + 18x − 8
+
+
+    3. Halla la fun ión polinómi a de grado 3 que pasa por los puntos (−2, 0), (1, 0) y tiene un máximo
+       en (−1, 4)                                                                          → y = x3 − 3x + 2
+
+
+    4. Halla a, b y c sabiendo que la fun ión f (x) = x3 + ax2 + bx + c tiene en x = 1 un punto de derivada
+       nula que no es extremo relativo y que su grá a pasa por el punto (1, 1)
+                                                                                                     → y = x3 − 3x2 + 3x
+
+
+    5. En uentra una fun ión polinómi a de grado 3 sabiendo que tiene un punto de inexión en (0, 1),
+       un mínimo en x = 1 y la re ta tangente a su grá a en x = 2 tiene pendiente 1.
+                                                                                                             x3       x
+                                                                                                      → y=        −       +1
+                                                                                                              9       3
+
+    6. Determina los intervalos de re imiento y de re imiento de:                                             → Desmos
+
+
+                      1                                                      1
+         a) f (x) =                   → ր: (−∞, 0); ց: (0, ∞)   b) f (x) =                                 → ց: R − {0}
+                      x2                                                     x
+    7. Determina los intervalos de re imiento y de re imiento, al ula sus máximos y mínimos y haz un
+       esbozo de su grá a:                                                                  → Desmos
+
+
+         a) f (x) = x3 − 3x2 + 4.                  → Desmos     b) f (x) = x3 − 9x                            → Desmos
+
+
+    8. Determina la monotonía de f (x) = x3 − 6x2 + 9x + 6. Cal ula sus máximos y mínimos. ¾En qué
+       punto orta al eje de ordenadas? Haz un esbozo de su grá a.                         → Desmos
+
+    9. Estudia la monotonía y extremos y representa:                                                          → Desmos
+
+
+         a) y = (x − 1)(x2 − 4x)            b) y = 2x3 − 3x2 − 8x − 3                ) y = x4 − 5x2 + 4
+
+10. Estudia la urvatura y puntos de inexión de:                                                              → Desmos
+
+
+                          3x2                           6                                     x
+         a) y = x3 −                        b) y =                                   ) y=
+                           2                         x2 + 3                                 x2 − 4
+                                                      x
+         d) y = (2 − x)ex                   e) y =                            2
+                                                                   → PI(e2 , e2 )
+                                                     ln x
+11. Para ada fun ión, halla: a) Puntos de orte on los ejes, b) Asíntotas, ) Monotonía y extremos y
+    d) Grá a aproximada.                                                                  → Desmos
+
+
+                   x−3                               x2 − 1                                x+1
+         a) y =                             b) y =                                   ) y=
+                  x2 − 4x                              x                                  4 − x2
+                    x3                               x2 (1 − x)                           √
+         d) y =                             e) y =                                  f) y = 4 + x2
+                  1 − x2                              x2 − 1
+                      2
+         g) y = e−x                         h) y = 2ex − 3                          i) y = x ln x
+
+12. Determina dos números uya suma sea 24 y tales que el produ to de uno de ellos por el ubo del
+    otro sea máximo.                                                                      → 6 y 18
+
+
+13. Tenemos dos números positivos. La suma de uno más el uadrado del otro es 48. Halla ambos
+    números para que el produ to sea máximo.                                           → 4 y 32
+

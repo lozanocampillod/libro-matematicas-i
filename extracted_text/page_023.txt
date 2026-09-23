@@ -1,0 +1,69 @@
+    Tema 2: ÁLGEBRA          Sistemas de e ua iones                                                 23
+
+
+
+3     Sistemas de ecuaciones
+    Trataremos en esta se ión de sistemas de dos e ua iones on dos in ógnitas. Pretendemos,
+por ualquiera de los métodos ono idos (sustitu ión, iguala ión y redu ión), llegar a una e ua-
+ ión on una in ógnita que resolveremos omo hemos visto en la anterior se ión, para nalmente
+ al ular la otra al sustituir la in ógnita que a abamos de al ular.
+        Ejemplo 2.37
+                              )
+              2x − y = 9                                               √
+         √                        =⇒ [e 1℄     2x − 9 = y =⇒ [e 2℄         x + 2x − 9 + 2x − 9 = x =⇒
+          x+y+y = x
+            √       
+       =⇒     3x − 9 2 = (9 − x) 2 =⇒ 3x − 9 = 81 − 18x + x2 =⇒ 0 = x2 − 21x + 90
+                                                                        (
+                                                               21 ± 9      6
+       Raí es: ∆ = (−21) − 4 · 1 · 90 = 441 − 360 = 81 =⇒ x =
+                        2                                             =
+                                                                  2       15
+       (
+         x = 6 =⇒ y = 2 · 6 − 9 = 3 (Sí)
+                                                =⇒ Sol. :{(6,3)}
+         x = 15 =⇒ y = 2 · 15 − 9 = 21 (No)
+         hapuza
+                                                    ◭
+
+        Ejemplo 2.38
+
+                      
+              y = x+2 
+                                                                  1·y   x·x   0 · xy
+         1 x                      =⇒ [e 1℄ y = x + 2 =⇒ [e 2℄         −     =        =⇒
+          −       =         0                                    x·y   y·x     xy
+         x y
+
+       =⇒ y − x2 = 0 =⇒ y = x2 =⇒ [e 1℄ x2 = x + 2 =⇒ x2 − x − 2 = 0 =⇒
+                                                              
+                                              1±3                  2
+       =⇒ ∆ = (−1)2 − 4 · 1 · (−2) = 9 =⇒ x =     =
+                                                         2        −1
+       (
+           x = 2 =⇒ [e 1℄ y = 2 + 2 = 4
+                                                  =⇒ Sol. :{(2,4), (-1,1)}
+           x = −1 =⇒ [e 1℄ y = −1 + 2 = 1
+         hapuza
+                                                    ◭
+
+        Ejemplo 2.39
+                                  )
+         2 log x − log y = 5                                ✟
+                                                         log✟
+                                               2 log x − ✟   y = 5
+                                      =⇒ (+)                       =⇒
+             log(x · y) = 4                                 ✟
+                                                         log✟
+                                                 log x + ✟   y = 4
+
+                                               3 log x            = 9
+
+       =⇒ log x = 3 =⇒ x = 103 = 1000 (Sí)
+
+       [e 1℄ 2 log 1000 − log y = 5 =⇒ 2 · 3 − log y = 5 =⇒ 1 = log y =⇒ y = 101 = 10 (Sí)
+
+        Sol. :{(1000,10)}
+         hapuza
+                                                    ◭
+

@@ -1,0 +1,65 @@
+    Tema 11: VECTORES                Produ to es alar                                                        209
+
+
+
+4      Producto escalar
+Deni ión 27. Sean ~a(a1 , a2 ) y ~b(b1 , b2 ). Llamamos produ to es alar de ~a y ~b al es alar
+
+                                               ~a · ~b = a1 · b1 + a2 · b2
+
+
+         Ejemplo 11.251
+
+
+           (−1, 3) · (4, −2) = (−1) · 4 + 3 · (−2) = −4 − 6 = −10
+           (2, −5) · (5, 2) = 2 · 5 + (−5) · 2 = 10 − 10 = 0
+           (2, −3) · (2, −3) = 2 · 2 + (−3) · (−3) = 4 + 9 = 13
+           (a1 , a2 ) · (a1 , a2 ) = a1 · a1 + a2 · a2 = (a1 )2 + (a2 )2
+
+          hapuza
+                                                             ◭
+
+
+4 1      Módulo de un vector
+Deni ión 28. Sea ~a(a1 , a2 ). Llamamos módulo de ~a al es alar
+                                                    √         p
+                                           |~a| =    ~a · ~a = (a1 )2 + (a2 )2
+
+
+
+
+Observa ión 37. Podríamos de ir también que |~a|2 = ~a · ~a
+
+
+         Ejemplo 11.252
+
+                     √         √
+           |(3, 1)| = 32 + 12 = 10
+                      p            √
+           |(−6, 8)| = (−6)2 + 82 = 100 = 10
+
+          hapuza
+                                                             ◭
+
+    Al denirse el radi ando omo suma de uadrados, podemos on luir que:
+
+      Podemos al ular el módulo de ualquier ve tor, in luso on oordenadas negativas.
+      El módulo de un ve tor es en todo aso positivo.
+
+Interpreta ión geométri a:          El módulo de un ve tor orresponde on su longitud (es el teorema
+de Pitágoras): si llamamos a a la longitud de ~a(a1 , a2 ),
+
+
+
+                                                                                 a2 = (a1 )2 + (a2 )2 ⇒
+                                                            a
+                                                                           a2
+
+
+
+
+                                                                                        p
+                                                                                 ⇒a=     (a1 )2 + (a2 )2 = |~a|
+
+                                                            a1
+

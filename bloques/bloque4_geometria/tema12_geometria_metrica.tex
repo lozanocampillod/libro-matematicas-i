@@ -1,0 +1,501 @@
+\chapter{Geometría métrica del plano}
+
+\section{Puntos y vectores en el plano}
+Con puntos y vectores nos podemos mover en el plano: un punto fija una posición y un vector lo traslada hasta una cierta distancia (su módulo) en su dirección y sentido:
+\begin{cajadestacada}
+$$A + \vec{AB} = B$$
+\end{cajadestacada}
+
+\subsection{Punto medio de un segmento}
+El punto medio $M$ entre dos puntos $A$ y $B$ viene dado por la expresión:
+\begin{cajadestacada}
+$$M = A + \frac{1}{2}\vec{AB} = \left(\frac{a_1 + b_1}{2}, \quad \frac{a_2 + b_2}{2}\right)$$
+\end{cajadestacada}
+
+\begin{ejemplo}{12.261}
+Calcula el punto medio entre $P(-2, 3)$ y $Q(4, 1)$:
+$$\vec{PQ} = (4 - (-2), \quad 1 - 3) = (6, -2)$$
+$$M = P + \frac{1}{2}\vec{PQ} = (-2, 3) + \frac{1}{2}(6, -2) = (-2 + 3, \quad 3 - 1) = (1, 2)$$
+\end{ejemplo}
+
+\subsection{Particiones proporcionales de un segmento}
+Para dividir un segmento $AB$ en $n$ partes iguales, calculamos los puntos de división mediante:
+$$M_k = A + \frac{k}{n}\vec{AB}, \qquad k = 1, 2, \dots, n-1$$
+
+\begin{ejemplo}{12.262}
+Calcula los puntos que dividen en 4 partes iguales al segmento de extremos $A(-7, -4)$ y $B(5, 4)$:
+$$\vec{AB} = (5 - (-7), \quad 4 - (-4)) = (12, 8)$$
+\begin{itemize}
+  \item $M_1 = A + \frac{1}{4}\vec{AB} = (-7, -4) + \frac{1}{4}(12, 8) = (-4, -2)$
+  \item $M_2 = A + \frac{2}{4}\vec{AB} = (-7, -4) + \frac{1}{2}(12, 8) = (-1, 0)$
+  \item $M_3 = A + \frac{3}{4}\vec{AB} = (-7, -4) + \frac{3}{4}(12, 8) = (2, 2)$
+\end{itemize}
+\end{ejemplo}
+
+\subsection{Punto simétrico respecto a otro}
+El punto simétrico $A'$ de $A$ respecto a $B$ cumple que $B$ es el punto medio entre $A$ y $A'$:
+\begin{cajadestacada}
+$$A' = A + 2\vec{AB} = 2B - A$$
+\end{cajadestacada}
+
+\begin{ejemplo}{12.263}
+El punto simétrico de $A(-2, 1)$ respecto a $B(2, 2)$ es:
+$$\vec{AB} = (2 - (-2), \quad 2 - 1) = (4, 1) \implies A' = (-2, 1) + 2(4, 1) = (6, 3)$$
+\end{ejemplo}
+
+\section{Ecuaciones de la recta}
+Una recta $r$ queda unívocamente determinada por un punto $A_r(a_1, a_2)$ por el que pasa y un vector director no nulo $\vec{v}_r(v_1, v_2)$.
+
+\begin{itemize}
+  \item \textbf{Ecuación vectorial:}
+  $$(x, y) = (a_1, a_2) + t(v_1, v_2), \qquad t \in \mathbb{R}$$
+  \item \textbf{Ecuaciones paramétricas:}
+  $$\begin{cases} x = a_1 + v_1 t \\ y = a_2 + v_2 t \end{cases} \qquad (t \in \mathbb{R})$$
+  \item \textbf{Ecuación continua:} Despejando $t$ en ambas paramétricas e igualando ($v_1, v_2 \neq 0$):
+  $$\frac{x - a_1}{v_1} = \frac{y - a_2}{v_2}$$
+  \item \textbf{Ecuación general (o implícita):} Quitando denominadores en la continua y agrupando:
+  $$v_2 x - v_1 y + (a_2 v_1 - a_1 v_2) = 0 \iff Ax + By + C = 0$$
+  donde:
+  $$\vec{n}_r = (A, B) = (v_2, -v_1) \perp \vec{v}_r \quad \text{(vector normal a la recta)}$$
+  $$\vec{v}_r = (-B, A) = (v_1, v_2) \quad \text{(vector director de la recta)}$$
+  \item \textbf{Ecuación explícita:} Despejando $y$ de la ecuación general (si $B \neq 0$):
+  $$y = mx + n, \qquad m = -\frac{A}{B} = \frac{v_2}{v_1} = \operatorname{tg}\alpha \quad \text{(pendiente)}, \quad n = -\frac{C}{B} \quad \text{(ordenada en el origen)}$$
+  donde $\alpha$ es el ángulo de inclinación de la recta respecto al semieje positivo $OX$.
+  \item \textbf{Ecuación punto-pendiente:}
+  $$y - a_2 = m(x - a_1) \iff y = a_2 + m(x - a_1)$$
+\end{itemize}
+
+\begin{ejemplo}{12.264}
+Encuentra todas las ecuaciones de la recta $r$ que pasa por $A_r(-1, 3)$ y tiene vector director $\vec{v}_r(5, -2)$:
+\begin{itemize}
+  \item Ecuación vectorial: $(x, y) = (-1, 3) + t(5, -2)$.
+  \item Paramétricas: $\begin{cases} x = -1 + 5t \\ y = 3 - 2t \end{cases}$.
+  \item Continua: $\frac{x + 1}{5} = \frac{y - 3}{-2}$.
+  \item General: $-2(x + 1) = 5(y - 3) \implies -2x - 2 = 5y - 15 \implies 2x + 5y - 13 = 0$ [vector normal $\vec{n}_r(2, 5)$].
+  \item Explícita: $y = -\frac{2}{5}x + \frac{13}{5}$ [$m = -2/5$, $\alpha = \operatorname{arctg}(-2/5) \approx 158,2^\circ$].
+  \item Punto-pendiente: $y - 3 = -\frac{2}{5}(x + 1)$.
+\end{itemize}
+\end{ejemplo}
+
+\begin{ejemplo}{12.265}[Ecuaciones del eje de abscisas $OX$]
+Pasa por $(0, 0)$ con $\vec{v}(1, 0)$:
+$$OX : \quad (x, y) = t(1, 0) \iff \begin{cases} x = t \\ y = 0 \end{cases} \iff \frac{x}{1} = \frac{y}{0} \iff y = 0 \quad (\vec{n} = (0, 1), \ m = 0)$$
+\end{ejemplo}
+
+\begin{ejemplo}{12.266}[Ecuaciones del eje de ordenadas $OY$]
+Pasa por $(0, 0)$ con $\vec{v}(0, 1)$:
+$$(x, y) = t(0, 1) \iff \begin{cases} x = 0 \\ y = t \end{cases} \iff \frac{x}{0} = \frac{y}{1} \iff x = 0$$
+Tiene vector normal $\vec{n} = (1, 0)$ y pendiente infinita ($\alpha = 90^\circ$).
+\end{ejemplo}
+
+\begin{ejemplo}{12.267 y 12.268}[Recta por dos puntos]
+Recta $r$ por $A(2, 1)$ y $B(-1, -1)$:
+\begin{itemize}
+  \item Vector director: $\vec{v}_r = \vec{AB} = (-3, -2) \parallel (3, 2)$.
+  \item Forma continua: $\frac{x - 2}{3} = \frac{y - 1}{2} \implies 2x - 4 = 3y - 3 \implies 2x - 3y - 1 = 0$.
+  \item O bien por vector normal: $\vec{n}_r = (-2, 3) \implies -2x + 3y + C = 0$. Como pasa por $A(2, 1)$: $-2(2) + 3(1) + C = 0 \implies C = 1 \implies -2x + 3y + 1 = 0 \iff 2x - 3y - 1 = 0$.
+\end{itemize}
+\end{ejemplo}
+
+\begin{observacion}{40}[Condición de perpendicularidad]
+Como $\vec{v}_r = (1, m_r)$ y $\vec{v}_s = (1, m_s)$:
+$$r \perp s \iff \vec{v}_r \cdot \vec{v}_s = 0 \iff 1 + m_r m_s = 0 \iff m_s = -\frac{1}{m_r}$$
+\end{observacion}
+
+\begin{ejemplo}{12.269 y 12.270}
+Recta perpendicular a $s : y = 3x - 2$ que pasa por $(3, -1)$:
+$$m_s = 3 \implies m_p = -\frac{1}{3} \implies y - (-1) = -\frac{1}{3}(x - 3) \implies y = -\frac{1}{3}x$$
+\end{ejemplo}
+
+\section{Proyección ortogonal de un punto sobre una recta}
+La \textbf{proyección ortogonal} de un punto $A$ sobre una recta $r$ es el punto $A_r = p \cap r$, donde $p$ es la recta perpendicular a $r$ que pasa por $A$.
+
+\begin{ejemplo}{12.271}
+Calcula la proyección del punto $P(-2, -1)$ sobre la recta $r : 2x + 3y - 6 = 0$.
+\begin{enumerate}
+  \item Recta perpendicular $p$ por $P$: su vector director es $\vec{n}_r(2, 3)$:
+  $$p : \begin{cases} x = -2 + 2t \\ y = -1 + 3t \end{cases}$$
+  \item Intersección $P_r = p \cap r$: sustituyendo $p$ en $r$:
+  $$2(-2 + 2t) + 3(-1 + 3t) - 6 = 0 \implies -4 + 4t - 3 + 9t - 6 = 0 \implies 13t = 13 \implies t = 1$$
+  Sustituyendo $t = 1$: $P_r = (-2 + 2(1), \quad -1 + 3(1)) = (0, 2)$.
+\end{enumerate}
+\end{ejemplo}
+
+\section{Posición relativa entre dos rectas}
+Dadas dos rectas $r$ y $s$:
+\begin{center}
+\small
+\begin{tabular}{|l|c|c|c|}
+\hline
+\textbf{Posición} & \textbf{Vectores directores} & \textbf{Pendientes} & \textbf{Intersección} $r \cap s$ \\ \hline
+\textbf{Secantes} & $\vec{v}_r \nparallel \vec{v}_s$ & $m_r \neq m_s$ & Un único punto \\ \hline
+\textbf{Paralelas distintas} & $\vec{v}_r \parallel \vec{v}_s \nparallel \vec{A_r A_s}$ & $m_r = m_s, \ n_r \neq n_s$ & $\emptyset$ (sin puntos comunes) \\ \hline
+\textbf{Coincidentes} & $\vec{v}_r \parallel \vec{v}_s \parallel \vec{A_r A_s}$ & $m_r = m_s, \ n_r = n_s$ & Infinitos puntos ($r = s$) \\ \hline
+\end{tabular}
+\end{center}
+
+\begin{ejemplo}{12.272 y 12.273}
+Posición relativa entre $r : \begin{cases} x = 1 + 3\lambda \\ y = 2 - \lambda \end{cases}$ y $s : \begin{cases} x = \mu \\ y = 3 \end{cases}$:
+$$\vec{v}_r = (3, -1), \quad \vec{v}_s = (1, 0) \implies \begin{vmatrix} 3 & -1 \\ 1 & 0 \end{vmatrix} = 1 \neq 0 \implies \text{Secantes}$$
+Punto de corte: $y = 2 - \lambda = 3 \implies \lambda = -1 \implies x = 1 + 3(-1) = -2 \implies r \cap s = (-2, 3)$.
+\end{ejemplo}
+
+\begin{ejemplo}{12.274 y 12.275}
+Posición relativa entre $r : \begin{cases} x = 2t \\ y = 5 - t \end{cases}$ y $s : x + 2y + 5 = 0$:
+$$\vec{v}_r = (2, -1), \quad \vec{v}_s = (-2, 1) \implies \vec{v}_r \parallel \vec{v}_s$$
+Sustituyendo en $s$: $2t + 2(5 - t) + 5 = 0 \implies 15 = 0 \implies \text{Sin solución} \implies r \parallel s \text{ (paralelas disjuntas)}.$
+\end{ejemplo}
+
+\begin{ejemplo}{12.276}
+Posición entre $r : y = 3x - 2$ y $s : \frac{x-1}{-2} = \frac{1-y}{6}$:
+Reordenando $s$: $\frac{x-1}{-2} = \frac{y-1}{-6} \implies 6x - 6 = 2y - 2 \implies 2y = 6x - 4 \implies y = 3x - 2 \implies r = s \text{ (coincidentes)}.$
+\end{ejemplo}
+
+\section{Ángulo entre dos rectas}
+\begin{definicion}[Ángulo entre rectas]
+El ángulo $\alpha$ ($0^\circ \le \alpha \le 90^\circ$) entre dos rectas secantes es el menor de los ángulos que forman:
+\begin{cajadestacada}
+$$\cos\alpha = \frac{|\vec{v}_r \cdot \vec{v}_s|}{|\vec{v}_r| |\vec{v}_s|}, \qquad \operatorname{tg}\alpha = \left|\frac{m_r - m_s}{1 + m_r m_s}\right|$$
+\end{cajadestacada}
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=1.2]
+  % Ejes
+  \draw[->, color=gray!80] (-1, 0) -- (4.5, 0) node[right, color=black] {$x$};
+  \draw[->, color=gray!80] (0, -0.5) -- (0, 3.5) node[above, color=black] {$y$};
+  
+  \coordinate (P) at (2.2, 1.6);
+  \coordinate (A) at (4.2, 2.6);
+  \coordinate (B) at (3.2, 3.6);
+  
+  % Rectas
+  \draw[color=colorPrimario, line width=1pt, domain=-1:4.5] plot (\x, {0.5*\x + 0.5}) node[right] {$r$};
+  \draw[color=colorSecundario, line width=1pt, domain=1:3] plot (\x, {2*\x - 2.8}) node[above] {$s$};
+  
+  % Punto de corte
+  \filldraw[black] (P) circle (1.2pt);
+  
+  % Vectores directores
+  \draw[->, color=colorPrimario, thick] (P) -- (A) node[below right] {$\vec{v}_r$};
+  \draw[->, color=colorSecundario, thick] (P) -- (B) node[above left] {$\vec{v}_s$};
+  
+  % Ángulo
+  \pic [draw, ->, "$\alpha$", angle radius=1cm, angle eccentricity=1.3, color=colorAcento, thick] {angle = A--P--B};
+\end{tikzpicture}
+\end{center}
+\end{definicion}
+
+\begin{ejemplo}{12.277}
+Ángulo entre $r : \frac{x+1}{-2} = y - 3$ ($\vec{v}_r = (-2, 1)$) y $s : 2x - y = 3$ ($\vec{v}_s = (1, 2)$):
+$$\cos\alpha = \frac{|(-2)(1) + 1(2)|}{\sqrt{5}\sqrt{5}} = \frac{0}{5} = 0 \implies \alpha = 90^\circ \quad (r \perp s)$$
+\end{ejemplo}
+
+\begin{ejemplo}{12.278}
+Ángulo entre $r : 2x - 3y + 8 = 0$ ($\vec{v}_r = (3, 2)$) y $s : \begin{cases} x = t \\ y = -2-5t \end{cases}$ ($\vec{v}_s = (1, -5)$):
+$$\cos\alpha = \frac{|3(1) + 2(-5)|}{\sqrt{13}\sqrt{26}} = \frac{|-7|}{13\sqrt{2}} = \frac{7}{13\sqrt{2}} \implies \alpha = \arccos\left(\frac{7}{13\sqrt{2}}\right) \approx 67,62^\circ$$
+\end{ejemplo}
+
+\begin{ejemplo}{12.280}
+Rectas por $(-1, 1)$ que forman $60^\circ$ con la bisectriz del primer cuadrante ($y = x, m = 1$):
+$$\operatorname{tg} 60^\circ = \sqrt{3} = \left|\frac{m_r - 1}{1 + m_r}\right| \implies \begin{cases} \sqrt{3}(1+m_r) = m_r - 1 \implies m_r = \frac{1+\sqrt{3}}{1-\sqrt{3}} \\ -\sqrt{3}(1+m_r) = m_r - 1 \implies m_r = \frac{1-\sqrt{3}}{1+\sqrt{3}} \end{cases}$$
+$$r_1 : y - 1 = \frac{1+\sqrt{3}}{1-\sqrt{3}}(x + 1), \qquad r_2 : y - 1 = \frac{1-\sqrt{3}}{1+\sqrt{3}}(x + 1)$$
+\end{ejemplo}
+
+\section{Distancias}
+\subsection{Distancia entre dos puntos}
+$$d(A, B) = |\vec{AB}| = \sqrt{(b_1 - a_1)^2 + (b_2 - a_2)^2}$$
+
+\begin{ejemplo}{12.282}
+Distancia entre $A(-2, 1)$ y $B(3, 0)$:
+$$d(A, B) = \sqrt{(3 - (-2))^2 + (0 - 1)^2} = \sqrt{5^2 + (-1)^2} = \sqrt{26}$$
+\end{ejemplo}
+
+\subsection{Distancia de un punto a una recta}
+\begin{definicion}[Distancia punto-recta]
+La distancia de un punto $A(x_0, y_0)$ a la recta $r : Ax + By + C = 0$ es la longitud del segmento perpendicular trazado desde $A$ hasta $r$:
+\begin{cajadestacada}
+$$d(A, r) = \frac{|A x_0 + B y_0 + C|}{\sqrt{A^2 + B^2}}$$
+\end{cajadestacada}
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=1.2]
+  % Ejes
+  \draw[->, color=gray!80] (-1, 0) -- (4, 0) node[right, color=black] {$x$};
+  \draw[->, color=gray!80] (0, -0.5) -- (0, 3) node[above, color=black] {$y$};
+  
+  % Recta r: y = 0.5x + 0.5
+  \draw[color=colorPrimario, line width=1pt, domain=-1:4] plot (\x, {0.5*\x + 0.5}) node[right] {$r$};
+  
+  % Punto A(1, 2.5)
+  \coordinate (A) at (1, 2.5);
+  \filldraw[color=colorAcento] (A) circle (1.5pt) node[above] {$A(x_0, y_0)$};
+  
+  % Proyección Ar sobre r. 
+  \coordinate (Ar) at (1.6, 1.3);
+  \filldraw[color=black] (Ar) circle (1pt) node[below right] {$A_r$};
+  
+  % Distancia
+  \draw[dashed, color=colorAcento, thick] (A) -- (Ar) node[midway, right] {$d(A,r)$};
+  \coordinate (R1) at (2.6, 1.8);
+  \pic [draw, angle radius=0.25cm] {right angle = A--Ar--R1};
+\end{tikzpicture}
+\end{center}
+\end{definicion}
+
+\begin{ejemplo}{12.283}
+Distancia de $A(4, -1)$ a $r : y = \frac{x+2}{3} \iff -x + 3y - 2 = 0$:
+$$d(A, r) = \frac{|(-1)(4) + 3(-1) - 2|}{\sqrt{(-1)^2 + 3^2}} = \frac{|-9|}{\sqrt{10}} = \frac{9}{\sqrt{10}} = \frac{9\sqrt{10}}{10}$$
+\end{ejemplo}
+
+\subsection{Distancia entre dos rectas}
+Si $r$ y $s$ son secantes o coincidentes, $d(r, s) = 0$. Si son paralelas distintas ($r \parallel s$):
+$$d(r, s) = d(A_r, s) = \frac{|C - C'|}{\sqrt{A^2 + B^2}} \quad \text{para } r : Ax + By + C = 0, \ s : Ax + By + C' = 0$$
+
+\begin{ejemplo}{12.285}
+Distancia entre $r : (x, y) = (-3, 2) + \lambda(2, -1) \iff x + 2y - 1 = 0$ y $s : 2x + 4y + 5 = 0$:
+$$d(r, s) = d((-3, 2), s) = \frac{|2(-3) + 4(2) + 5|}{\sqrt{2^2 + 4^2}} = \frac{|7|}{\sqrt{20}} = \frac{7}{2\sqrt{5}} = \frac{7\sqrt{5}}{10}$$
+\end{ejemplo}
+
+\section{Problemas geométricos fundamentales}
+\subsection{Bisectrices de dos rectas}
+Son las dos rectas perpendiculares formadas por los puntos $X(x, y)$ que equidistan de $r$ y $s$:
+\begin{cajadestacada}
+$$\frac{Ax + By + C}{\sqrt{A^2 + B^2}} = \pm \frac{A'x + B'y + C'}{\sqrt{A'^2 + B'^2}}$$
+\end{cajadestacada}
+
+\begin{ejemplo}{12.286}
+Bisectrices de $r : 2x - y - 5 = 0$ y $s : x - 2y + 4 = 0$:
+$$\frac{|2x - y - 5|}{\sqrt{5}} = \frac{|x - 2y + 4|}{\sqrt{5}} \implies \begin{cases} 2x - y - 5 = x - 2y + 4 \implies b_1 : x + y - 9 = 0 \\ 2x - y - 5 = -(x - 2y + 4) \implies b_2 : 3x - 3y - 1 = 0 \end{cases}$$
+\end{ejemplo}
+
+\subsection{Mediatriz de un segmento}
+Es la recta perpendicular al segmento $AB$ por su punto medio:
+\begin{cajadestacada}
+$$d(X, A) = d(X, B) \iff (x - a_1)^2 + (y - a_2)^2 = (x - b_1)^2 + (y - b_2)^2$$
+\end{cajadestacada}
+
+\begin{ejemplo}{12.287 y 12.288}
+Mediatriz de $A(-2, 3)$ y $B(4, -1)$:
+$$(x + 2)^2 + (y - 3)^2 = (x - 4)^2 + (y + 1)^2$$
+$$4x + 4 - 6y + 9 = -8x + 16 + 2y + 1 \iff 12x - 8y - 4 = 0 \iff 3x - 2y - 1 = 0$$
+\end{ejemplo}
+
+\subsection{Simétrico de un punto respecto de una recta}
+Dado $A$ y una recta $r$, se halla la proyección ortogonal $A_r = p \cap r$ (con $p \perp r$ por $A$) y el simétrico es $A' = A + 2\vec{AA_r}$.
+
+\begin{ejemplo}{12.289}
+Simétrico de $P(1, 3)$ respecto a $r : y = 2x - 1 \iff 2x - y - 1 = 0$:
+\begin{itemize}
+  \item Perpendicular $p : x = 1 - 2t, y = 3 + t$.
+  \item Corte $P_r$: $2(1 - 2t) - (3 + t) - 1 = 0 \implies -5t - 2 = 0 \implies t = -2/5 \implies P_r = (9/5, 13/5)$.
+  \item Simétrico: $P' = P + 2\vec{PP_r} = (1, 3) + 2(4/5, -2/5) = \left(\frac{13}{5}, \frac{11}{5}\right)$.
+\end{itemize}
+\end{ejemplo}
+
+\subsection{Área de un triángulo}
+Para un triángulo de vértices $A, B, C$:
+\begin{cajadestacada}
+$$\text{Área} = \frac{1}{2} \cdot \text{base} \cdot \text{altura} = \frac{1}{2} \cdot d(B, C) \cdot d(A, r_{BC})$$
+\end{cajadestacada}
+
+\begin{ejemplo}{12.290}
+Calcula el área del triángulo de vértices $A(-2, 3), B(1, -1), C(2, 4)$:
+\begin{itemize}
+  \item $\vec{BC} = (1, 5) \implies \text{Base } d(B, C) = \sqrt{1^2 + 5^2} = \sqrt{26}$.
+  \item Recta $r_{BC} : \frac{x-1}{1} = \frac{y+1}{5} \implies 5x - y - 6 = 0$.
+  \item Altura $h = d(A, r_{BC}) = \frac{|5(-2) - 1(3) - 6|}{\sqrt{5^2 + (-1)^2}} = \frac{19}{\sqrt{26}}$.
+  \item $\text{Área} = \frac{1}{2} \sqrt{26} \cdot \frac{19}{\sqrt{26}} = \frac{19}{2} = 9,5\text{ u}^2$.
+\end{itemize}
+\end{ejemplo}
+
+\section{Ejercicios propuestos}
+\begin{enumerate}[label=\textbf{\arabic*.}, leftmargin=*]
+  \item Halla las coordenadas del punto medio de los siguientes pares:
+  \begin{enumerate}[label=\alph*)]
+    \item $A(3, -3), B(1, 9)$ \solucion{$(2, 3)$}
+    \item $C(0, -5), D(4, 1)$ \solucion{$(2, -2)$}
+    \item $E(-2, -7), F(8, -3)$ \solucion{$(3, -5)$}
+  \end{enumerate}
+
+  \item Encuentra las coordenadas de los puntos que dividen en tres partes iguales al segmento de extremos $A(-5, -2)$ y $B(4, 1)$. \solucion{$(-2, -1), \quad (1, 0)$}
+
+  \item Calcula las coordenadas de los puntos que dividen en cinco partes iguales al segmento de extremos $A(-9, 8)$ y $B(1, -12)$. \solucion{$(-7, 4), \quad (-5, 0), \quad (-3, -4), \quad (-1, -8)$}
+
+  \item Los vértices de un triángulo son $A(-7, 8), B(-10, 4)$ y $C(-4, 4)$. Dibuja el triángulo $ABC$ y su simétrico $A'B'C'$ respecto del punto $P(-2, 1)$. Escribe las coordenadas de $A', B'$ y $C'$. \solucion{$A'(3, -6), \quad B'(6, -2), \quad C'(0, -2)$}
+
+  \item Comprueba si los puntos $A(-3, 2)$ y $B(5, -1)$ están en las rectas:
+  \begin{enumerate}[label=\alph*)]
+    \item $\begin{cases} x = 3 - 2t \\ y = 3 + 4t \end{cases}$ \solucion{$A$ no; $B$ sí}
+    \item $\frac{x+4}{3} = \frac{y+7}{2}$ \solucion{$A$ no; $B$ sí}
+  \end{enumerate}
+
+  \item Halla el valor de $k$ para que la recta $x + ky - 7 = 0$ contenga al punto $A(5, -2)$. \solucion{$k = -1$}
+
+  \item Escribe la ecuación explícita de la recta que pasa por el punto $P(-2, 5)$ y tiene como vector director $\vec{v} = (-3, -2)$. \solucion{$y = \frac{2}{3}x + \frac{19}{3}$}
+
+  \item Escribe la ecuación general de la recta que pasa por los puntos:
+  \begin{enumerate}[label=\alph*)]
+    \item $A(2, -3)$ y $B(-1, 5)$ \solucion{$8x + 3y - 7 = 0$}
+    \item $C(0, 7)$ y $D(2, -1)$ \solucion{$8x + 2y - 14 = 0 \iff 4x + y - 7 = 0$}
+    \item $E(5, 0)$ y $F(-3, -4)$ \solucion{$-4x + 8y + 20 = 0 \iff x - 2y - 5 = 0$}
+  \end{enumerate}
+
+  \item Da la ecuación de la recta que pasa por el punto $(3, -5)$ y es paralela a la recta:
+  \begin{enumerate}[label=\alph*)]
+    \item $\begin{cases} x = -5 + t \\ y = 2 - 3t \end{cases}$ \solucion{$\begin{cases} x = 3 + t \\ y = -5 - 3t \end{cases}$}
+    \item $4x - 2y + 5 = 0$ \solucion{$4x - 2y - 22 = 0 \iff 2x - y - 11 = 0$}
+    \item $\frac{x+2}{4} = \frac{y-1}{-7}$ \solucion{$\frac{x-3}{4} = \frac{y+5}{-7}$}
+    \item $y = -2x + 4$ \solucion{$y = -2x + 1$}
+    \item $2x + 7 = 0$ \solucion{$2x - 6 = 0 \iff x = 3$}
+    \item $4y - 2 = 0$ \solucion{$4y + 20 = 0 \iff y = -5$}
+  \end{enumerate}
+
+  \item Da la ecuación de la recta que pasa por el punto $(-2, 3)$ y es perpendicular a la recta:
+  \begin{enumerate}[label=\alph*)]
+    \item $\begin{cases} x = 4 \\ y = 6 - t \end{cases}$ \solucion{$\begin{cases} x = -2 + t \\ y = 3 \end{cases}$}
+    \item $-x + 9y + 2 = 0$ \solucion{$9x + y + 15 = 0$}
+    \item $\frac{x-7}{-2} = \frac{y+1}{5}$ \solucion{$\frac{x+2}{5} = \frac{y-3}{2}$}
+    \item $y = 2x - 4$ \solucion{$y = -\frac{1}{2}x + 2$}
+    \item $x + 5 = 0$ \solucion{$y - 3 = 0$}
+    \item $y = 0$ \solucion{$x + 2 = 0$}
+  \end{enumerate}
+
+  \item Calcula los puntos de corte, si es posible, de las parejas de rectas:
+  \begin{enumerate}[label=\alph*)]
+    \item $r : 2x - y + 8 = 0, \quad s : \begin{cases} x = 2 + 3t \\ y = 7 + t \end{cases}$ \solucion{$(-1, 6)$}
+    \item $r : y = \frac{6x+3}{2}, \quad s : \begin{cases} x = 1 + t \\ y = \frac{3}{2} + 3t \end{cases}$ \solucion{$r \parallel s$ (paralelas disjuntas)}
+  \end{enumerate}
+
+  \item Averigua la posición relativa de las rectas $r$ y $s$. Encuentra el punto de intersección cuando sean secantes:
+  \begin{enumerate}[label=\alph*)]
+    \item $r : 3x + y - 1 = 0, \quad s : 2x - 4y + 18 = 0$ \solucion{$r \text{ secante a } s; \quad r \cap s = (-1, 4)$}
+    \item $r : 4x - 2y + 6 = 0, \quad s : -6x + 3y + 12 = 0$ \solucion{$r \parallel s$}
+    \item $r : \begin{cases} x = -1 + 4t \\ y = 3 - 2t \end{cases}, \quad s : x + 2y - 7 = 0$ \solucion{$r \parallel s$}
+    \item $r : y = \frac{-5x+1}{-2}, \quad s : \frac{x+3}{2} = \frac{y-7}{-5}$ \solucion{$r \text{ secante a } s; \quad r \cap s = (0, -1/2)$}
+    \item $r$ pasa por $(-3, 4)$ y $(8, -1)$; $s : x - 2y + 15 = 0$ \solucion{$r \text{ secante a } s; \quad r \cap s = \left(-\frac{107}{21}, \frac{104}{21}\right)$}
+    \item $r$ pasa por $(-1, 4)$ y $(2, -5)$; $s : \frac{x+2}{-1} = \frac{7-y}{-3}$ \solucion{$r = s$ (coincidentes)}
+  \end{enumerate}
+
+  \item ¿Es isósceles el triángulo de vértices $A(-4, 3), B(3, 10)$ y $C(8, -2)$? \solucion{Sí ($|\vec{AB}| = |\vec{BC}| = \sqrt{98}$)}
+
+  \item Se consideran los puntos $A(0, 1), B(4, 9)$ y $C(-4, k)$:
+  \begin{enumerate}[label=\alph*)]
+    \item Halla $P$ para que divida al segmento $AB$ en dos partes tales que $\vec{AP} = \frac{1}{3}\vec{PB}$. \solucion{$P(1, 3)$}
+    \item Determina $k$ para que el punto $C$ sea el simétrico de $B$ respecto de $A$. \solucion{$k = -7$}
+  \end{enumerate}
+
+  \item Sean $A(3, 4)$ y $B(-5, 2)$:
+  \begin{enumerate}[label=\alph*)]
+    \item El punto medio del segmento $AB$. \solucion{$(-1, 3)$}
+    \item La ecuación explícita de la recta $r$ que pasa por $A$ y $B$. \solucion{$y = \frac{1}{4}x + \frac{13}{4}$}
+    \item La recta $s$ que pasa por el origen y es paralela a $r$. \solucion{$y = \frac{1}{4}x$}
+    \item La recta $t$ que pasa por el punto medio de $AB$ y es perpendicular a $r$. \solucion{$y = -4x - 1$}
+  \end{enumerate}
+
+  \item Halla $k$ para que la recta $\frac{x+1}{k} = \frac{y-2}{3}$ sea paralela a $\begin{cases} x = 3 - \lambda \\ y = 2 + 5\lambda \end{cases}$. \solucion{$k = -\frac{3}{5}$}
+
+  \item Halla $m$ para que $r : y = mx + 6$ y $s : 8x - 5y + 1 = 0$ sean ortogonales. \solucion{$m = -\frac{5}{8}$}
+
+  \item Halla el ángulo que forman los siguientes pares de rectas:
+  \begin{enumerate}[label=\alph*)]
+    \item $r : y = \frac{-6x-4}{3}, \quad s : -4x + 2y - 1 = 0$ \solucion{$53^\circ 7'$}
+    \item $r : \begin{cases} x = t \\ y = 3 + t \end{cases}, \quad s : 2x + 2y - 1 = 0$ \solucion{$90^\circ$}
+  \end{enumerate}
+
+  \item Halla $m$ para que $y = mx - 1$ forme un ángulo de $45^\circ$ con $\frac{x+2}{-3} = \frac{y-3}{6}$. \solucion{$m = 3; \quad m = -\frac{1}{3}$}
+
+  \item Halla la distancia del punto $P(4, -2)$ a la recta $r : \frac{x-1}{3} = \frac{y-2}{6}$. \solucion{$2\sqrt{5}$}
+
+  \item Halla la distancia del origen de coordenadas a la recta que pasa por $(-3, 6)$ y es paralela a $\frac{x-1}{-6} = \frac{y-2}{8}$. \solucion{$\frac{6}{5}$}
+
+  \item Las rectas que contienen los lados de un triángulo son $x+y-5=0$, $6x+5y-24=0$ y $2x+y-8=0$. Calcula sus vértices y su área. \solucion{Vértices: $(-1, 6), (3, 2), (4, 0); \quad \text{Área} = 2$}
+
+  \item Halla la distancia entre los siguientes pares de rectas:
+  \begin{enumerate}[label=\alph*)]
+    \item $r : \frac{x+3}{2} = \frac{y-1}{6}, \quad s : y = 2x - 3$ \solucion{$0$ (secantes)}
+    \item $r : \begin{cases} x = -1 + 2\lambda \\ y = 3 + \lambda \end{cases}, \quad s : -x + 2y + 5 = 0$ \solucion{$\frac{12\sqrt{5}}{5}$}
+  \end{enumerate}
+
+  \item Halla el valor de $a$ para que la distancia del punto $P(3, a)$ a la recta $r : 12x + 5y - 19 = 0$ sea de 4 unidades. \solucion{$a = 7; \quad a = -\frac{69}{5}$}
+
+  \item Halla el valor de $b$ para que la recta $r : \frac{x+1}{b} = \frac{y+3}{3}$ y el punto $P(-4, 1)$ disten 5 unidades. \solucion{$b = 4$}
+
+  \item Determina $a$ para que $r : \begin{cases} x = 4 + 3\lambda \\ y = -1 + a\lambda \end{cases}$ y $s : 4x - 3ay + 6 = 0$ sean paralelas y halla, en ese caso, la distancia que las separa. \solucion{$a = 2 \implies d = \frac{14}{\sqrt{13}}; \quad a = -2 \implies d = \frac{8}{\sqrt{13}}$}
+
+  \item Calcula $k$ para que $r : y = 2x + 1$ y $s : 3x + ky + 3 = 0$ sean perpendiculares. \solucion{$k = 6$}
+
+  \item Calcula $k$ para que $r : 2x + 3y + 5 = 0$ y $s : \begin{cases} x = -6\lambda + k \\ y = 4\lambda + 2 \end{cases}$ sean coincidentes. \solucion{$k = -\frac{11}{2}$}
+
+  \item Encuentra la ecuación de una recta paralela a $r : \frac{x+1}{-3} = \frac{y-5}{4}$ y que se halle a 8 unidades de distancia de ella. \solucion{$4x + 3y + 29 = 0; \quad 4x + 3y - 51 = 0$}
+
+  \item La recta que pasa por $(2, 3)$ y es paralela a $\frac{x-6}{4} = \frac{y+3}{-6}$ forma un triángulo con los ejes cartesianos. Calcula su área. \solucion{$12$}
+
+  \item Dadas $r : 5x - 2y - 12 = 0$, $s : x + 6y + 4 = 0$ y $t : -2x + y + 1 = 0$, halla la recta que pasa por el punto de intersección de $r$ y $s$ y es paralela a $t$. \solucion{$y = 2x - 5$}
+
+  \item Dados los puntos $A(-2, 5), B(6, 7)$ y $C(3, -1)$:
+  \begin{enumerate}[label=\alph*)]
+    \item Escribe la ecuación general de la recta que pasa por $A$ y $B$. \solucion{$x - 4y + 22 = 0$}
+    \item Calcula la distancia del punto $C$ a la recta $AB$. \solucion{$\frac{29\sqrt{17}}{17}$}
+    \item Halla el área del triángulo $ABC$. \solucion{$29$}
+    \item Escribe la ecuación de la mediatriz del segmento $AB$. \solucion{$4x + y - 14 = 0$}
+    \item Calcula el ángulo que forma la mediatriz con el eje de abscisas. \solucion{$75^\circ 57' 49,52''$}
+  \end{enumerate}
+
+  \item Halla las ecuaciones de las bisectrices que determinan las rectas $r : 3x + 2y - 6 = 0$ y $s : 2x + 3y + 6 = 0$. \solucion{$x - y - 12 = 0; \quad x + y = 0$}
+
+  \item Dadas las rectas $r : 4x - 3y - 9 = 0$ y $s : \begin{cases} x = 7 - 4t \\ y = 4 - 3t \end{cases}$:
+  \begin{enumerate}[label=\alph*)]
+    \item Escribe las ecuaciones de las bisectrices de $r$ y $s$. \solucion{$x + y - 4 = 0; \quad x - y - 2 = 0$}
+    \item ¿Qué ángulo forman las rectas bisectrices? \solucion{$90^\circ$}
+  \end{enumerate}
+
+  \item Dada la recta $r : 4x - 3y - 6 = 0$ y el punto $P(3, -1)$:
+  \begin{enumerate}[label=\alph*)]
+    \item Encuentra las dos rectas paralelas a $r$ que disten 2 unidades de $P$. \solucion{$4x - 3y - 25 = 0; \quad 4x - 3y - 5 = 0$}
+    \item Calcula la distancia entre las dos rectas obtenidas. \solucion{$4$}
+  \end{enumerate}
+
+  \item Encuentra las rectas perpendiculares a $r : 6x + 8y - 1 = 0$ que disten 5 unidades del punto $P(1, -2)$. \solucion{$4x - 3y + 15 = 0; \quad 4x - 3y - 35 = 0$}
+
+  \item Sean $A, B, C$ y $D$ los puntos de corte de las rectas $r : x - 2y + 2 = 0$ y $s : 2x - y - 2 = 0$ con los ejes. Demuestra que $ABCD$ es un trapecio isósceles y halla su área. \solucion{$\text{Área} = 4,5$}
+
+  \item Un vértice de un cuadrado es $A(3, 11)$ y una diagonal está sobre $r : x - 2y + 4 = 0$. Encuentra los otros tres vértices. \solucion{$B(12, 8); \quad C(9, -1); \quad D(0, 2)$}
+
+  \item Dada la recta $r : \begin{cases} x = 8 + 4\lambda \\ y = -7 - 3\lambda \end{cases}$ y el punto $P(-1, 6)$:
+  \begin{enumerate}[label=\alph*)]
+    \item Obtén la ecuación general de $r$. Escribe la ecuación de la recta $s$ paralela a $r$ por $P$. \solucion{$r : 3x + 4y + 4 = 0; \quad s : 3x + 4y - 21 = 0$}
+    \item Calcula la distancia de $P$ a $r$. Obtén los dos puntos de $s$ que están a la misma distancia de $r$ que de $P$. \solucion{$d = 5; \quad Q(3, 3), \ R(-5, 9)$}
+  \end{enumerate}
+
+  \item Obtén la ecuación general de las rectas $r$ que pasan por $P(5, 4)$ y forman un ángulo de $45^\circ$ con $s : 3x - y - 5 = 0$. \solucion{$2x + y - 14 = 0; \quad -x + 2y - 3 = 0$}
+
+  \item Del paralelogramo $ABCD$ se conocen tres vértices: $A(2, 3), B(-6, -1)$ y $C(-3, -2)$.
+  \begin{enumerate}[label=\alph*)]
+    \item Obtén las coordenadas del vértice $D$. \solucion{$D(5, 2)$}
+    \item Obtén la ecuación general de la recta que pasa por $A$ y $B$. \solucion{$x - 2y + 4 = 0$}
+    \item Comprueba que el área del paralelogramo es 20.
+    \item Calcula los ángulos del paralelogramo $ABCD$ y exprésalos en radianes. \solucion{$\frac{\pi}{4}; \quad \frac{3\pi}{4}$}
+  \end{enumerate}
+
+  \item Halla el área del triángulo de vértices $A(-3, 8), B(-3, 2), C(5, 2)$. \solucion{$24$}
+
+  \item Halla las ecuaciones de las rectas que distan 10 unidades de $r : y = 3x - 2$. \solucion{$3x - y + 8 = 0; \quad 3x - y - 12 = 0$}
+
+  \item Halla la ecuación de las rectas que pasan por el origen y forman un ángulo de $60^\circ$ con $r : y = x + 3$. \solucion{$y = \frac{1-\sqrt{3}}{1+\sqrt{3}}x; \quad y = \frac{1+\sqrt{3}}{1-\sqrt{3}}x$}
+
+  \item Un rombo $ABCD$ tiene el vértice $A$ en el eje $OX$. Otros dos vértices opuestos son $B(6, 0)$ y $D(2, -2)$. Halla $A$ y $C$. \solucion{$A\left(\frac{7}{2}, 0\right); \quad C\left(\frac{9}{2}, -2\right)$}
+
+  \item Dada la recta $4x + 3y - 6 = 0$, escribe la ecuación de la recta perpendicular a ella en el punto de corte con el eje de ordenadas. \solucion{$\frac{x}{4} = \frac{y-2}{3}$}
+
+  \item Calcula la mediatriz del segmento de extremos $P(0, 1)$ y $Q(4, -3)$. \solucion{$x - y - 3 = 0$}
+
+  \item Halla el punto simétrico de $P(1, 1)$ respecto a la recta $x - 2y - 4 = 0$. \solucion{$P'(3, -3)$}
+
+  \item El lado desigual del triángulo isósceles $ABC$ tiene extremos $A(1, -2)$ y $B(4, 3)$. El vértice $C$ está en la recta $3x - y + 8 = 0$. Halla sus coordenadas. \solucion{$C\left(-\frac{5}{3}, 3\right)$}
+
+  \item Encuentra los puntos de la recta $x - 2y - 6 = 0$ que equidistan de los ejes de coordenadas. \solucion{$(-6, -6); \quad (2, -2)$}
+
+  \item Halla los puntos del eje $OX$ que equidistan de las rectas $4x + 3y + 6 = 0$ y $3x + 4y - 9 = 0$. \solucion{$(-15, 0); \quad \left(\frac{3}{7}, 0\right)$}
+
+  \item La recta $2x + y - 4 = 0$ es la mediatriz de un segmento que tiene un extremo en $(0, 0)$. Halla las coordenadas del otro extremo. \solucion{$\left(\frac{16}{5}, \frac{8}{5}\right)$}
+\end{enumerate}

@@ -1,0 +1,23 @@
+                                                        7
+                                                 TEMA
+                                            I
+                                            M
+                                         TE
+                                       MA
+             LÍMITES DE FUNCIONES
+Índi e
+         1   Introdu ión . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 106
+         2   Límites en un punto . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 106
+         3   Límites en innito . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 112
+         4   Expresiones determinadas e indeterminadas . . . . . . . . . . . . . . . . . . . . 114
+             1       Determina iones . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 114
+             2       Indetermina iones . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 117
+         5   Cál ulo del límite de algunas fun iones . . . . . . . . . . . . . . . . . . . . . . 117
+             1       Límites en menos innito . . . . . . . . . . . . . . . . . . . . . . . . . 117
+             2       Límites de fun iones polinómi as . . . . . . . . . . . . . . . . . . . . . 118
+             3       Límites de o ientes de polinomios . . . . . . . . . . . . . . . . . . . . 120
+             4       Límites de fun iones on radi ales . . . . . . . . . . . . . . . . . . . . . 123
+             5       Límites de fun iones poten ialesexponen iales . . . . . . . . . . . . . 125
+         6   Deni ión formal de límite . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 126
+         7   Ejer i ios propuestos . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 127
+

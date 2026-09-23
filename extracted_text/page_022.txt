@@ -1,0 +1,61 @@
+   Tema 2: ÁLGEBRA           E ua iones                                                         22
+
+
+
+        Ejemplo 2.35
+
+                                                   
+          xe2x = 2x   =⇒ xe2x − 2x = 0 =⇒ x e2x − 2 = 0 =⇒
+              
+              
+               x= 0
+          =⇒      2x          2x           2x                        ln 2
+              
+               e − 2 = 0 =⇒ e = 2 =⇒ ln e = ln 2 =⇒ 2x = ln 2 =⇒ x = 2
+
+
+                                       (Trata de que x esté siempre dentro de exa tamente la misma
+          2x +2x+1 = 12
+                                       expresión e iguala a otra variable)
+
+                              2x = y
+          2x + 2x · 2 = 12     =⇒         y + 2y = 12 =⇒ 3y = 12 =⇒ y = 4
+
+          Finalmente desha emos el ambio para hallar la variable original:
+
+          2x = y =⇒ 2x = 4 =⇒ x = 2
+         hapuza
+                                                 ◭
+
+
+2 5     Logarítmicas
+   Si es simple, utiliza la deni ión. Comprueba siempre si puedes ponerla en la forma
+F1 (x) · · · Fn (x) = 0. También puedes tratar de poner todo dentro de un solo logaritmo a ambos
+lados de la e ua ión para eliminar logaritmos después. Comprueba en la e ua ión ini ial si
+la solu ión obtenida ha e los argumentos de los logaritmos positivos.
+
+        Ejemplo 2.36
+
+
+
+          log x = 4 =⇒ x = 104 = 10000 ( orre ta, 104 > 0)
+
+          ln x = 4 =⇒ x = e4 ( ore ta, e4 > 0)
+                             def.
+          log3 (x − 2) = −1 =⇒ x − 2 = 3−1 =⇒ x − 2 = 13 =⇒
+
+                             7
+          =⇒ x = 13 + 2 =      ( orre ta, 73 − 2 > 0)
+                             3                                            
+                                                                           ln x = 0 =⇒ x = e0 = 1
+          2x ln x = 4 ln x =⇒ 2x ln x−4 ln x = 0 =⇒ ln x(2x−4) = 0 =⇒
+                                                                           2x − 4 = 0 =⇒ x = 2
+          (ambas válidas)
+          2 log x − log(10 − 3x) = 0 =⇒ log x2 − log(10 − 3x) = 0 =⇒ log x2 = log(10 − 3x) =⇒
+                                                            (
+                                                                x=2
+          =⇒ x2 = 10 − 3x =⇒ x2 + 3x − 10 = 0 =⇒ x =
+                                                                x = −5 (No)
+         hapuza
+                                                 ◭
+

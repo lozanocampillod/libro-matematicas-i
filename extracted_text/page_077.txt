@@ -1,0 +1,62 @@
+Tema 5: NÚMEROS COMPLEJOS                                 Opera iones on omplejos en forma polar              77
+
+
+
+    Ejemplo 5.93
+
+   Cal ula las raí es úbi as del omplejo z = 890◦ .
+Solu ión:
+
+   z = 890◦ = 890◦ +k·360◦ .
+   √          p
+   3
+       890◦ = 3 890◦ +k·360◦ = rβ =⇒ (rβ )3 = 890◦ +k·360◦ =⇒ [r 3 ] 3β = 890◦ +k·360◦ =⇒
+
+                                                                 √                             
+                                                           r =
+                                                                  3
+                                                                    8=2                         
+             r3 = 8
+   =⇒                                                    =⇒         ◦         ◦                   =⇒
+             3β = 90◦ + k · 360◦                             β = 90 + k · 360 = 30◦ + k · 120◦ 
+                                                                       3
+             
+              230 +0·120 = 230
+                 ◦       ◦      ◦
+     √
+     3
+   =⇒ 890◦ =   230◦ +1·120◦ = 2150◦
+             
+              2 ◦
+                30 +2·120◦ = 2270◦
+
+
+   La siguiente raíz sería 230◦ +3·120◦ = 230◦ +360◦ = 230◦ , que ya está dada.
+                              890◦
+
+
+
+
+                                                              Los ajos de las tres solu iones son los vér-
+                                                              ti es de un triángulo equilátero. No hay
+                                                              ninguna raíz real (ninguna está sobre el
+                                                              eje X)
+
+                  b                                  b
+                                                 ◦
+                                             2 30
+                      50 ◦
+                         21
+                                         2270◦
+
+
+
+
+                                     b
+
+
+
+
+     hapuza
+                                                              ◭
+

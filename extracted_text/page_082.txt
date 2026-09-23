@@ -1,0 +1,80 @@
+ Tema 5: NÚMEROS COMPLEJOS                       Ejer i ios propuestos                                                      82
+
+
+                            12
+                    2 − 2i
+14. Cal ula            √           , expresando el resultado en forma binómi a.                                 → −64
+                   1− 3i
+15. Obtén el número omplejo z que umple (1 − 4i)z = −8 − 19i y exprésalo en forma polar.
+                                                                                                         → 4 − 3i
+
+                                         √           √
+16. Dados los números omplejos z = −2 + 2 3 i , w = − 3 − i,
+      a ) Es ríbelos en forma polar.
+                     z4
+      b ) Cal ula       y expresa el resultado en forma binómi a.                                   √
+                                                                                               → −16 3 − 16i
+                     w3
+17. Si z = 2(cos 30◦ + i sen 30◦ ) y w = 3(cos 60◦ + i sen 60◦ ),
+                                                                                                        √
+      a ) Es ribe en forma binómi a el resultado de z 3 + z : w                                     →
+                                                                                                         3
+                                                                                                            3
+                                                                                                                +
+                                                                                                                    23
+                                                                                                                        3
+                                                                                                                            i
+
+      b ) Expresa en forma polar z̄ · w̄                                                                 → 6270◦
+
+
+18. Justi a que (1 + i)8 es un número real positivo.
+19. Si z = 12(cos 30◦ + i sen 30◦ ) y w = 3(cos 10◦ + i sen 10◦ ), al ula:
+      a) z · w                                                                                           → 3640◦
+
+      b) z : w                                                                                               → 420◦
+
+       ) z3                                                                                             → 172890◦
+
+
+20. Es ribe en forma polar el omplejo z = −12 + 5i y represéntalo.                                  → 13157,38◦
+
+
+21. Es ribe en forma binómi a z = 4150◦ y represéntalo                                                  √
+                                                                                                    → −2 3 + 2i
+
+
+                      √                               (z · w)6
+22. Sean z = 1 + i, w =3 − i. Cal ula el resultado de                                                        → 830◦
+                                                      (z · w)4
+                                                           √
+                                           √          1      3
+23. Dados los números omplejos z1 = −1 + 3 i, z2 = +           i y z3 = −z2 ,
+                                                      2     2
+      a ) Es ribe estos tres números en forma polar.                                    → 2120◦ , 160◦ y 1120◦
+
+      b ) Es ribe en forma binómi a el resultado de z1 4 · (z2 · z3 )3                                   √
+                                                                                                    → 8−8 3i
+
+
+24. Cal ula las tres raí es úbi as de −64. Comprueba que los ajos son los vérti es de un
+    triángulo equilátero.                                                    √         √
+                                                                      → 2 − 2 3 i 2 + 2 3 i −4  ;                   ;
+
+
+
+
+25. Resuelve la e ua ión z 4 + 625 = 0.                                           → 545◦ ; 5135◦ ; 5225◦ ; 5315◦
+
+                          √             √
+26. Resuelve la e ua ión 4 2 i + z 3 = 4 2                                              → 2345◦ ; 2105◦ ; 2225◦
+
+
+27. Expresa en forma polar las solu iones de la e ua ión:
+           √
+      a)    2z 3 − 64 = 64i                                                              → 415◦ ; 4135◦ ; 4255◦
+                √
+      b ) (1 − 3 i)z 4 + 2 = 0                                                    → 160◦ ; 1150◦ ; 1240◦ ; 1330◦
+
+       ) (2 − 3i)z 3 − 16i = 24                                                            → 230◦ ; 2150◦ ; −2i
+

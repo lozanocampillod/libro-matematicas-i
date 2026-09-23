@@ -1,0 +1,49 @@
+ Tema 6: FUNCIONES ELEMENTALES               Ejer i ios propuestos                                                          103
+
+
+
+16. Cal ula la fun ión inversa de las siguientes fun iones y ompruébalo.
+                                                                        x+1          3x + 1           3−x               2
+                                                                 → a)         , b)            ,   )            , d) x       −2
+                                                                         2             2              3x − 2
+
+                                        2x − 1                 2x + 3                                   √
+      a) f (x) = 2x − 1     b) g(x) =               ) h(x) =                         d) i(x) =              x+2
+                                          3                    3x + 1
+
+17. Aso ia ada grá a on su expresión algebrai a.              a13, b5, c8, d21, e9, f 7, g10, h18, i11, j12, k6,
+                                                               l14, m15, n19, 2, o16, p1, q20, r17, s3, t4
+
+
+                                   1
+      a) y = 2 − x2         b) y =   −1             ) y = 2x − 1                     d) y = − tg x
+                                   x
+      e) y = log2 (x + 1)   f) y = 2x−1            g) y = 1 + log2 x                 h) y = 1 + cos x
+               1                                         √
+      i) y =       +1       j) y = x2 − 2          k) y = x − 1                      l) y = −0,25x2
+             x−2
+              −1                                                                                       √
+      m) y =                n) y = ln x            ñ) y = −2x + 1                    o) y = − −x
+             x+1
+                                                             √
+      p) y = (x + 2)2       q) y = sen (x + π)     r) y = − x + 1                    s) y = −4x2
+             √
+      t) y = x + 3
+                                             II
+                                                               III
+                I
+                                                                                                  IV
+
+
+
+
+            V
+                                                                                                            VII
+
+                                                   VI
+
+
+
+
+          VIII                                      IX                                                X
+

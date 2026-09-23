@@ -1,0 +1,47 @@
+  Tema 7: LÍMITES DE FUNCIONES                    Límites en un punto                           108
+
+
+
+
+       Ejemplo 7.131
+
+
+
+
+            f (−3) =6 ∃         f (−2) = 2                 f (−1) = −3        f (0) = 0
+              lı́m f (x) =6 ∃    lı́m f (x) = −2             lı́m f (x) = ∞    lı́m f (x) = 0
+            x→−3−               x→−2−                      x→−1−              x→0−
+             lı́m f (x) = −3     lı́m f (x) = −2             lı́m f (x) = ∞    lı́m f (x) = 0
+            x→−3+               x→−2+                      x→−1+              x→0+
+
+                                 lı́m f (x) = −2            lı́m f (x) = ∞    lı́m f (x) = 0
+                                x→−2                       x→−1               x→0
+
+
+
+            f (1) =6 ∃          f (2) = 0                  f (3) = −1
+             lı́m f (x) = −∞     lı́m f (x) = −2            lı́m f (x) = −1
+            x→1−                x→2−                       x→3−
+
+             lı́m f (x) = ∞      lı́m f (x) = 1             lı́m f (x) =6 ∃
+            x→1+                x→2+                       x→3+
+
+            lı́m f (x) =6 ∃     lı́m f (x) =6 ∃
+            x→1                 x→2
+
+
+          hapuza
+                                                     ◭
+
+  Conviene, antes de ontinuar, resaltar:
+Observa ión 21.
+    lı́m f (x) es independiente de f (a). En su deni ión sólo intervienen las ab isas y sus
+    x→a
+    imágenes en sus alrededores, sin in luir x = a.
+
+    Las fun iones on las que estudiaremos se obtienen ombinando, mediante suma, resta,
+    produ to, división y omposi ión, las fun iones elementales des ritas en el tema anterior.
+    Todas son ontinuas en su dominio, lo que impli a que, si existe f (a), y f (x) no ambia
+    de deni ión en un entorno de x = a, enton es lı́m f (x) = f (a)
+                                                            x→a
+

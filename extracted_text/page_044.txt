@@ -1,0 +1,67 @@
+   Tema 3: RAZONES TRIGONOMÉTRICAS                  Razones trigonométri as                                   44
+
+
+
+
+                                            b               b
+                                                                Pα = (cos α, sen α)
+
+                                                1
+                       sen α                        α
+                                                        b
+
+
+
+                                                                          cos α
+
+
+
+
+    Una vez onstruido el ángulo, la semirre ta girada orta a la ir unferen ia de radio 1 en
+un punto Pα . Sus oordenadas (las proye iones sobre los ejes) son, en su orden, el
+ oseno y el seno del ángulo. Si el ángulo se sitúa en el primer uadrante, es evidente que
+esta deni ión oin ide on la vista en los triángulos; pero, además, nos permite en ontrar las
+razones de ualquier ángulo.
+
+Pin ha aquí para eje utar una anima ión on la deni ión de las razones trigonométri as en
+la ir unferen ia unidad.
+
+        Ejemplo 3.57
+
+
+
+             P90◦ = (0, 1)                P180◦ = (−1, 0)                             P270◦ = (0, −1)
+                   b
+
+
+
+
+                                    b
+
+
+
+
+                                                                                             b
+                                                                                
+                    ◦                         ◦                                           ◦
+           sen 90 = 1                  sen 180 = 0                              sen 270 = −1
+             cos 90◦ = 0                 cos 180◦ = −1                               cos 270◦ = 0
+           
+                                       
+                                                                                 
+                                                                                  
+             6 ∃ tg 90◦                  tg 180◦ = 0                                6 ∃ tg 270◦
+
+         hapuza
+                                                ◭
+
+Observa ión 4. Las razones trigonométri as de ángulos oin identes son iguales (el punto que
+dene sobre la ir unferen ia es el mismo). Será su iente ontrolar las de los ángulos de la
+primera vuelta, pues ualquiera que no sea de ella lo podemos redu ir.
+
+        Ejemplo 3.58
+                                                                         √
+       sen 630◦ = sen 270◦ = −1;        tg (−300◦ ) = tg 60◦ =               3;       cos 360◦ = cos 0◦ = 1
+         hapuza
+                                                ◭
+

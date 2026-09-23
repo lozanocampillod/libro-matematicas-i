@@ -1,0 +1,73 @@
+   Tema 13: LUGARES GEOMÉTRICOS                              La elipse                                             247
+
+
+
+algo ara, en asos, de al anzar (hay que elevar al uadrado dos ve es hasta quitar las raí es uadradas,
+ha er el uadrado de un trinomio, et .). Es por ello que sólo vamos a estudiar las e ua iones de elipses
+ on eje mayor horizontal o verti al, que tienen una e ua ión redu ida.
+
+
+3 1      Ecuación reducida de la elipse centrada en el origen
+3 1 1      Con eje mayor horizontal
+
+                                                                                            B
+   Si C(0, 0) y la elipse es horizontal (el eje
+   mayor es horizontal), enton es                                      P
+                                                                                                       a
+                                                                                        b
+          A(a, 0), A′ (−a, 0)                                 A′                                               A
+                                                                               a
+          B(0, b), B (0, −b)
+                     ′                                                     ′                C      c
+                                                                      F                                    F
+          F (c, 0), F (−c, 0)
+                     ′
+
+
+          P (x, y)
+                                                                                            B′
+
+
+
+
+   La e ua ión que nos queda al apli ar la deni ión a un punto P (x, y) de la elipse e es
+
+                                 d(P, F ) + d(P, F ′ ) = 2a
+      p                      p
+       (x − c)2 + (y − 0)2 + (x + c)2 + (y − 0)2 = 2a
+                p                    p
+                   (x − c)2 + y 2 + (x + c)2 + y 2 = 2a
+                               p                  2          p            2
+                                    (x − c)2 + y 2     = 2a − (x + c)2 + y 2
+                                                                  p
+                                       (x − c)2 + y 2 = 4a2 − 4a (x + c)2 + y 2 + (x + c)2 + y 2
+                                                                  p
+                                 x2 − 2cx + c2 + y✓✓2 = 4a2 − 4a (x + c)2 + y 2 + x2 + 2cx + c2 + y✓
+                                                                                                   ✓2
+                                    p
+                                 ✁a (x + c)2 + y 2       4a2 + 4✁cx
+                                                       = ✁
+                                 4
+                                          ✁4                 ✁4
+                              p                   2             2
+                               a (x + c)2 + y 2        = a2 + cx
+                                                     
+                           a2 x2 + 2cx + c2 + y 2 = a4 + 2a2 cx + c2 x2
+                                  2✘                             2✘
+                              2a✘
+                      a2 x2 + ✘                               2a✘
+                                   cx + a2 c2 + a2 y 2 = a4 + ✘   cx + c2 x2
+                                a2 x2 − c2 x2 + a2 y 2 = a4 − a2 c2
+                                (a2 − c2 )x2 + a2 y 2 = a2 (a2 − c2 )              ←− [a2 − c2 = b2 ]
+
+                                       b2 x2        a2 y 2        a2✟
+                                                                  ✟  b2
+                                                +             =     ✟
+                                       a2 b   2
+                                                    a2 b 2        ✟
+                                                                  a2 b 2
+
+                                                      x2   y2
+                                               e:        +    =1
+                                                      a2   b2
+

@@ -1,0 +1,60 @@
+    Tema 6: FUNCIONES ELEMENTALES                       Fun iones definidas a trozos                     97
+
+
+
+7      Funciones definidas a trozos
+    Se les llama así a aquellas fun iones que tienen distinta expresión algebrai a en varios inter-
+valos (trozos) o puntos de su dominio. La grá a, por tanto, habrá que onstruirla (independien-
+temente) trozo a trozo.
+         Ejemplo 6.119
+
+
+
+
+                                                                   a) 6 ∃ f (0)
+                   (
+                       log x     si 0 < x < 2                      b) f (1) = log 1 = 0 ←− (0 < 1 < 2)
+         f (x) =
+                       3−x       si x ≥ 2                           ) f (2) = 3 − 2 = 1 ←− ←− (2 ≥ 2)
+                                                                   d) f (3) = 3 − 3 = 0 ←− (3 ≥ 2)
+
+          hapuza
+                                                         ◭
+
+
+
+     x     log x            x 3−x
+    ◦0     6∃              •2 1
+                                                −→
+     1     0                3 0
+                                 .. ..
+    ◦2     0,3                    . .
+
+         Ejemplo 6.120
+
+
+
+
+               (                                          a) |−3| = −(−3) = 3 ←− (−3 ≤ 0)
+                −x si x ≤ 0
+         |x| =                                            b) |0| = −0 = 0 ←− (0 ≤ 0)
+                x  si x > 0
+                                                             ) |1| = 1 ←− (1 > 0)
+
+          hapuza
+                                                         ◭
+
+
+      x −x                 x x
+       .. ..              ◦0 0
+        . .                                −→
+    −1 1                   1 1
+                               .. ..
+    •0 0                        . .
+
+
+                                                (
+                                                    −f (x) si f (x) ≤ 0
+Observa ión 18. En general, |f (x)| =
+                                                    f (x)  si f (x) > 0
+

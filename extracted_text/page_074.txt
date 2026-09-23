@@ -1,0 +1,74 @@
+    Tema 5: NÚMEROS COMPLEJOS                  Paso de forma binómi a a polar                      74
+
+
+
+6       Paso de forma binómica a polar
+                                         Por el
+                                             √ ontrario, si queremos saber la expresión de, por ejemplo,
+                                         z = 3 − i en forma polar, se extrae de la grá a:
+                                                      q√           √
+                                              |z| =    ( 3)2 + 12 = 3 + 1 = 2 (Pitágoras)
+                               √
+                                3                         sen α   2 sen α   −1              −1
+                                              tg α =            =         = √ =⇒ α = arc tg √ = 330◦
+                      α   b
+                                                          cos α   2 cos α    3               3
+
+                                         (elegimos 330◦ en el uadrante IV, on seno negativo y oseno
+                                b
+
+
+
+
+                                         positivo)
+                               √
+ (cos α, sen α)               ( 3, −1)   Por tanto, z = 2330◦
+
+    En general, enton es, ualquier omplejo en forma binómi a es
+                                                   p             
+                                    z = a + bi =        a2 + b2
+                                                                  arc tg ab
+
+
+en forma polar, teniendo en uenta los signos de a y b a la hora elegir el uadrante ade uado para
+el ángulo. Para el ál ulo del módulo podemos des artar el signo de a y b, ya que los elevamos
+al uadrado.
+
+          Ejemplo 5.88
+
+                             q        √        
+                       
+                        m =    1 2 + ( 3)2 = 2 
+                                                
+               √
+            1+ 3i =                 √             = 2 π3
+                        α = arc tg 3 + = π 
+                                               
+                                     1 +     3
+                             √           √        
+                        m = 22 + 32 = 13           √
+            −2 + 3 i =                                 ≈ 13 123,7◦
+                        α = arc tg 3 + ≈ 123,7◦ 
+                                    −2 −
+                           √            √      
+                      m = 12 + 12 = 2           √
+            −1 − i =              −1   −          = 2 225◦
+                      α = arc tg        = 225◦ 
+                                  −1 −
+                        √                  
+                  m = 02 + 12 = 1          
+            −i =                               = 1270◦
+                  α = arc tg −1 − = 270◦ 
+                               0 0
+                             q        √      √       
+                       
+                        m =    2 2 + ( 2)2 =   6     
+                                                       √
+               √
+            2− 2i =                   √                  = 6 324′ 7◦
+                        α = arc tg − 2 − = 324′ 7◦ 
+                                                     
+                                      2 +
+           hapuza
+                                                      ◭
+

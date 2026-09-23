@@ -1,0 +1,70 @@
+   Tema 6: FUNCIONES ELEMENTALES              Gráfi as de algunas fun iones elementales       91
+
+
+
+        Ejemplo 6.106
+
+                                   √
+       Para representar y = x ,         onstruimos una
+       tabla a partir de la ab isa 0:
+                               x   y
+                                                                                          b
+
+                               0   0
+                                                                             b
+
+                               1   1                                b
+
+                               4   2                            b
+
+
+                               9   3
+         hapuza
+                                              ◭
+
+   Las fun iones trigonométri as son más omplejas (e interesantes), pero eligiendo las ab isas
+ade uadas (siempre en radianes, on múltiplos o divisores de π ) se representan también elabo-
+rando una tabla (la que nos da la ir unferen ia goniométri a, ya vista).
+        Ejemplo 6.107
+                                         y = sen x
+                           b
+
+
+
+
+                                                      3π
+             b                            b
+                                                       2                 b
+
+                           π             π                              2π
+                           2
+
+                                                         b
+
+
+
+
+         hapuza
+                                              ◭
+
+        Ejemplo 6.108
+                                         y = cos x
+             b                                                           b
+
+
+
+
+                                                      3π
+                           b
+                                         π             2b
+                           π                                            2π
+                           2
+
+                                          b
+
+
+
+
+         hapuza
+                                              ◭
+

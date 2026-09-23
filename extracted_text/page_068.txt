@@ -1,0 +1,60 @@
+Tema 5: NÚMEROS COMPLEJOS                El número i                                       68
+
+
+
+     Ejemplo 5.75
+
+
+   a) i47 = i4·11+3 = i4·11 · i3 = i3 = −i         b) i34 = i4·8+2 = i4·8 · i2 = i2 = −1
+    ) i64 = i4·16 = 1                              d) i81 = i4·20+1 = i4·20 · i = i
+              1    1                                         1     1 i  i
+   e) i−2 = 2 =       = −1                         f) i−3 = 3 =      · = =i
+              i    −1                                        i     −i i 1
+     hapuza
+                                              ◭
+
+Podemos, además, expresar las solu iones de las siguientes e ua iones en fun ión de i:
+
+     Ejemplo 5.76
+
+                         √           √ √
+      x2 + 9 = 0 =⇒ x = ± −9 =⇒ x = ± 9 −1 =⇒ x = ±3i
+                          √            √ √
+      x2 + 16 = 0 =⇒ x = ± −16 =⇒ x = ± 16 −1 =⇒ x = ±4i
+                         √           √ √           √
+      x2 + 5 = 0 =⇒ x = ± −5 =⇒ x = ± 5 −1 =⇒ x = ± 5 i
+
+     hapuza
+                                              ◭
+
+O las de ualquier e ua ión de segundo grado:
+
+     Ejemplo 5.77
+
+                                                          √
+                                                   −8 ±     −36   −8 ± 6i
+      x2 +8x+25 = 0 =⇒ ∆ = 82 −4·1·25 = −36 =⇒ x =              =         = −4±3i
+                                                          2          2
+                                                             √          √
+        2                        2                        3 ± −7    3      7
+      2x − 3x + 2 = 0 =⇒ ∆ = (−3) − 4 · 2 · 2 = −7 =⇒ x =         = ±        i
+                                                             4      4     4
+     hapuza
+                                              ◭
+
+     Ejemplo 5.78
+
+
+    Comprueba que −4 + 3i veri a la e ua ión x2 + 8x + 25 = 0.
+Solu ión:
+
+    (−4 + 3i)2 + 8(−4 + 3i) + 25 = (−4)2 + 2 · (−4) · (3i) + (3i)2 − 32 + 24i + 25 =
+
+    = 16 − ✟✟ + 9i2 − 32 + ✟
+           24i              ✟ + 25 = 9 + 9 · (−1) = 9 − 9 = 0
+                           24i
+
+
+     hapuza
+                                              ◭
+

@@ -1,0 +1,65 @@
+   Tema 2: ÁLGEBRA            Ine ua iones                                                                30
+
+
+    Cono ido un simple esbozo de la grá a de la fun ión uadráti a parabóli a respe tiva
+(teniendo al otro lado de la ine ua ión 0), hay una forma más rápida de resolverla. Para el
+ejemplo anterior, on sólo saber los ortes si los hay on el eje OX (las raí es de la expresión
+ uadráti a) y si las ramas de la parábola se dirigen ha ia arriba o ha ia abajo (según el signo
+del oe iente prin ipal) la solu ión es:
+        Ejemplo 2.50
+
+
+        x2 − 5x + 4 ≤ 0
+                                                                                    
+                                                                5±3                       4
+        Raí es de x2 − 5x + 4: ∆ = (−5)2 − 4 · 1 · 4 = 9 =⇒ x =     =
+                                                                             2            1
+        Coe iente prin ipal: a = 1 (> 0) =⇒ las ramas van ha ia arriba.
+                                         x2 − 5x + 4
+
+
+
+                                                       Desigualdad de tipo ≤: las x que bus amos deben
+                                                       tener la grá a `por debajo de' o `sobre' el eje X
+
+              .   b              b
+                                              X        Sol: [1, 4]
+                  1   2   3     4    5
+
+
+
+         hapuza
+                                                       ◭
+
+
+5 3     Inecuaciones racionales
+                                                            P (x)
+   Son aquellas que se pueden redu ir a la forma                     <, ≤, >, ≥         0, P y Q polinomios.
+                                                            Q(x)
+Para estudiar el signo de la expresión, habrá que al ular las raí es de numerador y denominador,
+que es donde la expresión ra ional puede ambiar de signo.
+        Ejemplo 2.51
+
+
+                                                           (−∞, 0)    0   (0, 2)   2      (2, ∞)
+         x                                      x
+            >0                                                +       0    −       6∃         +
+        x−2                                    x−2
+         x
+            =0                                                ↑                               ↑
+        x−2
+
+          x=0     x−2=0                                               −1     1
+                                             −1 ∈ (−∞, 0) =⇒                = > 0 (+)
+                    x=2                                              −1 − 2  3
+                                                            1
+                                             1 ∈ (0, 2) =⇒     = −1 < 0 (−)
+                                                          1−2
+                                                             3
+                                             3 ∈ (0, ∞) =⇒      = 3 > 0 (+)
+                                                           3−2
+
+                                                              Sol: (−∞, 0) ∪ (2, ∞)
+         hapuza
+                                                       ◭
+

@@ -1,0 +1,69 @@
+   Tema 3: RAZONES TRIGONOMÉTRICAS                                 Razones trigonométri as                         42
+
+
+      También, lógi amente, son onstantes las llamadas razones re ípro as:
+
+
+               Hipotenusa       1                        Hipotenusa      1                   Cat. ontiguo    1
+ cosec α =                  =       ;         sec α =                =       ;    ctg α =                 =
+               Cat. opuesto   sen α                     Cat. ontiguo   cos α                 Cat. opuesto   tg α
+
+
+                                          sen α
+      Es fá il omprobar que tg α =
+                                          cos α
+
+3 1 2          Propiedades
+        Al ser la hipotenusa mayor que los dos atetos,
+                                    0 < sen α < 1               y        0 < cos α < 1
+
+        Apli ando el teorema de pitágoras (a, b los atetos, h la hipotenusa), resulta a2 + b2 = h2 ;
+                                                          a2 b2   h2
+        dividiendo por h2 , tenemos la igualdad             +   =    de la que resulta la ono ida fórmula
+                                                          h2 h2   h2
+                                                      sen2 α + cos2 α = 1
+
+        Dividiendo en la anterior igualdad por cos2 α y por sen2 α, respe tivamente, tendremos
+        otras dos expresiones que utilizaremos:
+               sen2 α cos2 α     1                    1
+           •      2
+                     +   2
+                             =    2
+                                     ⇐⇒ 1 + tg2 α =
+               cos α cos α     cos α                cos2 α
+               sen2 α cos2 α     1                      1
+           •         +       =        ⇐⇒ 1 + ctg2 α =
+               sen2 α sen2 α   sen2 α                 sen2 α
+
+3 1 3          Razones trigonométricas de los ángulos 30◦, 45◦ y 60◦
+Razones trigonométri as de 45◦ : El triángulo re tángulo que ontiene un ángulo de 45◦
+debe ser isós eles. Por omodidad, puesto que las razones no varían para triángulos semejantes,
+                                                         √ 1: por el Teorema de pitágoras la
+elijamos un triángulo re tángulo uyos atetos (iguales) midan
+hipotenusa debe medir: h2 = 12 + 12 ⇐⇒ h2 = 2 ⇐⇒ h = 2 †
+                                          √
+                                          2
+
+
+
+
+                                                               1
+                                                  ◦
+                                                45
+
+                                                 1
+
+
+Apli ando la deni ión he ha de las razones trigonométri as,
+                                1                                1                        1
+                     sen 45◦ = √ ; ††                 cos 45◦ = √ ; ††         tg 45◦ =     = 1.
+                                 2                                2                       1
+
+  †
+                                          √
+      Dese hamos la solu ión negativa −  2, absurda por tratarse de una longitud.
+                                                         √       √       √
+ ††                                            1     1     2       2       2
+    También es usual expresarlo en la forma √ = √ · √ = √ 2 =
+                                                2     2    2      2       2
+

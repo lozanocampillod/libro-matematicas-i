@@ -1,0 +1,24 @@
+                                                         9
+                                                  TEMA
+                                             I
+                                            M
+                                         TE
+                                       MA
+                                 DERIVADAS
+Índi e
+         1   Introdu ión . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 154
+         2   Derivada de una fun ión en un punto . . . . . . . . . . . . . . . . . . . . . . . 154
+             1       Deni ión . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 154
+             2       Interpreta ión geométri a . . . . . . . . . . . . . . . . . . . . . . . . . 157
+         3   Fun ión derivada . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 158
+             1       Derivadas su esivas . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 161
+         4   Cál ulo de derivadas . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 161
+             1       Reglas de deriva ión . . . . . . . . . . . . . . . . . . . . . . . . . . . . 162
+             2       Deriva ión logarítmi a . . . . . . . . . . . . . . . . . . . . . . . . . . . 168
+         5   Derivabilidad . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 170
+             1       Derivadas laterales . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 170
+             2       Rela ión entre ontinuidad y derivabilidad . . . . . . . . . . . . . . . . 171
+             3       Derivadas de fun iones denidas a trozos . . . . . . . . . . . . . . . . . 171
+         6   Cál ulo de las re tas tangente y normal . . . . . . . . . . . . . . . . . . . . . . 175
+         7   Ejer i ios propuestos . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 177
+

@@ -1,0 +1,71 @@
+    Tema 12: GEOMETRÍA MÉTRICA                            E ua iones de la re ta                            219
+
+
+
+1 3      Punto simétrico respecto a otro
+                                                                                    −−→
+    El punto simétri o A′ de A respe to al punto B nos lo da la expresión A′ = A + 2AB
+
+                                                    A
+                                                                  B
+                                                                 −
+                                                                2A−→
+                                                                   B             A′
+
+
+         Ejemplo 12.263
+
+                                                                                                             A′
+
+        El punto simétri o de A(−2, 1) respe to a B(2, 2) es                                   B
+                  −−→                                                                           −−→
+        A′ = A + 2AB = (−2, 1) + 2(4, 1) = (6, 3)                               A              2AB
+
+
+          hapuza
+                                                               ◭
+
+
+
+2      Ecuaciones de la recta
+    Una re ta queda determinada por un punto por el que pase y un ve tor uya dire ión siga:
+
+
+
+                                                                                       X
+                   Ar (a1 , a2 )
+         r:
+                  ~vr (v1 , v2 )
+                                                                        t~v r
+
+                                                               Ar
+                                                                                 ~v r
+
+                                            r
+
+    Todos los puntos X(x, y) de esa re ta son los que se onsiguen on la expresión X = Ar + t~vr , es
+de ir, los que tienen oordenadas
+
+                           (x, y) = (a1 , a2 ) + t(v1 , v2 )           [E ua ión ve torial℄
+
+    Siguiendo on el ál ulo algebrai o,
+                                                
+                                                    x = a1 + v1 · t
+     (x, y) = (a1 + t~v1 , a2 + t~v2 ) =⇒                                       [E ua iones paramétri as℄
+                                                    y = a2 + v2 · t
+
+    Despejando t en ambas e ua iones, onseguimos expresar la re ta sin el parámetro t:
+                     x − a1
+               
+                t = v1
+               
+                                   x − a1   y − a2
+                              =⇒          =                   [E ua ión ontinua℄
+               
+                     y − a 2        v1       v2
+                t=
+                        v2
+    Quitando denominadores y pasando a la izquierda,
+
+                           (x − a1 )v2 = (y − a2 )v1 =⇒ v2 · x − v1 · y + a2 v1 − a1 v2 = 0
+

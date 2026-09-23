@@ -1,0 +1,59 @@
+    Tema 3: RAZONES TRIGONOMÉTRICAS                 Más identidades trigonométri as              48
+
+
+
+5      Más identidades trigonométricas
+     Cono emos on exa titud, hasta ahora, sólo las razones trigonométri as de unos po os ángulos
+(0◦ , 30◦ , 45◦ , 60◦ , 90◦ y los rela ionados on ellos en los demás uadrantes). Cono eremos mu has
+más estudiando el omportamiento de di has razones respe to a la suma, resta, doble y mitad
+de ángulos uyas razones sepamos:
+
+5 1      Razones de la suma
+5 1 1      sen (α + β)
+
+   En la siguiente gura, dibujamos dos ángulos (α y β ) a ontinua ión uno del otro; así, el
+ángulo suma es el giro produ ido por las dos semirre tas extremas. Es ogemos un punto C tal
+que OC = 1. los triángulos OAB y CDB (en fondo naranja) son semejantes, pues los lados de
+uno son perpendi ulares a los del otro; enton es, sus ángulos son iguales: en on reto, el ángulo
+α que se ha señalado.
+
+                                                    C
+
+
+
+
+                                                            α
+                                        1
+
+
+
+
+                                                    D
+                                                                     B
+
+
+                                    β
+                                        α
+                          O
+                                                        E          A
+
+                                            EC
+    En el triángulo OEC , sen (α + β) =        = EC = ED + DC = AB + DC .
+                                             1
+                                  DC
+    En el triángulo CDB , cos α =    =⇒ DC = BC · cos α.
+                                  BC
+                                  AB
+    En el triángulo OAB , sen α =    =⇒ AB = OB · sen α.
+                                  OB
+    Sustituyendo: sen (α + β) = OB · sen α + BC · cos α.
+                                               OB                         BC
+    Como, en el triángulo OBC ,      cos β =      = OB,         sen β =      = BC , enton es,
+                                                1                          1
+                           sen (α + β) = sen α · cos β + cos α · sen β
+
+
+
+Pin ha aquí si quieres ir a una presenta ión, paso a paso, de la anterior demostra ión. Des-
+ árgala y ábrela on Adobe A robat Reader, para verla en modo presenta ión.
+

@@ -1,0 +1,58 @@
+   Tema 9: DERIVADAS                   Derivada de una fun ión en un punto                                                155
+
+
+
+
+                               f (x) − f (a)                                                                                ...
+                                                                         f (x) − f (a)
+                                                                                                        f (x) − f (a)
+
+              x−a                                          x−a                                  x−a
+
+
+
+
+         a                 x                           a             x                          a   x
+
+
+         Ejemplo 9.189
+
+
+          Si f (x) = x2 ,
+                                                
+                       x2 − 12        x2 − 1    0         (x + 1)(x − 1)
+          f ′ (1) = lı́m       = lı́m        =     = lı́m                = lı́m (x + 1) = 2
+                   x→1 x − 1     x→1 x − 1      0    x→1      x−1          x→1
+                     √
+          Si f (x) = x,
+                      √     √         √                √     √
+                        x− 4           x−2     0          x−2   x+2
+          f ′ (4) = lı́m       = lı́m       =     = lı́m      ·√    =
+                  x→4   x−4       x→4 x − 4    0    x→4 x − 4   x+2
+                      ✘
+                      x−✘✘4         1
+          = lı́m      ✘  √       =
+            x→4 ✘  −✘
+                 (x✘  4)( x + 2)    4
+         hapuza
+                                                               ◭
+
+   Una alternativa equivalente se onsigue si ambiamos la variable x = a + h:
+                                   f (a + h) − f (a)
+Deni ión 21. f ′(a) = lı́m
+                            h→0            h
+
+
+
+
+                               f (a + h) − f (a)                                                                                  ...
+                                                                            f (a + h) − f (a)
+                                                                                                            f (a + h) − f (a)
+
+                 h                                               h                                    h
+
+
+
+
+         a             a+h                                 a         a+h                            a a+h
+

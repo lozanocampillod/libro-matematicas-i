@@ -1,0 +1,63 @@
+   Tema 3: RAZONES TRIGONOMÉTRICAS                                 Ángulos                    40
+
+
+                                                     ◦
+                                                180
+      Lo que nos lleva a que 1 rad =                       †
+                                                 π
+
+            Ejemplo 3.53
+
+          Para que la equivalen ia sea una antidad entera o fra ionaria de grados, los radianes
+       deben estar expresados en fun ión de π :
+                    2π · 180
+           2π rad.=           = 360◦
+                         π
+                   π · 180
+           π rad.=          = 180◦
+                      π
+                    π
+           π           · 180   90π
+              rad.= 2        =     = 90◦
+           2            π       π
+                                   ..
+                                    .
+            hapuza
+                                                               ◭
+
+            Ejemplo 3.54
+
+                 30 · π       π
+           30◦ =        rad. = rad.
+                  180         6
+                 45 · π       π
+           45◦ =        rad. = rad.
+                  180         4
+                                   ..
+                                    .
+            hapuza
+                                                               ◭
+
+    En la prá ti a, la mayoría de los ángulos no requieren de mu has uentas, basta on ha er
+las mismas partes o múltiplos en π que en 180◦ :
+                  180◦   π
+        60◦ =          =
+                   3     3
+                                   π   2π
+        120◦ = 2 · 60◦ = 2 ·         =
+                                   3    3
+        3π   3 · 180◦
+           =          = 135◦
+         4       4
+    Como se ve en los anteriores ejemplos, uando no espe i amos las unidades de un ángulo,
+éstas serán radianes.
+
+2 3         Reducción de ángulos a la primera vuelta positiva
+    Como veremos más tarde, las razones trigonométri as de ángulos oin identes son iguales,
+por lo que nos será útil saber en ontrar este oin idente. En esto onsiste la redu ión de ángulos
+a la primera vuelta positiva.
+
+  †              180◦
+      1 rad. =        ≈ 57◦ 17′ 45′′
+                  π
+

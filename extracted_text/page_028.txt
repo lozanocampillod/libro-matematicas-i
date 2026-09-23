@@ -1,0 +1,53 @@
+  Tema 2: ÁLGEBRA          Método de Gauss para sistemas lineales                                28
+
+
+
+4 6     Resolución de problemas
+  Para resolver un problema que requiere el planteamiento de un sistema de e ua iones es
+onveniente seguir los siguientes pasos:
+ i) Deni ión pre isa de las in ógnitas.
+ii) Planteamiento de las e ua iones.
+iii) Resolu ión del sistema: por Gauss o por otros métodos.
+iv) Análisis ríti o de las solu ión en ontrada: ¾es oherente on el enun iado?
+
+        Ejemplo 2.47
+
+       Una empresa fabri a tres tipos de produ tos; para ello utiliza las máquinas que llamare-
+   mos A, B y C. Cada unidad del primer produ to ne esita 1 hora de tiempo de la máquina
+   A, 2 de la B y 5 de la C; ada unidad del segundo produ to requiere, respe tivamente, 3, 1 y
+   2 horas; y ada unidad del ter ero pre isa 1, 12 y 1 hora de ada máquina. Además, durante
+   una semana la máquina A fun iona durante 300 horas, la B 195 horas y la C 440 horas. Si
+   se aprove ha todo el tiempo de fun ionamiento de las máquinas, ¾ uántas unidades de ada
+   produ to se fabri an semanalmente?
+   Solu ión: En este tipo de problema es onveniente organizar los datos on una tabla:
+
+                       Máquinas \ Produ tos          1o   2o   3o    Total horas
+                                  A                  1    3     1         300
+                                  B                  2    1     1
+                                                                2         195
+                                  C                  5    2     1         440
+                         Unidades semanales          x    y     z
+       Está laro que hemos llamado x, y , z al número de unidades de ada produ to que se
+   fabri arán semanalmente.
+
+       Las e ua iones salen ahora fá ilmente si al ulamos el número total de horas por semana
+   trabajadas por ada máquina. En efe to:
+                                                                                           
+        Horas trabajadas en A: 1x + 3y + 1z = 300      x + 3y + z = 300 
+        Horas trabajadas en B: 2x + 1y + 21 z = 195 =⇒ 4x + 2y + z = 390 ∼
+                                                                        
+        Horas trabajadas en C: 5x + 2y + 1z = 440      5x + 2y + z = 440
+                                              
+           1 3 1 300              1   3  1   300
+       ∼  4 2 1 390 F2 −4F1 ∼  0 −10 −3 −810            ∼
+           5 2 1 440 F3 −5F1      0 −13 −4 −1060 10F3 −13F2
+                         [e 3℄: −z = −70 =⇒ z = 70
+           1   3  1  300
+       ∼  0 −10 −3 −810  [e 2℄: −10y − 3z = −810 =⇒ −10y − 3 · 70 = −810 =⇒ y = 60
+           0   0 −1 −70
+                                    [e 1℄: x + 3y + z = 300 =⇒ x + 3 · 60 + 70 = 300 =⇒ x = 50
+
+       Se fabri arán: 50 unidades del primer produ to, 60 del segundo y 70 del ter ero.
+        hapuza
+                                                 ◭
+

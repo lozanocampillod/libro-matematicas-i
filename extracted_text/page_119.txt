@@ -1,0 +1,91 @@
+      Tema 7: LÍMITES DE FUNCIONES                              Cál ulo del límite de algunas fun iones                119
+
+
+                                                                −2x3 + 5x2 + 20x − 1
+       lı́m (−2x3 + 5x2 + 20x − 1) = lı́m −2x3 ·                                     =
+      x→∞                                        x→∞                   −2x3
+                                                                                                          
+                   3        −2x3   5x2    20x     1                                3       5   20      1
+      = lı́m −2x               3
+                                 +    3
+                                        +    3
+                                               −                         = lı́m −2x 1 +      +      −            =
+         x→∞                −2x    −2x    −2x    −2x3                     x→∞             −2x −2x 2   −2x3
+                             
+                   5   20   1
+               3
+      = −2∞ · 1 +    +    +     = −2∞3 · (1 − 0 − 0 − 0) = −2∞3 = lı́m −2x3 .
+                  −∞ −∞ −∞                                       x→∞
+
+       Generalizando este pro eso para ualquier polinomio, se on luye que el límite, uando x → ±∞, de
+    ualquier polinomio es el mismo que el de su término prin ipal:
+
+
+                                                      lı́m pxn + · · · = lı́m pxn
+                                                   x→±∞                    x→±∞
+.
+
+            Ejemplo 7.148
+
+
+               lı́m (−2x3 − 5x2 − 20x + 1) = lı́m −2x3 = −2∞3 = −2∞ = −∞
+             x→∞                                          x→∞
+
+               lı́m (−2x + 3x − 4x + 2) = lı́m 3x3 = 3∞3 = 3∞ = ∞
+                             2         3
+             x→∞                                         x→∞
+
+               lı́m (5x − x + x) = lı́m 5x3 = lı́m 5(−x)3 = lı́m −5x3 = −5∞3 = −5∞ = −∞
+                             3     2
+             x→−∞                                x→−∞           x→∞               x→∞
+
+            hapuza
+                                                                     ◭
+
+       Podemos a ortar el ál ulo todavía más, observando que todos los límites de este tipo son ∞ o −∞;
+    uál de ellos dependerá del signo del oe iente prin ipal:
+
+      Sea P (x) = pxn + . . . (n > 0).
+                                                                     (
+                                                                          ∞ (p > 0)
+                                                      lı́m P (x) =
+                                                   x→∞                   −∞ (p < 0)
+
+
+            Ejemplo 7.149
+
+
+               lı́m (3x − 2x2 ) = −∞              (p = −2 < 0)
+             x→∞
+                                                                             
+               lı́m (2x4 − 3x + 2) = lı́m 2(−x)4 − 3(−x) + 2 = lı́m 2x4 + 3x + 2 = ∞                      (p = 2 > 0)
+             x→−∞                                x→∞                               x→∞
+
+            hapuza
+                                                                     ◭
+
+   No es asualidad que se haya espe i ado en el anterior resultado la ondi ión n > 0: el resultado
+también es ierto para exponentes fra ionarios (es de ir, `pseudopolinomios', on x dentro de radi ales):
+
+            Ejemplo 7.150
+
+                                                       √                    r                                r          !
+                    √                                 −3 x 2x                −3 x                         −3         1
+            lı́m (−3 x+2x) = lı́m 2x                      +      = lı́m 2x          + 1 = lı́m 2x                      +1       =
+           x→∞                             x→∞         2x   2x    x→∞        2   x2      x→∞              2          x
+                           q                      √ ✘✘✘ ✿
+                                                           1
+           = 2∞        −3
+                        2
+                                 1
+                                 ∞ +1       = 2∞✘−3
+                                                 ✘
+                                                 2
+                                                    ✘0 + 1 = 2∞ = lı́m 2x
+                                                                 x→∞
+
+
+           Como los grados de x son, respe tivamente, 12 y 1, el término prin ipal es 2x.
+            hapuza
+                                                    ◭
+

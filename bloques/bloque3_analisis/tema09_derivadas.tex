@@ -1,0 +1,367 @@
+\chapter{Derivadas}
+
+\section{Introducción}
+No fue hasta el siglo XVII cuando Isaac Newton y Gottfried Leibniz resolvieron de forma independiente el problema del trazado de la recta tangente a una curva en un punto y la medida de su variación instantánea, dando origen al Cálculo Diferencial. La derivada mide la velocidad instantánea de cambio de una función y resulta imprescindible en física, ingeniería, economía y biología.
+
+\section{Derivada de una función en un punto}
+En el intervalo $[a, x]$, la \textbf{tasa de variación media} de $f$ es:
+$$\operatorname{TVM}[a, x] = \frac{f(x) - f(a)}{x - a}$$
+Representa la pendiente de la recta secante que une $(a, f(a))$ con $(x, f(x))$. Si queremos conocer la variación en el instante exacto $x = a$, debemos tomar el límite cuando $x \to a$:
+
+\begin{definicion}[Derivada en un punto]
+Llamamos \textbf{derivada} de $f(x)$ en $x = a$ al número real:
+\begin{cajadestacada}
+$$f'(a) = \lim_{x \to a} \frac{f(x) - f(a)}{x - a} = \lim_{h \to 0} \frac{f(a + h) - f(a)}{h}$$
+\end{cajadestacada}
+\end{definicion}
+
+\begin{observacion}{30}[Notación de Leibniz]
+En física y cálculo multivariable se emplea frecuentemente la notación diferencial de Leibniz:
+$$y' \equiv \frac{dy}{dx}, \qquad f'(a) \equiv \left.\frac{df}{dx}\right|_{x=a}$$
+\end{observacion}
+
+\begin{ejemplo}{9.189 y 9.190}
+\begin{itemize}
+  \item Si $f(x) = x^2$:
+  $$f'(1) = \lim_{h \to 0} \frac{(1+h)^2 - 1^2}{h} = \lim_{h \to 0} \frac{2h + h^2}{h} = \lim_{h \to 0} (2 + h) = 2$$
+  \item Si $f(x) = \sqrt{x}$:
+  $$f'(4) = \lim_{h \to 0} \frac{\sqrt{4+h} - 2}{h} \cdot \frac{\sqrt{4+h} + 2}{\sqrt{4+h} + 2} = \lim_{h \to 0} \frac{h}{h(\sqrt{4+h}+2)} = \frac{1}{4}$$
+\end{itemize}
+\end{ejemplo}
+
+\subsection{Interpretación geométrica}
+\begin{cajadestacada}
+$$f'(a) = \text{\textbf{pendiente de la recta tangente}} \text{ a la gráfica de } y = f(x) \text{ en } x = a$$
+\end{cajadestacada}
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=1.5]
+  % Ejes
+  \draw[->, color=gray!80] (-0.5, 0) -- (4, 0) node[right, color=black] {$x$};
+  \draw[->, color=gray!80] (0, -0.5) -- (0, 3) node[above, color=black] {$y$};
+  
+  % Curva
+  \draw[color=black, thick, domain=0:3.5, samples=50] plot (\x, {0.2*\x*\x + 0.5});
+  \node[right] at (3.5, {0.2*3.5*3.5 + 0.5}) {$y=f(x)$};
+  
+  % Puntos
+  \coordinate (A) at (1, 0.7);
+  \coordinate (B) at (3, 2.3);
+  
+  % Tangente en A (m = 0.4)
+  \draw[color=colorPrimario, line width=1.2pt, domain=0:3.5] plot (\x, {0.4*(\x-1) + 0.7});
+  \node[color=colorPrimario, below right] at (3.5, 1.7) {tangente};
+  
+  % Secante
+  \draw[color=colorSecundario, line width=1.2pt, domain=0.5:3.5] plot (\x, {0.8*(\x-1) + 0.7});
+  \node[color=colorSecundario, above] at (3.5, 2.7) {secante};
+  
+  % Puntos y líneas punteadas
+  \filldraw[black] (A) circle (1.2pt) node[above left] {$P(a, f(a))$};
+  \filldraw[black] (B) circle (1.2pt) node[above left] {$Q(a+h, f(a+h))$};
+  
+  \draw[dashed, color=gray] (A) -- (1, 0) node[below, color=black] {$a$};
+  \draw[dashed, color=gray] (B) -- (3, 0) node[below, color=black] {$a+h$};
+  \draw[dashed, color=gray] (A) -- (3, 0.7) node[midway, below, color=black] {$h$};
+  \draw[dashed, color=gray] (B) -- (3, 0.7) node[midway, right, color=black] {$f(a+h)-f(a)$};
+  
+  \draw[<->, color=gray] (1,-0.3) -- (3,-0.3) node[midway, below, color=black] {$h$};
+\end{tikzpicture}
+\end{center}
+\begin{itemize}
+  \item $f'(a) > 0 \implies$ Recta tangente con pendiente positiva (función creciente en $a$).
+  \item $f'(a) < 0 \implies$ Recta tangente con pendiente negativa (función decreciente en $a$).
+  \item $f'(a) = 0 \implies$ Recta tangente horizontal (posible máximo, mínimo o punto de inflexión).
+\end{itemize}
+
+\section{Función derivada y derivadas sucesivas}
+\begin{definicion}[Función derivada]
+La función derivada $f'(x)$ asigna a cada punto $x$ del dominio la derivada $f'(x)$:
+$$f'(x) = \lim_{h \to 0} \frac{f(x + h) - f(x)}{h}$$
+\end{definicion}
+
+\begin{ejemplo}{9.193 a 9.199}
+\begin{itemize}
+  \item Si $f(x) = x^2 \implies f'(x) = \lim_{h \to 0} \frac{x^2+2xh+h^2-x^2}{h} = 2x$. Por tanto, $f'(5) = 10$.
+  \item Si $f(x) = \sqrt{x} \implies f'(x) = \frac{1}{2\sqrt{x}}$. Por tanto, $f'(4) = \frac{1}{4}$.
+  \item Si $f(x) = x^n \implies f'(x) = n x^{n-1} \quad (n \in \mathbb{N})$.
+  \item Si $f(x) = \ln x \implies f'(x) = \frac{1}{x}$.
+\end{itemize}
+\end{ejemplo}
+
+\subsection{Derivadas sucesivas}
+Derivando sucesivamente la función derivada se obtienen las derivadas de orden superior:
+$$y'' = f''(x) = \frac{d^2y}{dx^2}, \qquad y''' = f'''(x), \qquad \dots \qquad y^{(n)} = f^{(n)}(x)$$
+
+\begin{ejemplo}{9.203}
+Para $P(x) = x^4 - 3x^3 + 5x^2 - 7x + 6$:
+$$P'(x) = 4x^3 - 9x^2 + 10x - 7, \qquad P''(x) = 12x^2 - 18x + 10$$
+$$P'''(x) = 24x - 18, \qquad P^{(4)}(x) = 24, \qquad P^{(n)}(x) = 0 \quad (\forall n \ge 5)$$
+\end{ejemplo}
+
+\section{Reglas de derivación}
+\begin{center}
+\small
+\begin{tabular}{|c|c||c|c|}
+\hline
+\textbf{Función Elemental} & \textbf{Derivada} & \textbf{Operación} & \textbf{Regla de Derivación} \\ \hline
+$y = k$ & $y' = 0$ & $y = f \pm g$ & $y' = f' \pm g'$ \\
+$y = x^k$ & $y' = k x^{k-1}$ & $y = f \cdot g$ & $y' = f'g + fg'$ \\
+$y = 1/x$ & $y' = -1/x^2$ & $y = k \cdot f$ & $y' = k \cdot f'$ \\
+$y = \sqrt{x}$ & $y' = \frac{1}{2\sqrt{x}}$ & $y = f/k$ & $y' = f'/k$ \\
+$y = \ln x$ & $y' = 1/x$ & $y = f/g$ & $y' = \frac{f'g - fg'}{g^2}$ \\
+$y = \log_a x$ & $y' = \frac{1}{x \ln a}$ & $y = g(f)$ & $y' = g'(f) \cdot f' \quad \text{(\textbf{Regla de la cadena})}$ \\ \cline{3-4}
+$y = e^x$ & $y' = e^x$ & $y = \operatorname{sen} x$ & $y' = \cos x$ \\
+$y = a^x$ & $y' = a^x \ln a$ & $y = \cos x$ & $y' = -\operatorname{sen} x$ \\
+$y = \operatorname{tg} x$ & $y' = \frac{1}{\cos^2 x} = 1 + \operatorname{tg}^2 x$ & $y = \operatorname{arcsen} x$ & $y' = \frac{1}{\sqrt{1 - x^2}}$ \\
+$y = \operatorname{arctg} x$ & $y' = \frac{1}{1 + x^2}$ & $y = \arccos x$ & $y' = \frac{-1}{\sqrt{1 - x^2}}$ \\ \hline
+\end{tabular}
+\end{center}
+
+\begin{ejemplo}{9.206 a 9.211}[Ejemplos combinados]
+\begin{itemize}
+  \item Producto: $y = (2x - 1)\ln x \implies y' = 2\ln x + \frac{2x-1}{x}$.
+  \item Cociente: $y = \frac{x^2-1}{x^2+1} \implies y' = \frac{2x(x^2+1) - (x^2-1)2x}{(x^2+1)^2} = \frac{4x}{(x^2+1)^2}$.
+  \item Regla de la cadena: $y = \sqrt{x^2+1} \implies y' = \frac{1}{2\sqrt{x^2+1}} \cdot 2x = \frac{x}{\sqrt{x^2+1}}$.
+  \item $y = \ln(\operatorname{tg} x) \implies y' = \frac{1}{\operatorname{tg} x} \cdot \frac{1}{\cos^2 x} = \frac{1}{\operatorname{sen} x \cos x} = \frac{2}{\operatorname{sen}(2x)}$.
+  \item $y = \cos(1 - x^2) \implies y' = -\operatorname{sen}(1 - x^2) \cdot (-2x) = 2x\operatorname{sen}(1 - x^2)$.
+\end{itemize}
+\end{ejemplo}
+
+\subsection{Derivación logarítmica}
+Para funciones potenciales-exponenciales $y = [g(x)]^{h(x)}$, se toman logaritmos neperianos en ambos miembros y se deriva implícitamente:
+$$\ln y = h(x) \cdot \ln g(x) \implies \frac{y'}{y} = h'(x)\ln g(x) + h(x)\frac{g'(x)}{g(x)} \implies y' = y \cdot \left[h'(x)\ln g(x) + h(x)\frac{g'(x)}{g(x)}\right]$$
+
+\begin{ejemplo}{9.213 y 9.214}
+\begin{itemize}
+  \item $y = x^x \implies \ln y = x\ln x \implies \frac{y'}{y} = \ln x + 1 \implies y' = x^x(\ln x + 1)$.
+  \item $y = x^{\ln x} \implies \ln y = (\ln x)^2 \implies \frac{y'}{y} = 2\ln x \cdot \frac{1}{x} \implies y' = \frac{2x^{\ln x}\ln x}{x}$.
+\end{itemize}
+\end{ejemplo}
+
+\section{Derivabilidad y continuidad}
+\subsection{Derivadas laterales}
+\begin{cajadestacada}
+$$f'_-(a) = \lim_{x \to a^-} \frac{f(x) - f(a)}{x - a}, \qquad f'_+(a) = \lim_{x \to a^+} \frac{f(x) - f(a)}{x - a}$$
+$$f \text{ es \textbf{derivable} en } x = a \iff f'_-(a) = f'_+(a) = f'(a) \in \mathbb{R}$$
+\end{cajadestacada}
+Si los límites laterales son finitos pero distintos ($f'_-(a) \neq f'_+(a)$), la función tiene un \textbf{punto anguloso} o pico en $x = a$.
+
+\subsection{Relación fundamental}
+\begin{teorema}
+Si $f$ es derivable en $x = a$, entonces $f$ es continua en $x = a$.
+\end{teorema}
+\textbf{Demostración:}
+$$\lim_{x \to a} [f(x) - f(a)] = \lim_{x \to a} \left[\frac{f(x) - f(a)}{x - a} \cdot (x - a)\right] = f'(a) \cdot 0 = 0 \implies \lim_{x \to a} f(x) = f(a) \quad \qed$$
+
+\begin{observacion}{31}[Contrarecíproco]
+$$\text{Si } f \text{ \textbf{no es continua}} \text{ en } x = a \implies f \text{ \textbf{no es derivable}} \text{ en } x = a$$
+El recíproco no es cierto: una función puede ser continua en un punto y no ser derivable en él (por ejemplo, $f(x) = |x|$ en $x = 0$).
+\end{observacion}
+
+\subsection{Derivabilidad en funciones definidas a trozos}
+Para estudiar la derivabilidad en un punto de ruptura $x = a$:
+\begin{enumerate}
+  \item Se comprueba primero la \textbf{continuidad} en $x = a$. Si no es continua, no es derivable.
+  \item Si es continua, se calculan las derivadas laterales $f'_-(a) = \lim_{x \to a^-} u'(x)$ y $f'_+(a) = \lim_{x \to a^+} v'(x)$.
+  \item Es derivable si y solo si $f'_-(a) = f'_+(a)$.
+\end{enumerate}
+
+\begin{ejemplo}{9.220}
+$f(x) = \begin{cases} 1 - x^2 & x \le 1 \\ x^2 - 4x + 3 & x > 1 \end{cases}$:
+\begin{itemize}
+  \item Continuidad en $x = 1$: $f(1) = 0$; $\lim_{x \to 1^-} (1-x^2) = 0$; $\lim_{x \to 1^+} (x^2-4x+3) = 0 \implies \text{Continua}$.
+  \item Derivadas: $u'(x) = -2x \implies f'_-(1) = -2$; $v'(x) = 2x - 4 \implies f'_+(1) = -2$.
+  \item Como $f'_-(1) = f'_+(1) = -2$, la función \textbf{es derivable} en $x = 1$ con $f'(1) = -2$.
+\end{itemize}
+\end{ejemplo}
+
+\section{Rectas tangente y normal a una curva}
+\begin{definicion}[Rectas tangente y normal]
+Sea $f$ derivable en $x = a$. La recta tangente $t$ y la recta normal $n$ (perpendicular a la tangente) en el punto $(a, f(a))$ tienen por ecuaciones:
+\begin{cajadestacada}
+$$\text{Recta Tangente } t: \quad y = f(a) + f'(a)(x - a)$$
+$$\text{Recta Normal } n: \quad y = f(a) - \frac{1}{f'(a)}(x - a) \qquad (f'(a) \neq 0)$$
+\end{cajadestacada}
+\end{definicion}
+
+\begin{ejemplo}{9.223}
+Rectas tangente y normal a $y = x^2$ en $x = -1$:
+$f(-1) = 1, \ f'(x) = 2x \implies f'(-1) = -2$.
+$$t : y = 1 - 2(x + 1) \iff y = -2x - 1, \qquad n : y = 1 + \frac{1}{2}(x + 1) \iff y = \frac{1}{2}x + \frac{3}{2}$$
+\end{ejemplo}
+
+\section{Ejercicios propuestos}
+\begin{enumerate}[label=\textbf{\arabic*.}, leftmargin=*]
+  \item Utilizando la definición como límite, calcula las derivadas:
+  \begin{enumerate}[label=\alph*)]
+    \item $f'(3)$, siendo $f(x) = x^2 - x$ \solucion{$5$}
+    \item $f'(1)$, siendo $f(x) = 2/x$ \solucion{$-2$}
+    \item $f'(1)$, siendo $f(x) = (2x+1)^2$ \solucion{$12$}
+    \item $f'(x)$, siendo $f(x) = \frac{3}{x-2}$ \solucion{$\frac{-3}{(x-2)^2}$}
+    \item $f'(x)$, siendo $f(x) = \sqrt{2x-3}$ \solucion{$\frac{1}{\sqrt{2x-3}}$}
+    \item $f'(x)$, siendo $f(x) = \frac{x}{x+1}$ \solucion{$\frac{1}{(x+1)^2}$}
+  \end{enumerate}
+
+  \item Observando la gráfica de $f(x)$, determina los valores de $f'(-1), f'(1)$ y $f'(3)$, indicando si existen puntos no derivables.
+
+  \item A partir de la gráfica de $f'(x)$, indica si $f$ tiene tangentes horizontales y sus intervalos de crecimiento y decrecimiento.
+
+  \item Deriva y simplifica al máximo:
+  \begin{multicols}{2}
+  \begin{enumerate}[label=\alph*)]
+    \item $y = 3$ \solucion{$0$}
+    \item $y = a^5$ \solucion{$0$}
+    \item $y = ax + b$ \solucion{$a$}
+    \item $y = x(x - 1)$ \solucion{$2x - 1$}
+    \item $y = (x+1)(x-1)$ \solucion{$2x$}
+    \item $y = x^3 - x^2 + 4x - 5$ \solucion{$3x^2 - 2x + 4$}
+    \item $y = ax^3 + bx^2 + cx + d$ \solucion{$3ax^2 + 2bx + c$}
+    \item $y = (x+1)(x^2-x+3)$ \solucion{$3x^2 + 2$}
+    \item $y = x(x-1)^2$ \solucion{$3x^2 - 4x + 1$}
+    \item $y = a(x-1)^2$ \solucion{$2a(x-1)$}
+    \item $y = a(a-1)^2$ \solucion{$0$}
+    \item $y = 1/x^2$ \solucion{$-2/x^3$}
+    \item $y = -\frac{1}{x+1}$ \solucion{$\frac{1}{(x+1)^2}$}
+    \item $y = \frac{x+1}{x}$ \solucion{$-1/x^2$}
+    \item $y = \frac{x^2-3}{x^3+x}$ \solucion{$\frac{-x^4+10x^2+3}{(x^3+x)^2}$}
+    \item $y = \frac{x(x+1)(x-1)}{3x^2-3}$ \solucion{$1/3$}
+    \item $y = \sqrt{3x-2}$ \solucion{$\frac{3}{2\sqrt{3x-2}}$}
+    \item $y = \sqrt{x^2+1}$ \solucion{$\frac{x}{\sqrt{x^2+1}}$}
+    \item $y = \sqrt{\frac{x}{1-x}}$ \solucion{$\frac{1}{2\sqrt{x(1-x)^3}}$}
+    \item $y = \frac{1-x}{\sqrt{1-x^2}}$ \solucion{$\frac{-1}{(x+1)\sqrt{1-x^2}}$}
+    \item $y = e^{4x}$ \solucion{$4e^{4x}$}
+    \item $y = 5^{2x}$ \solucion{$2\ln 5 \cdot 5^{2x}$}
+    \item $y = e^{3-x^2}$ \solucion{$-2x e^{3-x^2}$}
+    \item $y = \frac{e^x+e^{-x}}{2}$ \solucion{$\frac{e^x-e^{-x}}{2}$}
+    \item $y = \frac{e^x-e^{-x}}{e^x+e^{-x}}$ \solucion{$\frac{4}{(e^x+e^{-x})^2}$}
+    \item $y = a^{x^2+x+1}$ \solucion{$(2x+1)a^{x^2+x+1}\ln a$}
+    \item $y = \ln(x^2+1)$ \solucion{$\frac{2x}{x^2+1}$}
+  \end{enumerate}
+  \end{multicols}
+
+  \item Deriva y simplifica al máximo:
+  \begin{multicols}{2}
+  \begin{enumerate}[label=\alph*)]
+    \item $y = \ln(ax^3-bx^2+c)$ \solucion{$\frac{3ax^2-2bx}{ax^3-bx^2+c}$}
+    \item $y = \ln^5(3x)$ \solucion{$\frac{5\ln^4(3x)}{x}$}
+    \item $y = x^5\ln x$ \solucion{$x^4(5\ln x + 1)$}
+    \item $y = x^2\ln(2-x)$ \solucion{$x\left[2\ln(2-x)-\frac{x}{2-x}\right]$}
+    \item $y = \frac{\ln x}{x}$ \solucion{$\frac{1-\ln x}{x^2}$}
+    \item $y = \log_3(1+x^2)$ \solucion{$\frac{2x}{(1+x^2)\ln 3}$}
+    \item $y = \log_a(3x^2+5)$ \solucion{$\frac{6x}{(3x^2+5)\ln a}$}
+    \item $y = x\ln x - x$ \solucion{$\ln x$}
+    \item $y = \ln\sqrt{1+x^2}$ \solucion{$\frac{x}{1+x^2}$}
+    \item $y = \ln\frac{x^2+1}{x^2-1}$ \solucion{$\frac{-4x}{x^4-1}$}
+    \item $y = \operatorname{sen} 2x$ \solucion{$2\cos 2x$}
+    \item $y = \cos(2x+1)$ \solucion{$-2\operatorname{sen}(2x+1)$}
+    \item $y = \operatorname{tg}(x^2-2x+1)$ \solucion{$\frac{2x-2}{\cos^2(x^2-2x+1)}$}
+    \item $y = \operatorname{tg}\sqrt{x}$ \solucion{$\frac{1}{2\sqrt{x}\cos^2\sqrt{x}}$}
+    \item $y = \cos\frac{x}{a}$ \solucion{$-\frac{1}{a}\operatorname{sen}\frac{x}{a}$}
+    \item $y = \sqrt{\operatorname{sen} 3x}$ \solucion{$\frac{3\cos 3x}{2\sqrt{\operatorname{sen} 3x}}$}
+    \item $y = \sqrt[3]{\operatorname{sen}^2 x}$ \solucion{$\frac{2\cos x}{3\sqrt[3]{\operatorname{sen} x}}$}
+    \item $y = x\cos x$ \solucion{$\cos x - x\operatorname{sen} x$}
+    \item $y = \ln\cos x$ \solucion{$-\operatorname{tg} x$}
+    \item $y = \operatorname{sen} x \cos 2x$ \solucion{$\cos x\cos 2x - 2\operatorname{sen} x\operatorname{sen} 2x$}
+    \item $y = e^x\operatorname{tg} x$ \solucion{$e^x(\operatorname{tg}^2 x + \operatorname{tg} x + 1)$}
+    \item $y = \operatorname{arcsen} 2x$ \solucion{$\frac{2}{\sqrt{1-4x^2}}$}
+    \item $y = \operatorname{arcsen}\sqrt{x}$ \solucion{$\frac{1}{2\sqrt{x-x^2}}$}
+    \item $y = \arccos(x^2+1)$ \solucion{$\frac{-2x}{\sqrt{1-(x^2+1)^2}}$}
+    \item $y = \operatorname{arctg}\frac{1+x}{1-x}$ \solucion{$\frac{1}{1+x^2}$}
+    \item $y = \left(\frac{1-\operatorname{sen} x}{1+\operatorname{sen} x}\right)^2$ \solucion{$\frac{-4(1-\operatorname{sen} x)\cos x}{(1+\operatorname{sen} x)^3}$}
+    \item $y = \ln\operatorname{tg} x$ \solucion{$\frac{1}{\operatorname{sen} x \cos x}$}
+  \end{enumerate}
+  \end{multicols}
+
+  \item Deriva y simplifica al máximo:
+  \begin{multicols}{2}
+  \begin{enumerate}[label=\alph*)]
+    \item $y = \sqrt[3]{2+5x^2}$ \solucion{$\frac{10x}{3\sqrt[3]{(2+5x^2)^2}}$}
+    \item $y = \cos^2 x^2$ \solucion{$-2x\operatorname{sen} 2x^2$}
+    \item $y = x^2 e^{x^3}$ \solucion{$x e^{x^3}(2+3x^3)$}
+    \item $y = -\ln\cos x$ \solucion{$\operatorname{tg} x$}
+    \item $y = \ln\ln x$ \solucion{$\frac{1}{x\ln x}$}
+    \item $y = \sqrt[5]{x^2\sqrt{x}}$ \solucion{$\frac{9}{10\sqrt[10]{x}}$}
+    \item $y = \operatorname{arctg} e^x$ \solucion{$\frac{e^x}{1+e^{2x}}$}
+    \item $y = \operatorname{arctg}\sqrt{x^2-1}$ \solucion{$\frac{1}{x\sqrt{x^2-1}}$}
+    \item $y = \operatorname{arcsen}\sqrt{1-x^2}$ \solucion{$\frac{-1}{\sqrt{1-x^2}}$}
+    \item $y = \ln\sqrt{\operatorname{sen} x}$ \solucion{$\frac{\operatorname{ctg} x}{2}$}
+    \item $y = \operatorname{arctg}(2x+1)$ \solucion{$\frac{2}{1+(2x+1)^2}$}
+    \item $y = \ln\sqrt{\frac{\operatorname{sen} x+\cos x}{\operatorname{sen} x-\cos x}}$ \solucion{$\frac{1}{\cos 2x}$}
+    \item $y = \operatorname{arctg}\frac{1-x^2}{1+x^2}$ \solucion{$\frac{-2x}{1+x^4}$}
+    \item $y = \operatorname{arctg}\sqrt{\frac{1-x}{1+x}}$ \solucion{$\frac{-1}{2\sqrt{1-x^2}}$}
+    \item $y = \operatorname{arctg}\sqrt{\frac{1-x^2}{1+x^2}}$ \solucion{$\frac{-x}{\sqrt{1-x^4}}$}
+    \item $y = \ln(x+\sqrt{x^2-1})$ \solucion{$\frac{1}{\sqrt{x^2-1}}$}
+    \item $y = \operatorname{sen}(\operatorname{sen} 2x)$ \solucion{$2\cos 2x\cos(\operatorname{sen} 2x)$}
+    \item $y = \operatorname{arcsen}\frac{1}{1+x^2}$ \solucion{$\frac{-2x}{(1+x^2)\sqrt{2+x^2}}$}
+    \item $y = \log\left(\frac{\log x}{x}\right)$ \solucion{$\frac{1-\ln 10\log x}{x\log x\ln^2 10}$}
+    \item $y = x^2\cos 3x$ \solucion{$2x\cos 3x - 3x^2\operatorname{sen} 3x$}
+    \item $y = \sqrt{\ln\operatorname{sen} 2x}$ \solucion{$\frac{\operatorname{ctg} 2x}{\sqrt{\ln\operatorname{sen} 2x}}$}
+    \item $y = x e^x\operatorname{sen} x$ \solucion{$e^x(x\cos x + (x+1)\operatorname{sen} x)$}
+    \item $y = x^{x+1}$ \solucion{$x^{x+1}\left[\ln x + \frac{x+1}{x}\right]$}
+    \item $y = \left(1+\frac{1}{x}\right)^x$ \solucion{$\left(1+\frac{1}{x}\right)^x\left[\ln\left(1+\frac{1}{x}\right) - \frac{1}{x+1}\right]$}
+    \item $y = \sqrt[x]{x}$ \solucion{$\frac{\sqrt[x]{x}}{x^2}[1-\ln x]$}
+    \item $y = (\ln x)^{\ln x}$ \solucion{$\frac{(\ln x)^{\ln x}[\ln(\ln x)+1]}{x}$}
+    \item $y = x^{e^x}$ \solucion{$x^{e^x}\left[e^x\ln x + \frac{e^x}{x}\right]$}
+  \end{enumerate}
+  \end{multicols}
+
+  \item Dadas $f(x) = x^4 - 5x^2 + 6x$ y $g(x) = e^{2x}$, calcula sus primeras, segunda, tercera y cuarta derivadas. ¿Cuáles son las derivadas $n$-ésimas?
+  \solucion{$f^{(n)}(x) = 0 \ (\forall n \ge 5); \quad g^{(n)}(x) = 2^n e^{2x}$}
+
+  \item Halla la derivada de las siguientes funciones a trozos:
+  \begin{enumerate}[label=\alph*)]
+    \item $f(x) = \begin{cases} \frac{x^2}{4} - 1 & x < 4 \\ 2x - 5 & x \ge 4 \end{cases}$
+    \item $g(x) = \begin{cases} 3 - x & x < -1 \\ x^2 + 3 & x \ge -1 \end{cases}$
+  \end{enumerate}
+
+  \item Halla los puntos en los que la pendiente de la tangente es 2:
+  \begin{enumerate}[label=\alph*)]
+    \item $y = x^2 - 2x$ \solucion{$x = 2$}
+    \item $y = \frac{x}{x+2}$ \solucion{$x = -1, \ -3$}
+    \item $y = 4\sqrt{x+3}$ \solucion{$x = -2$}
+    \item $y = \ln(4x-1)$ \solucion{$x = 3/4$}
+  \end{enumerate}
+
+  \item ¿En qué punto de $y = \ln x$ la tangente es paralela a la cuerda entre $(1, 0)$ y $(e, 1)$? \solucion{$x = e - 1$}
+
+  \item Prueba que existe un punto de $y = \operatorname{arctg}\frac{x-1}{x+1}$ en el que la recta tangente es paralela a la bisectriz del primer cuadrante. ¿Cuáles son sus coordenadas? \solucion{$(0, -\pi/4)$}
+
+  \item Dada $f(x) = 2x^3 + 12x^2 + ax + b$, halla $a$ y $b$ para que la tangente en $x = -2$ sea $y = 2x - 3$. \solucion{$a = 26, \quad b = 13$}
+
+  \item Dada $f(x) = ax^3 + bx$, calcula $a$ y $b$ para que $f$ pase por $(1, 3)$ y la tangente sea paralela a $y = 4x + 1$. \solucion{$a = 1/2, \quad b = 5/2$}
+
+  \item Calcula $a$ y $b$ para que la curva $y = x^3 + ax + 1$ y la recta $y = 4x + b$ sean tangentes en $x = 2$. \solucion{$a = -8, \quad b = -15$}
+
+  \item La función $f(x) = \frac{ax^2+1}{a+x}$ tiene derivada nula en $x = 1$. Calcula $a$. \solucion{$a = 1/2$}
+
+  \item Averigua si $f(x) = \begin{cases} 4x - 2 & x \le 2 \\ x^2 + 2 & x > 2 \end{cases}$ es continua y derivable en $x = 2$. \solucion{Sí (continua con $f(2)=6$ y $f'_-(2)=f'_+(2)=4$)}
+
+  \item Halla $m$ y $n$ para que las funciones sean derivables en $\mathbb{R}$:
+  \begin{enumerate}[label=\alph*)]
+    \item $f(x) = \begin{cases} x^2 - 5x + m & x \le 2 \\ -x^2 + nx & x > 2 \end{cases}$ \solucion{$m = 8, \quad n = 3$}
+    \item $g(x) = \begin{cases} mx^2 + nx - 3 & x < 1 \\ 2nx - 4 & x \ge 1 \end{cases}$ \solucion{$m = 1, \quad n = 2$}
+    \item $h(x) = \begin{cases} (x-1)^3 & x \le 0 \\ mx + n & x > 0 \end{cases}$ \solucion{$m = 3, \quad n = -1$}
+    \item $i(x) = \begin{cases} mx^2 + 3x & x < -2 \\ x^2 - nx - 4 & x \ge -2 \end{cases}$ \solucion{$m = 2, \quad n = 1$}
+  \end{enumerate}
+
+  \item Estudia la continuidad y derivabilidad de:
+  \begin{enumerate}[label=\alph*)]
+    \item $f(x) = \begin{cases} x^2 - 2x + 1 & x < 2 \\ -2x + 5 & x \ge 2 \end{cases}$ \solucion{Continua en $\mathbb{R}$, derivable en $\mathbb{R} \setminus \{2\}$}
+    \item $g(x) = \begin{cases} 2x - 5 & x < 3 \\ \sqrt{x-2} & x \ge 3 \end{cases}$ \solucion{Continua en $\mathbb{R}$, derivable en $\mathbb{R} \setminus \{3\}$}
+    \item $h(x) = \begin{cases} e^x + 2 & x \le 0 \\ x^2 + x + 3 & x > 0 \end{cases}$ \solucion{Continua y derivable en $\mathbb{R}$}
+  \end{enumerate}
+
+  \item Dada $f(x) = 1/x^2$, halla las ecuaciones de las rectas tangente y normal en $x = -2$. \solucion{$t : y = \frac{1}{4}x + \frac{3}{4}; \quad n : y = -4x - \frac{31}{4}$}
+
+  \item Halla la ecuación de la tangente y normal a la curva en la abscisa indicada:
+  \begin{enumerate}[label=\alph*)]
+    \item $y = x^2 + 2x - 1$ en $x = 1$. \solucion{$t : y = 4x - 2$}
+    \item $y = \frac{x}{1+x}$ en $x = 2$. \solucion{$t : y = \frac{x+4}{9}$}
+    \item $y = x e^x$ en $x = 1$. \solucion{$t : y = 2ex - e$}
+    \item $y = x^2 + 4 + e^x$ en $x = 0$. \solucion{$t : y = x + 5$}
+    \item $y = \frac{1}{2\sqrt{x}}$ en $x = 1$. \solucion{$t : y = \frac{3-x}{4}$}
+  \end{enumerate}
+
+  \item Halla la tangente y normal a $y = x^x$ en el punto de ordenada $1$. \solucion{$t : y = x; \quad n : y = 2 - x$}
+\end{enumerate}

@@ -1,0 +1,73 @@
+    Tema 7: LÍMITES DE FUNCIONES                         Introdu         ión                                                     106
+
+
+
+1        Introducción
+
+A   unque la idea (intuitiva) de límite ya se ono e desde tiempos de los griegos, no fue hasta
+      omienzos del siglo XX uando se introdujo la nota ión que hoy utilizamos. Trataremos de
+responder a ómo se omportan las imágenes de una fun ión en el entorno de un punto o uando
+se aleja ha ia la dere ha o izquierda, lo que nos permitirá de idir sobre on eptos bastante
+intuitivos omo el de ontinuidad o asíntotas de una fun ión.
+    Los límites, también, son la base sobre la que se asienta el on epto de derivada e integral,
+que forman el orpus prin ipal del Análisis matemáti o.
+
+2        Límites en un punto
+   Ya hemos observado que hay fun iones que tienen un omportamiento espe ial en determi-
+nadas ab isas. Por ejemplo, en los alrededores de x = 0, la fun ión f (x) = x1 :
+         1. No tiene imagen en x = 0 (f (0) = 10 6∈ R)
+         2. Las imágenes `se disparan' ha ia abajo o ha ia
+            arriba, según `vayamos a parar' a x = 0 por
+
+
+
+
+                                                                                               x →∞
+            la izquierda o por la dere ha.
+
+
+
+                                                                                               1
+    Este he ho se puede omprobar on respe tivas
+    tablas de imágenes:                                                                    x → 0−
+                                                                                                       +
+                                                                                                             0←x
+                                                  −
+     x     −0,1    −0,01    −0,001     →      0
+                                                                                                    x → −∞
+                                                                                                    1
+     1
+     x     −10     −100     −1000      →     −∞
+
+                                0+    ←     0,001     0,01   0,1     x
+                                                                     1
+                                ∞     ←     1000      100    10      x
+
+
+
+   Aunque, por regla general, las fun iones on las que vamos a trabajar tienen un omporta-
+miento ontinuo en todas o asi todas sus ab isas: si, por ejemplo, queremos estudiar la anterior
+fun ión en un entorno de x = 2,
+
+         1. f (2) = 12 = 0,5
+         2. Las imágenes `van a parar' a la altura f (2) = 0,5
+             uando x tiende a 2, tanto por la izquierda omo
+            por la dere ha.
+
+     x            1,9                1,99               1,999             →    2−
+     1
+     x     0,52631578947 0,50251256281 0,50025012506 →                         0,5
+
+
+     2+     ←           2,001               2,01                   2,1          x
+                                                                                1
+     0,5    ←     0,49975012493 0,49751243781 0,47619047619                     x
+
+
+                                                                                     0,5                              b
+
+
+
+
+                                                                                                             x → 2−   2 +2 ← x
+

@@ -1,0 +1,66 @@
+Tema 12: GEOMETRÍA MÉTRICA                  E ua iones de la re ta                               223
+
+
+
+
+     Ejemplo 12.267
+
+    En uentra la e ua ión general de la re ta r que pasa por los puntos A(2, 1) y B(−1, −1)
+              (
+                 Ar = A(2, 1)
+Solu ión: r :         −−→
+                ~vr = AB = B − A = (−3, −2) k (3, 2)                                              r
+
+                          x−2   y−1                                                       ~v r
+       E . ontinua: r :       =
+                           3     2
+
+       E . general: 2x − 4 = 3y − 3 =⇒ r : 2x − 3y − 1 = 0
+
+      hapuza
+                                                ◭
+
+Otra forma de resolver el ejer i io anterior:
+
+
+     Ejemplo 12.268
+
+    En uentra la e ua ión general de la re ta r que pasa por los puntos A(2, 1) y B(−1, −1)
+              (                       (
+                 Ar = A(2, 1)             Ar = A(2, 1)
+Solu ión: r :                 =⇒ r :                    =⇒ r : −2x + 3y + C = 0
+                ~vr = (3, 2)             ~nr = (−2, 3)
+
+
+    Ar (2, 1) ∈ r =⇒ −2 · 2 + 3 · 1 + C = 0 =⇒ C = 1 =⇒ r : −2x + 3y + 1 = 0
+      hapuza
+                                                ◭
+
+
+     Ejemplo 12.269
+
+    Cal ula la re ta r perpendi ular a s : y = 2x − 1 que pasa por P (−7, 2)
+
+Solu ión:                                                         (
+                                                                         Ar = A(−7, 2)
+    Pendiente de la re ta s: ms = 2 = 21 =⇒ ~vs = (1, 2) =⇒ r :
+                                                                        ~vr = ~ns = (−2, 1)
+
+
+    Como no se espe i a podemos, por ejemplo, responder on la e ua ión ontinua:
+                                                                                          s
+                                                                               ~vs
+
+
+
+
+          x+7                                                     ~ns
+     r:       =y−2                                                      = ~v
+           −2                                                              r
+
+
+
+
+      hapuza
+                                                ◭                                     r
+

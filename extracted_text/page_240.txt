@@ -1,0 +1,73 @@
+ Tema 12: GEOMETRÍA MÉTRICA                   Ejer i ios propuestos                                          240
+
+
+
+41. Del paralelogramo ABCD se ono en tres de sus vérti es: A(2, 3), B(−6, −1) y C(−3, −2).
+       a ) Obtén las oordenadas del vérti e D.                                                        → D(5, 2)
+
+       b ) Obtén la e ua ión general de la re ta que pasa por los puntos A y B .               → x − 2y + 4 = 0
+
+        ) Comprueba que el área del paralelogramo ABCD es 20.
+      d ) Cal ula los ángulos del paralelogramo ABCD y exprésalos en radianes.                         → π
+                                                                                                         4
+                                                                                                           ;
+                                                                                                             3π
+                                                                                                              4
+
+
+42. Halla el área del triángulo de vérti es A(−3, 8), B(−3, 2), C(5, 2).                                   → 24
+
+
+43. Halla las e ua iones de las re tas que distan 10 unidades de r : y = 3x − 2.
+                                                                               → 3x − y + 8 = 0; 3x − y − 12 = 0
+
+
+44. Halla la e ua ión de las re tas que pasan por el origen de oordenadas y forman un ángulo
+                                                                                       √
+                                                                                                de 60
+                                                                                                   √
+                                                                                                       ◦
+
+     on la re ta r : y = x + 3.                                                 → y= 1−√3
+                                                                                     1+ 3
+                                                                                          x; y = 1+ √3
+                                                                                                 1− 3
+                                                                                                       x
+
+
+45. Un rombo ABCD tiene el vérti e A en el eje de abs isas. Otros dos vérti es opuestos son B(6, 0)
+    y D(2, −2). Halla A y C .                                                           7 , 0); B( 9 , −2)
+                                                                                   → A( 2          2
+
+
+46. Dada la re ta 4x + 3y − 6 = 0, es ribe la e ua ión de la re ta perpendi ular a ella en el punto de
+     orte on el eje de ordenadas.                                                            → x4
+                                                                                                  = y−2
+                                                                                                     3
+
+
+47. Cal ula la mediatriz del segmento de extremos P (0, 1) y Q(4, −3)                           → x−y−3=0
+
+48. Halla el punto simétri o de P (1, 1) respe to a la re ta x − 2y − 4 = 0.                        → P ′ (3, −3)
+
+
+49. El lado desigual del triángulo isós eles ABC , tiene por extremos A(1, −2) y B(4, 3). El vérti e C
+    está en la re ta 3x − y + 8 = 0. Halla las oordenadas de C .                             → C( −5
+                                                                                                   3
+                                                                                                     , 3)
+
+
+50. En uentra los puntos de la re ta x − 2y − 6 = 0 que equidistan de los ejes.             → (−6, −6); (2, −2)
+
+51. Halla los puntos del eje de abs isas que equidistan de las re tas 4x+ 3y + 6 = 0 y 3x+ 4y − 9 = 0.
+    → (−15, 0); ( 3
+                  7
+                    , 0)
+
+52. La re ta 2x + y − 4 = 0 es la mediatriz de un segmento que tiene un extremo en el punto (0, 0).
+    Halla las oordenadas del otro extremo.                                                → ( 16
+                                                                                               5
+                                                                                                 , 8
+                                                                                                   5
+                                                                                                     )
+

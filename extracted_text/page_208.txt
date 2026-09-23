@@ -1,0 +1,70 @@
+   Tema 11: VECTORES                Combina ión lineal                                                         208
+
+
+
+3 2       Bases del plano
+Deni ión 26. Llamamos base del plano a dos ve tores no paralelos
+
+
+          Ejemplo 11.249
+
+
+           {~i(1, 0), ~j(0, 1)} es base, porque 1 · 1 − 0 · 0 = 1 6= 0 =⇒ ~i ∦ ~j (base anóni a)
+           {~i(3, −2), ~j(4, 0)} es base, porque 3 · 0 − (−2) · 4 = 8 6= 0 =⇒ ~i ∦ ~j
+           {(−2, 2), (3, −3)} no es base, porque (−2) · (−3) − 2 · 3 = 6 − 6 = 0 =⇒ (−2, 2) k (3, −3)
+
+           hapuza
+                                                         ◭
+
+    Una propiedad fundamental de las bases (in luso en ualquier dimensión, omo también se verá en
+ ursos posteriores) es la que sigue:
+
+     Cualquier ve tor del plano se puede expresar de forma úni a omo ombina ión lineal de los ve tores de
+     una base. A los es alares que forman parte de esa . l. se les llama oordenadas del ve tor respe to a
+     esa base.
+
+          Ejemplo 11.250
+
+
+         Sea el B = {~a(2, −1), ~b(1, 3)}.
+    a) Demuestra que B es una base.
+    b) Expresa ~v (−5, −1) omo ombina ión lineal de los ve tores de B . ¾Cuáles son sus oordenadas
+       respe to a B ?
+
+    Solu ión:
+         2 −1
+    a)        = 2 · 3 − (−1) · 1 = 6 + 1 = 7 6= 0 =⇒
+         1 3
+
+         =⇒ B es una base.
+    b)
+          (−5, −1) =      x(2, −1) + y(1, 3)
+          (−5, −1) =      (2x, −x) + (y, 3y)
+          (−5, −1) =      (2x + y, −x + 3y)                                                       −2
+                                                                                                   ~a
+                                                                                                          ~b
+
+
+
+
+           2x + y    =    −5
+                                                                                −~b
+
+
+
+
+                                ⇒ [ec 2] x = 3y + 1
+          −x + 3y    =    −1
+
+         [ec 1] 2(3y + 1) + y = −5 ⇒ 6y + 2 + y = −5 ⇒                                       ~v           ~a
+
+         ⇒ 7y = −7 ⇒ y = −1 ⇒ x = 3(−1) + 1 = −2
+
+
+                 ~v = −2~a − ~b =⇒ Coordenadas: ~v = (−2, −1)B
+           hapuza
+                                                         ◭
+
+Observa ión 36. Podríamos de ir que, si no se espe i a la base al dar las oordenadas, ésta es la
+anóni a, es de ir, la formada por los ve tores {~i, ~j}, pues ualquier ve tor, según ya vimos, (a, b) = a~i+b~j
+

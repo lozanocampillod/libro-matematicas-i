@@ -1,0 +1,55 @@
+   Tema 3: RAZONES TRIGONOMÉTRICAS                       Razones trigonométri as                  45
+
+
+3 2 2     Signo de las razones trigonométricas
+    Según el punto Pα que el ángulo dene sobre la ir unferen ia esté en uno u otro uadrante,
+así será el signo de sus razones:
+
+
+                                sen α (+)   sen α       (+)
+                                cos α (−)   cos α       (+)
+                                 tg α (−)    tg α       (+)
+
+
+                                sen α (−)   sen α (−)
+                                cos α (−)   cos α (+)
+                                 tg α (+)    tg α (−)
+
+
+
+
+3 2 3     Propiedades
+     Como las oordenadas de los puntos de la ir unferen ia están entre −1 y 1, ambos in lui-
+     dos, enton es
+                            −1 ≤ sen α ≤ 1              y        − 1 ≤ cos α ≤ 1
+
+     Se mantienen las demás identidades iertas para los triángulos, razonando análogamente
+      on el Teorema de Pitágoras:
+
+                                                                1                          1
+              sen2 α + cos2 α = 1 ;         1 + tg2 α =                   1 + ctg2 α =
+                                                              cos2 α                     sen2 α
+
+        Ejemplo 3.59
+
+
+        Cal ula las razones trigonométri as de un ángulo α, π2 < α < π , sabiendo que sen α = 37
+                                   2
+                                   3                     9
+    Solu ión: sen2 α + cos2 α = 1 ⇐⇒    + cos2 α = 1 ⇐⇒    + cos2 α = 1 ⇐⇒
+                                   7                    49
+                                                      r                  √
+              2        9        2    40                 40                 40
+        ⇐⇒ cos α = 1 −    ⇐⇒ cos α =    ⇐⇒ cos α = −       ⇐⇒ cos α = −
+                       49            49                 49                7
+        (Elegimos la solu ión negativa puesto que el oseno en el segundo uadrante
+    lo es).
+                          3
+                  sen α   7       3·7   3
+        tg α =          = √   = − √ = −√
+                  cos α  − 40    7 40    40
+                            7
+
+         hapuza
+                                                    ◭
+

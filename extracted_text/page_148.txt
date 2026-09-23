@@ -1,0 +1,69 @@
+   Tema 8: ASÍNTOTAS. CONTINUIDAD                         Continuidad                                          148
+
+
+
+asintóti a:     Si alguno de los límites laterales es innito.
+
+        Ejemplo 8.186
+                                       
+                                        −1
+                                       
+                                                          si x < 1
+       Estudia la ontinuidad de f (x) = x − 1                        en x = 1
+                                       
+                                       2                 si x ≥ 1
+
+    Solu ión:
+                                     
+         • f (1) = 2                 
+                                     
+                                     
+                                     
+                                     
+                        −1                       f presenta una dis ontinuidad inevitable asin-
+         • lı́m− f (x) =   =∞   =⇒
+           x→1          0−    
+                                                tóti a en x = 1
+                              
+                              
+         • lı́m f (x) = 2     
+            x→1+
+
+
+
+
+         hapuza
+                                                          ◭
+
+
+esen ial:     Si alguno de los límites laterales no existe.
+
+        Ejemplo 8.187
+                                             
+                                             x + 2 si x < 0
+       Estudia la ontinuidad de f (x) =                              en x = 0
+                                             
+                                                 sen x1   si x ≥ 0
+
+    Solu ión:
+                                                   
+         • f (0) = 10 =6 ∃                         
+                                                   
+                                                   
+                                                   
+                                                   
+         • lı́m− f (x) = 0 + 2 = 2                     =⇒     f presenta una dis ontinuidad inevitable esen-
+            x→0
+                                           
+                                                              ial en x = 0
+                            1              
+                                           
+         • lı́m f (x) = sen + = sen ∞ =6 ∃ 
+           x→0 +           0
+
+
+
+
+         hapuza
+                                                          ◭
+

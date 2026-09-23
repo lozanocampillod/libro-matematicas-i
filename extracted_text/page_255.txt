@@ -1,0 +1,66 @@
+  Tema 13: LUGARES GEOMÉTRICOS                     La parábola                                          255
+
+
+
+5 1      Ecuación reducida de la parábola con vértice en el origen
+5 1 1     Con eje focal horizontal
+                                                                            Y
+
+                                                                                        P
+  Si V (0, 0), es de ir, situamos el vérti e en el origen
+  de oordenadas, y el eje fo al es horizontal (sobre el
+  eje X), enton es
+
+         V (0, 0)                                                                                       X
+                                                                        V           F
+         F ( d2 , 0)
+         P (x, y)
+         r : x = − d2   ⇒   r : x + d2 = 0 dire triz
+
+                                                                                d
+
+                                                                  r
+  La e ua ión que nos queda al apli ar la deni ión a un punto P (x, y) de la parábola p es
+
+                                                d(P, F ) = d(P, r)|
+                                q                             x + d2
+                                  (x − d2 )2 + (y − 0)2 = p
+                                                              12 + 02
+                                 q                  2
+                                                                  2
+                                 ± (x − d2 )2 + y 2      = x + d2
+
+                                             d2✁                 d2✁
+                                    x2 − dx + ✁ + y 2 = x2 + dx + ✁
+                                             ✁4                  ✁4
+
+                                               p : y 2 = 2dx
+
+
+
+
+         Ejemplo 13.305
+
+        Halla la e ua ión redu ida de la parábola on fo o F (2, 0) y dire triz r : x = −2.
+
+  Solu ión:                                                                         Y
+                                                                                            P
+
+
+           
+            Horizontal
+           
+        p:   V (0, 0)
+           
+           
+             d = d(F, r) = 4                                                                        X
+                                                                                                F
+                                p : y 2 = 8x
+
+
+
+
+                                                                        r
+         hapuza
+                                                     ◭
+

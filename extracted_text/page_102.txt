@@ -1,0 +1,102 @@
+ Tema 6: FUNCIONES ELEMENTALES                              Ejer i ios propuestos                                              102
+
+
+
+ 9. Expresa omo fun iones denidas a trozos.
+      a) y = |x + 2|                              b) y = |x − 2|                         ) y = |x2 − 1|
+      d) y = |x2 + 2|                             e) y = |x + 2| + 2                    f) y = 2|x − 1|
+10. Representa las fun iones del ejer i io anterior.
+11. Dadas las siguientes fun iones al ula su dominio y represéntalas.
+                                                                             
+                 (                                                           
+                                                                             −3     si x < −1
+                  x−2    si x < 0
+      a) f (x) =                                                    b) g(x) = x − 4 si − 1 ≤ x ≤ 2
+                                                                                2
+                  −x + 2 si x ≥ 0                                            
+                                                                             
+                                                                               x + 2 si x > 2
+                                                                            
+                 1
+                
+                x     si x < 0                                              
+                                                                             e
+                                                                               x               si x ≤ 0
+        ) h(x) = x − 4 si 0 ≤ x ≤ 2
+                   2                                                d) i(x) = 1 − x2           si 0 < x ≤ 1
+                
+                                                                            
+                                                                             
+                                                                                              si x > 1
+                 1     si x > 2                                               ln x
+
+12. Cal ula el dominio de las siguientes fun iones:                                       → a) R, b) R − {−1}, ) R − {−3, 1},
+                                                                                          d) R, e) (−∞, 3] ∪ (5, ∞), f ) (−∞, 5)
+
+
+
+               x−1                                       x2 − 4                                           x−1
+      a) y =                                      b) y =                                 ) y=
+               x2 + 1                                    x+1                                        x2 + 2x − 3
+                                                         r
+                                                           3−x
+      d) y = x2 − 1                               e) y =                                f) y = log(5 − x)
+                                                           5−x
+                                                                     √                          1
+13. Dadas las fun iones f (x) = x2 − x − 2, g(x) = 2x − 4, h(x) = 2   y t(x) = 1 − x2 ,
+                                                                 x −4
+     al ula las siguientes fun iones y determina su dominio:
+      a) [f − t](x)                        → 2x2 − x − 3; D = R     b) [h + t](x)             →
+                                                                                                    x4 − 5x2 + 3
+                                                                                                       4 − x2
+                                                                                                                   ; D = R − {±2}
+
+
+           
+           f
+        )     (x)                    →
+                                          x2 − x − 2
+                                           √         ; D = (2, ∞)   d) [h · t](x)                     →
+                                                                                                          1 − x2
+                                                                                                                   ; D = R − {±2}
+           g                                 2x − 4                                                       x2 − 4
+
+                                                                          
+                                                                          f
+      e) [f · h](x)              →
+                                     x2 − x − 2
+                                                   ; D = R − {±2}   f)       (x)                  →
+                                                                                                      x2 − x − 2
+                                                                                                                   ; D = R − {±1}
+                                         x2 − 4                           t                             1 − x2
+
+          
+          h
+      g)     (x) → (x2 − 4)(x12 − x − 2) D = R − {−1, ±2}
+                                             ;                      h) [g · g](x)                     →
+                                                                                                          √
+                                                                                                              2x − 4 2 ; D = [2, ∞)
+                                                                                                                    
+
+          f
+                                                                    √                   1
+14. Considera las fun iones f (x) = 1 − x2 , g(x) =                  4 − 2x y h(x) = √
+                                                                                        2
+                                                                                            ; al ula:
+                                                                                       x −4
+                                                                                                             1
+                                                                                        → a) 2x2 − x4 , b) √
+                                                                                                      p
+                                                                                                                ,      )   2x2 + 2
+                                                                                                            −2x
+
+
+      a) [f ◦ f ](x)                              b) [h ◦ g](x)                          ) [g ◦ f ](x)
+15. Expresa estas fun iones omo resultado de operar on otras más sen illas:
+                                                                              √
+                                                                          tg( x)
+      a) y = sen        ln(x2 − 3)                                  b) y =
+                                                                              x
+        ) y = esen x                                                d) y = esen x
+                    2                                                               2
+

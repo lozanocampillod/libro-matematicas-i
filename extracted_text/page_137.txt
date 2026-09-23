@@ -1,0 +1,90 @@
+   Tema 8: ASÍNTOTAS. CONTINUIDAD                        Asíntotas                                          137
+
+
+
+1 3      Oblicuas
+                                                     n
+                                              mx +
+                                         y=
+                                                      y = mx + n es una asíntota obli ua de f si se
+                                                     veri a una de estas dos ondi iones:
+
+                                                                     lı́m [f (x) − (mx + n)] = 0
+                                                                     x→±∞
+
+
+   Veamos ómo al ular m y n:
+
+    lı́m [f (x) − (mx + n)] = lı́m [f (x) − mx − n] = 0 =⇒ lı́m [f (x) − mx] = n =⇒
+   x→±∞                        x→±∞                           x→±∞
+                                                     h      i
+                  f (x) − mx                f (x)
+   =⇒ lı́m x                   = lı́m x ·          − m = ∞ · qt = n
+        x→±∞           x        x→±∞          x
+                                                        
+                                                f (x)                 f (x)
+   La úni a on lusión posible es que lı́m             − m = 0 =⇒ lı́m       =m
+                                      x→±∞        x              x→±∞ x
+
+   Resumiendo: si existen (son números reales) los límites
+
+                                   
+            
+                        f (x)      
+                                    
+             m = lı́m              
+                  x→±∞ x
+                                      =⇒ y = mx + n es asíntota obli ua de f
+            
+                                   
+             n = lı́m [f (x) − mx] 
+                                    
+                     x→±∞
+
+
+
+         Ejemplo 8.170
+
+                                                     x2 − x
+        Cal ula las asíntotas obli uas de f (x) =
+                                                     4x + 1
+   Solu ión:
+                                                                          
+                        x2 −x                                             
+        
+                          x2 − x
+                         4x+1       1                                      
+                                                                           
+         • m = lı́m     = 2      =                                        
+                x→∞    x  4x + x    4                                        =⇒
+                      2       
+        
+                     x −x 1          4x2 − 4x − 4x2 − x        −5x     −5 
+                                                                           
+        
+         • n = lı́m      − x = lı́m                     = lı́m       =    
+                                                                           
+               x→∞ 4x + 1   4     x→∞      4(4x + 1)      x→∞ 16x + 4   16
+
+                       5
+        =⇒ y = 14 x − 16 A. O. (La misma ha ia ambos lados).
+
+          hapuza
+                                                         ◭
+                                                                                                            5
+                                                                                                      1 x − 16
+                                                                                                   y= 4
+                                       x2 − x
+                   Grá a de f (x) =          −→
+                                       4x + 1
+
+
+
+
+Observa ión 28.
+      Asíntotas de   o ientes de polinomios:
+
+         • A. V.: x = a raí es del denominador que tengan mayor multipli idad que en el numerador.
+         • A. H.: Grado numerador ≤ grado denominador (la misma ha ia ambos lados).
+         • A. O.: Grado numerador = grado denominador + 1 (la misma ha ia ambos lados)
+

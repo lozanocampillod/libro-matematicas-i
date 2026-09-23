@@ -1,0 +1,83 @@
+Tema 9: DERIVADAS              Cál ulo de derivadas                                                165
+
+
+
+
+    Ejemplo 9.207
+
+
+               x                      1 · (2x + 1) − x · 2   2x + 1 − 2x       1
+   1. y =              =⇒     y′ =                  2
+                                                           =          2
+                                                                         =
+             2x + 1                         (2x + 1)          (2x + 1)     (2x + 1)2
+             x2 − 1
+   2. y =
+             x2 + 1
+          2x · (x2 + 1) − (x2 − 1) · 2x   2x3 + 2x − 2x3 + 2x        4x
+      y′ =            2     2
+                                        =                       = 2
+                    (x + 1)                    (x2 + 1)2          (x + 1)2
+                                       ✘3✘✘✘
+            3                    0 ·✘
+                                 ✘   (5x − x) − 3 · (15x2 − 1)   −45x2 + 3
+   3. y = 3          =⇒ y =  ′
+                                                               =
+         5x − x                           (5x3 − x)2             (5x3 − x)2
+
+          3x2 − 4x + 2                (6x − 4)(3x2 + 2x − 5) − (3x2 − 4x + 2)(6x + 2)
+   4. y =                 =⇒    y ′
+                                    =                                                 =
+          3x2 + 2x − 5                                (3x2 + 2x − 5)2
+
+        ✟ ✟
+        18x✟
+           3
+             +✟  ✟
+               12x✟2
+                     − 30x✘ ✘✘
+                           −12x2✘✘
+                                −8x + 20✘    ✘✘
+                                           −18x 3                ✚ − 12x − 4
+                                                  − 6x2 + 24x2 + ✚
+                                                                 8x              18x2 − 42x + 16
+      =                                                                       =
+                                    (3x2 + 2x − 5)2                              (3x2 + 2x − 5)2
+     hapuza
+                                                     ◭
+
+
+    Ejemplo 9.208
+
+
+             1−x                     −1 · ex − (1 − x) · ex   ex (−1 − 1 + x)   x−2
+   1. y =             =⇒     y′ =                           =                 =
+              ex                             (ex )2                (ex )2        ex
+                                 1
+             ln x                    · x2 − ln x · 2x   x − 2x ln x   x(1 − 2 ln x)   1 − 2 ln x
+   2. y =             =⇒    y′ = x                    =             =               =
+              x2                         (x2 )2             x4             x4            x3
+             3x + 2
+   3. y =
+              ln x
+                                                 3x + 2   3x ln x − 3x − 2
+           3 · ln x − (3x + 2) · x1   3 · ln x −                             3x ln x − 3x − 2
+       ′
+      y =                           =               x   =         x        =
+                    (ln x)2                 (ln x)2            (ln x)2           x(ln x)2
+                            cos x
+   4. y = cot x ⇒ y =
+                            sen x
+             − sen x · sen x − cos x · cos x   − sen2 x − cos2 x     −1
+      y′ =                                   =                   =
+                        (sen x)2                    sen2 x         sen2 x
+                                      1
+          arc tg x                       2
+                                           · (1 + x2 ) − arc tg x · 2x   1 − 2x arc tg x
+   5. y =              =⇒       ′
+                               y = 1 +  x                              =
+          1 + x2                                       2
+                                                (1 + x ) 2                 (1 + x2 )2
+     hapuza
+                                                     ◭
+

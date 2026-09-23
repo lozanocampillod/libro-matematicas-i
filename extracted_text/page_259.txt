@@ -1,0 +1,68 @@
+    Tema 13: LUGARES GEOMÉTRICOS                   Interse     iones óni asre tas                     259
+
+
+
+6        Intersecciones de cónicas y rectas
+    El estudio de las óni as nos permite representar grá amente bastantes sistemas de e ua iones no
+lineales que estudiamos el urso anterior, pues mu has de las e ua iones de segundo grado on dos in óg-
+nitas representan una óni a.
+
+    También nos permite, según el número de solu iones, en ontrar la posi ión relativa entre re ta y
+ óni as erradas ( ir unferen ia y elipse), a saber: si sólo hay un punto de orte, será tangente; si no hay
+ninguno, será exterior y si hay dos será se ante.
+
+             Ejemplo 13.312
+
+         Cal ula los puntos de interse ión de la ir unferen ia c : x2 +y 2 = 5 on la re ta r : 3x−y −1 = 0
+
+    Solu ión: Serán los puntos uyas oordenadas sean las solu iones del sistema
+
+         (
+             x2 + y 2 = 5                                                                      P
+    p:
+             3x − y − 1 = 0
+
+    [e 2℄ y = 3x − 1
+
+    [e 1℄ x2 + (3x − 1)2 = 5 =⇒ x2 + 9x2 − 6x + 1 = 5 =⇒
+
+         10x2 − 6x − 4      0
+     =⇒                  =     =⇒ 5x2 − 3x − 2 = 0
+               2            2
+                                                   (                                 Q
+                                            3 ±  7   1
+    ∆ = (−3)2 − 4 · (5) · (−2) = 49 =⇒ x =           −2
+                                              10      5
+
+         (                                                      (
+              x = 1 =⇒ y = 3(1) − 1 = 2                             P (1, 2)
+                                                 =⇒ c ∩ r =                     ⇒ r se ante a c.
+              x = −2           −2       −11
+                   5 =⇒ y = 3( 5 ) − 1 = 5                          Q( −2   −11
+                                                                        5 , 5 )
+
+             hapuza
+                                                     ◭
+
+
+             Ejemplo 13.313
+                                                         (
+                                                             y2 − x − 1 = 0
+         Resuelve e interpreta grá amente el sistema
+                                                             3x − y + 4 = 0
+
+    Solu ión:
+    [e 2℄ y = 3x + 4
+    [e 1℄ (3x + 4)2 − x − 1 = 0 =⇒ 9x2 + 24x + 16 − x − 1 = 0 =⇒
+
+     =⇒ 9x2 + 23x + 15 = 0 =⇒ ∆ = (23)2 − 4 · (9) · (15) = −11 (No)
+
+    [e 1℄ y 2 = 1(x + 1) es la e . redu ida de la parábola horizontal
+       (                                                                                      V F
+           V (−1, 0)
+    p:
+           2d = 1 =⇒ d = 21
+    No hay solu ión: la parábola p y la re ta s : 3x − y + 4 = 0 no se ortan.
+         hapuza
+                                                    ◭
+

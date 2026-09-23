@@ -1,0 +1,71 @@
+Tema 10: APLICACIONES DE LAS DERIVADAS                      Curvatura y puntos de inflexión   188
+
+
+
+
+    Ejemplo 10.230
+
+                                                           x
+   Estudia la urvatura y puntos de inexión de y =
+                                                         x2 − 4
+Solu ión:
+
+   D(y) = R − {±2};
+
+          1 · (x2 − 4) − x · (2x)   x2 − 4 − 2x2   −x2 − 4
+   y′ =            2     2
+                                  =     2     2
+                                                 = 2
+                 (x − 4)             (x − 4)      (x − 4)2
+
+                     −2x · (x2 − 4)2 − (−x2 − 4) · 2(x2 − 4)(2x)
+   Signo de y ′′ =                                               =
+                                      (x2 − 4)4
+       2 ✘✘
+     (x✘ − 4)[−2x(x2 − 4) − 4x(−x2 − 4)]    −2x3 + 8x + 16x + 4x3   2x3 + 24x
+   =✘                       3             =                       =           :
+                                                  (x2 − 4)3         (x2 − 4)3
+                          ✕
+                  (x2 − 4)✁
+                          4
+
+                                         
+   
+                                          2x = 0 ⇒ x = 0
+   
+       3                  2
+   
+     2x  + 24x = 0 ⇒ 2x(x    + 12) = 0 ⇒
+                                           x2 + 12 = 0 (No)
+   
+   
+   
+   
+   
+   
+       (x2 − 4)3 = 0 ⇒ x2 − 4 = 0 ⇒ x = ±2
+
+
+                                          −2         0            2
+
+                               y ′′   −   6∃    +    0     −      6∃   +
+
+                                y     ⌢   6∃   ⌣ PI ⌢ 6 ∃ ⌣
+    
+    
+     y ón ava en (−∞, −2) ∪ (0, 2)
+    
+    
+    
+      y onvexa en (−2, 0) ∪ (2, ∞)
+    
+    
+    
+     PI (0, y(0)) = (0, 0)
+    
+
+
+
+     hapuza
+                                                 ◭
+

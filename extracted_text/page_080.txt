@@ -1,0 +1,47 @@
+    Tema 5: NÚMEROS COMPLEJOS                 Anexo: La identidad más hermosa del mundo        80
+
+
+
+        Ejemplo 5.96
+
+        Veamos, en parti ular, las raí es uadradas:
+                          √                              (
+          √     √      r= 9=3                                30◦ +0·180◦ = 30◦ = 3
+            9 = 90◦ =       0◦ + k360 ◦                    =
+                       β=               = 0◦ + k · 180◦      30◦ +1·180◦ = 3180◦ = −3
+                                 2
+                              √                                (
+          √     √         r= 4=2                                     290◦ +0·180◦ = 290◦ = 2i
+            −4 = 4180◦ =        180◦ +  k360◦                    =
+                          β=                 = 90◦ + k · 180◦        290◦ +1·180◦ = 2270◦ = −2i
+                                      2
+
+
+
+
+                                                                                  i = 290◦
+                                    3 = 30◦                          −2 = 2180◦
+
+               −3 = 3180◦           3 = 30◦
+
+
+
+
+                                                                                  −i = 2270◦
+         hapuza
+                                                   ◭
+
+
+8     Anexo: La identidad más hermosa del mundo
+    Es imposible resistir la tenta ión de adelantar, ahora que ono emos todos los números que
+en ella apare en, una rela ión que enun ió Euler allá por el siglo XVIII en la que intervienen de
+una forma sen illa las onstantes más importantes de las matemáti as. Es un aso parti ular de
+la Fórmula de Euler:
+                                        eix = cos x + i sen x
+ uya expli a ión requiere herramientas matemáti as de ursos superiores. Si ha emos x = π ,
+resulta
+                                                                i ·✟
+                            eiπ = cos π + i sen π =⇒ eiπ = −1 + ✟  0 =⇒
+
+                                          eiπ + 1 = 0
+

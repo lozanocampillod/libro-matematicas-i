@@ -1,0 +1,58 @@
+       Tema 3: RAZONES TRIGONOMÉTRICAS                                  Introdu   ión                           38
+
+
+
+1          Introducción
+
+L   a palabra trigonometría, etimológi amente, signi a medida de triángulos. † Designaba a la
+     parte de las matemáti as que resolvía triángulos (dados su ientes elementos de un triángulo
+lados, ángulos al ular los restantes). A tualmente ampliamos su signi ado al estudio de
+los ángulos y sus apli a iones.
+
+2          Ángulos
+Deni ión 5. Sean dos semirre tas        on origen omún y superpuestas. Al giro produ ido al
+desplazarse una de ellas a partir de la otra se le llama ángulo.
+
+Deni ión 6. Dos ángulos son oin identes si, al efe tuar el giro desde una misma posi ión
+ini ial, vuelven a oin idir las semirre tas que lo denen.
+
+        α y β son oin identes en las dos siguientes parejas de ángulos:
+
+
+
+
+                                                           β
+                                                                              α
+                  β       b
+
+                                        α
+                                                                b
+
+
+
+
+2 1           Orientación de ángulos
+    Como a abamos de ver, los giros están orientados (según su sentido de giro), y por lo tanto
+también los ángulos; la orienta ión de un ángulo se distingue por su signo: un ángulo es positivo si
+el giro que lo dene es de sentido ontrario al de las agujas del reloj, y negativo en aso ontrario.
+Se indi a, grá amente, on una e ha; uando no la hay, se supondrá que es el positivo.
+
+
+
+
+                                                                                   )
+                                                                            α (+
+                          b                                     b
+
+
+                                      α (−
+                                            )
+
+
+
+
+    †                            '                                  '                   '            '
+        Del griego τ ριγωνωµǫτ ρια, palabra ompuesta de τ ριγωνων (triángulo) y µǫτ ρoν (medida). τ ριγωνων , a su
+                          ∼      '
+vez,     ompuesta de τ ρǫ ι ς , τ ρια (tres) y γωνια (ángulo)
+

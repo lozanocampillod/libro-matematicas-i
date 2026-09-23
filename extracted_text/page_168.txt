@@ -1,0 +1,75 @@
+   Tema 9: DERIVADAS                       Cál ulo de derivadas                                               168
+
+
+
+
+         Ejemplo 9.212
+
+                     r
+                  1−x
+        1. y =
+                  1+x
+                    1       −1 · (1 + x) − (1 − x) · 1             −2✁                    −1
+           y′ = r         ·                 2
+                                                       = r                      = r
+                    1−x              (1 + x)                   1−x                   1−x
+                2                                         ✁2         · (1 + x)2             · (1 + x)2
+                    1+x                                        1+x                   1+x
+                  r
+                    1 − sen x                1 − sen x
+        2. y = ln             ⇒ y = 21 ln              = 21 [ln(1 − sen x) − ln(1 + sen x)]
+                    1 + sen x                1 + sen x
+                                                                                                     
+                                  1                       1               − cos x       1         1
+           y   ′
+                   = 12                 · (− cos x) −           · cos x =                    +            =
+                              1 − sen x               1 + sen x              2      1 − sen x 1 + sen x
+
+                   − cos x 1 + sen x + 1 − sen x     − cos x       2✁        cos✘
+                                                                            −✘   ✘
+                                                                                 x    −1
+           =              ·                        =         ·            =        =
+                      2     (1 − sen x)(1 + sen x)      ✁2     1 − sen2 x      2
+                                                                            cos✄ x   cos x
+
+                                  √       
+        3. y = ln ex +             e2x − 1
+
+                                                     
+               ′      1          x      1        2x
+           y =       √       · e + √          · e · ✁2 =
+                ex + e2x − 1       ✁
+                                   2 e2x − 1
+                                                                √       ✭✭  ✭
+                    1                ex                ex           2x✭
+                                                                  ✭e✭  −✭1 + ex     ex
+           =       √         x
+                          ·e 1+ √             =√          ✭ ✭✭  ·   √           = √
+             ex + e2x − 1           e2x − 1      ✭e✭2x✭−✭1 + ex       e2x − 1      e2x − 1
+          hapuza
+                                                                ◭
+
+
+4 2      Derivación logarítmica
+     Es ne esaria para poder derivar las fun iones poten ialesexponen iales. Es un método, onsistente
+en tomar logaritmos neperianos en ambos lados de la e ua ión que dene la fun ión (y = f (x)), y tras
+ello derivar y despejar y ′ . Ha de tenerse en uenta, al derivar, que la variable sobre la que derivamos es
+x, y habrá que apli ar la regla de la adena al derivar fun iones ompuestas on y .
+
+         Ejemplo 9.213
+
+        Deriva la fun ión y = xx
+
+    Solu ión:
+                                                      1 ′
+                   ln y = ln xx                         · y = 1 · ln x + x · x1
+                                                      y
+                                                      y′
+                   ln y = x · ln x                       = ln x + 1                   y ′ = xx · [ln x + 1]
+                                                      y
+             d(ln y)   d(x · ln x)
+                     =                                y ′ = y · [ln x + 1]
+               dx         dx
+          hapuza
+                                                                ◭
+

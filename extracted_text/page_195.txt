@@ -1,0 +1,69 @@
+Tema 10: APLICACIONES DE LAS DERIVADAS                            Problemas de optimiza ión             195
+
+
+
+
+    Ejemplo 10.237
+
+   Bajo la Redonda (Plaza Cir ular), que tiene 100 m de diámetro, se quiere onstruir un apar a-
+miento re tangular y on, lógi amente, la mayor apa idad posible. ¾Qué dimensiones debe tener?
+
+Solu ión:
+
+
+
+
+  MÁX A = x · y                                              0
+                                                        10           y
+  s.a. x2 + y 2 = 1002
+                                                         x
+
+
+
+
+                       √
+   Despejamos y =       10000 − x2 . Así,
+             √                  p                    √
+   A=x·          10000 − x2 =    x2 · (10000 − x2 ) = 10000x2 − x4
+
+                                              2
+              1                              10000x − 2x3
+   A′ = √              · (✁         ✁✕ 3 ) = √
+                          20000x − ✁4x                      = 0 =⇒ 10000x − 2x3 = 0 =⇒
+       ✁
+       2 10000x2 − x4                          10000x2 − x4
+                             
+                             
+                               x = 0 (No)                
+                                                                √
+                  2                                        x = 5000
+   =⇒ x(10000 − 2x ) = 0 =⇒                  2
+                               10000 − 2x = 0 ⇒ x =
+                             
+                                                          x = −√5000 (No)
+
+
+                                 √                                                √                          
+   Signo de A′ alrededor de          5000 :                                           5000 ≈ 70,7106781187
+
+
+                       √                                    10000 · 70 − 2 · 703     14000
+                        5000                      A′ (70) = √                    =√          >0
+                                                                        2
+                                                              10000 · 70 − 70  4    24990000
+            A′     +     0        −
+                                                            10000 · 71 − 2 · 713    −5822
+             A     ր   MÁX       ց                A′ (71) = √                    =√          <0
+                                                                        2
+                                                              10000 · 71 − 71  4    24998319
+
+    A tiene un máximo                                 q         √        √
+             √                                y=       10000 − ( 5000)2 = 5000
+    en x =    5000
+
+                                                                                                  √
+   Es de ir, que la solu ión más prove hosa es ha er√un apar√amiento uadrado de lado               5000. La
+máxima super ie que puede o uparse es A(5000) = 5000 · 5000 = 5000 m2
+    hapuza
+                                              ◭
+

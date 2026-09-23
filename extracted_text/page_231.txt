@@ -1,0 +1,87 @@
+ Tema 12: GEOMETRÍA MÉTRICA                          Distan ias                                          231
+
+
+
+6 2        Entre punto y recta                                                  p
+                                                                                    A                          r
+
+ Sean A(a, b)          y   r : Ax + By + C = 0.
+
+ d(A, r) es la menor de las distan ias posibles entre A y los puntos de r.
+                                                                                                    Ar
+ Es obvio que es d(A, r) = d(A, Ar ),
+ donde Ar es la proye ión ortogonal de A sobre r.
+
+
+
+ Si resolvemos el problema de forma general, en ontraremos una fórmula fá il de re ordar:
+                                               (                            
+                                                   Ap = A(a, b)               x = a + At
+    Perpendi ular a r que pasa por A :      p:                       =⇒ p :
+                                                  ~vp = ~nr = (A, B)          y = b + Bt
+
+      Proye ión de A sobre r: Ar = p ∩ r. Sustituimos p en r:
+
+                                                                                    Aa + Bb + C
+      A(a + At) + B(b + Bt) + C = 0 =⇒ A2 t + B 2 t + Aa + Bb + C = 0 =⇒ t = −
+                                                                                      A2 + B 2
+                                                       
+      Enton es, Ar = a − A · Aa+Bb+C           Aa+Bb+C
+                              A2 +B 2 , b − B · A2 +B 2
+
+                  −−→                                   
+      Y, también, AAr = −A · Aa+Bb+C
+                                A2 +B 2 , −B · Aa+Bb+C
+                                                A2 +B 2
+                                    r                  2               2
+                            −−→
+      d(A, r) = d(A, Ar ) = AAr =       −A · Aa+Bb+C
+                                                2
+                                               A +B 2      + −B · Aa+Bb+C
+                                                                    2
+                                                                   A +B 2    =
+
+          s
+                  A2                      2         B2                    2
+      =                      (Aa + Bb + C) +                  (Aa + Bb + C) =
+              (A2 + B 2 )2                     (A2 + B 2 )2
+
+          s                                    s
+                    ✘
+               A2✘+✘B 2
+                                                                  2
+               ✘                       2           (Aa + Bb + C)   |Aa + Bb + C|
+      =                   (Aa + Bb + C) =                        =   √
+                2    2
+              (A + B )✄ 2                             A2 + B 2         A2 + B 2
+
+
+           Ejemplo 12.283
+
+                                                                        x+2
+          Cal ula la distan ia del punto A(4, −1) a la re ta r : y =
+                                                                         3
+  Solu ión: r : 3y = x + 2 =⇒ r : −x + 3y − 2 = 0
+
+
+
+                       |(−1)(4) + (3)(−1) − 2|  |−9| 9
+                                                                                             √ 10
+
+
+
+
+          d(A, r) =        p                   =√ = √
+                                                                                              9
+
+
+
+
+                                  2
+                             (−1) + (3) 2         10 10
+
+
+
+           hapuza
+                                                         ◭
+

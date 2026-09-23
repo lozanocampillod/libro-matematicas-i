@@ -1,0 +1,60 @@
+   Tema 3: RAZONES TRIGONOMÉTRICAS                      Más identidades trigonométri as                   50
+
+
+
+5 2 3      tg (α − β)
+
+                  sen (α − β)   sen α · cos β − cos α · sen β
+   tg (α − β) =               =                               =
+                  cos (α − β)   cos α · cos β + sen α · sen β
+   Dividiendo todos los términos por cos α · cos β ,
+                sen α · cos β cos α · sen β
+                              −
+                cos α · cos β   cos α · cos β    tg α − tg β
+   tg (α − β) =                               =
+                cos α · cos β sen α · sen β     1 + tg α · tg β
+                              +
+                cos α · cos β   cos α · cos β
+
+5 3      Razones del ángulo doble y mitad
+5 3 1      sen (2α)
+
+   sen (2α) = sen (α + α) = sen α · cos α + cos α · sen α = 2 · sen α · cos α
+
+5 3 2      cos (2α)
+
+   cos (2α) = cos (α + α) = cos α · cos α − sen α · sen α = cos2 α − sen2 α
+
+5 3 3      tg (2α)
+
+                               tg α + tg α       2 · tg α
+   tg (2α) = tg (α + α) =                     =
+                              1 − tg α · tg α   1 − tg2 α
+    Unas expresiones que, más adelante (sobre todo para el ál ulo de integrales), resultan útiles,
+se dedu en de aquí:
+                                   
+     cos2 α + sen2 α =           1 
+                                            sumando y restando en ambas, obtenemos las respe tivas
+                                        ;
+                                           dos siguientes igualdades, en las que despejamos:
+     cos2 α − sen2 α = cos 2α
+
+
+                        2 · cos2 α = 1 + cos 2α;         2 · sen2 α = 1 − cos 2α
+
+                                    1 + cos 2α                       1 − cos 2α
+                         cos2 α =              ;          sen2 α =
+                                         2                               2
+   De aquí podríamos dedu ir también las razones del ángulo mitad ( ambiando α por α2 y
+despejando):
+
+            r                                   r                                         r
+    α           1 + cos α              α            1 − cos α            α  sen α2            1 − cos α
+ cos = ±                  ;         sen = ±                   ;        tg =        =±
+    2               2                  2                2                2  cos α2            1 + cos α
+
+
+                                                                                               α
+   El signo que deberemos elegir será el orrespondiente al uadrante en el que aiga
+                                                                                               2
+

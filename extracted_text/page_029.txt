@@ -1,0 +1,63 @@
+    Tema 2: ÁLGEBRA         Ine ua iones                                                               29
+
+
+
+5     Inecuaciones
+    Una ine ua ión es una desigualdad entre expresiones algebrai as. Estudiamos sólo las ine ua-
+ iones y sistemas de ine ua iones on una in ógnita.
+
+5 1     Inecuaciones lineales
+   Se resuelven despejaando, igual que las eua iones, sólo que teniendo en uenta que si en al-
+gún momento tenemos que multipli ar o dividir la ine ua ión por un número negativo, hay que
+                                                    ·(−2)
+ ambiar el sentido de la desigualdad (p. e., −1 < 3 =⇒ −1·(−2) > 3·(−2) =⇒ 2 > −6)
+                                                                       ↑
+
+   Esa ex ep ión se puede evitar si, antes de despejar la in ógnita, la ambiamos al otro lado
+en aso de ser negativa.
+        Ejemplo 2.48
+
+
+
+                                                                1 − 3x
+                                                                       < −1
+                  1 − 3x                                           2
+                         < −1                                   1 − 3x
+                     2                                      2✁·        < −1 ·2
+                  1 − 3x                                           2✁
+              2✁·        < −1 ·2                                1 − 3x < −2
+                     2✁
+                  1 − 3x < −2              o también             −3x < −3                Sol: (1, ∞)
+                    −3x    −3                                         3 < 3x
+                         <
+                      −3   −3                                         3   3x
+                        x>1                                             <
+                                                                      3    3
+                                                                      1<x
+         hapuza
+                                                 ◭
+
+
+5 2     Inecuaciones cuadráticas
+    Redu iendo primero la ine ua ión a una de las formas ax2 + bx + c <, ≤, >, ≥ 0, se
+trata enton es de estudiar el signo de la expresión ax2 + bx + c. Para ello resolvemos antes la
+igualdad, que nos da los x para los que la fun ión se anula (puede ambiar de signo).
+        Ejemplo 2.49
+
+
+                                                                       (−∞, 1)     1    (1, 4)   4   (4, ∞)
+                  x2 − 5x + 4 ≤ 0
+                                                        x2 − 5x + 4        +       0         −   0     +
+                   2
+                  x − 5x + 4 = 0                                                   ↑         ↑   ↑
+                                      
+                              5±3          4
+        Raí es: ∆ = 9,   x=       =                    0 ∈ (−∞, 1) =⇒ 02 − 5 · 0 + 4 = 4 > 0 (+)
+                               2           1
+                                                       2 ∈ (1, 4) =⇒ 22 − 5 · 2 + 4 = −2 < 0 (−)
+                                                       5 ∈ (4, ∞) =⇒ 52 − 5 · 5 + 4 = 4 > 0 (+)
+
+                                                                               Sol: [1, 4]
+         hapuza
+                                                 ◭
+

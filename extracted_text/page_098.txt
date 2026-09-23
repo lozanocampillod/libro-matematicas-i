@@ -1,0 +1,71 @@
+Tema 6: FUNCIONES ELEMENTALES                  Fun iones definidas a trozos                     98
+
+
+
+      Ejemplo 6.121
+
+
+
+
+                 (                             (
+                     −2x + 6 si 2x − 6 ≤ 0      −2x + 6 si x ≤ 3
+      |2x−6| =                             =
+                     2x − 6  si 2x − 6 > 0      2x − 6  si x > 3
+
+
+
+       hapuza
+                                               ◭
+
+      Ejemplo 6.122
+
+
+
+                                                                        a
+            a
+                                                        a) g(−1) =         = −a ←− (−1 < 0)
+                                                                        −1
+            
+            
+                       si x < 0
+            x
+                                                       b) g(0) = 0 ←− (0 = 0)
+      g(x) = 0          si x = 0
+                                                                       a     a
+            
+            
+              a                                         ) g( π4 ) =         = = a ←− (0 < π4 < π2 )
+                       si 0 < x < π2                                  tg π4  1
+              tg x
+                                                        d) 6 ∃ g(3) (no denida en 3 > π2 )
+
+       hapuza
+                                               ◭
+
+      Ejemplo 6.123
+
+
+
+                                                                1
+                                                  a) h(−1) =      = −1 ←− (−1 < 0)
+                                                                −1
+            1         si x ≤ 0
+      h(x) = √x                                               1
+                                                  b) h(0) =    =6 ∃ ←− (0 ≤ 0)
+                  x si x > 0                                  0
+                                                                √
+                                                    ) h(0,01) = 0,01 = 0,1 ←− (0,01) > 0)
+
+       hapuza
+                                               ◭
+
+
+       1                 √
+  x    x               x   x
+  .. ..               ◦0 0
+   . .
+−2 − 21                1 1              −→
+−1 −1                  2 1,41
+                        .. ..
+•0 6∃                    . .
+

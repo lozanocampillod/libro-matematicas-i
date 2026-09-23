@@ -1,0 +1,72 @@
+    Tema 8: ASÍNTOTAS. CONTINUIDAD                           Ejer i ios propuestos                                     150
+
+
+
+3       Ejercicios propuestos
+    1. Cal ula las asíntotas y haz una representa ión aproximada f .
+                        2x                                                        2x2
+          a) f (x) =                               → x = 3; y = 2    b) f (x) =                      → x = −3; y = 2x − 6
+                       x−3                                                        x+3
+                       2x2 − 4x                                                        1
+           ) f (x) =                              → x = −2; y = 2    d) f (x) =                             → x = 1; y = 0
+                        x2 + 2x                                                   1 − 2x + x2
+                         x3                                                         3
+          e) f (x) =                       → x = −2; x = 2; y = x    f) f (x) =                                   → y=0
+                       x2 − 4                                                     x2 + 1
+                         x2                                                        x2
+          g) f (x) =                         → x = 1; y = − x   1
+                                                              − 2    h) f (x) =                    → x = −1; x = 1; y = 1
+                       2 − 2x                               2
+                                                                                  x2 − 1
+                       x2 − 1                                                      x2
+          i) f (x) =                               → x = 0; y = 1    j) f (x) =                       → x = −1; y = x − 1
+                         x2                                                       x+1
+                          8                                                       x2 − 2x + 1
+          k) f (x) =                        → x = −2; x = 2; y = 0   l) f (x) =                        → x = 0; y = x − 2
+                       4 − x2                                                          x
+    2. Cal ula las asíntotas de f .
+                     √
+                       x2 − 9                                                     log(x + 3)         → x = −3+ ; x = 1;
+         a) f (x) =                 → y = −1 (izq.); y = 1 (der.)    b) f (x) =                      y = 0 (der.)
+                       x−1                                                          x−1
+                        x+3                                                        x−3
+          ) f (x) =                                     → x=2        d) f (x) = e x−2                     → x = 2− ; y = e
+                     log(x − 1)
+                         x−3
+          e) f (x) = e x2 −2         → x=−
+                                             √ +    √ −
+                                              2 ; x= 2 ; y=1
+
+
+    3. halla el valor de los parámetros para que las fun iones sean ontinuas.
+                     (
+                       ax + 2 si x ≤ −1
+         a) f (x) =                                                                                               → a=2
+                       ax2 − 2 si x > −1
+                     
+                     
+                      −4x + a si x ≤ −2
+                     
+         b) f (x) = x2 − 5        si − 2 < x < 1                                                        → a = −9, b = −7
+                     
+                     
+                     
+                       bx + 3     si 1 ≤ x
+                     2
+                     x − (a + 3)x + 3a
+                                          si x 6= 3
+          ) f (x) =         x−3                                                                                   → a=2
+                    
+                      1                   si x = 3
+                             (
+                               3x2 + ax + 2 si x < 0
+    4. Demuestra que f (x) =                                          es ontinua, ∀a ∈ R.
+                               −x2 + 5x + 2 si x ≥ 0
+                         x3 − 3x2 − x + 3
+    5. La fun ión f (x) =                  no está denida para x = 1 ni para x = −1.
+                              x2 − 1
+       ¾Qué valores hay que adjudi ar a f (1) y f (−1) para que sea ontinua en R? → f (1) = −2, f (−1) = −4
+                                               x2 − 1
+    6. Estudia la ontinuidad de f (x) =                en x = 1.                                → Dis . de salto 4 en x = 1
+                                               |x − 1|
+

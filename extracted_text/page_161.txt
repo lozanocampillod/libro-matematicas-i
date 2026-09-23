@@ -1,0 +1,58 @@
+    Tema 9: DERIVADAS                 Cál ulo de derivadas                                                           161
+
+
+
+
+         Ejemplo 9.201
+
+        ¾En qué ab isas tangente a la fun ión f (x) = x3 + 2x2 es paralela a la bise triz del segundo y
+      uarto uadrantes?
+
+    Solu ión:
+    Que la tangente y la bise triz sean paralelas quiere de ir que las pendientes son iguales. La pendiente
+    de la tangente es f ′ (x) = 3x2 + 4x, y la pendiente de la bise triz (y = −x) es m = −1. Por tanto,
+                                                                        (
+                               2                   2
+                                                                           x = − 31
+                             3x + 4x = −1 ⇐⇒ 3x + 4x + 1 = 0 =⇒
+                                                                           x = −1
+                                                  m
+                                                  =
+                                                  −
+                                                      1
+
+
+
+
+                                                                            m
+                                                                              =
+                                                                               −
+                                                                                  1
+
+
+
+          hapuza
+                                                              ◭
+
+
+3 1      Derivadas sucesivas
+    A la fun ión derivada se le llama también derivada primera. Si ésta vuelva a derivarse obtenemos
+la derivada segunda, y podemos hablar su esivamente de la derivada ter era, uarta. . . y en general la
+derivada nésima. Se representan así:
+
+           y ′′ = y (2) = f (2) (x) = f ′′ (x),   y ′′′ = y (3) = f (3) (x) = f ′′′ (x),   ...   y (n) = f (n) (x)
+
+    Veremos algún ejemplo uando aprendamos a al ularlas más rápidamente.
+
+
+4      Cálculo de derivadas
+    El pro eso de ál ulo de derivadas aún se puede a elerar bastante. Las fun iones que estudiamos se
+forman operando on las fun iones elementales, así que si somos apa es de:
+
+      Saber ómo a túa la deriva ión sobre la suma, resta, produ to, división y omposi ión de fun iones
+      y
+      En ontrar la derivada de las fun iones elementales,
+
+    enton es podremos derivar ualquier fun ión simplemente memorizando y apli ando esas reglas. Se
+desta an a ontinua ión:
+

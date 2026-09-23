@@ -1,0 +1,52 @@
+Tema 12: GEOMETRÍA MÉTRICA                   E ua iones de la re ta                                    221
+
+
+
+
+    Ejemplo 12.264
+
+    En uentra todas las e ua iones de la re ta r que pasa por el punto Ar (−1, 3) y es paralela al
+ve tor ~vr (5, −2)
+                
+                    Ar (−1, 3)
+Solu ión: r :
+                   ~vr (5, −2)
+
+      E . ve torial: r : (x, y) = (−1, 3) + t(5, −2)
+
+                              
+                                  x   = −1   + 5t
+      E . paramétri as: r :
+                                  y   =  3   − 2t
+
+                         x+1   y−3
+      E . ontinua: r :       =
+                          5     −2
+
+
+      E . general: −2x − 2 = 5y − 15 =⇒ r : 2x + 5y − 13 = 0                                   [~nr (2, 5)℄
+
+
+      E . explí ita: r : y = − 25 x + 13
+                                       5                         [m = − 25 , α = arc tg(− 52 ) ≈ 158,2◦ ℄
+
+
+      E . puntopendiente: r : y = 3 − 25 (x + 1)
+                                             ~nr
+
+
+
+
+                                                                         158, ◦
+                                                                             2
+
+
+
+
+                                                                                         r
+                                                                ~vr
+
+
+     hapuza
+                                                   ◭
+

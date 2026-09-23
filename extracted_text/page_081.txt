@@ -1,0 +1,85 @@
+    Tema 5: NÚMEROS COMPLEJOS                   Ejer i ios propuestos                                             81
+
+
+
+9       Ejercicios propuestos
+    1. Obtén todas las solu iones, reales y omplejas, de la e ua ión:
+         a ) 2 − x(2 + x) = 12                                                                  → −1 ± 3i
+
+         b ) 80 = 16x(1 + x) + x3 (x − 4)                                                 → −2; 2; 2 ± 4i
+
+          ) x2 (x2 + 10) − 3x(x2 + 2) = 20                                                → −1; 2; 1 ± 3i
+
+
+    2. Cal ula 1 + i + i2 + i3 + · · · + i100                                                                → 1
+
+
+    3. Obtén un polinomio de grado dos uyas raí es sean:
+         a ) z = 2 − 4i y z                                                               → x2 − 4x + 20
+
+         b ) z = 3 + 2i y z                                                               → x2 − 6x + 13
+
+
+    4. Determina una e ua ión on oe ientes reales uyas solu iones en C sean −3, 2 + i y 2 − i.
+                                                                                  → x3 − x2 − 7x + 15 = 0
+
+
+    5. Dada la e ua ión 2x2 + 34 = 4x , obtén sus solu iones y responde:
+         a ) ¾Cuál es el resultado de sumar sus solu iones?                                                  → 2
+
+        b ) ¾Cuál es el resultado de multipli ar sus solu iones?                                         → 17
+
+                                                       
+                                                 1 + ai
+    6. En uentra los valores de a para que Re             = 1.                                               → 1
+                                                  a+i
+    7. Determina qué numero real a sitúa el ajo del omplejo z = (2 + i)(a − i) en la bise triz
+       del primer y ter er uadrante. ¾Cuáles son su módulo y su argumento? → a = −3 z = 5√2225◦
+                                                                                           ,
+
+
+
+                              a + 2i
+    8. Cal ula a para que             sea imaginario puro.                                     → a=−
+                                                                                                              24
+
+                              5 + 12i                                                                            5
+
+
+    9. En uentra los números omplejos que umplen:
+            z−3
+         a)        =1−i                                                                        → −
+                                                                                                     4
+                                                                                                         −
+                                                                                                              3
+                                                                                                                     i
+            2z − i                                                                                   5        5
+
+            z     z+1
+         b)    −      =3                                                                       → 3+
+                                                                                                             11
+                                                                                                                     i
+            2i 2i − 4                                                                                        2
+
+                                                                                               
+                                                                   (2 − i)z + 4w = 5 − 2i
+10. En uentra los números omplejos z y w que umplen:
+                                                                   (1 + i)z + iw =     2i
+                                                                                       → z = i; w = 1 − i
+                                                                                                         √
+                                                     x+1                          1+                             5
+11. Comprueba que dos solu iones de la e ua ión x3 =     son el número de oro Φ =
+                                                              x−1                                        2
+       y el número omplejo i.
+12. Determina los números reales b y c sabiendo que una raíz del polinomio
+                                          P (z) = 2z 3 + bz 2 − 4z + c
+
+       es 1 − i.                                                                           → b = 0; c = 8
+
+
+13. Demostrar la siguiente igualdad, obtenida de manera fortuita por el insigne lósofo y ma-
+    temáti o alemán Gottfried Leibniz (1646-1716):
+                                        q      q
+                                           √      √   √
+                                         1+ 3i+ 1− 3i= 6
+

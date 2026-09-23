@@ -1,0 +1,387 @@
+\chapter{Funciones elementales}
+
+\section{Introducción}
+El concepto de función como objeto matemático independiente no apareció hasta los inicios del cálculo en el siglo XVII. René Descartes, Isaac Newton y Gottfried Leibniz establecieron la idea de función como dependencia entre dos cantidades variables. Leibniz en particular acuñó los términos \textit{función}, \textit{variable}, \textit{constante} y \textit{parámetro}. La notación $f(x)$ fue utilizada por primera vez por A.\,C. Clairaut y por Leonhard Euler en 1736.
+
+El primero en construir una función fue Galileo (1564--1642). Al estudiar la caída de los cuerpos comprobó que el espacio recorrido depende del cuadrado del tiempo:
+$$s(t) = k \cdot t^2$$
+donde $k = \frac{1}{2}g \approx 5\text{ m/s}^2$.
+
+\section{Terminología y representación gráfica}
+En matemáticas se suelen utilizar las variables $x$ (independiente) e $y$ (dependiente de $x$):
+$$y = f(x) \qquad \text{o bien} \qquad f: \mathbb{R} \to \mathbb{R}, \quad x \mapsto f(x)$$
+El conjunto de valores de $x$ para los cuales la función está definida se denomina \textbf{dominio} ($\operatorname{Dom}(f)$ o $D(f)$). El conjunto de todos los valores que toma la función se llama \textbf{recorrido} o \textbf{imagen} ($\operatorname{Rec}(f)$ o $\operatorname{Im}(f)$).
+
+\begin{ejemplo}{6.97}
+A partir de la gráfica de una función pueden extraerse imágenes, dominio y recorrido:
+\begin{itemize}
+  \item Imágenes: $f(-3) = -3$, $f(-2) = -2$, $f(-1) = 3$, $\not\exists f(0)$, $f(1) = -1$, $f(2) = 1$, $f(3) = 2$.
+  \item Dominio: $D(f) = \mathbb{R} \setminus \{0\}$. Recorrido: $\operatorname{Rec}(f) = \mathbb{R} \setminus \{0\}$.
+\end{itemize}
+\end{ejemplo}
+
+\subsection{Cortes con los ejes}
+\begin{itemize}
+  \item \textbf{Corte con el eje $OX$:} Se hace $y = 0 \iff f(x) = 0$. Las soluciones $x_1, \dots, x_n$ dan los puntos $(x_i, 0)$.
+  \item \textbf{Corte con el eje $OY$:} Se hace $x = 0 \implies (0, f(0))$ (a lo sumo existe un corte, si $0 \in \operatorname{Dom}(f)$).
+\end{itemize}
+
+\begin{ejemplo}{6.98}
+Para $y = (x^2 - 1)e^x$:
+\begin{itemize}
+  \item Cortes con $OX$: $(x^2 - 1)e^x = 0 \implies x^2 - 1 = 0 \implies x = \pm 1$ ($e^x \neq 0, \forall x$). Puntos: $(-1, 0)$ y $(1, 0)$.
+  \item Corte con $OY$: $x = 0 \implies f(0) = (0^2 - 1)e^0 = -1$. Punto: $(0, -1)$.
+\end{itemize}
+\end{ejemplo}
+
+\section{Gráficas de funciones elementales}
+\begin{itemize}
+  \item \textbf{Funciones lineales:} $y = mx + n$. La gráfica es una recta de pendiente $m$ y ordenada en el origen $n$.
+  \begin{ejemplo}{6.99}
+  Para $y = \frac{2x - 3}{3} = \frac{2}{3}x - 1$: pasa por $(0, -1)$ y $(3, 1)$, con pendiente $m = 2/3$.
+  \end{ejemplo}
+
+  \item \textbf{Funciones cuadráticas (parábolas):} $y = ax^2 + bx + c$.
+  La abscisa del vértice es $V_x = -\frac{b}{2a}$. Si $a > 0$ las ramas van hacia arriba; si $a < 0$, hacia abajo.
+  \begin{ejemplo}{6.100}
+  $y = 2x^2 - 4x - 2 \implies V_x = \frac{-(-4)}{2 \cdot 2} = 1, \quad V_y = 2(1)^2 - 4(1) - 2 = -4 \implies V(1, -4)$.
+  Tabla simétrica alrededor de $x = 1$: $(-1, 4), (0, -2), (1, -4), (2, -2), (3, 4)$.
+  \end{ejemplo}
+
+  \begin{center}
+  \begin{tikzpicture}
+    \begin{axis}[
+      width=7cm, height=6.5cm,
+      axis lines=middle,
+      xmin=-2, xmax=4,
+      ymin=-5, ymax=5,
+      xtick={-1,1,2,3},
+      ytick={-4,-2,2,4},
+      xlabel={$x$},
+      ylabel={$y$},
+      samples=100,
+      domain=-1.2:3.2,
+      thick,
+      tick label style={font=\footnotesize}
+    ]
+      \addplot[color=colorSecundario, line width=1.2pt] {2*x^2 - 4*x - 2};
+      \addplot[mark=*, mark size=1.5pt, color=colorAcento] coordinates {(1,-4)} node[below right] {$V(1,-4)$};
+    \end{axis}
+  \end{tikzpicture}
+  \end{center}
+
+  \item \textbf{Funciones exponenciales:} $y = a^x$ ($a > 0, a \neq 1$). Pasan siempre por $(0, 1)$ y $(1, a)$. Si $a > 1$ son crecientes; si $0 < a < 1$ son decrecientes.
+  \begin{ejemplo}{6.101 y 6.102}
+  \begin{itemize}
+    \item $y = 2^x$: $(\dots, (-1, 1/2), (0, 1), (1, 2), (2, 4), (3, 8))$. Creciente, asíntota horizontal $y = 0$ hacia $-\infty$.
+    \item $y = (1/2)^x$: $((-3, 8), (-2, 4), (-1, 2), (0, 1), (1, 1/2), \dots)$. Decreciente, asíntota $y = 0$ hacia $+\infty$.
+  \end{itemize}
+  \end{ejemplo}
+
+  \begin{center}
+  \begin{tikzpicture}
+    \begin{axis}[
+      width=7cm, height=6cm,
+      axis lines=middle,
+      xmin=-3, xmax=3,
+      ymin=-0.5, ymax=5,
+      xtick={-2,-1,1,2},
+      ytick={1,2,4},
+      xlabel={$x$},
+      ylabel={$y$},
+      samples=100,
+      domain=-3:2.2,
+      thick,
+      tick label style={font=\footnotesize}
+    ]
+      \addplot[color=colorPrimario, line width=1.2pt] {2^x};
+      \node[color=colorPrimario!80!black] at (axis cs: -1.5, 1.5) {$y=2^x$};
+      
+      \addplot[color=orange!80!black, line width=1.2pt] {(0.5)^x};
+      \node[color=orange!80!black] at (axis cs: 1.5, 1.5) {$y=\left(\frac{1}{2}\right)^x$};
+    \end{axis}
+  \end{tikzpicture}
+  \end{center}
+
+  \item \textbf{Funciones logarítmicas:} $y = \log_a x$ ($x > 0$). Inversas de las exponenciales. Pasan por $(1, 0)$ y $(a, 1)$.
+  \begin{ejemplo}{6.103 y 6.104}
+  $y = \log_2 x$: $(1/4, -2), (1/2, -1), (1, 0), (2, 1), (4, 2), (8, 3)$. Asíntota vertical $x = 0$ por la derecha.
+  \end{ejemplo}
+
+  \item \textbf{Función de proporcionalidad inversa:} $y = \frac{1}{x}$. Hipérbola equilátera con asíntotas $x = 0$ e $y = 0$.
+  \begin{ejemplo}{6.105}
+  Valores: $(-2, -1/2), (-1, -1), (-1/2, -2)$ y $(1/2, 2), (1, 1), (2, 1/2)$.
+  \end{ejemplo}
+
+  \item \textbf{Función radical:} $y = \sqrt{x}$ definida para $x \ge 0$. Puntos: $(0, 0), (1, 1), (4, 2), (9, 3)$.
+  \item \textbf{Funciones trigonométricas:} $y = \operatorname{sen} x$ y $y = \cos x$ (periódicas de período $2\pi$), $y = \operatorname{tg} x$ (periódica de período $\pi$ con asíntotas verticales en $x = \frac{\pi}{2} + k\pi$).
+\end{itemize}
+
+\section{Transformaciones elementales}
+Dada la gráfica de $y = f(x)$:
+\begin{itemize}
+  \item \textbf{Traslación vertical:} $y = f(x) + k$ desplaza la gráfica $k$ unidades hacia arriba ($k>0$) o hacia abajo ($k<0$).
+  \begin{ejemplo}{6.110}
+  $y = x^2 + 2$ traslada $y = x^2$ dos unidades hacia arriba; $y = x^2 - 1$ traslada una unidad hacia abajo.
+  \end{ejemplo}
+
+  \item \textbf{Traslación horizontal:} $y = f(x + k)$ desplaza la gráfica $k$ unidades hacia la izquierda ($k>0$) o hacia la derecha ($k<0$).
+  \begin{ejemplo}{6.111}
+  $y = \sqrt{x+3}$ desplaza $y = \sqrt{x}$ tres unidades a la izquierda; $y = \sqrt{x-1}$ una a la derecha.
+  \end{ejemplo}
+
+  \item \textbf{Simetría respecto al eje $OX$:} $y = -f(x)$ invierte verticalmente la gráfica.
+  \begin{ejemplo}{6.112}
+  $y = -\cos x$ es la simétrica de $y = \cos x$ respecto al eje de abscisas.
+  \end{ejemplo}
+\end{itemize}
+
+\section{Operaciones con funciones y composición}
+Dadas $f$ y $g$, se definen $(f \pm g)(x) = f(x) \pm g(x)$, $(f \cdot g)(x) = f(x) \cdot g(x)$, y $(f/g)(x) = \frac{f(x)}{g(x)}$ (para $g(x) \neq 0$).
+
+\begin{definicion}[Composición de funciones]
+La \textbf{función compuesta} de $g$ con $f$ se define aplicando primero $g$ y luego $f$:
+\begin{cajadestacada}
+$$(f \circ g)(x) = f(g(x))$$
+\end{cajadestacada}
+\end{definicion}
+
+\begin{ejemplo}{6.113}
+Sean $f(x) = x^2$ y $g(x) = x + 1$:
+\begin{itemize}
+  \item $[f + g](x) = x^2 + x + 1$
+  \item $[f - g](x) = x^2 - x - 1$
+  \item $[f \cdot g](x) = x^2(x + 1) = x^3 + x^2$
+  \item $[f/g](x) = \frac{x^2}{x + 1}$
+  \item $[f \circ g](x) = f(g(x)) = f(x + 1) = (x + 1)^2 = x^2 + 2x + 1$
+\end{itemize}
+\end{ejemplo}
+
+\begin{ejemplo}{6.114}[La composición no es conmutativa]
+Sean $f(x) = \operatorname{sen} x$ y $g(x) = x^2 - 3$:
+\begin{itemize}
+  \item $[f \circ g](x) = f(g(x)) = \operatorname{sen}(x^2 - 3)$
+  \item $[g \circ f](x) = g(f(x)) = \operatorname{sen}^2 x - 3 \neq [f \circ g](x)$
+  \item $[g \circ f \circ g](x) = g(f(x^2 - 3)) = \operatorname{sen}^2(x^2 - 3) - 3$
+\end{itemize}
+\end{ejemplo}
+
+\begin{ejemplo}{6.115}[Descomposición de funciones]
+\begin{enumerate}
+  \item $f(x) = (x+1)\sqrt{x} \implies f = g \cdot h$ con $g(x) = x+1, h(x) = \sqrt{x}$.
+  \item $f(x) = \sqrt{x+1} \implies f = g \circ h$ con $g(x) = \sqrt{x}, h(x) = x+1$.
+  \item $f(x) = \operatorname{sen}^2(x^2) \implies f = g \circ h \circ g$ con $g(x) = x^2, h(x) = \operatorname{sen} x$.
+  \item $f(x) = \cos^2(\sqrt{2x+1}) \implies f = g \circ h \circ i \circ j$ con $g(x)=x^2, h(x)=\cos x, i(x)=\sqrt{x}, j(x)=2x+1$.
+\end{enumerate}
+\end{ejemplo}
+
+\section{Función inversa}
+\begin{definicion}[Función inversa]
+Llamamos \textbf{función inversa} de $f$, y la denotamos por $f^{-1}$, a aquella que deshace la transformación de $f$:
+\begin{cajadestacada}
+$$f(f^{-1}(x)) = x = f^{-1}(f(x))$$
+\end{cajadestacada}
+Para calcularla se despeja la variable $x$ en función de $y$ y finalmente se intercambian los nombres de las variables.
+\end{definicion}
+
+\begin{ejemplo}{6.116}
+\begin{itemize}
+  \item $f(x) = 2x \implies f^{-1}(x) = \frac{x}{2}$
+  \item $f(x) = e^x \implies f^{-1}(x) = \ln x$
+  \item $f(x) = \operatorname{tg} x \implies f^{-1}(x) = \operatorname{arctg} x$
+  \item $f(x) = \sqrt{x - 2} \implies f^{-1}(x) = x^2 + 2 \quad (x \ge 0)$
+\end{itemize}
+\end{ejemplo}
+
+\begin{ejemplo}{6.118}[Cálculo de inversa y comprobación]
+Sea $y = \frac{2x + 3}{5 - x}$. Despejamos $x$:
+$$y(5 - x) = 2x + 3 \implies 5y - xy = 2x + 3 \implies x(y + 2) = 5y - 3 \implies x = \frac{5y - 3}{y + 2}$$
+Intercambiando variables: $f^{-1}(x) = \frac{5x - 3}{x + 2}$.
+Comprobación:
+$$f(f^{-1}(x)) = \frac{2\left(\frac{5x-3}{x+2}\right) + 3}{5 - \left(\frac{5x-3}{x+2}\right)} = \frac{\frac{10x-6+3x+6}{x+2}}{\frac{5x+10-5x+3}{x+2}} = \frac{13x}{13} = x$$
+\end{ejemplo}
+
+\section{Funciones definidas a trozos}
+Son funciones cuya ley de correspondencia varía en distintos intervalos de su dominio.
+\begin{ejemplo}{6.119}
+$$f(x) = \begin{cases} \log x & \text{si } 0 < x < 2 \\ 3 - x & \text{si } x \ge 2 \end{cases}$$
+$\not\exists f(0)$; $f(1) = \log 1 = 0$; $f(2) = 3 - 2 = 1$; $f(3) = 3 - 3 = 0$.
+\end{ejemplo}
+
+\begin{observacion}{18}[Función valor absoluto]
+En general, $|f(x)|$ se define a trozos según el signo de $f(x)$:
+$$|f(x)| = \begin{cases} -f(x) & \text{si } f(x) \le 0 \\ f(x) & \text{si } f(x) > 0 \end{cases}$$
+\end{observacion}
+
+\begin{ejemplo}{6.121}
+$$|2x - 6| = \begin{cases} -(2x - 6) & \text{si } 2x - 6 \le 0 \\ 2x - 6 & \text{si } 2x - 6 > 0 \end{cases} = \begin{cases} -2x + 6 & \text{si } x \le 3 \\ 2x - 6 & \text{si } x > 3 \end{cases}$$
+\end{ejemplo}
+
+\section{Cálculo de dominios}
+El dominio es el conjunto de valores de $x$ para los que existe imagen real:
+\begin{itemize}
+  \item Polinomios: $\operatorname{Dom} = \mathbb{R}$.
+  \item Cocientes $P(x)/Q(x)$: Se excluyen las raíces del denominador $Q(x) = 0$.
+  \item Raíces de índice par $\sqrt[2n]{g(x)}$: Condición $g(x) \ge 0$.
+  \item Logaritmos $\log(g(x))$: Condición $g(x) > 0$.
+\end{itemize}
+
+\begin{ejemplo}{6.125 a 6.128}
+\begin{itemize}
+  \item $f(x) = \frac{x}{x^2 - 3x + 2}$: $x^2 - 3x + 2 = 0 \implies x = 1, 2 \implies D(f) = \mathbb{R} \setminus \{1, 2\}$.
+  \item $f(x) = \sqrt{x^2 - 2}$: $x^2 - 2 \ge 0 \implies D(f) = (-\infty, -\sqrt{2}] \cup [\sqrt{2}, \infty)$.
+  \item $f(x) = \sqrt{\frac{x^2 - 5x + 4}{x}}$: $\frac{(x-1)(x-4)}{x} \ge 0$ con $x \neq 0 \implies D(f) = (0, 1] \cup [4, \infty)$.
+  \item $f(x) = \ln\left(\frac{x^2}{x+3}\right)$: $\frac{x^2}{x+3} > 0 \implies x+3 > 0$ y $x \neq 0 \implies D(f) = (-3, 0) \cup (0, \infty)$.
+\end{itemize}
+\end{ejemplo}
+
+\section{Ejercicios propuestos}
+\begin{enumerate}[label=\textbf{\arabic*.}, leftmargin=*]
+  \item Dada la gráfica de $f$, encuentra las imágenes de todos los enteros entre $-5$ y $5$. ¿Cuál es su dominio?
+
+  \item Calcula los puntos de corte con los ejes y representa:
+  \begin{enumerate}[label=\alph*)]
+    \item $y = x - 4$ \solucion{$(4, 0); \ (0, -4)$}
+    \item $y = x^2 - 4x$ \solucion{$(0, 0); \ (4, 0)$}
+    \item $y = x^2 - 4$ \solucion{$(\pm 2, 0); \ (0, -4)$}
+    \item $y = -x^2 + 9$ \solucion{$(\pm 3, 0); \ (0, 9)$}
+  \end{enumerate}
+
+  \item Calcula los puntos de corte entre las siguientes funciones:
+  \begin{enumerate}[label=\alph*)]
+    \item $y = x - 4$ e $y = x^2 - 4x$ \solucion{$(4, 0); \ (1, -3)$}
+    \item $y = x^2 - 4$ e $y = -x^2 + 6$ \solucion{$(-\sqrt{5}, 1); \ (\sqrt{5}, 1)$}
+  \end{enumerate}
+
+  \item Sabiendo que $f(x)$ es una función lineal y conocidos los datos de la tabla:
+  \begin{center}
+  \begin{tabular}{|c|c|c|} \hline $x$ & 1 & 5 \\ \hline $f(x)$ & 6 & 4 \\ \hline \end{tabular}
+  \end{center}
+  ¿Qué valor toma $f(0)$? ¿Y $f(3)$? \solucion{$f(0) = \frac{13}{2}; \quad f(3) = 5$}
+
+  \item Apoyándote en la gráfica de $y = \frac{1}{x}$, esboza la de:
+  \begin{enumerate}[label=\alph*)]
+    \item $y = \frac{1}{x} + 3$
+    \item $y = 2 - \frac{1}{x}$
+    \item $y = \frac{1}{x - 2}$
+  \end{enumerate}
+
+  \item Representa las siguientes funciones a partir de las gráficas de $y = 2^x$ e $y = (1/2)^x$:
+  \begin{enumerate}[label=\alph*)]
+    \item $y = 2^x - 1$
+    \item $y = 2^x + 2$
+    \item $y = 2^{x-2}$
+    \item $y = 2^{x+1}$
+    \item $y = (1/2)^x + 1$
+    \item $y = (1/2)^{x-1}$
+  \end{enumerate}
+
+  \item Representa:
+  \begin{enumerate}[label=\alph*)]
+    \item $y = \log_2 x - 2$
+    \item $y = \log_2(x - 2)$
+    \item $y = \log_{1/2} x + 1$
+    \item $y = \log_{1/2}(x + 1)$
+  \end{enumerate}
+
+  \item Calcula el dominio y representa las siguientes funciones:
+  \begin{enumerate}[label=\alph*)]
+    \item $y = \sqrt{x}$ \solucion{$[0, \infty)$}
+    \item $y = \sqrt{x - 3}$ \solucion{$[3, \infty)$}
+    \item $y = \sqrt{x} - 3$ \solucion{$[0, \infty)$}
+    \item $y = \sqrt{x + 1}$ \solucion{$[-1, \infty)$}
+    \item $y = -\sqrt{x + 1}$ \solucion{$[-1, \infty)$}
+  \end{enumerate}
+
+  \item Expresa como funciones definidas a trozos:
+  \begin{enumerate}[label=\alph*)]
+    \item $y = |x + 2|$ \solucion{$\begin{cases} -x-2 & x < -2 \\ x+2 & x \ge -2 \end{cases}$}
+    \item $y = |x - 2|$ \solucion{$\begin{cases} -x+2 & x < 2 \\ x-2 & x \ge 2 \end{cases}$}
+    \item $y = |x^2 - 1|$ \solucion{$\begin{cases} x^2-1 & |x| \ge 1 \\ 1-x^2 & |x| < 1 \end{cases}$}
+    \item $y = |x^2 + 2|$ \solucion{$x^2 + 2$}
+    \item $y = |x + 2| + 2$ \solucion{$\begin{cases} -x & x < -2 \\ x+4 & x \ge -2 \end{cases}$}
+    \item $y = 2|x - 1|$ \solucion{$\begin{cases} -2x+2 & x < 1 \\ 2x-2 & x \ge 1 \end{cases}$}
+  \end{enumerate}
+
+  \item Representa las funciones del ejercicio anterior.
+
+  \item Dadas las siguientes funciones, calcula su dominio y represéntalas:
+  \begin{enumerate}[label=\alph*)]
+    \item $f(x) = \begin{cases} x - 2 & x < 0 \\ -x + 2 & x \ge 0 \end{cases}$ \solucion{$D = \mathbb{R}$}
+    \item $g(x) = \begin{cases} -3 & x < -1 \\ x^2 - 4 & -1 \le x \le 2 \\ x + 2 & x > 2 \end{cases}$ \solucion{$D = \mathbb{R}$}
+    \item $h(x) = \begin{cases} 1/x & x < 0 \\ x^2 - 4 & 0 \le x \le 2 \\ 1 & x > 2 \end{cases}$ \solucion{$D = \mathbb{R}$}
+    \item $i(x) = \begin{cases} e^x & x \le 0 \\ 1 - x^2 & 0 < x \le 1 \\ \ln x & x > 1 \end{cases}$ \solucion{$D = \mathbb{R}$}
+  \end{enumerate}
+
+  \item Calcula el dominio de las siguientes funciones:
+  \begin{enumerate}[label=\alph*)]
+    \item $y = \frac{x - 1}{x^2 + 1}$ \solucion{$\mathbb{R}$}
+    \item $y = \frac{x^2 - 4}{x + 1}$ \solucion{$\mathbb{R} \setminus \{-1\}$}
+    \item $y = \frac{x - 1}{x^2 + 2x - 3}$ \solucion{$\mathbb{R} \setminus \{-3, 1\}$}
+    \item $y = x^2 - 1$ \solucion{$\mathbb{R}$}
+    \item $y = \sqrt{\frac{3 - x}{5 - x}}$ \solucion{$(-\infty, 3] \cup (5, \infty)$}
+    \item $y = \log(5 - x)$ \solucion{$(-\infty, 5)$}
+  \end{enumerate}
+
+  \item Dadas $f(x) = x^2 - x - 2$, $g(x) = \sqrt{2x - 4}$, $h(x) = \frac{1}{x^2 - 4}$ y $t(x) = 1 - x^2$, calcula y determina su dominio:
+  \begin{enumerate}[label=\alph*)]
+    \item $[f - t](x) = 2x^2 - x - 3$ \solucion{$D = \mathbb{R}$}
+    \item $[h + t](x) = \frac{x^4 - 5x^2 + 3}{4 - x^2}$ \solucion{$D = \mathbb{R} \setminus \{\pm 2\}$}
+    \item $\left[\frac{f}{g}\right](x) = \frac{x^2 - x - 2}{\sqrt{2x - 4}}$ \solucion{$D = (2, \infty)$}
+    \item $[h \cdot t](x) = \frac{1 - x^2}{x^2 - 4}$ \solucion{$D = \mathbb{R} \setminus \{\pm 2\}$}
+    \item $[f \cdot h](x) = \frac{x^2 - x - 2}{x^2 - 4}$ \solucion{$D = \mathbb{R} \setminus \{\pm 2\}$}
+    \item $\left[\frac{f}{t}\right](x) = \frac{x^2 - x - 2}{1 - x^2}$ \solucion{$D = \mathbb{R} \setminus \{\pm 1\}$}
+    \item $\left[\frac{h}{f}\right](x) = \frac{1}{(x^2 - 4)(x^2 - x - 2)}$ \solucion{$D = \mathbb{R} \setminus \{-1, \pm 2\}$}
+    \item $[g \cdot g](x) = (\sqrt{2x - 4})^2$ \solucion{$D = [2, \infty)$}
+  \end{enumerate}
+
+  \item Considera las funciones $f(x) = 1 - x^2$, $g(x) = \sqrt{4 - 2x}$ y $h(x) = \frac{1}{\sqrt{x^2 - 4}}$; calcula:
+  \begin{enumerate}[label=\alph*)]
+    \item $[f \circ f](x)$ \solucion{$2x^2 - x^4$}
+    \item $[h \circ g](x)$ \solucion{$\frac{1}{\sqrt{-2x}}$}
+    \item $[g \circ f](x)$ \solucion{$\sqrt{2x^2 + 2}$}
+  \end{enumerate}
+
+  \item Expresa estas funciones como resultado de operar con otras más sencillas:
+  \begin{enumerate}[label=\alph*)]
+    \item $y = \operatorname{sen}(\ln(x^2 - 3))$
+    \item $y = \frac{\operatorname{tg}(\sqrt{x})}{x}$
+    \item $y = e^{\operatorname{sen}^2 x}$
+    \item $y = e^{\operatorname{sen} x^2}$
+  \end{enumerate}
+
+  \item Calcula la función inversa de las siguientes funciones y compruébalo:
+  \begin{enumerate}[label=\alph*)]
+    \item $f(x) = 2x - 1$ \solucion{$\frac{x + 1}{2}$}
+    \item $g(x) = \frac{2x - 1}{3}$ \solucion{$\frac{3x + 1}{2}$}
+    \item $h(x) = \frac{2x + 3}{3x + 1}$ \solucion{$\frac{3 - x}{3x - 2}$}
+    \item $i(x) = \sqrt{x + 2}$ \solucion{$x^2 - 2 \quad (x \ge 0)$}
+  \end{enumerate}
+
+  \item Asocia cada gráfica (I a XXI) con su expresión algebraica:
+  \begin{multicols}{2}
+  \begin{enumerate}[label=\alph*)]
+    \item $y = 2 - x^2$ \solucion{XIII}
+    \item $y = \frac{1}{x} - 1$ \solucion{V}
+    \item $y = 2^x - 1$ \solucion{VIII}
+    \item $y = -\operatorname{tg} x$ \solucion{XXI}
+    \item $y = \log_2(x + 1)$ \solucion{IX}
+    \item $y = 2^{x-1}$ \solucion{VII}
+    \item $y = 1 + \log_2 x$ \solucion{X}
+    \item $y = 1 + \cos x$ \solucion{XVIII}
+    \item $y = \frac{1}{x - 2} + 1$ \solucion{XI}
+    \item $y = x^2 - 2$ \solucion{XII}
+    \item $y = \sqrt{x - 1}$ \solucion{VI}
+    \item $y = -0,25x^2$ \solucion{XIV}
+    \item $y = \frac{-1}{x + 1}$ \solucion{XV}
+    \item $y = \ln x$ \solucion{XIX}
+    \item $y = -2x + 1$ \solucion{II}
+    \item $y = -\sqrt{-x}$ \solucion{XVI}
+    \item $y = (x + 2)^2$ \solucion{I}
+    \item $y = \operatorname{sen}(x + \pi)$ \solucion{XX}
+    \item $y = -\sqrt{x + 1}$ \solucion{XVII}
+    \item $y = -4x^2$ \solucion{III}
+    \item $y = \sqrt{x + 3}$ \solucion{IV}
+  \end{enumerate}
+  \end{multicols}
+\end{enumerate}

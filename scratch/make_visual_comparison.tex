@@ -1,0 +1,76 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[spanish,es-nodecimaldot]{babel}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{geometry}
+\geometry{a4paper, margin=15mm}
+\usepackage{amsmath,amssymb}
+\usepackage{xcolor}
+\usepackage{tcolorbox}
+\tcbuselibrary{skins}
+
+\definecolor{colorPrimario}{HTML}{14365D}
+\definecolor{colorSecundario}{HTML}{007A78}
+\definecolor{colorAcento}{HTML}{D97706}
+
+\newtcolorbox{cajaejemplo}[1]{
+  enhanced, colback=colorPrimario!4!white, colframe=colorPrimario,
+  arc=3pt, boxrule=0.6pt, leftrule=3.5pt,
+  fonttitle=\bfseries\small, coltitle=colorPrimario,
+  title={#1}, colbacktitle=colorPrimario!10!white,
+  attach boxed title to top left={yshift=-2mm, xshift=2mm},
+  boxed title style={boxrule=0.4pt, colframe=colorPrimario!60, arc=2pt}
+}
+
+\newcommand{\demoblock}[2]{
+  \begin{minipage}{\linewidth}
+    {\fontsize{13}{16}\selectfont\sffamily\bfseries\color{colorPrimario} #1}\\[0.3em]
+    {\color{colorSecundario}\rule{\linewidth}{1.2pt}}\\[0.5em]
+    #2
+    \begin{cajaejemplo}{OBSERVACIÓN 1 \textbar\ Números no reales}
+      Si el radicando de una raíz de índice par es negativo ($\sqrt{-9}$ o $\sqrt{-16}$), el resultado no pertenece al conjunto de los números reales ($\sqrt{-9} \notin \mathbb{R}$), dando lugar a los \textbf{números complejos} ($\mathbb{C}$).
+    \end{cajaejemplo}
+    Para todo número real $x$, la función derivada y la forma compleja vienen dadas por:
+    \[
+      f'(x) = \lim_{h\to 0}\frac{f(x+h)-f(x)}{h} \qquad\text{con}\quad z = e^{i\theta} = \cos\theta + i\sin\theta, \quad 2{,}56 = \frac{64}{25}
+    \]
+    \vspace{1.2em}
+  \end{minipage}
+}
+
+\begin{document}
+\pagestyle{empty}
+
+% 1. LATIN MODERN
+\begingroup
+\fontfamily{lmr}\selectfont
+\demoblock{OPCIÓN A: Actual (Latin Modern) — Tradicional de LaTeX}{
+  Trazos finos y pálidos característicos de Computer Modern (1985). En pantalla y lectura prolongada resulta algo «soso» y descolorido frente a los encabezados modernos.
+}
+\endgroup
+
+% 2. PALATINO / NEWPX
+\begingroup
+\fontfamily{qpl}\selectfont
+\demoblock{OPCIÓN B: Palatino / TeX Gyre Pagella (newpx) — Editorial Clásico y Distinguido (Recomendado)}{
+  Diseñado por Hermann Zapf. Mayor cuerpo, calidez visual y peso tipográfico armónico. Las fórmulas matemáticas integradas son excepcionalmente nítidas y elegantes.
+}
+\endgroup
+
+% 3. CHARTER
+\begingroup
+\fontfamily{bch}\selectfont
+\demoblock{OPCIÓN C: Bitstream Charter (XCharter) — Técnico Contemporáneo y Firme}{
+  Diseñado por Matthew Carter para lectura de alta legibilidad. Formas sólidas, serifa robusta y aspecto contemporáneo muy equilibrado.
+}
+\endgroup
+
+% 4. SANS EDITORIAL
+\begingroup
+\fontfamily{qhv}\selectfont
+\demoblock{OPCIÓN D: Sans-Serif Moderno (TeX Gyre Heros / Helvetica) — Estilo Libro de Texto Escolar}{
+  Palo seco para todo el cuerpo de texto, imitando el estilo de las editoriales escolares españolas modernas (SM, Anaya, Santillana).
+}
+\endgroup
+
+\end{document}

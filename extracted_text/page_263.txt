@@ -1,0 +1,29 @@
+ Tema 13: LUGARES GEOMÉTRICOS                     Ejer i ios propuestos                                  263
+
+
+
+20. Estudia la posi ión relativa de las siguientes re tas respe to a las elipses:
+      a ) x + y = −3 respe to a 9x2 + 4y 2 = 36.                                                   → Secante
+
+      b ) 3x + y = 2 respe to a x2 + 8y 2 − 10x − 48y + 81 = 0.                                   → Exterior
+
+       ) 16x + 15y = 100 respe to a 16x + 25y = 400.
+                                           2       2
+                                                                                                 → T angente
+
+
+21. Dada la ir unferen ia de e ua ión x2 + y 2 − 12x + 10y − 11 = 0, al ular las re tas tangentes a
+    ella que son paralelas a la re ta x + y + 4 = 0.                      → x + y + 11 = 0; x + y − 13 = 0
+
+22. Obtén el valor de k para que la re ta s : x + y + k = 0 sea tangente a la ir unferen ia x2 + y 2 +
+    6x + 2y + 6 = 0.                                                                      → k =4±2 2
+                                                                                                    √
+
+
+23. Es ribe la e ua ión de la ir unferen ia on entro en el punto (2, −3) y que es tangente a la re ta
+    3x − 4y + 5 = 0.                                                  → 25x2 + 25y 2 − 100x + 150y − 204 = 0
+
+
+24. ¾Cuál dirías que es la posi ión relativa entre las ir unferen ias x2 + y 2 − 8 = 0 y
+    x2 + y 2 − 8x − 8y + 24 = 0?                                                                → T angentes
+

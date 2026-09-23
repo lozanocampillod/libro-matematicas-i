@@ -1,0 +1,71 @@
+    Tema 12: GEOMETRÍA MÉTRICA                 Puntos y ve tores en el plano                        218
+
+
+
+1      Puntos y vectores en el plano
+
+C   on puntos y ve tores nos podemos mover en el plano: un punto ja una posi ión y un ve tor lo
+     traslada hasta una ierta distan ia (su módulo) en su dire ión y sentido.
+                                               A       −−→
+                                                      AB
+
+                                                                  B
+
+
+
+
+                                                                 −−→
+    La grá a indi a que al sumar las oordenadas de A más las de AB obtenemos las de B :
+                                               −−→
+                                           A + AB = B
+expresión bastante prá ti a, aunque para ello ` onfundamos' oordenadas de puntos y ve tores.
+
+
+1 1      Punto medio
+                                                                   −−→
+    El punto medio M entre A y B nos lo da la expresión M = A + 21 AB
+                                              1−
+                                               −→
+                                         A 2 AB
+                                                    M
+                                                                  B
+         Ejemplo 12.261
+
+                                                              P
+        −−→
+        P Q = (4 − (−2), 1 − 3) = (6, −2)                          1
+                                                                  2 (6, −
+                                                                                      M
+                                                                            2)
+        El punto medio entre P (−2, 3) y Q(4, 1) es
+                                                                                               Q
+                   −−→
+        M = P + 12 P Q = (−2, 3) + 21 (6, −2) = (1, 2)
+         hapuza
+                                                    ◭
+
+
+1 2      Particiones proporcionales de un segmento
+    En el apartado anterior hemos visto ómo dividir el segmento de extremos A y B en dos partes
+iguales, ortando por su punto medio. El pro eso se puede generalizar:
+
+         Ejemplo 12.262
+
+       Cal ula los puntos que dividen en uatro partes iguales al segmento de extremos
+    A = (−7, −4) y B = (5, 4)
+
+    Solu ión: Los tres puntos serán los de oordenadas                                               B
+
+                    −−→
+        M1 = A + 14 AB = (−7, −4) + 41 (12, 8) = (−4, −2)
+                                                                                               M3
+                    −−→
+        M2 = A + 24 AB = (−7, −4) + 42 (12, 8) = (−1, 0)
+                                                                                          M2
+                    −−→
+        M3 = A + 34 AB = (−7, −4) + 43 (12, 8) = (2, 2)               −→B
+                                                                      1 A
+                                                                       4         M1
+          hapuza
+                                                      ◭       A
+

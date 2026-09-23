@@ -1,0 +1,63 @@
+ Tema 8: ASÍNTOTAS. CONTINUIDAD                        Ejer i ios propuestos                                         152
+
+
+
+13. Dí para qué valores de x es ontinua la fun ión f (x). Clasi a las dis ontinuidades que tenga.
+                 
+                 
+                 2x       si x < −2
+                 
+                 
+     a ) f (x) = −4        si x = −2                              → Continua en R − {±2}; x = −2 dis . evitable;
+                                                                  x = 2 dis . asintóti a
+                 
+                 
+                  1
+                          si x > −2
+                   2−x
+                 
+                 
+                 1 + sen2 x si x < π
+                 
+      b ) f (x) = 1             si x = π                                                      → Continua en R
+                 
+                 
+                  2
+                  cos x         si x > π
+                    
+                      1
+                    
+                    x − 1         si x < −1
+                                                                        → Continua en R − {−1}; x = −1 dis . de salto
+        ) f (x) =                                                       3
+                    
+                        1                                              2
+                                  si x > −1
+                        x+2
+
+                    x2 + 4x + 3
+      d ) f (x) =                                                       → Continua en R − {±1}; x = −1 dis . evitable;
+                       x2 − 1                                           x = 1 dis . asintóti a
+
+
+                 
+                 
+                 ex          si x < 0
+                 
+      e ) f (x) = 1           si x = 0                                                                  → Continua en R
+                 
+                 
+                  −x
+                  e           si x > 0
+                    (
+                        log(x − 1)        si x > 2
+      f ) f (x) =                                                           → Continua en R − {2}; x = 2 dis . de salto 3
+                               2
+                        (1 − x) − x   2
+                                          si x ≤ 2
+                    
+                         1
+                                          si x 6= −3
+      g ) f (x) =    x2 + 6x + 9                                       → Continua en R − {−3}; x = −3 dis . asintóti a
+                    0                    si x = −3
+

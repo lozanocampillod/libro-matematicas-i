@@ -1,0 +1,78 @@
+Tema 13: LUGARES GEOMÉTRICOS                       La hipérbola                                 253
+
+
+
+
+    Ejemplo 13.303
+
+   Halla la e ua ión redu ida de la hipérbola on eje fo al horizontal, distan ia fo al 5 y vérti es
+A(0, 1), A′ (−4, 1). ¾Cuáles son las e ua iones de sus asíntotas?
+
+Solu ión:
+      
+      
+       Horizontal
+      
+        C = MAA′ = (−2, 1)
+   e:
+      
+       a =2                                                                   5
+      
+        c = 25                                                                 2       3
+                                                                                       2
+
+   22 + b2 = ( 52 )2 ⇒ b2 = 94 ⇒ b = 23                                            2
+
+                 (x + 2)2   4(y − 1)2
+            h:            −           =1
+                    4           9
+
+                          3
+   Asíntotas: y + 2 = ± 2 (x − 1)         ⇒     y = −2 ± 34 (x − 1)
+                        2
+    hapuza
+                                                    ◭
+
+
+    Ejemplo 13.304
+
+    La e ua ión 5x2 − 9y 2 + 20x + 90y − 160 = 0 orresponde a una hipérbola. ¾Cuál es su entro,
+sus vérti es y sus fo os?
+
+Solu ión: (Completar uadrados y onseguir 1 a la dere ha)
+
+                          5x2 − 9y 2 + 20x + 90y − 160 = 0
+                                5(x2 + 4x) − 9(y 2 − 10y) = 160
+      5(x2 + 2 · 2x + 4 − 4) − 9(y 2 − 2 · 5y + 25 − 25) = 160                        3    √
+                                 2                  2
+                      5(x + 2) − 20 − 9(y − 5) − 225 = 160                         √        5
+                                                                                    14
+                                     5(x + 2)2 − 9(y − 5)2   −45
+                                                           =
+                                              −45            −45
+                                       (x + 2)2   (y − 5)2
+                                                +          =1
+                                          −9         5
+                                       (y − 5)2   (x + 2)2
+                                                −          =1
+                                          5          9
+
+                                                                                      √
+       Verti al                                                           
+                                                                            A(−2, 5 + 5)
+                                                                          
+      
+       C(−2, 5)               √                             √              A′ (−2, 5 − √5)
+                                                                           
+   h:       √    ⇒            ( 5)2 + 32 = c2     ⇒     c=    14      =⇒                √
+      
+       a= 5                                                               
+                                                                            F (−2, 5 + 14)
+                                                                          
+      
+        b=3                                                                 F (−2, 5 − √14)
+                                                                           
+
+     hapuza
+                                                    ◭
+

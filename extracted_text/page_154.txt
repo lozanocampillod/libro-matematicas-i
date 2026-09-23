@@ -1,0 +1,58 @@
+    Tema 9: DERIVADAS            Introdu    ión                                                         154
+
+
+
+1      Introducción
+
+N   o fue hasta el siglo XVII, a pesar de que ya se había planteado desde la Gre ia         lási a, uando
+      Newton y Leibnitz resolvieron, desde diferentes ontextos y sin ahorrarnos una jugosa y agria disputa,
+adjudi ándose ada uno su autoría, el problema del ál ulo de la re ta tangente a una urva en un punto,
+y por ende la medida del re imiento instantáneo de di ha urva, dando ini io al Cál ulo diferen ial e
+integral. En siglos posteriores se formalizó y simpli ó el estudio, in orporando el ál ulo de límites, tal
+ omo nosotros lo vamos a estudiar.
+     La importan ia del on epto de derivada es tal que la ien ia y la te nología modernas serían, sen-
+ illamente, imposibles sin él. Su onstru ión fue lave para el ini io de la revolu ión ientí a que vivió
+la Europa del siglo XVII, que supuso una ruptura on las formas de pensar, estudiar y vin ularse on la
+naturaleza que dominaron asi absolutamente en Europa de la `edad os ura' entre los siglos V y XV. Los
+nuevos métodos enfatizaron la experien ia empíri a y la des rip ión matemáti a de nuestra rela ión on
+la realidad.
+
+
+2      Derivada de una función en un punto
+    Dada una fun ión f (x), ya sabemos ómo al ular su valor f (a) en x = a. Considera su grá a desde
+un punto de vista dinámi o, es de ir, desplazándose a lo largo de la urva que des ribe f , de izquierda a
+dere ha. ¾Podríamos también responder a la pregunta de ómo varía ( uál es su velo idad ) en una ab isa,
+y ha erlo además on exa titud, adjudi ándole un número? A ésto responde el on epto de derivada.
+
+
+
+
+                                         A la izquierda tienes la grá a de f (x) = 2x .
+
+                                         Pare e laro que, por ejemplo, en el punto (−2, 0′ 25) f varía
+                                         más lentamente (pasa on menos velo idad) que en el punto (2, 4).
+
+                                         Lo verás on mayor laridad en la siguiente anima ión en Desmos,
+                                         en la que in luso se apre ia que la velo idad, a su vez, re e de
+                                         izquierda a dere ha (el punto se mueve on a elera ión positiva).
+
+
+
+
+2 1      Definición
+                                                                       f (x) − f (a)
+    En el intervalo [a, x], la varia ión media de la fun ión f (x) es                (velo idad media): la
+                                                                           x−a
+varia ión de f dividida por la varia ión de x. Si queremos saber uál es la varia ión en exa tamente x = a
+(varia ión puntual o velo idad instantánea), el intervalo en uestión es [a, a] = a; no es posible al ular
+                                                                                                       el
+                                    f (a) − f (a)   0                                                   0
+ o iente dire tamente, pues sería                 = , pero sí lo podemos interpretar omo un límite        ,
+                                        a−a         0                                                   0
+lo que nos lleva al on epto de derivada:
+
+Deni ión 20. Llamamos derivada de f (x) en x = a al número real que denotamos por
+                                                         f (x) − f (a)
+                                        f ′ (a) = lı́m
+                                                  x→a        x−a
+

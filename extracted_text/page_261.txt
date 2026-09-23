@@ -1,0 +1,113 @@
+    Tema 13: LUGARES GEOMÉTRICOS                           Ejer i ios propuestos                                                             261
+
+
+
+7       Ejercicios propuestos
+   Representa gráfi amente todos los elementos de ada ejer i io ( ondi iones y solu-
+ iones) en Desmos o en ualquier otra apli a ión gráfi a que te lo permita. No tienes
+más que es ribir en la elda la e ua ión o las oordenadas de las re tas, óni as o
+puntos que desées dibujar.
+
+    1. Halla la e ua ión general de la ir unferen ia que tiene:
+         a ) el entro en el punto (2, 5) y el radio es igual a 7.                                 → x2 + y 2 − 4x − 10y − 20 = 0
+
+         b ) un diámetro on extremos los puntos (8, −2) y (2, 6).                                  → x2 + y 2 − 10x − 4y + 4 = 0
+
+
+    2. Cal ula el entro y el radio de la ir unferen ia 2x2 + 2y 2 + 3x + 5y − 5 = 0.
+                                                                                                                                            q
+                                                                                                         →C( −3
+                                                                                                             4
+                                                                                                                , −5
+                                                                                                                   4
+                                                                                                                     ); r =                     37
+                                                                                                                                                8
+
+
+    3. Estudia la posi ión relativa de los siguientes puntos respe to a la ir unferen ia
+       2x2 + 2y 2 + 3x − 2y − 6 = 0
+          a) (−2, 2)             → Contenido   b) (1, 0)                → Interior       ) (1, 1′ 5)                           → Exterior
+
+
+    4. Estudia la posi ión relativa del punto P (0, 3) respe to a la ir unferen
+                                                                            
+                                                                                ia (x − m)2 + y 2 = 25 en
+                                                                                            Interior si m ∈ (−4, 4)
+
+       fun ión de los valores del parámetro m.
+                                                                                         
+                                                                                         
+                                                                                     →        ontenido si m = ±4
+                                                                                         
+                                                                                             Exterior si m ∈ (−∞, −4) ∪ (4, ∞)
+                                                                                         
+                                                                                         
+
+
+    5. Es ribe la e ua ión de la ir unferen ia de radio 5 que es on éntri a a la de e ua ión: 2x2 + 2y 2 −
+       8x − 12y + 8 = 0.                                                           → x2 + y 2 − 4x − 6y − 12 = 0
+
+
+    6. Halla la e ua ión redu ida de la elipse que veri a:
+         a ) pasa por (25, 0) y la distan ia semifo al es 7.                                                        x
+                                                                                                                  → 625   y2
+                                                                                                                        + 576 =1
+                                                                                                                                        2
+
+
+
+         b ) pasa por (4, 1) y por (0, 3).                                                                         → x
+                                                                                                                     18
+                                                                                                                        + 9 =1
+                                                                                                                               2       y2
+
+
+
+    7. En ada aso halla la e ua ión de la elipse que satisfa e las ondi iones dadas:
+         a ) Fo os: (±3, 0); pasa por (4, 1)                                                                       → x
+                                                                                                                     18
+                                                                                                                               2
+                                                                                                                        + y9 = 1
+                                                                                                                                         2
+
+
+
+         b ) A(2, 2) y A′ (−4, 2); eje menor: 2                                                  → x2 + 9y 2 + 2x − 36y + 28 = 0
+
+          ) Vérti es: A(1, 2), A′ (1, −4); B(− 12 , −1)                                            → 4x2 + y 2 − 8x + 2y − 4 = 0
+
+
+    8. Para ada una de las siguientes elipses, halla el entro, los semiejes mayor y menor y la semidistan ia
+       fo al.
+         a ) 9x2 + 16y 2 = 144                                                                    → C(0, 0), a = 4, b = 3, c =
+                                                                                                                                             √
+                                                                                                                                                 7
+
+         b ) 3x2 + 2y 2 = 6                                                                     → C(0, 0), a =
+                                                                                                                 √
+                                                                                                                     3, b =
+                                                                                                                                   √
+                                                                                                                                       2, c = 1
+
+          ) 2x + 3y = 11
+                  2        2                                                                            q              q                    q
+                                                                                     → C(0, 0), a =         11 , b =       11 , c =             11
+                                                                                                            2              3                    6
+
+         d ) x + 2y − 8x + 4y = 0
+              2        2                                                                                        √
+                                                                                               → C(4, −1), a = 3 2, b = 3, c = 3
+
+         e ) 9x2 + 8y 2 − 54x − 16y + 17 = 0                                                                           √
+                                                                                                → C(3, 1), a = 3, b = 2 2, c = 1
+
+
+    9. Halla la e ua ión redu ida de la hipérbola on fo os en (7, 0) y (−7, 0) y que pasa por el punto
+       (4, 0).                                                                            → x
+                                                                                              2
+                                                                                             16
+                                                                                                − y
+                                                                                                  33
+                                                                                                    2
+                                                                                                      =1
+

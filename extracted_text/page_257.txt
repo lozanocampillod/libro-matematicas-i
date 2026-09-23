@@ -1,0 +1,68 @@
+ Tema 13: LUGARES GEOMÉTRICOS                  La parábola                               257
+
+
+
+
+       Ejemplo 13.307
+
+
+
+
+      La fun ión y = x2 orresponde on la parábola
+         
+          Verti al, ramas ha ia arriba
+         
+                                                                                     P
+      p:    V (0, 0)
+         
+          1
+            2d = 1   ⇒ d = 21
+
+      Es de ir, sus puntos están a la misma distan ia del                F
+      fo o F (0, −1) que de la re ta dire triz
+                                                             r
+      r:y=1
+
+
+       hapuza
+                                                 ◭
+
+
+       Ejemplo 13.308
+
+                        x2
+      La fun ión y = −     orresponde on la parábola
+                         4
+                                                                r
+          Verti al, ramas ha ia abajo
+         
+      p:    V (0, 0)
+         
+              1
+            − 2d  = − 14 ⇒ d = 2
+                                                                             F           P
+      Es de ir, sus puntos están a la misma distan ia del
+      fo o F (0, −1) que de la re ta dire triz
+      r:y=1
+        hapuza
+                                                ◭
+
+
+5 2    Ecuación reducida de la parábola con vértice fuera del origen
+
+
+                                                                                     P
+ Si V (α, β) y la parábola es horizontal o verti al,
+ enton es la e ua ión que nos queda es una trasla ión
+ ha ia el nuevo entro de la que estuviera en el origen
+  on las mismas medidas. Quedan, por tanto, las
+ e ua iones redu idas                                    β
+                                                                         V       F
+ p : (y − β)2 = ±2d(x − α) (horizontales)
+
+ p : (x − α)2 = ±2d(y − β) (verti ales)
+                                                                             d
+
+                                                                             α
+                                                                     r
+

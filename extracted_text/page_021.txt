@@ -1,0 +1,64 @@
+   Tema 2: ÁLGEBRA              E ua iones                                                       21
+
+
+
+        Ejemplo 2.32
+
+
+               √
+        3x +       6x + 10 = 35                               ∆ = (−24)2 − 4 · 1 · 135 = 36 =⇒
+               √                                                                
+               6x + 10 = 35 − 3x                                     24 ± 6         ✚✚
+                                                                                    15
+                                                              =⇒ x =         =
+          √                                                            2            9
+            6x + 10 2 = (35 − 3x) 2
+                                                      =⇒      COMPROBACIÓN:
+                   6x + 10 = 1225 − 210x + 9x2
+                                                                         √
+                                                              3 · 15 +  6 · 15 + 10 = 45 + 10 = 55 (No)
+                        0     9x2 − 216x + 1215
+                          =                                            √
+                        9              9                        3 · 9 + 6 · 9 + 10 = 27 + 8 = 35 (Sí)
+                               2
+                        0 = x − 24x + 135
+
+         hapuza
+                                                      ◭
+
+
+2 3     Con valor absoluto
+   Una in ógnita está dentro de un valor absoluto. Empieza aislando el valor absoluto,
+        Ejemplo 2.33
+                                                  (
+                                                      4x + 2 = 18 =⇒ x = 4
+        2|4x + 2| = 36 =⇒ |4x + 2| = 18 =⇒
+                                                      4x + 2 = −18 =⇒ x = −5
+         hapuza
+                                                      ◭
+
+
+2 4     Exponenciales
+    Son e ua iones en las que la in ógnita está en el exponente. En general, los logaritmos nos
+servirán para despejar exponentes en e ua iones simples:
+
+                              ax = b =⇒ loga (ax ) = loga b =⇒ x = loga b
+
+
+        Ejemplo 2.34
+
+
+          10x+2 = 0,1 =⇒ log 10x+2 = log 0,1 =⇒ x + 2 = −1 =⇒ x = −3
+
+          2x = 7 =⇒ log2 (2x ) = log2 7 =⇒ x = log2 7
+
+          ex−3 = 1 =⇒ ln(ex−3 ) = ln 1 =⇒ x − 3 = 0 =⇒ x = 3
+               2      1               2          1
+          31−x =         =⇒ log3 (31−x ) = log3    =⇒ 1 − x2 = −3 =⇒ 4 = x2 =⇒ x = ±2
+                      27                        27
+         hapuza
+                                                      ◭
+
+    Si la e ua ión es más ompleja, trata de: a) fa torizarla, dejando previamente 0 a un lado de
+la e ua ión; b) ambiar de variable.
+

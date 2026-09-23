@@ -1,0 +1,52 @@
+    Tema 13: LUGARES GEOMÉTRICOS                    Introdu   ión                                           242
+
+
+
+1      Introducción
+
+U   n lugar geométri o es un onjunto de puntos (en este urso, del plano) que umplen una determinada
+     propiedad. Ya hemos visto, en el tema anterior, ómo al ular algunos lugares geométri os:
+
+      La mediatriz de un segmento es el lugar geométri o de los puntos que equidistan de sus extremos.
+      La bise triz de un ángulo es el lugar geométri o de los puntos que equidistan de las re tas que lo
+      forman.
+
+    La solu ión onsiste en, a partir de una tradu ión matemáti a de la propiedad que umplen los
+puntos de ese lugar, en ontrar la e ua ión de la re ta orrespondiente. Podemos, sin embargo, denir
+otros lugares geométri os, on propiedades sen illas, uyo resultado no es una re ta. Nos vamos a entrar
+en uatro de ellos, las llamadas óni as (porque se pueden visualizar omo se iones de un ono) y en
+estudiar sus elementos y e ua iones (que, al no ser re tas, ya no serán lineales o de grado uno, sino, en el
+ aso de las óni as, uadráti as).
+                                                                                                e
+Para ilustrarlo, hay que tener en uenta que un ono es                e          g
+la super ie en el espa io que se obtiene al rotar una                                                β
+re ta (generatriz, g ) alrededor de otra (eje, e) a la que
+ orta en un punto (vérti e, V ), formando un ángulo α,
+0 < α < 90◦ .                                                            α
+
+Si a un ono lo ortamos on un plano π que no pase
+por el vérti e, formando un ángulo β > 0 on el eje,
+obtenemos las urvas llamadas óni as:                                      V
+
+      β = 90◦ =⇒ π ∩ Cono = Cir unferen ia
+      90◦ > β > α > 0 =⇒ π ∩ Cono = Elipse
+      90◦ > β = α > 0 =⇒ π ∩ Cono = Parábola
+      90◦ > α > β > 0 =⇒ π ∩ Cono = Hipérbola
+
+
+
+
+      Cir unferen ia                Elipse
+                                                              Parábola                    Hipérbola
+
+   Di ho ésto, es mejor tratarlas bajo la perspe tiva de lugar geométri o, pues vamos a aprove har sus
+propiedades para, a partir de ellas, dedu ir sus e ua iones.
+
+
+2      La circunferencia
+                                                                    (
+                                                                        C(a, b)
+    La ir unferen ia c de entro el punto C(a, b) y radio r, c :                 , es el lugar geométri o de los
+                                                                        r
+puntos uya distan ia a C es r;
+

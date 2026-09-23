@@ -1,0 +1,94 @@
+   Tema 8: ASÍNTOTAS. CONTINUIDAD                      Continuidad                                          146
+
+
+
+
+         Ejemplo 8.183
+
+                                         2
+                                        x + x             si x 6= 0
+        Estudia la ontinuidad de g(x) =     x                           en x = 0
+                                        
+                                          0                si x = 0
+
+    Solu ión:
+                                                              
+         • g(0) = 0                                         
+                            x2 + x     0          x(x + 1)                         g presenta una dis ontinuidad
+                                           = lı́m ✁
+                                                                =⇒
+         • lı́m g(x) = lı́m        =                       =1                     evitable en x = 0
+           x→0         x→0     x       0     x→0      x
+                                                      ✁
+
+
+
+
+         hapuza
+                                                       ◭
+
+
+
+Observa ión 29. El nombre de evitable se debe a que, on un simple ambio en la imagen del punto
+de dis ontinuidad, ésta se `evita'. En los ejemplos anteriores, redeniendo f (1) = −1 o g(0) = 1.
+
+         Ejemplo 8.184
+                                         
+                                         
+                                         
+                                          cos x       si x < 0
+                                         
+                                         
+                                         
+                                          −x
+                                           2           si 0 < x < 2
+        Estudia la ontinuidad de f (x) =                                    en x = 0 y en x = 2
+                                         
+                                         
+                                         
+                                         
+                                           1
+                                           4           si x = 2
+                                         
+                                         
+                                          x2 −2       si x > 2
+                                               8
+
+    Solu ión:
+                                                   
+         • f (0) =6 ∃                              
+                                                   
+                                                   
+                                                   
+         • lı́m f (x) = lı́m cos x = cos 0 = 1                 f presenta una dis ontinuidad
+                                                       =⇒
+           x→0−         x→0−                       
+                                                              evitable en x = 0
+                                                   
+                                                   
+         • lı́m+ f (x) = lı́m+ 2−x = 2−0 = 1
+           x→0          x→0
+
+                                                        
+         • f (2) = 14                                   
+                                                        
+                                                        
+                                                        
+                                                        
+         • lı́m f (x) = lı́m 2−x = 2−2 = 14
+           x→2−         x→2−                                 =⇒        f es ontinua en x = 2
+                                                
+                                                
+                               2
+                               x −2     2
+                                      2 −2      
+                                                
+         • lı́m+ f (x) = lı́m+      =      = 14 
+           x→2          x→2      8      8
+
+
+
+
+         hapuza
+                                                       ◭
+

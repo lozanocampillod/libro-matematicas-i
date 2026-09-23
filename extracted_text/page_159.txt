@@ -1,0 +1,63 @@
+Tema 9: DERIVADAS                   Fun ión derivada                                             159
+
+
+
+
+      Ejemplo 9.196
+
+     Si f (x) = x4 ,
+                             
+      ′           x4 − a4    0
+     f (a) = lı́m         =     =
+             x→a x − a       0
+     = lı́m (x3 + ax2 + a2 x + a3 ) = a3 + aa2 + a2 a + a3 = 4a3
+          x→a
+
+     f ′ (x) = 4x3
+
+
+           1    0     0    0   −a4
+      a    a        a2    a3       a4
+         1 a        a2    a3       0
+      hapuza
+                                                       ◭
+
+
+      Ejemplo 9.197
+
+     Si f (x) = x3 + 2x2 ,
+                                                                       
+      ′           x3 + 2x2 − (a3 + 2a2 )        x3 + 2x2 − a3 − 2a2    0
+     f (a) = lı́m                        = lı́m                     =     =
+             x→a          x−a              x→a         x−a             0
+     = lı́m (x2 + (a + 2)x + a2 + 2a) = a2 + (a + 2)a + a2 + 2a = a2 + a2 + 2a + a2 + 2a = 3a2 + 4a
+          x→a
+
+     f ′ (x) = 3x2 + 4x
+
+           1          2        0 −a3 − 2a2
+      a        a a2 + 2a                a3 + 2a2
+         1 a + 2 a2 + 2a                      0
+      hapuza
+                                                       ◭
+
+
+      Ejemplo 9.198
+
+     Si f (x) = xn , n ∈ N
+                              
+                   xn − an    0                                                       
+     f ′ (x) = lı́m        =     = lı́m xn−1 + axn−2 + a2 xn−3 + · · · + an−2 x + an−1 =
+                x→a x − a     0    x→a
+                                                                       n
+                                                               z      }|         {
+     = an−1 + a · an−2 + a2 · an−3 + · · · + an−2 · a + an−1 = an−1 + · · · + an−1 = n · an−1
+
+     f ′ (x) = nxn−1
+
+      1    0    0 ···          0        0 −an
+ a       a a2         · · · an−2    an−1     an
+      1 a a2          · · · an−2    an−1     0
+       hapuza
+                                                       ◭
+

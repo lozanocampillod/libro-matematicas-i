@@ -1,0 +1,73 @@
+    Tema 8: ASÍNTOTAS. CONTINUIDAD                 Continuidad                                          141
+
+
+
+2      Continuidad
+    Ya hemos introdu ido en ejemplos del tema anterior el on epto de ontinuidad:
+
+
+                                                                              f (a)
+                                                  (
+                                                      • ∃ f (a) (∈ R)
+Deni ión 17. f (x) es    ontinua en x = a ⇐⇒
+                                                      • lı́m f (x) = f (a)
+                                                          x→a
+
+    En aso ontrario, f (x) se di e dis ontinua en x = a
+                                                                                              a
+
+
+                                                                                  f (a)
+
+Deni ión 18. f (x) es ontinua en (b, c) ⇐⇒ Es ontinua en todo a ∈ (b, c)
+
+
+                                                                                          b       a c
+
+
+                                                                                 f (c)
+                                           
+                                            • Es ontinua en (b, )
+                                           
+                                           
+                                           
+Deni ión 19. f (x) es ontinua en [b, c] ⇐⇒ • x→b
+                                                lı́m+ f (x) = f (b) ∈ R
+                                           
+                                           
+                                           
+                                           
+                                            • lı́m f (x) = f (c) ∈ R             f (b)
+                                                    − x→c
+
+      Análogamente, se dene la ontinuidad en (b, c] y [b, c).                            b         c
+
+      b, c pueden ser ±∞.
+      f ontinua quiere de ir f ontinua en R.
+
+
+         Ejemplo 8.175
+
+
+
+                                                                Dom(f ) = R
+                                                                f ontinua en R − {1, 3}
+                                                                f ontinua en (−∞, 1]
+            f
+                                                                f ontinua en (1, 3]
+                                                                f ontinua en (3, ∞)
+
+
+
+
+        Los anteriores intervalos son los máximos para los que f es ontinua. Por ejemplo, f no es
+     ontinua en [1, 3], porque lı́m+ f (x) 6= f (1)
+                              x→1
+         hapuza
+                                                      ◭
+
+    Como ya se ha visto en el tema anterior, las fun iones no denidas a trozos que se onstruyen
+mediante suma, resta, produ to, división o omposi ión de las elementales son ontinuas en su dominio.
+Los ejer i ios de estudio de la ontinuidad, por tanto, se apli an en su mayoría a fun iones denidas a
+trozos.
+

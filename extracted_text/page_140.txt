@@ -1,0 +1,74 @@
+Tema 8: ASÍNTOTAS. CONTINUIDAD                 Asíntotas                         140
+
+
+
+
+    Ejemplo 8.174
+
+                                       −x3
+   Cal ula las asíntotas de f (x) =
+                                      x2 − 4
+Solu ión:
+      VERTICALES: Dom(f ) = R − {±2}
+                                                             
+                                 
+                                             −x3       8     
+                 −x3
+                         
+                           8
+                                 • lı́m     2
+                                                     = + =∞  
+                                     x→−2 x − 4
+                                           −           0
+        • lı́m 2      =        =                  3              =⇒ x = −2
+          x→−2 x − 4       0     
+                                             −x        8     
+                                  • lı́m + 2        = − = −∞ 
+                                                              
+                                     x→−2 x − 4        0
+                                               3             
+                                          −x       −8      
+               −x 3
+                         −8       •  lı́m          =     = ∞ 
+                                     x→2  − x2 − 4    0 −
+        • lı́m 2     =         =                3               =⇒ x = 2
+          x→2 x − 4       0       • lı́m −x = −8 = −∞ 
+                                                             
+                                     x→2+ x2 − 4      0+
+      HORIZONTALES:
+                   −x3
+            • lı́m       = −∞ =⇒ No tiene (ha ia ambos lados)
+              x→∞ x2 − 4
+
+      OBLICUAS:
+                                                                
+                      −x3                                       
+      
+                      x2 −4     −x3                             
+                                                                 
+       • m = lı́m       = lı́m 3      = −1                      
+              x→∞    x    x→∞   x − 4x                             =⇒
+                                               
+      
+                    −x3                   −x3            −4x    
+                                                                 
+      
+       • n = lı́m        − (−x) = lı́m        + x = lı́m 2      
+                                                              =0 
+             x→∞ x2 − 4             x→∞ x2 − 4      x→∞ x − 4
+
+      =⇒ y = −x (ha ia ambos lados)
+     hapuza
+                                               ◭
+
+
+
+
+                      −x3
+Grá a de f (x) =           −→
+                     x2 − 4
+                                                                             y
+                                                                             =
+                                                                             −
+                                                                                 x
+

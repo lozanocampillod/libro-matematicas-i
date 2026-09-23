@@ -1,0 +1,43 @@
+ Tema 7: LÍMITES DE FUNCIONES                Ejer i ios propuestos                                                              132
+
+
+
+24. Un tanque ontiene 5000 litros de agua pura. Se le bombea una disolu ión de agua salada, on
+    30 gramos de sal por litro, a razón de 25 litros/min. La on entra ión de sal tras t minutos (en
+    gramos/litro) será (razónalo):
+                                                       30t
+                                            C(t) =
+                                                     200 + t
+    ¾Qué o urre on la on entra ión si estamos bombeando indenidamente?
+25. La re auda ión obtenida por la proye ión en ines de un blo kbuster se estima que viene dada,
+                                            120t2
+    aproximadamente, por la fun ión T (t) = 2     , donde T se mide en millones de dólares y t en
+                                            t +4
+    meses tras urridos desde su estreno.                                           → a) 24; 60; ≈ 83.
+
+
+      a ) ¾Cuál será la re auda ión obtenida tras el primer mes?¾Y el segundo?¾Y el ter ero?
+      b ) ¾Cuánto se espera re audar si se exhibe indenidamente?
+26. Cal ula:                                                                                   √           1                     2
+                                                  → a) 1 , b)
+                                                              1,              2        4
+                                                                   ) 27, d) 3a , e) 5a , f )   4   e, g) e 2a , h) 0, i) 0, j) e2a   .
+                                                       3      3
+
+
+               x2 − 2x                           x2 − ax                                  x3 − 27
+      a) lı́m                          b) lı́m                                      ) lı́m
+         x→2 x2 + 2x − 8                  x→a x2 + ax − 2a2                          x→3 x − 3
+                                                                                                 1
+              x3 − a3                        x5 − a5                                        x + 2 x−2
+      d) lı́m                          e) lı́m                                    f) lı́m
+         x→a x − a                        x→a x − a                                  x→2      4
+                     1
+                x + a x−a                        √    √                                        √    √
+      g) lı́m                          h) lı́m    x−5− x+5                        i) lı́m       x−a− x+a
+         x→a     2a                       x→∞                                          x→∞
+                     ax
+                 x+a
+      j) lı́m
+         x→∞ x − a
+

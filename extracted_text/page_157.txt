@@ -1,0 +1,57 @@
+   Tema 9: DERIVADAS                Derivada de una fun ión en un punto                                        157
+
+
+
+2 2       Interpretación geométrica
+    En la deni ión de derivada, la fun ión sobre la que se al ula el límite tiene una interpreta ión
+geométri a evidente: es la pendiente de la re ta se ante a f que pasa por los puntos (a, f (a)) y (x, f (x)).
+Si ha emos que x → a,
+
+
+
+
+                            f (x) − f (a)                                                                       ...
+                                                              f (x) − f (a)
+                                                                                               f (x) − f (a)
+
+               x−a                                  x−a                               x−a
+
+
+
+
+          a             x                      a          x                           a    x
+
+
+
+    Es laro que, uando x = a, todas esas se antes van a parar a la tangente a f en x = a. Así,
+
+
+
+
+                                                a
+
+
+
+                         f ′ (a) es la pendiente de la re ta tangente a f en x = a
+
+    En la siguiente anima ión en Desmos puedes re rear el pro eso on ejemplos on retos.
+
+          Ejemplo 9.192
+
+
+
+
+                                               Las pendientes de las re tas tangentes a f (x) en x = −1 y en
+                                               x = 1 son, respe tivamente, −2 y 2. Por tanto,
+
+                                                                     f ′ (−1) = −2,    f ′ (1) = 2
+
+                                               La re ta tangente a f en x = 0 es el eje de ab isas (horizontal).
+                                               Por tanto,
+                                                                          f ′ (0) = 0
+
+
+
+          hapuza
+                                                      ◭
+

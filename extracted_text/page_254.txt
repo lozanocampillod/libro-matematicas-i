@@ -1,0 +1,57 @@
+    Tema 13: LUGARES GEOMÉTRICOS                    La parábola                                           254
+
+
+
+Observa ión 43. Cualquiera de las e ua iones redu idas anteriores, si quitamos denominadores, desa-
+rrollamos uadrados, pasamos a la izquierda y redu imos, llega a una e ua ión uadráti a de la forma
+                                      Ax2 − By 2 + Cx + Dy + F = 0
+
+ on A y B positivos no nulos. Está laro, pues, que si tenemos la e ua ión general de una hipérbola en
+la que apare e el término Exy , ésta está estri tamente in linada.
+
+
+             Pin ha aquí para ver ómo ambia una hipérbola horizontal al variar los
+             parámetros de su e ua ión redu ida.
+
+             Pin ha aquí para ver ómo ambia una elipse al variar los oe ientes de su
+             e ua ión general.
+
+
+5      La parábola
+                                                                                               P
+
+
+
+
+    Fijados un punto F , llamado fo o, y una re ta r, llamada dire triz,
+    la parábola es el lugar geométri o de los puntos que equidistan del
+    fo o y la dire triz.
+                                                                                                   F
+          d: distan ia entre el fo o y la re ta.                                      V
+          V : Vérti e (punto medio entre el fo o y su proye ión orto-
+          gonal sobre la dire triz).
+
+                                                                                               d
+
+                                                                                           r
+     La e ua ión que nos quedaría al apli ar la deni ión a un punto de la parábola P (x, y), on la dire triz
+r : Ax + By + C = 0 sería
+
+                                                d(P, F ) = d(P, r)|
+                                p                           Ax + By + C
+                                 (x − f1 )2 − (y − f2 )2 = √
+                                                                A2 + B 2
+                                p                          Ax + By + C
+                               ± (x − f1 )2 − (y − f2 )2 = √
+                                                              A2 + B 2
+                                                        ..
+                                                         .
+
+
+    lo que nos llevaría, de nuevo, a la ono ida e ua ión uadráti a general
+
+                                  Ax2 + Bx2 + Cx + Dy + Exy + F = 0
+
+Por razones de omplejidad, nuevamente, vamos a estudiar sólo las situadas en ejes horizontales o verti-
+ ales.
+

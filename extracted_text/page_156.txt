@@ -1,0 +1,55 @@
+   Tema 9: DERIVADAS               Derivada de una fun ión en un punto                              156
+
+
+
+
+         Ejemplo 9.190
+
+
+          Si f (x) = x2 ,
+
+                       (1 + h)2 − 12        1 + 2h + h2 − 1         ✁ + h✄
+                                                                         2
+                                                                   2h
+          f ′ (1) = lı́m             = lı́m                 = lı́m         = lı́m (2 + h) = 2
+                   h→0       h         h→0         h          h→0     ✁
+                                                                      h      h→0
+                     √
+          Si f (x) = x,
+                       √    √         √                 √       √
+                        4+h− 4         4+h−2    0          4+h−2   4+h+2
+          f ′ (4) = lı́m       = lı́m        =     = lı́m        ·√      =
+                   h→0    h      h→0     h      0    h→0     h     4+h+2
+
+                     √ ✁
+                        h          1
+          = lı́m                 =
+                  ✁ ( 4 + h + 2)
+              h→0 h                4
+
+          hapuza
+                                                     ◭
+
+Observa ión 30. En otras dis iplinas ientí as se suele utilizar otra nota ión (debida a Leibnitz) para
+la derivada, que espe i a la variable sobre la que se deriva (útil para uando trabajemos on fun iones
+ on varias variables, o para distinguir la variable de los parámetros). Es ésta:
+                                              dy                   df
+                                       y′ ≡      ,   o      f′ ≡
+                                              dx                   dx
+
+         Ejemplo 9.191
+
+        Si y = kx3 ,
+                                                       
+        dy             kx3 − k(−2)3        kx3 + 8k    0
+           (−2) = lı́m              = lı́m          =     = lı́m kx2 − 2kx + 4k =
+        dx       x→−2    x − (−2)    x→−2   x+2        0   x→−2
+
+        = k(−2)2 − 2k(−2) + 4k = 4k + 4k + 4k = 12k
+
+               k       0     0    8k
+         −2        −2k      4k   −8k
+              k    −2k      4k    0
+          hapuza
+                                                     ◭
+

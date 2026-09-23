@@ -1,0 +1,79 @@
+ Tema 4: RESOLUCIÓN DE TRIÁNGULOS                  Ejer i ios propuestos                                      63
+
+
+
+
+16. Halla la altura de la torre y la an hura del río
+    a su pie, suponiendo que el punto más alto ae
+    verti almente sobre la orilla.                                          ◦                       ◦
+                                                                       45                      60
+    → Torre: 18,93 m; río: 10,93 m                                     8m
+
+
+
+
+                                                                       A
+                                                                                 38 ◦
+17. Cal ula la distan ia entre los puntos A y C de
+
+
+
+
+                                                                       50
+    la gura:                                                                                             C
+
+
+
+
+                                                                                             98 ◦
+                                                                           m
+    → AC = 71,28 m                                                                       B
+
+18. Una avioneta en vuelo horizontal se a er a a un poblado P a 150 km/h. El ángulo que
+    forman la línea de vuelo y P en un momento dado es de 26◦ y, 6 segundos más tarde, de
+    58◦ . ¾Cuál es la altura del vuelo?                                          → 175,39                     m
+
+
+
+19. En un observatorio astronómi o, omprueban que su distan ia a un satélite A es de 580
+    km y a otro B es de 420 km. El ángulo que forman las señales re ibidas es de 37◦ . ¾A qué
+    distan ia se en uentran entre sí ambos satélites?                                → 351,72                 m
+
+
+
+
+                                                                                        m.
+                                                                                200
+
+20. ¾Qué longitud tiene el estanque?                                        52 ◦
+
+    → 202,32 m
+                                                                             25
+                                                                                  0m
+                                                                                        .
+
+21. Cal ula la altura de un árbol, sabiendo que desde un punto del terreno se observa su opa
+    bajo un ángulo de 30◦ y si nos a er amos 10 m ha ia el árbol, bajo un ángulo de 60◦ .
+                                                                                                           √
+                                                                                                        → 5 3 m
+
+
+
+
+     hapuza
+22. Para  medir la altura de una nube se han he ho
+    dos observa iones simultáneas desde los puntos
+    A y B, que distan entre si 1 km, y que están
+    situados los dos al nivel del mar. La in lina ión
+    de la visual desde A a la nube, respe to de la
+    horizontal, es de 47◦ . Los ángulos que forman las
+    visuales desde A y desde B on la re ta AB son,                           ◦
+    respe tivamente, 38◦ y 53◦ , tal omo se indi a en                      47
+                                                                   ◦
+    la gura. Cal ula la altura de la nube respe to              38
+    del nivel del mar.                                   A
+                                                                           53 ◦
+                                                                  1 km
+    → 0,57 km
+                                                                                         B
+

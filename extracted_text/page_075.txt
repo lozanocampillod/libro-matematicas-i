@@ -1,0 +1,64 @@
+    Tema 5: NÚMEROS COMPLEJOS                 Opera iones on omplejos en forma polar                75
+
+
+
+7      Operaciones con complejos en forma polar
+   La suma y la resta se ha en pasando previamente a forma binómi a. Produ to, división,
+poten ia y raíz de un omplejo se ha en fá ilmente en forma polar:
+
+7 1      Producto
+    mα · nβ = m · (cos α + i sen α) · n · (cos β + i sen β) = m · n · (cos α cos β + i cos α sen β +
+i sen α cos β + i2 sen α sen β) = m · n · (cos α cos β + i [cos α sen β + sen α cos β]− sen α sen β) =
+m · n · (cos[α + β] + i sen[α + β]) = (m · n)α+β
+
+    En denitiva, sólo tenemos que multipli ar los módulos y sumar los ángulos.
+         Ejemplo 5.89
+
+        50◦ · 3180◦ = 15180◦ ,   2180◦ · 10180◦ = 20360◦ = 200◦
+
+        Es el produ to de enteros ya ono ido: 5 · (−3) = −15, −2 · (−10) = 20
+         hapuza
+                                                       ◭
+
+
+
+         Ejemplo 5.90
+
+
+
+
+               330◦ · 260◦ = 690◦    −→
+                                                 90◦
+                                             6
+
+                                                       60 ◦
+
+
+
+
+                                                              3
+                                                 2
+
+
+
+
+                                                                  ◦
+                                                              30
+
+
+
+
+          hapuza
+                                                       ◭
+
+
+7 2      División
+                                                                                
+    mα                                                  c·n = m
+       = cγ tal que cγ · nβ = mα =⇒ (c · n)γ+β = mα =⇒                              =⇒
+    nβ                                                 γ+β = α
+                m      
+        c =                  mα   m
+    =⇒          n         =⇒     =
+        γ = α−β              nβ     n α−β
+

@@ -1,0 +1,83 @@
+ Tema 2: ÁLGEBRA           Ejer i ios propuestos                                                                                    34
+
+
+16. Halla las dimensiones de un ampo re tangular sabiendo que si aumenta la longitud en 10
+    m y la an hura 5 m, el área aumenta en 2100 m2 , mientras que si se disminuyen en 20 m
+    y 8 m, respe tivamente, disminuye el área en 3440 m2 .                        → {(250, 80)}
+
+                                                      → a) (4, 2, 1), b) (2, , 0, 1),         ) (0, 0, 0), d) (6 + 3α, 2 + 5α, α),
+
+17. Resuelve:                                         e) (
+                                                             −8α
+                                                                   ,
+                                                                       3α
+                                                                            , α), f ) SI , g) (7, 1, 5), h) (0, 0, 0), i) (3, 4)
+                                                              7        7
+
+
+                                                                         
+            2x − 3y + z = 3                            4x − y − z = 7 
+       a)    x − y − z = 1                           b) 2x + y − 2z = 2
+                                                                         
+            3x + 2y − 5z = 11                            x − 2y + z = 3
+                                                                          
+            x + y + z =        0                       2x − y − z = 10 
+        )         y + z =      0                     d) 3x − 2y + z = 14
+                                                                          
+            x + 2y + 1 = 1 + 5z                          x − y + 2z = 4
+                                                                          
+             x + 5y − z = 0                            2x − y + 3z =    1 
+       e)   2x + 3y + z = 0                          f) x + 2y + z = −2
+                                                                          
+            3x + 8y       = 0                           3x − 4y + 5z =   3
+                                                                         
+               x − 3y − z = −1                            x − 3y + z = 0 
+       g)      x + 5y + 3z = 27                      h) −2x + y       = 0
+                                                                         
+            −3x + 7y + 5z = 11                            6x + 3y − z = 0
+                          
+              2x − y = 2 
+                          
+               x + y = 7
+       i)
+            −2x + 2y = 2 
+                          
+              3x − 2y = 1
+
+18. Una empresa inematográ a dispone de tres salas, A, B y C. Los pre ios de entrada a
+     ada una de las salas son 2, 3 y 4 e respe tivamente. Un día la re auda ión onjunta de
+    las tres salas fue de 625 e y el número total de espe tadores que a udieron fue de 200. Si
+    los espe tadores de la sala A hubiesen asistido a la sala B y los de la sala B a la sala A, se
+    hubiese obtenido una re auda ión de 600 e. Cal ula el número de espe tadores que a udió
+    a ada sala.                                                                    →                            A: 50, B:75, C: 75
+
+
+
+
+19. Los 24 alumnos de una lase tienen 15, 16 y 17 años de edad. Si la media aritméti a de
+    sus edades es 16.25 años y el número de estudiantes de 16 años es igual al número de
+    estudiantes de 15 años más el número de estudiantes de 17 años, ¾ uántos alumnos hay de
+     ada edad?                                                       →                         3 de 15 años, 12 de 16 y 9 de 17
+
+
+
+
+20. Juan a ertó uatro números en la bonoloto, uno de los uales era el 19. Como buen a iona-
+    do a las matemáti as propuso a su hermana que si averiguaba los tres números restantes,
+    que había a ertado, le regalaba el premio. Para ello le dijo: La suma del primero y del
+    segundo es 3 unidades menor que el ter ero; el doble del primero más el ter ero es igual al
+    triple del segundo más 8; y la suma de los tres números es 73. ¾Cuáles son los tres números
+    que a ertó?                                                                       →                                  15, 20 y 38
+
+
+
+21. Un ampesino tiene bueyes que omen la misma antidad de pienso todos los días. Si
+    vendiese 15, el pienso duraría tres días más y si omprase 25, el pienso duraría tres días
+    menos. Halla el número de bueyes que tiene y los días que los puede alimentar.
+                                                                                                           → 75 bueyes y 12 días
+
+
+22. Un número N de tres dígitos es igual a 28 ve es la suma de sus dígitos. Si restamos este
+    número al número obtenido es ribiendo los dígitos en orden inverso, resulta 198. El dígito
+    de las unidades es igual a la suma de los otros dos. Con estos datos determina N.    →                                         224
+

@@ -1,0 +1,1110 @@
+\chapter{Números reales}
+
+\section{Introducción}
+Conseguir la suficiente habilidad para manejarnos con soltura con los números y las expresiones algebraicas es clave para el desarrollo de las matemáticas en Bachillerato. En este tema revisamos y profundizamos en los conceptos numéricos fundamentales estudiados durante la ESO, desde una perspectiva analítica y rigurosa que servirá de base a lo largo de todo el curso.
+
+\section{Clasificación y representación de los números reales}
+
+\subsection{Estructura de los conjuntos numéricos}
+Los distintos conjuntos de números surgieron a lo largo de la historia para responder a necesidades progresivamente más complejas:
+\begin{itemize}
+  \item \textbf{Números naturales} ($\mathbb{N} = \{0, 1, 2, 3, \dots\}$): surgen de la necesidad primordial de contar elementos de una colección discreta. Cumplen que la suma y el producto de naturales es siempre un natural.
+  \item \textbf{Números enteros} ($\mathbb{Z} = \{\dots, -3, -2, -1, 0, 1, 2, 3, \dots\}$): amplían los naturales para permitir la resta sin restricciones, posibilitando expresar deudas, variaciones negativas, temperaturas bajo cero o posiciones respecto a un origen.
+  \item \textbf{Números racionales} ($\mathbb{Q} = \{p/q \mid p, q \in \mathbb{Z}, q \neq 0\}$): surgen de la necesidad de medir magnitudes continuas y repartir unidades. Se caracterizan porque su expresión decimal es siempre finita o periódica.
+  \item \textbf{Números irracionales} ($\mathbb{I} = \mathbb{R} \setminus \mathbb{Q}$): aquellos números que no pueden expresarse como cociente de dos números enteros. Su desarrollo decimal consta de infinitas cifras decimales no periódicas. Se subdividen en:
+  \begin{itemize}
+    \item \textbf{Irracionales algebraicos:} raíces de polinomios con coeficientes enteros (por ejemplo, raíces no exactas como $\sqrt{2}, \sqrt{3}, \sqrt{8}, \sqrt[3]{5}$, o expresiones algebraicas como $\frac{2+\sqrt{3}}{5}$).
+    \item \textbf{Irracionales trascendentes:} números que no son solución de ninguna ecuación algebraica con coeficientes enteros (como el número $\pi \approx 3{,}14159\dots$, el número $e \approx 2{,}71828\dots$ o el número áureo $\Phi = \frac{1+\sqrt{5}}{2}$).
+  \end{itemize}
+\end{itemize}
+
+El conjunto de todos los racionales e irracionales conforma el conjunto de los \textbf{números reales} ($\mathbb{R}$):
+$$\mathbb{N} \subset \mathbb{Z} \subset \mathbb{Q} \subset \mathbb{R}$$
+
+\newpage
+\begin{observacion}{1}[Números no reales: raíces de índice par de cantidades negativas]
+Si el radicando de una raíz de índice par es negativo (por ejemplo, $\sqrt{-9}$ o $\sqrt{-16}$), el resultado no pertenece al conjunto de los números reales ($\sqrt{-9} \notin \mathbb{R}$), ya que ningún número real elevado al cuadrado puede ser negativo ($x^2 \ge 0$ para todo $x \in \mathbb{R}$). Estas raíces dan lugar al cuerpo de los \textbf{números complejos} ($\mathbb{C}$), que se estudiarán en un tema posterior.
+\end{observacion}
+
+\begin{center}
+\begin{tikzpicture}[scale=0.88]
+  % Rectángulo exterior: R (Reales)
+  \draw[thick, colorPrimario!80, fill=colorPrimario!4, rounded corners=10pt] (-6.2,-3.3) rectangle (6.2,3.3);
+  \node[font=\sffamily\bfseries\large\color{colorPrimario}] at (-4.0, 2.8) {$\mathbb{R}$ (Reales)};
+
+  % Región de Q (Racionales) centrada en x = -2.4
+  \draw[thick, colorSecundario!80, fill=colorSecundario!8, rounded corners=8pt] (-5.8,-2.9) rectangle (1.0,2.4);
+  \node[font=\sffamily\bfseries\color{colorSecundario}] at (-2.4, 2.05) {$\mathbb{Q}$ (Racionales)};
+  \node[font=\footnotesize, align=center, color=black!75] at (-2.4, 1.45) {$\frac{7}{11}, \quad 2{,}56, \quad 6{,}\widehat{6}, \quad -12{,}8\widehat{6}$};
+
+  % Región de Z (Enteros) centrada en x = -2.4
+  \draw[thick, colorPrimario!60, fill=colorPrimario!10, rounded corners=6pt] (-5.4,-2.6) rectangle (0.6,0.85);
+  \node[font=\sffamily\bfseries\color{colorPrimario!90!black}] at (-2.4, 0.45) {$\mathbb{Z}$ (Enteros)};
+  \node[font=\footnotesize, align=center, color=black!75] at (-2.4, 0.05) {$-13, \quad -7, \quad -1$};
+
+  % Región de N (Naturales) centrada en x = -2.4
+  \draw[thick, colorAcento!80, fill=colorAcento!15, rounded corners=5pt] (-5.0,-2.35) rectangle (0.2,-0.45);
+  \node[font=\sffamily\bfseries\color{colorAcento!90!black}] at (-2.4, -0.85) {$\mathbb{N}$ (Naturales)};
+  \node[font=\footnotesize, align=center, color=black!85] at (-2.4, -1.55) {
+    $0, \quad \frac{6}{2}=3$\\[0.3em]
+    $\sqrt[3]{27}=3, \quad 1+\sqrt{4}=3$
+  };
+
+  % Región de I (Irracionales) centrada en x = 3.7
+  \draw[thick, colorAcento!70!black, fill=colorObsFondo, rounded corners=8pt] (1.6,-2.9) rectangle (5.8,2.4);
+  \node[font=\sffamily\bfseries\color{colorAcento!90!black}] at (3.7, 2.0) {$\mathbb{I}$ (Irracionales)};
+  \node[font=\footnotesize, align=center, color=black!80] at (3.7, 0.5) {
+    $\sqrt{21}, \; -\sqrt{8}, \; -\sqrt{17}$\\[0.45em]
+    $3\pi, \; e, \; \Phi = \frac{1+\sqrt{5}}{2}$\\[0.45em]
+    $\frac{2+\sqrt{3}}{5}, \; 2+\sqrt{8}$\\[0.45em]
+    $17{,}1234567\dots$
+  };
+
+  % Nota sobre no reales
+  \node[font=\small\itshape\color{black!60}, align=center] at (0, -3.8) {
+    Números no reales: $\sqrt{-a}$ con $a > 0$ (p. ej. $\sqrt{-9} \notin \mathbb{R}$, pertenece a los números complejos $\mathbb{C}$)
+  };
+\end{tikzpicture}
+\end{center}
+
+\subsection{Expresión decimal y fracción generatriz}
+Todo número racional $\frac{p}{q}$ puede expresarse en forma decimal dividiendo el numerador entre el denominador. Según la estructura de su desarrollo decimal, se clasifican en:
+\begin{enumerate}
+  \item \textbf{Decimal exacto:} posee un número finito de cifras decimales. Su denominador sólo contiene potencias de 2 y/o 5. Para obtener su \textbf{fracción generatriz}, se escribe en el numerador el número sin coma y en el denominador la unidad seguida de tantos ceros como cifras decimales tenga:
+  $$2{,}56 = \frac{256}{100} = \frac{64}{25}$$
+
+  \item \textbf{Decimal periódico puro:} las cifras decimales se repiten indefinidamente formando un \textbf{período} que comienza inmediatamente después de la coma.
+  \begin{itemize}
+    \item \textit{Deducción:} Sea $x = 6{,}\widehat{6} = 6{,}666\dots$. Multiplicamos por $10$ para desplazar exactamente un período:
+    $$10x = 66{,}666\dots$$
+    Restando la primera igualdad ($10x - x$):
+    $$9x = 60 \implies x = \frac{60}{9} = \frac{20}{3}$$
+    \item \textit{Fórmula general:}
+    $$N = \frac{\text{número sin coma} - \text{parte entera}}{\underbrace{99\dots9}_{\text{tantos nueves como cifras tiene el período}}}$$
+  \end{itemize}
+
+  \item \textbf{Decimal periódico mixto:} entre la coma y el período existen cifras que no se repiten, denominadas \textbf{anteperíodo}.
+  \begin{itemize}
+    \item \textit{Deducción:} Sea $x = 12{,}8\widehat{6} = 12{,}8666\dots$. Multiplicamos por $100$ (desplazando anteperíodo y período) y por $10$ (desplazando solo el anteperíodo):
+    \begin{align*}
+      100x &= 1286{,}666\dots \\
+      10x  &= 128{,}666\dots
+    \end{align*}
+    Restando ambas igualdades:
+    $$90x = 1286 - 128 = 1158 \implies x = \frac{1158}{90} = \frac{193}{15}$$
+  \end{itemize}
+\end{enumerate}
+
+Por el contrario, los \textbf{números irracionales} poseen infinitas cifras decimales no periódicas (por ejemplo $17{,}123456\dots$ o $\sqrt{2} = 1{,}41421356\dots$). Jamás pueden expresarse como cociente de dos números enteros.
+
+\begin{ejemplo}{1.1}[Clasificación de números reales]
+Analicemos la pertenencia a los distintos conjuntos de los siguientes valores:
+\begin{itemize}
+  \item $\frac{6}{2} = 3 \in \mathbb{N} \subset \mathbb{Z} \subset \mathbb{Q} \subset \mathbb{R}$ (fracción reducible a un natural).
+  \item $\sqrt[3]{27} = 3 \in \mathbb{N}$ (raíz cúbica exacta entera).
+  \item $-13 \in \mathbb{Z} \subset \mathbb{Q} \subset \mathbb{R}$ (entero negativo).
+  \item $1 + \sqrt{4} = 1 + 2 = 3 \in \mathbb{N}$ (aparenta radical pero es un número natural).
+  \item $\frac{7}{11} = 0{,}\widehat{63}$ (decimal periódico puro, pertenece a $\mathbb{Q}$).
+  \item $-\sqrt{8} = -2\sqrt{2} \in \mathbb{I} \subset \mathbb{R}$ (raíz cuadrada no exacta, irracional algebraico).
+  \item $3\pi \in \mathbb{I} \subset \mathbb{R}$ (múltiplo de un número irracional trascendente).
+  \item $\sqrt{-9} \notin \mathbb{R}$ (raíz cuadrada de número negativo; número complejo $\mathbb{C}$).
+\end{itemize}
+\end{ejemplo}
+
+\section{Valor absoluto}
+
+\subsection{Definición e interpretación métrica}
+\begin{definicion}[Valor absoluto]
+El \textbf{valor absoluto} de un número real $x$, denotado por $|x|$, representa su magnitud numérica sin signo y se define formalmente como:
+\begin{cajadestacada}
+$$|x| = \begin{cases} x & \text{si } x \ge 0 \\ -x & \text{si } x < 0 \end{cases}$$
+\end{cajadestacada}
+\end{definicion}
+
+Geométricamente, $|x|$ representa la distancia entre el número $x$ y el origen $0$ sobre la recta real:
+$$d(x, 0) = |x|$$
+De forma general, la distancia entre dos números reales cualesquiera $a$ y $b$ viene dada por el valor absoluto de su diferencia:
+$$d(a, b) = |a - b| = |b - a|$$
+
+\subsection{Propiedades del valor absoluto}
+Para cualesquiera $x, y \in \mathbb{R}$:
+\begin{itemize}
+  \item No negatividad: $|x| \ge 0$, y además $|x| = 0 \iff x = 0$.
+  \item Simetría: $|-x| = |x|$ y $|x|^2 = x^2$.
+  \item Relación con raíces: $\sqrt{x^2} = |x|$ (nótese que $\sqrt{(-3)^2} = \sqrt{9} = 3 = |-3|$).
+  \item Multiplicatividad y cociente: $|x \cdot y| = |x| \cdot |y|$ y $\left|\frac{x}{y}\right| = \frac{|x|}{|y|}$ ($y \neq 0$).
+  \item Desigualdad triangular: $|x + y| \le |x| + |y|$.
+\end{itemize}
+
+\subsection{Ecuaciones con valor absoluto}
+Dada una constante $r > 0$, la condición $|x - c| = r$ establece que la distancia entre un punto variable $x$ y el valor central fijo $c$ es exactamente $r$. En la recta real, esto determina únicamente los dos puntos situados a distancia $r$ a la izquierda y a la derecha de $c$:
+\begin{cajadestacada}
+$$|x - c| = r \iff x - c = r \quad \text{o bien} \quad x - c = -r \iff x = c + r \quad \text{o bien} \quad x = c - r$$
+\end{cajadestacada}
+
+\begin{ejemplo}{1.2}[Resolución de ecuaciones con valor absoluto]
+Resolver la ecuación $\left|\frac{x^2 - 1}{2}\right| = 4$:
+\begin{itemize}
+  \item Primer caso (positivo):
+  $$\frac{x^2 - 1}{2} = 4 \iff x^2 - 1 = 8 \iff x^2 = 9 \iff x = \pm 3$$
+  \item Segundo caso (negativo):
+  $$\frac{x^2 - 1}{2} = -4 \iff x^2 - 1 = -8 \iff x^2 = -7 \quad (\text{sin solución en } \mathbb{R})$$
+\end{itemize}
+Las únicas soluciones reales de la ecuación son $x = 3$ y $x = -3$.
+\end{ejemplo}
+
+\section{Intervalos, semirrectas y entornos}
+
+\subsection{Notación de conjuntos: pertenencia, extensión y comprensión}
+Un \textbf{conjunto} es una colección de objetos llamados \textbf{elementos}. Para expresar si un elemento forma parte de un conjunto o no, utilizamos los símbolos de pertenencia:
+\begin{itemize}
+  \item $\boldsymbol{\in}$ (\textbf{pertenece a}): indica que el elemento está en el conjunto. Por ejemplo:
+  $$5 \in \mathbb{N}, \qquad -\frac{3}{4} \in \mathbb{Q}, \qquad \sqrt{2} \in \mathbb{R}$$
+  \item $\boldsymbol{\notin}$ (\textbf{no pertenece a}): indica que no forma parte de él. Por ejemplo:
+  $$-7 \notin \mathbb{N}, \qquad \pi \notin \mathbb{Q}, \qquad \sqrt{-9} \notin \mathbb{R}$$
+\end{itemize}
+
+A la hora de definir un conjunto, distinguimos dos formas básicas:
+\begin{enumerate}
+  \item \textbf{Por extensión:} se enumeran uno a uno sus elementos entre llaves. Por ejemplo, $A = \{1, 3, 5, 7, 9\}$ o el conjunto infinito de los pares no negativos $\{0, 2, 4, 6, \dots\}$.
+  
+  \item \textbf{Por comprensión:} se indica una propiedad común que caracteriza a sus elementos mediante la estructura:
+  $$\{x \in \text{Conjunto de referencia} \mid \text{condición}\}$$
+  donde la barra vertical «$\mid$» (o dos puntos «$:$») se lee \textbf{«tal que»}. Por ejemplo:
+  \begin{itemize}
+    \item $\{x \in \mathbb{Z} \mid -2 \le x \le 3\}$ representa los enteros entre $-2$ y $3$, que por extensión sería $\{-2, -1, 0, 1, 2, 3\}$.
+    \item $\{x \in \mathbb{R} \mid x^2 - 9 = 0\}$ es el conjunto de soluciones reales de la ecuación, es decir, $\{-3, 3\}$.
+  \end{itemize}
+\end{enumerate}
+
+\begin{observacion}{2}[Por qué en $\mathbb{R}$ necesitamos la notación por comprensión]
+En la recta real no es posible listar los números por extensión, ya que entre dos reales cualesquiera existen infinitos números intermedios. Por ello, para describir tramos continuos de números reales recurrimos a la notación por comprensión, como $\{x \in \mathbb{R} \mid 1 < x \le 4\}$, que da lugar a los \textbf{intervalos} que estudiamos a continuación.
+\end{observacion}
+
+\subsection{Clasificación de intervalos y semirrectas}
+Los intervalos son subconjuntos continuos de la recta real que corresponden a segmentos acotados o a semirrectas no acotadas.
+
+\begin{cajadestacada}
+\textbf{Convenio fundamental de representación gráfica en la recta real:}
+\begin{itemize}
+  \item \textbf{Extremo abierto} (paréntesis en la notación): el valor frontera \textbf{no pertenece} al conjunto. Se representa mediante un \textbf{círculo sin rellenar} (hueco, blanco en su interior y con borde nítido, $\circ$).
+  \item \textbf{Extremo cerrado} (corchete en la notación): el valor frontera \textbf{sí pertenece} al conjunto. Se representa mediante un \textbf{círculo rellenado} (punto sólido del color del tramo, $\bullet$).
+\end{itemize}
+\end{cajadestacada}
+
+\begin{ejemplo}{1.3}[Intervalos en la recta real]
+\centering
+\renewcommand{\arraystretch}{1.35}
+\begin{tabular}{|c|c|c|}
+\hline
+\textbf{Intervalo} & \textbf{Desigualdad / Conjunto} & \textbf{Representación gráfica} \\ \hline
+$(-1, 2)$ & $\{x \in \mathbb{R} \mid -1 < x < 2\}$ & \tikz[baseline=-0.5ex]{ \draw[thick, black!35, ->, >=Stealth] (-1.8,0)--(2.7,0); \draw[colorPrimario, line width=2.2pt] (-0.8,0)--(1.8,0); \filldraw[fill=white, draw=colorPrimario, line width=1.4pt] (-0.8,0) circle (3pt); \filldraw[fill=white, draw=colorPrimario, line width=1.4pt] (1.8,0) circle (3pt); \node[below=3pt, font=\scriptsize\sffamily] at (-0.8,0) {$-1$}; \node[below=3pt, font=\scriptsize\sffamily] at (1.8,0) {$2$}; } \\ \hline
+$(0, 1]$ & $\{x \in \mathbb{R} \mid 0 < x \le 1\}$ & \tikz[baseline=-0.5ex]{ \draw[thick, black!35, ->, >=Stealth] (-1.2,0)--(2.3,0); \draw[colorPrimario, line width=2.2pt] (0,0)--(1.1,0); \filldraw[fill=white, draw=colorPrimario, line width=1.4pt] (0,0) circle (3pt); \filldraw[fill=colorPrimario, draw=colorPrimario] (1.1,0) circle (3pt); \node[below=3pt, font=\scriptsize\sffamily] at (0,0) {$0$}; \node[below=3pt, font=\scriptsize\sffamily] at (1.1,0) {$1$}; } \\ \hline
+$[-1, 1)$ & $\{x \in \mathbb{R} \mid -1 \le x < 1\}$ & \tikz[baseline=-0.5ex]{ \draw[thick, black!35, ->, >=Stealth] (-1.8,0)--(1.8,0); \draw[colorPrimario, line width=2.2pt] (-0.9,0)--(0.9,0); \filldraw[fill=colorPrimario, draw=colorPrimario] (-0.9,0) circle (3pt); \filldraw[fill=white, draw=colorPrimario, line width=1.4pt] (0.9,0) circle (3pt); \node[below=3pt, font=\scriptsize\sffamily] at (-0.9,0) {$-1$}; \node[below=3pt, font=\scriptsize\sffamily] at (0.9,0) {$1$}; } \\ \hline
+$[0, 2]$ & $\{x \in \mathbb{R} \mid 0 \le x \le 2\}$ & \tikz[baseline=-0.5ex]{ \draw[thick, black!35, ->, >=Stealth] (-0.8,0)--(2.7,0); \draw[colorPrimario, line width=2.2pt] (0,0)--(2,0); \filldraw[fill=colorPrimario, draw=colorPrimario] (0,0) circle (3pt); \filldraw[fill=colorPrimario, draw=colorPrimario] (2,0) circle (3pt); \node[below=3pt, font=\scriptsize\sffamily] at (0,0) {$0$}; \node[below=3pt, font=\scriptsize\sffamily] at (2,0) {$2$}; } \\ \hline
+$(-\infty, 2)$ & $\{x \in \mathbb{R} \mid x < 2\}$ & \tikz[baseline=-0.5ex]{ \draw[thick, black!35, ->, >=Stealth] (-1.8,0)--(2.6,0); \draw[colorPrimario, line width=2.2pt, <-, >=Stealth] (-1.8,0)--(1.6,0); \filldraw[fill=white, draw=colorPrimario, line width=1.4pt] (1.6,0) circle (3pt); \node[below=3pt, font=\scriptsize\sffamily] at (1.6,0) {$2$}; } \\ \hline
+$(-\infty, 0]$ & $\{x \in \mathbb{R} \mid x \le 0\}$ & \tikz[baseline=-0.5ex]{ \draw[thick, black!35, ->, >=Stealth] (-1.8,0)--(1.6,0); \draw[colorPrimario, line width=2.2pt, <-, >=Stealth] (-1.8,0)--(0,0); \filldraw[fill=colorPrimario, draw=colorPrimario] (0,0) circle (3pt); \node[below=3pt, font=\scriptsize\sffamily] at (0,0) {$0$}; } \\ \hline
+$(-1, \infty)$ & $\{x \in \mathbb{R} \mid x > -1\}$ & \tikz[baseline=-0.5ex]{ \draw[thick, black!35, ->, >=Stealth] (-1.8,0)--(2.6,0); \draw[colorPrimario, line width=2.2pt, ->, >=Stealth] (-0.8,0)--(2.6,0); \filldraw[fill=white, draw=colorPrimario, line width=1.4pt] (-0.8,0) circle (3pt); \node[below=3pt, font=\scriptsize\sffamily] at (-0.8,0) {$-1$}; } \\ \hline
+$[1, \infty)$ & $\{x \in \mathbb{R} \mid x \ge 1\}$ & \tikz[baseline=-0.5ex]{ \draw[thick, black!35, ->, >=Stealth] (-0.6,0)--(2.8,0); \draw[colorPrimario, line width=2.2pt, ->, >=Stealth] (0.8,0)--(2.8,0); \filldraw[fill=colorPrimario, draw=colorPrimario] (0.8,0) circle (3pt); \node[below=3pt, font=\scriptsize\sffamily] at (0.8,0) {$1$}; } \\ \hline
+\end{tabular}
+\end{ejemplo}
+
+\subsection{Operaciones con intervalos}
+Podemos operar con intervalos y semirrectas mediante las tres operaciones fundamentales de la teoría de conjuntos: \textbf{unión}, \textbf{intersección} y \textbf{resta o diferencia}.
+
+\begin{definicion}[Operaciones fundamentales con intervalos]
+Sean $A$ y $B$ dos subconjuntos continuos de la recta real $\mathbb{R}$:
+\begin{itemize}
+  \item \textbf{Unión ($A \cup B$):} conjunto de todos los números reales que pertenecen a $A$, a $B$ o a ambos a la vez:
+  $$A \cup B = \{x \in \mathbb{R} \mid x \in A \text{ o } x \in B\}$$
+  Gráficamente, abarca \textbf{todo el tramo continuo} que resulte cubierto al menos por uno de los dos intervalos.
+
+  \item \textbf{Intersección ($A \cap B$):} conjunto de todos los números reales que pertenecen simultáneamente a $A$ y a $B$:
+  $$A \cap B = \{x \in \mathbb{R} \mid x \in A \text{ y } x \in B\}$$
+  Gráficamente, corresponde exclusivamente a la \textbf{zona común de solapamiento} (donde coinciden ambos intervalos a la vez). Si no comparten ningún punto, su intersección es el conjunto vacío: $A \cap B = \emptyset$.
+
+  \item \textbf{Resta o diferencia ($A \setminus B$ o $A - B$):} conjunto de números reales que pertenecen a $A$ y \textbf{no} pertenecen a $B$:
+  $$A \setminus B = \{x \in \mathbb{R} \mid x \in A \text{ y } x \notin B\}$$
+  Gráficamente, equivale a tomar el intervalo $A$ y \textbf{borrar o recortar} de él toda la parte que coincida con $B$. Análogamente:
+  $$B \setminus A = \{x \in \mathbb{R} \mid x \in B \text{ y } x \notin A\}$$
+  \textit{Nota importante:} La diferencia no es conmutativa; en general, $A \setminus B \neq B \setminus A$.
+\end{itemize}
+\end{definicion}
+
+\begin{ejemplo}{1.4}[Operaciones con intervalos acotados: unión, intersección y resta]
+Sean los intervalos acotados $A = [-2, 3)$ y $B = [1, 5]$. Vamos a hallar gráficamente y analíticamente $A \cup B$, $A \cap B$, $A \setminus B$ y $B \setminus A$:
+
+\begin{center}
+\begin{tikzpicture}[x=1.15cm, y=0.95cm, >=Stealth]
+  % Líneas verticales guía discontinuas en los puntos frontera: -2, 1, 3, 5
+  \foreach \xc/\val in {-2/{-2}, 1/{1}, 3/{3}, 5/{5}} {
+    \draw[dashed, black!28, line width=0.6pt] (\xc, -2.5) -- (\xc, 3.7);
+    \node[above=1pt, font=\scriptsize\bfseries\sffamily\color{black!60}] at (\xc, 3.7) {$\val$};
+  }
+
+  % 1. Intervalo A = [-2, 3)
+  \draw[thick, black!35, ->] (-3.3, 3) -- (6.2, 3);
+  \draw[colorPrimario, line width=2.4pt] (-2, 3) -- (3, 3);
+  \filldraw[fill=colorPrimario, draw=colorPrimario] (-2, 3) circle (3pt);
+  \filldraw[fill=white, draw=colorPrimario, line width=1.4pt] (3, 3) circle (3pt);
+  \node[left=6pt, font=\small\bfseries\sffamily\color{colorPrimario}] at (-3.3, 3) {$A = [-2, 3)$};
+
+  % 2. Intervalo B = [1, 5]
+  \draw[thick, black!35, ->] (-3.3, 2) -- (6.2, 2);
+  \draw[colorSecundario, line width=2.4pt] (1, 2) -- (5, 2);
+  \filldraw[fill=colorSecundario, draw=colorSecundario] (1, 2) circle (3pt);
+  \filldraw[fill=colorSecundario, draw=colorSecundario] (5, 2) circle (3pt);
+  \node[left=6pt, font=\small\bfseries\sffamily\color{colorSecundario}] at (-3.3, 2) {$B = [1, 5]$};
+
+  % 3. Unión A U B = [-2, 5]
+  \draw[thick, black!35, ->] (-3.3, 1) -- (6.2, 1);
+  \draw[colorPrimario!80!black, line width=2.4pt] (-2, 1) -- (5, 1);
+  \filldraw[fill=colorPrimario!80!black, draw=colorPrimario!80!black] (-2, 1) circle (3pt);
+  \filldraw[fill=colorPrimario!80!black, draw=colorPrimario!80!black] (5, 1) circle (3pt);
+  \node[left=6pt, font=\small\bfseries\sffamily\color{colorPrimario!80!black}] at (-3.3, 1) {$A \cup B = [-2, 5]$};
+
+  % 4. Intersección A \cap B = [1, 3)
+  \draw[thick, black!35, ->] (-3.3, 0) -- (6.2, 0);
+  \draw[colorAcento, line width=2.4pt] (1, 0) -- (3, 0);
+  \filldraw[fill=colorAcento, draw=colorAcento] (1, 0) circle (3pt);
+  \filldraw[fill=white, draw=colorAcento, line width=1.4pt] (3, 0) circle (3pt);
+  \node[left=6pt, font=\small\bfseries\sffamily\color{colorAcento}] at (-3.3, 0) {$A \cap B = [1, 3)$};
+
+  % 5. Resta A \ B = [-2, 1)
+  \draw[thick, black!35, ->] (-3.3, -1) -- (6.2, -1);
+  \draw[colorPrimario, line width=2.4pt] (-2, -1) -- (1, -1);
+  \filldraw[fill=colorPrimario, draw=colorPrimario] (-2, -1) circle (3pt);
+  \filldraw[fill=white, draw=colorPrimario, line width=1.4pt] (1, -1) circle (3pt);
+  \node[left=6pt, font=\small\bfseries\sffamily\color{colorPrimario}] at (-3.3, -1) {$A \setminus B = [-2, 1)$};
+
+  % 6. Resta B \ A = [3, 5]
+  \draw[thick, black!35, ->] (-3.3, -2) -- (6.2, -2);
+  \draw[colorSecundario, line width=2.4pt] (3, -2) -- (5, -2);
+  \filldraw[fill=colorSecundario, draw=colorSecundario] (3, -2) circle (3pt);
+  \filldraw[fill=colorSecundario, draw=colorSecundario] (5, -2) circle (3pt);
+  \node[left=6pt, font=\small\bfseries\sffamily\color{colorSecundario}] at (-3.3, -2) {$B \setminus A = [3, 5]$};
+
+  % Eje graduado de referencia inferior
+  \draw[thick, black!60, ->] (-3.3, -2.8) -- (6.2, -2.8) node[right, font=\footnotesize\sffamily] {$\mathbb{R}$};
+  \foreach \x in {-3, -2, -1, 0, 1, 2, 3, 4, 5, 6} {
+    \draw[black!50, line width=0.5pt] (\x, -2.7) -- (\x, -2.9);
+    \node[below=2pt, font=\scriptsize\sffamily\color{black!80}] at (\x, -2.8) {$\x$};
+  }
+\end{tikzpicture}
+\end{center}
+\end{ejemplo}
+
+\begin{ejemplo}{1.5}[Operaciones combinando semirrectas e intervalos no acotados]
+Sean la semirrecta $C = (-\infty, 2]$ y el intervalo acotado $D = (-1, 4)$. Determinemos gráficamente $C \cup D$, $C \cap D$, $C \setminus D$ y $D \setminus C$:
+
+\begin{center}
+\begin{tikzpicture}[x=1.15cm, y=0.95cm, >=Stealth]
+  % Líneas verticales guía en los puntos críticos: -1, 2, 4
+  \foreach \xc/\val in {-1/{-1}, 2/{2}, 4/{4}} {
+    \draw[dashed, black!28, line width=0.6pt] (\xc, -2.5) -- (\xc, 3.7);
+    \node[above=1pt, font=\scriptsize\bfseries\sffamily\color{black!60}] at (\xc, 3.7) {$\val$};
+  }
+
+  % 1. Intervalo C = (-\infty, 2]
+  \draw[thick, black!35, ->] (-3.5, 3) -- (5.5, 3);
+  \draw[colorPrimario, line width=2.4pt, <-] (-3.5, 3) -- (2, 3);
+  \filldraw[fill=colorPrimario, draw=colorPrimario] (2, 3) circle (3pt);
+  \node[left=6pt, font=\small\bfseries\sffamily\color{colorPrimario}] at (-3.5, 3) {$C = (-\infty, 2]$};
+
+  % 2. Intervalo D = (-1, 4)
+  \draw[thick, black!35, ->] (-3.5, 2) -- (5.5, 2);
+  \draw[colorSecundario, line width=2.4pt] (-1, 2) -- (4, 2);
+  \filldraw[fill=white, draw=colorSecundario, line width=1.4pt] (-1, 2) circle (3pt);
+  \filldraw[fill=white, draw=colorSecundario, line width=1.4pt] (4, 2) circle (3pt);
+  \node[left=6pt, font=\small\bfseries\sffamily\color{colorSecundario}] at (-3.5, 2) {$D = (-1, 4)$};
+
+  % 3. Unión C U D = (-\infty, 4)
+  \draw[thick, black!35, ->] (-3.5, 1) -- (5.5, 1);
+  \draw[colorPrimario!80!black, line width=2.4pt, <-] (-3.5, 1) -- (4, 1);
+  \filldraw[fill=white, draw=colorPrimario!80!black, line width=1.4pt] (4, 1) circle (3pt);
+  \node[left=6pt, font=\small\bfseries\sffamily\color{colorPrimario!80!black}] at (-3.5, 1) {$C \cup D = (-\infty, 4)$};
+
+  % 4. Intersección C \cap D = (-1, 2]
+  \draw[thick, black!35, ->] (-3.5, 0) -- (5.5, 0);
+  \draw[colorAcento, line width=2.4pt] (-1, 0) -- (2, 0);
+  \filldraw[fill=white, draw=colorAcento, line width=1.4pt] (-1, 0) circle (3pt);
+  \filldraw[fill=colorAcento, draw=colorAcento] (2, 0) circle (3pt);
+  \node[left=6pt, font=\small\bfseries\sffamily\color{colorAcento}] at (-3.5, 0) {$C \cap D = (-1, 2]$};
+
+  % 5. Resta C \ D = (-\infty, -1]
+  \draw[thick, black!35, ->] (-3.5, -1) -- (5.5, -1);
+  \draw[colorPrimario, line width=2.4pt, <-] (-3.5, -1) -- (-1, -1);
+  \filldraw[fill=colorPrimario, draw=colorPrimario] (-1, -1) circle (3pt);
+  \node[left=6pt, font=\small\bfseries\sffamily\color{colorPrimario}] at (-3.5, -1) {$C \setminus D = (-\infty, -1]$};
+
+  % 6. Resta D \ C = (2, 4)
+  \draw[thick, black!35, ->] (-3.5, -2) -- (5.5, -2);
+  \draw[colorSecundario, line width=2.4pt] (2, -2) -- (4, -2);
+  \filldraw[fill=white, draw=colorSecundario, line width=1.4pt] (2, -2) circle (3pt);
+  \filldraw[fill=white, draw=colorSecundario, line width=1.4pt] (4, -2) circle (3pt);
+  \node[left=6pt, font=\small\bfseries\sffamily\color{colorSecundario}] at (-3.5, -2) {$D \setminus C = (2, 4)$};
+
+  % Eje graduado de referencia inferior
+  \draw[thick, black!60, ->] (-3.5, -2.8) -- (5.5, -2.8) node[right, font=\footnotesize\sffamily] {$\mathbb{R}$};
+  \foreach \x in {-3, -2, -1, 0, 1, 2, 3, 4, 5} {
+    \draw[black!50, line width=0.5pt] (\x, -2.7) -- (\x, -2.9);
+    \node[below=2pt, font=\scriptsize\sffamily\color{black!80}] at (\x, -2.8) {$\x$};
+  }
+\end{tikzpicture}
+\end{center}
+\end{ejemplo}
+
+
+\subsection{Entornos y valor absoluto en la recta}
+
+En el análisis matemático y en el estudio de las funciones reales resulta imprescindible describir conjuntos de puntos que se encuentran «próximos» o «alrededor» de un valor de referencia, al que llamamos \textbf{centro}, $c$. 
+
+Esta noción geométrica de cercanía en la recta real da lugar al concepto de \textbf{entorno}. Un entorno es un tramo simétrico abierto centrado en $c$, que agrupa a todos los números reales cuya distancia a $c$ es estrictamente menor que una cantidad positiva $d > 0$ (o $r > 0$), denominada \textbf{radio} del entorno.
+
+\begin{definicion}[Entorno de centro $c$ y radio $d$]
+Dado un número real $c$ (el \textbf{centro}) y un número real positivo $d > 0$ (el \textbf{radio}):
+\begin{itemize}
+  \item \textbf{Entorno abierto:} es el intervalo abierto simétrico respecto de $c$, denotado por $E_d(c)$ (o también $E(c, d)$):
+  $$E_d(c) = (c - d, \ c + d) = \{x \in \mathbb{R} \mid |x - c| < d\}$$
+  \item \textbf{Entorno cerrado:} incluye los extremos frontera a distancia exacta $d$, denotado por $\bar{E}_d(c)$ (o $[c - d, c + d]$):
+  $$\bar{E}_d(c) = [c - d, \ c + d] = \{x \in \mathbb{R} \mid |x - c| \le d\}$$
+\end{itemize}
+\end{definicion}
+
+\begin{observacion}{3}[Paso de intervalo abierto a entorno y utilidad del entorno reducido]
+Todo intervalo abierto acotado $(a, b)$ es, en realidad, un entorno centrado en su \textbf{punto medio} y con radio igual a su \textbf{semilongitud}:
+$$c = \frac{a + b}{2}, \qquad d = \frac{b - a}{2} \implies (a, b) = E_d(c)$$
+Por ejemplo, el intervalo $(2, 8)$ tiene centro $c = \frac{2 + 8}{2} = 5$ y radio $d = \frac{8 - 2}{2} = 3$, luego $(2, 8) = E_3(5)$.
+\end{observacion}
+
+\subsubsection{Conexión métrica: relación entre entornos y valor absoluto}
+Como hemos visto en la sección anterior, en la recta real la distancia geométrica entre cualquier número real $x$ y un punto fijo $c$ viene dada por el valor absoluto de su diferencia:
+$$\text{distancia}(x, c) = |x - c|$$
+Por ello, la condición que define al entorno abierto $E_d(c)$ («la distancia de $x$ a $c$ es estrictamente menor que el radio $d$») se expresa de forma directa mediante la inecuación:
+$$|x - c| < d$$
+Esta equivalencia algebraica con el intervalo $(c - d, c + d)$ surge de manera directa al interpretar el valor absoluto:
+\begin{enumerate}
+  \item Para que la magnitud de la distancia sea estrictamente menor que $d$, la diferencia $x - c$ no puede superar $+d$ hacia la derecha ni descender de $-d$ hacia la izquierda:
+  $$-d < x - c < d$$
+  \item Sumando la constante $c$ a los tres miembros de la desigualdad simultánea:
+  $$c - d < x < c + d \iff x \in (c - d, \ c + d)$$
+\end{enumerate}
+
+\subsubsection{Comportamiento complementario: ¿qué sucede cuando $|x - c| > a$?}
+Consideremos ahora la situación opuesta: ¿qué ocurre si invertimos el sentido de la desigualdad y planteamos una condición del tipo $|x - c| > a$ (con $a > 0$)?
+
+Desde el punto de vista métrico, la condición $|x - c| > a$ establece que \textbf{la distancia entre $x$ y el centro $c$ es estrictamente mayor que $a$}. Ya no estamos seleccionando los puntos que están cerca de $c$, sino justamente los puntos \textbf{alejados} del centro: aquellos que quedan en el \textbf{exterior del entorno cerrado} $\bar{E}_a(c)$.
+
+Para que la distancia entre $x$ y $c$ sea mayor que $a$, únicamente pueden presentarse dos situaciones excluyentes:
+\begin{itemize}
+  \item Que $x$ se sitúe a más de $a$ unidades hacia la \textbf{izquierda} de $c$:
+  $$x - c < -a \iff x < c - a \iff x \in (-\infty, \ c - a)$$
+  \item O bien que $x$ se sitúe a más de $a$ unidades hacia la \textbf{derecha} de $c$:
+  $$x - c > a \iff x > c + a \iff x \in (c + a, \ +\infty)$$
+\end{itemize}
+Dado que un número no puede encontrarse simultáneamente a la izquierda de $c - a$ y a la derecha de $c + a$, ambas posibilidades se combinan mediante la disyunción lógica «o», que en el lenguaje de conjuntos se traduce en una \textbf{unión de dos semirrectas disjuntas}:
+$$|x - c| > a \iff x < c - a \quad \text{o bien} \quad x > c + a \iff x \in (-\infty, \ c - a) \cup (c + a, \ +\infty)$$
+
+Esta unión coincide exactamente con el \textbf{complementario} del entorno cerrado en toda la recta real:
+$$(-\infty, \ c - a) \cup (c + a, \ +\infty) = \mathbb{R} \setminus [c - a, \ c + a]$$
+De igual modo, si la desigualdad incluye la igualdad ($|x - c| \ge a$), las semirrectas pasan a ser cerradas:
+$$|x - c| \ge a \iff x \le c - a \quad \text{o bien} \quad x \ge c + a \iff x \in (-\infty, \ c - a] \cup [c + a, \ +\infty) = \mathbb{R} \setminus (c - a, \ c + a)$$
+
+\begin{center}
+\begin{tikzpicture}[x=1.1cm, y=1cm, >=Stealth]
+  % --- CASO 1: |x - c| < d (Entorno abierto) ---
+  \draw[thick, black!35, ->] (-0.5, 2.2) -- (8.5, 2.2) node[right, font=\footnotesize\sffamily\color{black!70}] {$\mathbb{R}$};
+  
+  % Tramo interior
+  \draw[colorPrimario, line width=2.4pt] (1.5, 2.2) -- (6.5, 2.2);
+  \filldraw[fill=white, draw=colorPrimario, line width=1.4pt] (1.5, 2.2) circle (3pt);
+  \filldraw[fill=white, draw=colorPrimario, line width=1.4pt] (6.5, 2.2) circle (3pt);
+  
+  % Centro c
+  \draw[black!70, line width=1.2pt] (4, 2.05) -- (4, 2.35);
+  \node[below=4pt, font=\small\sffamily\bfseries\color{colorPrimario}] at (4, 2.05) {$c$};
+  \node[below=4pt, font=\footnotesize\sffamily\color{black!80}] at (1.5, 2.05) {$c - d$};
+  \node[below=4pt, font=\footnotesize\sffamily\color{black!80}] at (6.5, 2.05) {$c + d$};
+  
+  % Cotas de radio d
+  \draw[<->, black!60, line width=0.6pt] (1.5, 2.75) -- node[above, font=\scriptsize\sffamily\color{black!80}] {$d$} (3.9, 2.75);
+  \draw[<->, black!60, line width=0.6pt] (4.1, 2.75) -- node[above, font=\scriptsize\sffamily\color{black!80}] {$d$} (6.5, 2.75);
+  \draw[dashed, black!30, line width=0.5pt] (4, 2.35) -- (4, 2.9);
+  \draw[dashed, black!30, line width=0.5pt] (1.5, 2.2) -- (1.5, 2.9);
+  \draw[dashed, black!30, line width=0.5pt] (6.5, 2.2) -- (6.5, 2.9);
+  
+  % Etiqueta caso 1
+  \node[anchor=west, font=\small\sffamily\bfseries\color{colorPrimario}] at (-0.5, 3.35) {Proximidad al centro (interior): $|x - c| < d \iff x \in (c - d, \, c + d) = E_d(c)$};
+
+  % --- CASO 2: |x - c| > a (Exterior del entorno) ---
+  \draw[thick, black!35, ->] (-0.5, -0.3) -- (8.5, -0.3) node[right, font=\footnotesize\sffamily\color{black!70}] {$\mathbb{R}$};
+  
+  % Semirrectas exteriores
+  \draw[colorSecundario, line width=2.4pt, <-] (-0.5, -0.3) -- (1.5, -0.3);
+  \draw[colorSecundario, line width=2.4pt, ->] (6.5, -0.3) -- (8.5, -0.3);
+  \filldraw[fill=white, draw=colorSecundario, line width=1.4pt] (1.5, -0.3) circle (3pt);
+  \filldraw[fill=white, draw=colorSecundario, line width=1.4pt] (6.5, -0.3) circle (3pt);
+  
+  % Centro c de referencia
+  \draw[black!40, line width=0.8pt, dashed] (4, -0.5) -- (4, 0.25);
+  \node[below=4pt, font=\small\sffamily\color{black!50}] at (4, -0.5) {$c$};
+  \node[below=4pt, font=\footnotesize\sffamily\color{black!80}] at (1.5, -0.5) {$c - a$};
+  \node[below=4pt, font=\footnotesize\sffamily\color{black!80}] at (6.5, -0.5) {$c + a$};
+  
+  % Zona central excluida
+  \draw[line width=0.8pt, colorAcento!70, dashed] (1.5, -0.3) -- (6.5, -0.3);
+  \node[above=3pt, font=\scriptsize\sffamily\itshape\color{colorAcento!90!black}] at (4, -0.2) {distancia a $c \le a$ (zona excluida)};
+  
+  % Cotas de radio a
+  \draw[<->, black!60, line width=0.6pt] (1.5, 0.4) -- node[above, font=\scriptsize\sffamily\color{black!80}] {$a$} (3.9, 0.4);
+  \draw[<->, black!60, line width=0.6pt] (4.1, 0.4) -- node[above, font=\scriptsize\sffamily\color{black!80}] {$a$} (6.5, 0.4);
+  \draw[dashed, black!30, line width=0.5pt] (1.5, -0.3) -- (1.5, 0.55);
+  \draw[dashed, black!30, line width=0.5pt] (6.5, -0.3) -- (6.5, 0.55);
+
+  % Etiqueta caso 2
+  \node[anchor=west, font=\small\sffamily\bfseries\color{colorSecundario}] at (-0.5, 1.0) {Lejanía al centro (exterior): $|x - c| > a \iff x \in (-\infty, \, c - a) \cup (c + a, \, +\infty)$};
+\end{tikzpicture}
+\end{center}
+
+\begin{cajadestacada}
+\textbf{Cuadro resumen: correspondencia entre valor absoluto, distancias y conjuntos}
+\begin{align*}
+  \text{Proximidad estricta:} & \quad |x - c| < d \iff -d < x - c < d \iff x \in (c - d, \ c + d) = E_d(c) \\[0.4em]
+  \text{Proximidad amplia:} & \quad |x - c| \le d \iff -d \le x - c \le d \iff x \in [c - d, \ c + d] = \bar{E}_d(c) \\[0.4em]
+  \text{Lejanía estricta:} & \quad |x - c| > a \iff x < c - a \enspace \text{o} \enspace x > c + a \iff x \in (-\infty, c - a) \cup (c + a, \infty) \\[0.4em]
+  \text{Lejanía amplia:} & \quad |x - c| \ge a \iff x \le c - a \enspace \text{o} \enspace x \ge c + a \iff x \in (-\infty, c - a] \cup [c + a, \infty)
+\end{align*}
+\end{cajadestacada}
+
+\begin{ejemplo}{1.6}[Condiciones con valor absoluto e intervalos]
+Analicemos diversas situaciones prácticas aplicando las equivalencias métricas:
+\begin{enumerate}[label=\textbf{\alph*)}, leftmargin=*]
+  \item \textbf{De entorno a intervalo y valor absoluto:}
+  El entorno abierto de centro $c = 2$ y radio $d = 5$ se denota por $E_5(2)$. Corresponde al intervalo abierto $(2 - 5, \ 2 + 5) = (-3, 7)$ y a la condición $|x - 2| < 5$.
+
+  \item \textbf{De intervalo a entorno y valor absoluto:}
+  Dado el intervalo $(-1, 7)$, calculamos su centro y radio:
+  $$c = \frac{-1 + 7}{2} = 3, \qquad d = \frac{7 - (-1)}{2} = 4$$
+  Por tanto, $(-1, 7) = E_4(3)$ y su expresión con valor absoluto es $|x - 3| < 4$.
+
+  \item \textbf{Inecuación de proximidad centrada en el origen:}
+  $$|x| < 6 \iff -6 < x < 6 \iff x \in (-6, 6) = E_6(0)$$
+
+  \item \textbf{Inecuación de lejanía con respecto a un centro:}
+  $$|x - 4| > 3 \iff x - 4 < -3 \enspace \text{o} \enspace x - 4 > 3 \iff x < 1 \enspace \text{o} \enspace x > 7 \iff x \in (-\infty, 1) \cup (7, \infty)$$
+  Geométricamente, son los puntos que distan de $4$ más de $3$ unidades, es decir, $\mathbb{R} \setminus [1, 7]$.
+
+  \item \textbf{Inecuación con centro negativo:}
+  $$|x + 3| \le 2 \iff |x - (-3)| \le 2 \iff -2 \le x + 3 \le 2 \iff -5 \le x \le -1 \iff x \in [-5, -1]$$
+  Se trata del entorno cerrado $\bar{E}_2(-3)$, centrado en $-3$ y con radio $2$.
+
+  \item \textbf{Inecuación con coeficiente multiplicativo en la variable:}
+  Para resolver $|2x - 6| \ge 4$, extraemos factor común para aislar $x$:
+  $$|2(x - 3)| \ge 4 \iff 2|x - 3| \ge 4 \iff |x - 3| \ge 2$$
+  La distancia de $x$ al centro $3$ es al menos $2$:
+  $$x - 3 \le -2 \enspace \text{o} \enspace x - 3 \ge 2 \iff x \le 1 \enspace \text{o} \enspace x \ge 5 \iff x \in (-\infty, 1] \cup [5, \infty)$$
+\end{enumerate}
+\end{ejemplo}
+
+\section{Radicales y potencias de exponente fraccionario}
+
+\begin{definicion}[Radical]
+Para $n \in \mathbb{N}, n \ge 2$, se llama \textbf{raíz $n$-ésima} de un número real $a$ al número $b$ tal que:
+\begin{cajadestacada}
+$$\sqrt[n]{a} = b \iff b^n = a$$
+\end{cajadestacada}
+El número $n$ se denomina \textbf{índice}, $a$ es el \textbf{radicando} y $\sqrt{}$ es el signo radical.
+\end{definicion}
+
+\begin{observacion}{4}[Existencia y unicidad de raíces en $\mathbb{R}$]
+\begin{itemize}
+  \item Si el índice $n$ es \textbf{impar}, existe una única raíz real para cualquier radicando (positivo, negativo o cero): $\sqrt[3]{8} = 2$, $\sqrt[3]{-8} = -2$.
+  \item Si el índice $n$ es \textbf{par} y el radicando es positivo ($a > 0$), existen dos raíces reales opuestas. Por convenio, el símbolo $\sqrt[n]{a}$ representa únicamente la raíz positiva (raíz aritmética): $\sqrt{9} = 3$.
+  \item Si el índice $n$ es \textbf{par} y el radicando es negativo ($a < 0$), no existe ninguna raíz real ($\not\exists \sqrt{-4}$ en $\mathbb{R}$).
+\end{itemize}
+\end{observacion}
+
+\subsection{Forma exponencial de un radical}
+Toda raíz puede escribirse como una potencia de exponente fraccionario:
+\begin{cajadestacada}
+$$\sqrt[n]{a^m} = a^{\frac{m}{n}}, \qquad a^{-\frac{m}{n}} = \frac{1}{\sqrt[n]{a^m}}$$
+\end{cajadestacada}
+
+\begin{ejemplo}{1.7}[Forma exponencial]
+\begin{itemize}
+  \item $\sqrt[3]{x^6} = x^{\frac{6}{3}} = x^2$
+  \item $8^{\frac{1}{3}} = \sqrt[3]{8} = 2$
+  \item $49^{\frac{3}{2}} = (\sqrt{49})^3 = 7^3 = 343$
+  \item $9^{-\frac{5}{2}} = \frac{1}{9^{5/2}} = \frac{1}{(\sqrt{9})^5} = \frac{1}{3^5} = \frac{1}{243}$
+  \item $16^{1{,}5} = 16^{\frac{3}{2}} = (\sqrt{16})^3 = 4^3 = 64$
+\end{itemize}
+\end{ejemplo}
+
+\subsection{Propiedades de los radicales}
+Gracias a la correspondencia con las potencias, los radicales cumplen las siguientes leyes fundamentales:
+\begin{itemize}
+  \item \textbf{Radicales equivalentes:} $\sqrt[n \cdot p]{a^{m \cdot p}} = \sqrt[n]{a^m}$ \quad ($p \in \mathbb{N}, p \ge 1$).
+  \item \textbf{Producto de radicales de igual índice:} $\sqrt[n]{a} \cdot \sqrt[n]{b} = \sqrt[n]{a \cdot b}$.
+  \item \textbf{Cociente de radicales de igual índice:} $\frac{\sqrt[n]{a}}{\sqrt[n]{b}} = \sqrt[n]{\frac{a}{b}}$.
+  \item \textbf{Potencia de un radical:} $(\sqrt[n]{a})^p = \sqrt[n]{a^p}$.
+  \item \textbf{Raíz de un radical:} $\sqrt[m]{\sqrt[n]{a}} = \sqrt[m \cdot n]{a}$.
+\end{itemize}
+
+\begin{ejemplo}{1.8}[Simplificación y raíz de una raíz]
+\begin{itemize}
+  \item Simplificación: $\sqrt[12]{x^8} = \sqrt[12:4]{x^{8:4}} = \sqrt[3]{x^2}$.
+  \item Raíz de raíz: $\sqrt[5]{\sqrt{x}} = \sqrt[10]{x}$.
+  \item $\sqrt[4]{\sqrt[3]{x^8}} = \sqrt[12]{x^8} = \sqrt[3]{x^2}$.
+  \item $\sqrt{\sqrt{\sqrt{x^8}}} = \sqrt[8]{x^8} = x$ ($x \ge 0$).
+\end{itemize}
+\end{ejemplo}
+
+\subsection{Extracción e introducción de factores}
+\begin{itemize}
+  \item \textbf{Extracción de factores:} Se dividen los exponentes de los factores del radicando entre el índice de la raíz. El cociente sale fuera como exponente, y el resto permanece dentro:
+  $$x^m = x^{c \cdot n + r} = (x^c)^n \cdot x^r \implies \sqrt[n]{x^m} = x^c \sqrt[n]{x^r}$$
+  \item \textbf{Introducción de factores:} Para introducir un factor en un radical se eleva dicho factor al índice de la raíz:
+  $$a \sqrt[n]{b} = \sqrt[n]{a^n \cdot b}$$
+\end{itemize}
+
+\begin{ejemplo}{1.9}[Extracción e introducción de factores]
+\begin{itemize}
+  \item $\sqrt{8} = \sqrt{2^3} = \sqrt{2^2 \cdot 2} = 2\sqrt{2}$.
+  \item $\sqrt[3]{81} = \sqrt[3]{3^4} = \sqrt[3]{3^3 \cdot 3} = 3\sqrt[3]{3}$.
+  \item $\sqrt{32x^5y^2} = \sqrt{2^5x^5y^2} = 2^2 x^2 y \sqrt{2x} = 4x^2y\sqrt{2x}$.
+  \item Introducir factores: $2x \sqrt[3]{5x} = \sqrt[3]{(2x)^3 \cdot 5x} = \sqrt[3]{8x^3 \cdot 5x} = \sqrt[3]{40x^4}$.
+  \item $\frac{2}{x}\sqrt[3]{\frac{x}{2}} = \sqrt[3]{\left(\frac{2}{x}\right)^3 \cdot \frac{x}{2}} = \sqrt[3]{\frac{8x}{2x^3}} = \sqrt[3]{\frac{4}{x^2}}$.
+\end{itemize}
+\end{ejemplo}
+
+\subsection{Operaciones con radicales}
+\subsubsection{Suma y resta de radicales}
+Para sumar o restar radicales es imprescindible que sean \textbf{semejantes} (mismo índice y mismo radicando). En caso contrario, primero se simplifican o se extraen factores:
+
+\begin{ejemplo}{1.10}[Suma de radicales semejantes]
+\begin{itemize}
+  \item $2\sqrt[5]{3} + 4\sqrt[5]{3} - \sqrt[5]{3} = (2 + 4 - 1)\sqrt[5]{3} = 5\sqrt[5]{3}$.
+  \item $\sqrt{5} - \sqrt{80} = \sqrt{5} - \sqrt{16 \cdot 5} = \sqrt{5} - 4\sqrt{5} = -3\sqrt{5}$.
+  \item $\sqrt{50} - \sqrt{18} + \sqrt{8} = \sqrt{25 \cdot 2} - \sqrt{9 \cdot 2} + \sqrt{4 \cdot 2} = 5\sqrt{2} - 3\sqrt{2} + 2\sqrt{2} = 4\sqrt{2}$.
+\end{itemize}
+\end{ejemplo}
+
+\subsubsection{Multiplicación y división con distinto índice}
+Si los índices son distintos, se reducen previamente a un \textbf{común índice} mediante el mínimo común múltiplo ($\text{m.c.m.}$):
+
+\begin{ejemplo}{1.11}[Reducción a común índice y productos notables]
+\begin{itemize}
+  \item Multiplicar $\sqrt[3]{x^2} \cdot \sqrt[4]{x^3}$: el $\text{m.c.m.}(3, 4) = 12$. Reduciendo a índice 12:
+  $$\sqrt[3]{x^2} = \sqrt[12]{(x^2)^4} = \sqrt[12]{x^8}, \qquad \sqrt[4]{x^3} = \sqrt[12]{(x^3)^3} = \sqrt[12]{x^9}$$
+  $$\sqrt[3]{x^2} \cdot \sqrt[4]{x^3} = \sqrt[12]{x^8 \cdot x^9} = \sqrt[12]{x^{17}} = x \sqrt[12]{x^5}$$
+  \item $(\sqrt{5} - \sqrt{6})(\sqrt{5} + \sqrt{6}) = (\sqrt{5})^2 - (\sqrt{6})^2 = 5 - 6 = -1$.
+  \item $(2\sqrt{6} - 3)^2 = (2\sqrt{6})^2 - 2 \cdot (2\sqrt{6}) \cdot 3 + 3^2 = 24 - 12\sqrt{6} + 9 = 33 - 12\sqrt{6}$.
+\end{itemize}
+\end{ejemplo}
+
+\subsection{Racionalización de denominadores}
+Racionalizar consiste en transformar una fracción que contiene raíces en el denominador en otra equivalente sin radicales en él. Se distinguen los siguientes casos principales:
+
+\subsubsection{Caso 1: denominador con una única raíz cuadrada}
+Se multiplican numerador y denominador por dicha raíz cuadrada:
+$$\frac{A}{\sqrt{b}} = \frac{A \cdot \sqrt{b}}{\sqrt{b} \cdot \sqrt{b}} = \frac{A\sqrt{b}}{b}$$
+
+\subsubsection{Caso 2: denominador con una raíz de índice cualquiera}
+Si el denominador es $\sqrt[n]{b^m}$ con $m < n$, se multiplican numerador y denominador por $\sqrt[n]{b^{n-m}}$ para completar la potencia $n$:
+$$\frac{A}{\sqrt[n]{b^m}} = \frac{A \cdot \sqrt[n]{b^{n-m}}}{\sqrt[n]{b^m} \cdot \sqrt[n]{b^{n-m}}} = \frac{A\sqrt[n]{b^{n-m}}}{\sqrt[n]{b^n}} = \frac{A\sqrt[n]{b^{n-m}}}{b}$$
+
+\subsubsection{Caso 3: denominador con binomio de raíces cuadradas}
+Se multiplican numerador y denominador por la \textbf{expresión conjugada} del denominador ($(a+b)(a-b) = a^2 - b^2$):
+$$\frac{A}{\sqrt{a} + \sqrt{b}} = \frac{A(\sqrt{a} - \sqrt{b})}{(\sqrt{a} + \sqrt{b})(\sqrt{a} - \sqrt{b})} = \frac{A(\sqrt{a} - \sqrt{b})}{a - b}$$
+
+\subsubsection{Caso 4: denominador con tres sumandos}
+Cuando el denominador consta de tres términos con radicales, se asocian dos de ellos entre paréntesis para tratarlo como un binomio $((a + b) + c)$:
+\begin{enumerate}
+  \item Se multiplica numerador y denominador por el conjugado $((a + b) - c)$.
+  \item Al desarrollar la diferencia de cuadrados $((a + b)^2 - c^2)$, el número de radicales se reduce a uno solo.
+  \item Se realiza una segunda racionalización simple para eliminar el radical restante.
+\end{enumerate}
+
+\subsubsection{Caso 5: denominador con raíces anidadas}
+Si en el denominador interviene una raíz anidada combinada con otro término (del tipo $\sqrt{a + \sqrt{b}} - c$), multiplicamos por su expresión conjugada para eliminar la raíz exterior. Tras desarrollar el denominador y simplificar, se racionaliza el radical simple restante si es necesario.
+
+\begin{ejemplo}{1.12}[Racionalización básica de expresiones]
+\begin{itemize}
+  \item $\frac{4}{\sqrt{2}} = \frac{4\sqrt{2}}{(\sqrt{2})^2} = \frac{4\sqrt{2}}{2} = 2\sqrt{2}$.
+  \item $\frac{3}{\sqrt[5]{3^2}} = \frac{3 \cdot \sqrt[5]{3^3}}{\sqrt[5]{3^2} \cdot \sqrt[5]{3^3}} = \frac{3\sqrt[5]{27}}{\sqrt[5]{3^5}} = \frac{3\sqrt[5]{27}}{3} = \sqrt[5]{27}$.
+  \item $\frac{2}{3 + \sqrt{7}} = \frac{2(3 - \sqrt{7})}{(3 + \sqrt{7})(3 - \sqrt{7})} = \frac{2(3 - \sqrt{7})}{3^2 - (\sqrt{7})^2} = \frac{2(3 - \sqrt{7})}{9 - 7} = 3 - \sqrt{7}$.
+  \item $\frac{\sqrt{2} - \sqrt{3}}{\sqrt{2} + \sqrt{3}} = \frac{(\sqrt{2} - \sqrt{3})^2}{(\sqrt{2} + \sqrt{3})(\sqrt{2} - \sqrt{3})} = \frac{2 - 2\sqrt{6} + 3}{2 - 3} = \frac{5 - 2\sqrt{6}}{-1} = 2\sqrt{6} - 5$.
+\end{itemize}
+\end{ejemplo}
+
+\begin{ejemplo}{1.13}[Racionalización avanzada: tres sumandos y raíces anidadas]
+\begin{itemize}
+  \item \textbf{Denominador con tres sumandos (número y dos raíces):}
+  $$\frac{2}{1 + \sqrt{2} - \sqrt{3}}$$
+  Agrupamos los dos primeros términos del denominador, $(1 + \sqrt{2}) - \sqrt{3}$, y multiplicamos por su conjugado $(1 + \sqrt{2}) + \sqrt{3}$:
+  $$\begin{aligned}
+    \frac{2\big((1 + \sqrt{2}) + \sqrt{3}\big)}{\big((1 + \sqrt{2}) - \sqrt{3}\big)\big((1 + \sqrt{2}) + \sqrt{3}\big)} &= \frac{2(1 + \sqrt{2} + \sqrt{3})}{(1 + \sqrt{2})^2 - (\sqrt{3})^2} = \frac{2(1 + \sqrt{2} + \sqrt{3})}{(1 + 2\sqrt{2} + 2) - 3} \\[4pt]
+    &= \frac{2(1 + \sqrt{2} + \sqrt{3})}{2\sqrt{2}} = \frac{1 + \sqrt{2} + \sqrt{3}}{\sqrt{2}}
+  \end{aligned}$$
+  Racionalizamos ahora la raíz $\sqrt{2}$ restante multiplicando numerador y denominador por $\sqrt{2}$:
+  $$\frac{(1 + \sqrt{2} + \sqrt{3})\sqrt{2}}{\sqrt{2} \cdot \sqrt{2}} = \frac{\sqrt{2} + 2 + \sqrt{6}}{2}$$
+
+  \item \textbf{Denominador con tres raíces cuadradas:}
+  $$\frac{1}{\sqrt{2} + \sqrt{3} + \sqrt{5}}$$
+  Agrupamos $(\sqrt{2} + \sqrt{3}) + \sqrt{5}$ y multiplicamos por el conjugado $(\sqrt{2} + \sqrt{3}) - \sqrt{5}$:
+  $$\begin{aligned}
+    \frac{(\sqrt{2} + \sqrt{3}) - \sqrt{5}}{\big((\sqrt{2} + \sqrt{3}) + \sqrt{5}\big)\big((\sqrt{2} + \sqrt{3}) - \sqrt{5}\big)} &= \frac{\sqrt{2} + \sqrt{3} - \sqrt{5}}{(\sqrt{2} + \sqrt{3})^2 - (\sqrt{5})^2} \\[4pt]
+    &= \frac{\sqrt{2} + \sqrt{3} - \sqrt{5}}{2 + 2\sqrt{6} + 3 - 5} = \frac{\sqrt{2} + \sqrt{3} - \sqrt{5}}{2\sqrt{6}}
+  \end{aligned}$$
+  Multiplicando ahora por $\sqrt{6}$ para eliminar el radical del denominador:
+  $$\frac{(\sqrt{2} + \sqrt{3} - \sqrt{5})\sqrt{6}}{2\sqrt{6} \cdot \sqrt{6}} = \frac{\sqrt{12} + \sqrt{18} - \sqrt{30}}{2 \cdot 6} = \frac{2\sqrt{3} + 3\sqrt{2} - \sqrt{30}}{12}$$
+
+  \item \textbf{Denominador con raíz anidada y término entero:}
+  $$\frac{2}{\sqrt{2 + \sqrt{3}} - 1}$$
+  Multiplicamos numerador y denominador por el conjugado exterior, $\sqrt{2 + \sqrt{3}} + 1$:
+  $$\frac{2\big(\sqrt{2 + \sqrt{3}} + 1\big)}{\big(\sqrt{2 + \sqrt{3}}\big)^2 - 1^2} = \frac{2\big(\sqrt{2 + \sqrt{3}} + 1\big)}{2 + \sqrt{3} - 1} = \frac{2\big(\sqrt{2 + \sqrt{3}} + 1\big)}{\sqrt{3} + 1}$$
+  Racionalizamos el nuevo denominador multiplicando por su conjugado $(\sqrt{3} - 1)$:
+  $$\frac{2\big(\sqrt{2 + \sqrt{3}} + 1\big)(\sqrt{3} - 1)}{(\sqrt{3} + 1)(\sqrt{3} - 1)} = \frac{2\big(\sqrt{2 + \sqrt{3}} + 1\big)(\sqrt{3} - 1)}{3 - 1} = \big(\sqrt{2 + \sqrt{3}} + 1\big)(\sqrt{3} - 1)$$
+\end{itemize}
+\end{ejemplo}
+
+\section{Logaritmos y sus propiedades}
+
+\subsection{Origen histórico y utilidad de los logaritmos}
+A comienzos del siglo XVII, la astronomía y la navegación marítima exigían realizar a mano cálculos numéricos descomunales: multiplicar o dividir números con muchas cifras decimales costaba semanas enteras de trabajo agotador y estaba repleto de errores que alteraban observaciones o rumbos.
+
+En 1614, el matemático escocés \textbf{John Napier} (Neper) ideó los \textbf{logaritmos} basándose en una propiedad clave de las potencias: al multiplicar potencias con la misma base, los exponentes se suman ($a^x \cdot a^y = a^{x+y}$). Napier comprendió que si a cada número se le asignaba su exponente (su logaritmo), las operaciones difíciles se transformaban en operaciones sencillas:
+\begin{itemize}
+  \item Las \textbf{multiplicaciones} se convertían en simples \textbf{sumas}: $\log(A \cdot B) = \log A + \log B$.
+  \item Las \textbf{divisiones} pasaban a ser \textbf{restas}: $\log(A / B) = \log A - \log B$.
+  \item Las \textbf{potencias} se reducían a un producto ordinario: $\log(A^k) = k \cdot \log A$.
+\end{itemize}
+Para poner esto en práctica, durante más de 350 años —hasta la llegada de las calculadoras de bolsillo en los años 70— científicos e ingenieros utilizaron libros de \textbf{tablas de logaritmos}. Para multiplicar dos números grandes, buscaban sus logaritmos en la tabla, los sumaban con lápiz y papel y comprobaban qué número correspondía a ese resultado. El célebre matemático Pierre-Simon Laplace afirmó que los logaritmos \textit{«habían duplicado la vida de los astrónomos al ahorrarles meses de cálculos»}.
+
+\subsubsection*{¿Para qué sirven los logaritmos hoy en día?}
+Aunque hoy cualquier calculadora electrónica realiza productos al instante, los logaritmos siguen siendo una herramienta imprescindible por dos razones fundamentales:
+\begin{enumerate}
+  \item \textbf{Despejar incógnitas en el exponente:} Cuando la incógnita $x$ se encuentra en el exponente (por ejemplo, en el crecimiento de bacterias $N = 2^t$, en la datación arqueológica por carbono-14 o en los intereses bancarios $1{,}05^t = 2$), la única forma algebraica de «bajarla» y resolver la ecuación es aplicando logaritmos.
+  
+  \item \textbf{Comprimir escalas de medidas gigantescas:} En fenómenos naturales donde las cantidades varían desde valores ínfimos hasta billones, una escala normal no cabe en una gráfica. La escala logarítmica «comprime» esos valores en números manejables:
+  \begin{itemize}
+    \item La \textbf{escala Richter} en sismología (cada punto más multiplica por 10 el movimiento del suelo).
+    \item Los \textbf{decibelios (dB)} para medir la intensidad del sonido tal y como lo percibe el oído humano.
+    \item El \textbf{pH} en química para medir el nivel de acidez.
+  \end{itemize}
+\end{enumerate}
+
+\subsection{Definición y consecuencias inmediatas}
+\begin{definicion}[Logaritmo]
+Dados una base $a > 0$ con $a \neq 1$, y un número real positivo $x > 0$, el \textbf{logaritmo en base $a$ de $x$} es el exponente al que hay que elevar la base $a$ para obtener $x$:
+\begin{cajadestacada}
+$$\log_a x = y \iff a^y = x$$
+\end{cajadestacada}
+\end{definicion}
+
+\textbf{Restricciones matemáticas de la definición:}
+\begin{itemize}
+  \item El argumento debe ser estrictamente positivo ($x > 0$): Como $a > 0$, cualquier potencia $a^y$ es siempre estrictamente mayor que cero. Por tanto, \textbf{no existen logaritmos de números negativos ni del cero} en los reales ($\not\exists \log(-100)$ ni $\not\exists \log(0)$ en $\mathbb{R}$).
+  \item La base debe ser estrictamente positiva y distinta de uno ($a > 0, a \neq 1$): Si $a = 1$, la función $1^y = 1$ es constante y no permite definir la inversa. Si $a \le 0$, las potencias fraccionarias generarían discontinuidades y números imaginarios.
+\end{itemize}
+
+\textbf{Logaritmos especiales:}
+\begin{itemize}
+  \item \textbf{Logaritmo decimal:} base 10, habitualmente denotado omitiendo la base: $\log x = \log_{10} x$.
+  \item \textbf{Logaritmo neperiano (o natural):} base el número irracional $e \approx 2{,}718281828\dots$, denotado como $\ln x = \log_e x$.
+\end{itemize}
+
+\textbf{Consecuencias inmediatas:}
+\begin{itemize}
+  \item $\log_a 1 = 0$, puesto que $a^0 = 1$.
+  \item $\log_a a = 1$, puesto que $a^1 = a$.
+  \item $\log_a(a^k) = k$ \quad y \quad $a^{\log_a x} = x$ (la exponenciación y el logaritmo son operaciones inversas).
+\end{itemize}
+
+\subsection{Cálculo a partir de la definición: tres incógnitas}
+En la igualdad $\log_a x = y \iff a^y = x$, la incógnita puede presentarse en cualquiera de las tres posiciones:
+\begin{enumerate}
+  \item \textbf{Incógnita en el logaritmo ($y$):} Se escribe el argumento como potencia de la base.
+  $$\log_3(\sqrt{243}) = y \iff 3^y = \sqrt{3^5} = 3^{\frac{5}{2}} \implies y = \frac{5}{2}$$
+  $$\log_{1/3} 3 = y \iff \left(\frac{1}{3}\right)^y = 3 \iff 3^{-y} = 3^1 \implies y = -1$$
+  $$\log_2 0{,}25 = y \iff 2^y = \frac{25}{100} = \frac{1}{4} = 2^{-2} \implies y = -2$$
+  $$\ln\left(\frac{1}{\sqrt{e}}\right) = y \iff e^y = e^{-\frac{1}{2}} \implies y = -\frac{1}{2}$$
+
+  \item \textbf{Incógnita en el argumento ($x$):} Se despeja evaluando la potencia directa de la base.
+  $$\log_7 x = -2 \iff x = 7^{-2} = \frac{1}{49}$$
+  $$\log_9 x = -\frac{1}{2} \iff x = 9^{-\frac{1}{2}} = \frac{1}{\sqrt{9}} = \frac{1}{3}$$
+  $$\ln\left(\frac{x}{3}\right) = -1 \iff \frac{x}{3} = e^{-1} = \frac{1}{e} \implies x = \frac{3}{e}$$
+
+  \item \textbf{Incógnita en la base ($a$):} Se aísla la base aplicando la raíz o exponente inverso adecuado.
+  $$\log_x 25 = \frac{1}{2} \iff x^{\frac{1}{2}} = 25 \iff \sqrt{x} = 25 \implies x = 25^2 = 625$$
+  $$\log_x 125 = 3 \iff x^3 = 125 \implies x = \sqrt[3]{125} = 5$$
+  $$\log_x\left(\frac{1}{9}\right) = -2 \iff x^{-2} = \frac{1}{9} \iff \frac{1}{x^2} = \frac{1}{9} \iff x^2 = 9 \implies x = 3 \quad (\text{pues } x > 0)$$
+\end{enumerate}
+
+\begin{ejemplo}{1.14}[Cálculos directos según la definición]
+\begin{itemize}
+  \item $\log_3(3\sqrt{3}) = \log_3(3^1 \cdot 3^{1/2}) = \log_3(3^{3/2}) = \frac{3}{2}$.
+  \item $\log_5(\sqrt[3]{25}) = \log_5(5^{2/3}) = \frac{2}{3}$.
+  \item $\log_{1/2}(\sqrt{8}) = y \iff (2^{-1})^y = (2^3)^{1/2} = 2^{3/2} \implies -y = \frac{3}{2} \implies y = -\frac{3}{2}$.
+  \item $\log_8(0{,}125) = \log_8\left(\frac{1}{8}\right) = \log_8(8^{-1}) = -1$.
+  \item $\log_3 x = -\frac{1}{4} \iff x = 3^{-\frac{1}{4}} = \frac{1}{\sqrt[4]{3}}$.
+\end{itemize}
+\end{ejemplo}
+
+\subsection{Propiedades algebraicas fundamentales}
+Para cualquier base $a > 0, a \neq 1$ y números reales positivos $u, v > 0$:
+\begin{cajadestacada}
+\begin{align*}
+  \log_a(u \cdot v) &= \log_a u + \log_a v \\[0.4em]
+  \log_a\left(\frac{u}{v}\right) &= \log_a u - \log_a v \\[0.4em]
+  \log_a(u^k) &= k \cdot \log_a u \\[0.4em]
+  \log_a\sqrt[n]{u} &= \frac{1}{n}\log_a u
+\end{align*}
+\end{cajadestacada}
+
+\begin{observacion}{5}[¡Errores frecuentes a evitar!]
+Es imprescindible no cometer los siguientes errores típicos de cálculo:
+\begin{itemize}
+  \item $\log_a(u + v) \neq \log_a u + \log_a v$ \quad (El logaritmo de una suma \textbf{no} es la suma de logaritmos).
+  \item $\frac{\log_a u}{\log_a v} \neq \log_a u - \log_a v$ \quad (El cociente de logaritmos \textbf{no} es la resta de logaritmos).
+  \item $(\log_a u)^k \neq k \log_a u$ \quad (El exponente debe afectar al argumento interior, no a toda la expresión).
+\end{itemize}
+\end{observacion}
+
+\begin{ejemplo}{1.15}[Desarrollo y compresión logarítmica]
+\begin{itemize}
+  \item \textbf{Desarrollar:} $\log\left(\frac{x^3 \sqrt{y}}{10 z^2}\right) = \log(x^3) + \log(\sqrt{y}) - [\log 10 + \log(z^2)] = 3\log x + \frac{1}{2}\log y - 1 - 2\log z$.
+  \item \textbf{Comprimir en un único logaritmo:} $E = 2\log x - \frac{1}{3}\log y + 3\log z - 1 = \log(x^2) - \log(\sqrt[3]{y}) + \log(z^3) - \log(10) = \log\left(\frac{x^2 \cdot z^3}{10\sqrt[3]{y}}\right)$.
+\end{itemize}
+\end{ejemplo}
+
+\subsection{Fórmula del cambio de base}
+Permite relacionar logaritmos en cualquier base a partir de logaritmos conocidos (por ejemplo, con base 10 o base $e$):
+\begin{cajadestacada}
+$$\log_a x = \frac{\log_b x}{\log_b a}$$
+\end{cajadestacada}
+
+
+\subsection{Cálculo de logaritmos con datos conocidos}
+Conociendo las aproximaciones de logaritmos de números primos clave, como $\log 2 \approx 0{,}301$ y $\log 3 \approx 0{,}477$, podemos calcular el valor de cualquier número compuesto mediante descomposición en factores primos y cambio de base:
+
+\begin{ejemplo}{1.16}[Cálculo con datos conocidos y simplificaciones]
+Tomando $\log 2 \approx 0{,}301$ y $\log 3 \approx 0{,}477$:
+\begin{itemize}
+  \item \textbf{Cálculo de $\log 5$:}
+  Como $5 = \frac{10}{2}$, aplicamos la propiedad del cociente:
+  $$\log 5 = \log\left(\frac{10}{2}\right) = \log 10 - \log 2 = 1 - 0{,}301 = 0{,}699$$
+  \item \textbf{Cálculo de $\log_3 8$:}
+  Aplicando el cambio de base a base decimal:
+  $$\log_3 8 = \frac{\log 8}{\log 3} = \frac{\log(2^3)}{\log 3} = \frac{3 \log 2}{\log 3} \approx \frac{3 \cdot 0{,}301}{0{,}477} = \frac{0{,}903}{0{,}477} \approx 1{,}893$$
+  \item \textbf{Cálculo de $\log 60$:}
+  $$\log 60 = \log(2 \cdot 3 \cdot 10) = \log 2 + \log 3 + \log 10 \approx 0{,}301 + 0{,}477 + 1 = 1{,}778$$
+  \item \textbf{Cálculo de $\log\sqrt{0{,}012}$:}
+  $$\log\sqrt{0{,}012} = \frac{1}{2}\log\left(\frac{12}{1000}\right) = \frac{1}{2}[\log(2^2 \cdot 3) - \log 10^3] = \frac{1}{2}[2\log 2 + \log 3 - 3]$$
+  $$\approx \frac{1}{2}[2(0{,}301) + 0{,}477 - 3] = \frac{1}{2}[0{,}602 + 0{,}477 - 3] = \frac{-1{,}921}{2} = -0{,}9605$$
+  \item \textbf{Si sabemos que $\log_2 x = 5$, calcular $\log_4 x$ y $\log_{32} x \cdot \log_x 8 \cdot \log_2(x^2)$:}
+  $$\log_4 x = \log_{2^2} x = \frac{1}{2}\log_2 x = \frac{5}{2}$$
+  $$\log_{32} x = \log_{2^5} x = \frac{1}{5}\log_2 x = \frac{5}{5} = 1$$
+  $$\log_x 8 = \log_x(2^3) = 3\log_x 2 = \frac{3}{\log_2 x} = \frac{3}{5}$$
+  $$\log_2(x^2) = 2\log_2 x = 2 \cdot 5 = 10$$
+  El producto conjunto resulta:
+  $$\log_{32} x \cdot \log_x 8 \cdot \log_2(x^2) = 1 \cdot \frac{3}{5} \cdot 10 = 6$$
+  \item \textbf{Considerando $\log 2 \approx 0{,}301$, $\log 3 \approx 0{,}477$ y $\log k \approx 0{,}0778$, calcular $\log_2\sqrt[3]{6k}$:}
+  $$\log_2\sqrt[3]{6k} = \frac{\log\sqrt[3]{6k}}{\log 2} = \frac{\frac{1}{3}\log(2 \cdot 3 \cdot k)}{\log 2} = \frac{\frac{1}{3}(\log 2 + \log 3 + \log k)}{\log 2}$$
+  $$\approx \frac{\frac{1}{3}(0{,}301 + 0{,}477 + 0{,}0778)}{0{,}301} = \frac{\frac{1}{3}(0{,}8558)}{0{,}301} = \frac{0{,}28527}{0{,}301} \approx 0{,}9477$$
+\end{itemize}
+\end{ejemplo}
+
+
+\section{Aplicaciones de los logaritmos}
+Una de las mayores utilidades prácticas de los logaritmos radica en su capacidad para resolver ecuaciones donde la incógnita se encuentra en el exponente. Esto los convierte en la herramienta indispensable para modelar fenómenos físicos, biológicos y financieros de crecimiento y decaimiento.
+
+\subsection{Modelos de crecimiento y decrecimiento exponencial}
+En muchos procesos biológicos (como cultivos bacterianos o propagación de virus) y demográficos, la tasa de variación es proporcional al número de individuos presentes.
+
+\begin{definicion}[Modelo exponencial general]
+El tamaño de una población $p$ en función del tiempo transcurrido $t$ sigue la ley:
+\begin{cajadestacada}
+$$p = p_0 \cdot k^t$$
+\end{cajadestacada}
+donde:
+\begin{itemize}
+  \item $p$: población final en el instante $t$.
+  \item $p_0$: población inicial (en el instante $t = 0$).
+  \item $t$: número de periodos de tiempo transcurridos (días, horas, años\dots).
+  \item $k$: constante o factor de crecimiento ($k > 1$ para crecimiento, $0 < k < 1$ para decaimiento).
+\end{itemize}
+\end{definicion}
+
+\begin{ejemplo}{1.17}[Crecimiento de una colonia biológica]
+Un cultivo de microorganismos cuenta inicialmente con $2\,000$ bacterias y se observa que su número se duplica cada $3$ horas.
+\begin{enumerate}[label=\alph*)]
+  \item \textbf{Ecuación del modelo:}
+  Tomando el tiempo $t$ en horas, la población responde a:
+  $$p(t) = 2\,000 \cdot 2^{\frac{t}{3}}$$
+  \item \textbf{Población a las 9 horas:}
+  Para $t = 9$, han transcurrido $9/3 = 3$ periodos de duplicación:
+  $$p(9) = 2\,000 \cdot 2^{\frac{9}{3}} = 2\,000 \cdot 2^3 = 2\,000 \cdot 8 = 16\,000 \text{ bacterias}$$
+  \item \textbf{Población tras 14 horas:}
+  $$p(14) = 2\,000 \cdot 2^{\frac{14}{3}} = 2\,000 \cdot 2^{4{,}667} \approx 2\,000 \cdot 25{,}398 = 50\,797 \text{ bacterias}$$
+  \item \textbf{Tiempo necesario para triplicar la población inicial ($p = 6\,000$):}
+  $$6\,000 = 2\,000 \cdot 2^{\frac{t}{3}} \iff 3 = 2^{\frac{t}{3}}$$
+  Tomando logaritmos en ambos lados:
+  $$\log 3 = \log\left(2^{\frac{t}{3}}\right) = \frac{t}{3} \log 2 \implies t = 3 \cdot \frac{\log 3}{\log 2} \approx 3 \cdot \frac{0{,}4771}{0{,}3010} \approx 4{,}755 \text{ horas}$$
+  Aproximadamente $4$ horas y $45$ minutos. Observa que el tiempo necesario para triplicarse es independiente del tamaño inicial $p_0$.
+  \item \textbf{Tiempo para alcanzar una cota de saturación de $40\,000$ bacterias:}
+  $$40\,000 = 2\,000 \cdot 2^{\frac{t}{3}} \iff 20 = 2^{\frac{t}{3}} \implies \frac{t}{3} = \frac{\log 20}{\log 2} \implies t = 3 \cdot \frac{\log 20}{\log 2} \approx 3 \cdot \frac{1{,}3010}{0{,}3010} \approx 12{,}97 \text{ horas}$$
+\end{enumerate}
+\end{ejemplo}
+
+\subsection{Interés compuesto y capitalización periódica}
+Cuando un capital monetario se deposita en una entidad financiera, genera un beneficio denominado interés. En el \textbf{interés compuesto}, los intereses producidos al final de cada periodo pactado no se retiran, sino que se suman al capital inicial para generar nuevos intereses en los periodos siguientes (el interés produce interés).
+
+\begin{definicion}[Fórmula del interés compuesto]
+Si se invierte un capital inicial $C_0$ a un rédito o tasa nominal anual del $r\%$ durante $t$ años, con $n$ periodos de capitalización al año, el capital final acumulado $C$ viene dado por:
+\begin{cajadestacada}
+$$C = C_0 \left(1 + \frac{r}{100 \cdot n}\right)^{n \cdot t}$$
+\end{cajadestacada}
+donde:
+\begin{itemize}
+  \item $C$: capital final acumulado.
+  \item $C_0$: capital inicial invertido.
+  \item $r$: rédito anual en tanto por ciento (tasa de interés anual).
+  \item $t$: tiempo total de la operación en años.
+  \item $n$: número de periodos de liquidación en un año:
+  \begin{itemize}
+    \item Capitalización anual: $n = 1$.
+    \item Capitalización semestral: $n = 2$.
+    \item Capitalización trimestral: $n = 4$.
+    \item Capitalización mensual: $n = 12$.
+    \item Capitalización diaria: $n = 365$.
+  \end{itemize}
+\end{itemize}
+\end{definicion}
+
+\textbf{Despeje del tiempo de inversión mediante logaritmos:}
+Si se desea calcular cuántos años $t$ deben transcurrir para que un capital $C_0$ crezca hasta alcanzar un capital fijado $C$:
+$$\frac{C}{C_0} = \left(1 + \frac{r}{100n}\right)^{nt} \implies \log\left(\frac{C}{C_0}\right) = nt \cdot \log\left(1 + \frac{r}{100n}\right)$$
+\begin{cajadestacada}
+$$t = \frac{\log(C / C_0)}{n \cdot \log\left(1 + \frac{r}{100 \cdot n}\right)} = \frac{\log C - \log C_0}{n \cdot \log\left(1 + \frac{r}{100 \cdot n}\right)}$$
+\end{cajadestacada}
+
+\begin{ejemplo}{1.18}[Inversión a interés compuesto]
+Se depositan $3\,000\text{ \euro}$ en una cuenta bancaria a un tipo de interés nominal del $4\text{ \%}$ anual durante $5$ años.
+\begin{enumerate}[label=\alph*)]
+  \item \textbf{Capital acumulado con capitalización anual ($n = 1$):}
+  $$C = 3\,000 \cdot \left(1 + \frac{4}{100 \cdot 1}\right)^{1 \cdot 5} = 3\,000 \cdot (1{,}04)^5 \approx 3\,000 \cdot 1{,}21665 = 3\,649{,}96\text{ \euro}$$
+  \item \textbf{Capital acumulado con capitalización mensual ($n = 12$):}
+  $$C = 3\,000 \cdot \left(1 + \frac{4}{1\,200}\right)^{12 \cdot 5} = 3\,000 \cdot \left(1 + \frac{1}{300}\right)^{60} \approx 3\,000 \cdot 1{,}220997 = 3\,662{,}99\text{ \euro}$$
+  Observa que al capitalizar con mayor frecuencia, el rendimiento final obtenido es ligeramente superior.
+  \item \textbf{Tiempo para alcanzar $5\,000\text{ \euro}$ con capitalización trimestral ($n = 4$):}
+  $$5\,000 = 3\,000 \cdot \left(1 + \frac{4}{400}\right)^{4t} \iff \frac{5}{3} = (1{,}01)^{4t}$$
+  Tomando logaritmos:
+  $$\log(5/3) = 4t \cdot \log(1{,}01) \implies t = \frac{\log(5/3)}{4 \cdot \log(1{,}01)} \approx \frac{0{,}22185}{4 \cdot 0{,}004321} \approx \frac{0{,}22185}{0{,}017286} \approx 12{,}83 \text{ años}$$
+  Deberán transcurrir aproximadamente $12$ años y $10$ meses.
+\end{enumerate}
+\end{ejemplo}
+
+\section{Aproximaciones, errores y notación científica}
+\subsection{Aproximaciones numéricas}
+Al trabajar en ciencias e ingeniería con números irracionales o con muchos decimales es necesario truncar o redondear:
+\begin{itemize}
+  \item \textbf{Truncamiento:} se suprimen todas las cifras a partir de un orden decimal fijado.
+  \item \textbf{Redondeo:} si la primera cifra suprimida es mayor o igual que 5, se incrementa en una unidad la última cifra conservada; si es menor que 5, se mantiene inalterada.
+\end{itemize}
+
+\subsection{Error absoluto y error relativo}
+\begin{definicion}[Errores]
+Sea $x$ el valor exacto y $\bar{x}$ una aproximación:
+\begin{itemize}
+  \item \textbf{Error absoluto ($E_a$):} diferencia absoluta entre el valor real y el aproximado:
+  $$E_a = |x - \bar{x}|$$
+  Si no se conoce el valor exacto, se utiliza una \textbf{cota de error absoluto} $\varepsilon$, de modo que $E_a \le \varepsilon$. Al redondear a un determinado orden de unidad $u$, la cota es $\varepsilon = \frac{1}{2}u$.
+  \item \textbf{Error relativo ($\varepsilon_r$):} cociente entre el error absoluto y el valor real:
+  $$\varepsilon_r = \frac{E_a}{|x|} \approx \frac{E_a}{|\bar{x}|}$$
+  Multiplicado por 100 proporciona el \textbf{error porcentual}: $\text{Error } \% = \varepsilon_r \cdot 100\text{ \%}$.
+\end{itemize}
+\end{definicion}
+
+\subsection{Notación científica}
+Un número en notación científica se expresa como:
+$$a \cdot 10^k \quad \text{donde } 1 \le |a| < 10 \text{ y } k \in \mathbb{Z}$$
+donde $a$ es la mantisa y $k$ el orden de magnitud. Todas las cifras de $a$ son \textbf{cifras significativas}.
+
+\begin{ejemplo}{1.19}[Cálculo de errores]
+Aproximamos $\pi \approx 3{,}14$:
+\begin{itemize}
+  \item $E_a = |\pi - 3{,}14| \approx |3{,}14159265 - 3{,}14| = 0{,}00159265\dots < 0{,}005$.
+  \item $\varepsilon_r = \frac{0{,}00159265}{\pi} \approx 0{,}000507 = 0{,}0507\text{ \%}$.
+\end{itemize}
+\end{ejemplo}
+
+\section{Ejercicios propuestos}
+\begin{enumerate}[label=\textbf{\arabic*.}, leftmargin=*]
+  \item Expresa en forma de intervalo o semirrecta los siguientes conjuntos y represéntalos:
+  \begin{enumerate}[label=\alph*)]
+    \item $A = \{x \in \mathbb{R} \mid -2 \le x < 3\}$ \solucion{$A = [-2, 3)$}
+    \item $B = \{x \in \mathbb{R} \mid x \ge 3\}$ \solucion{$B = [3, \infty)$}
+    \item $C = \{x \in \mathbb{R} \mid -1 \le x \le 4\}$ \solucion{$C = [-1, 4]$}
+  \end{enumerate}
+
+  \item Dados los conjuntos del ejercicio anterior, efectúa las siguientes operaciones:
+  \begin{enumerate}[label=\alph*)]
+    \item $A \cup B$ \solucion{$[-2, \infty)$}
+    \item $A \cup C$ \solucion{$[-2, 4]$}
+    \item $A \cap B$ \solucion{$\emptyset$}
+    \item $A \cap C$ \solucion{$[-1, 3)$}
+    \item $B \cup C$ \solucion{$[-1, \infty)$}
+    \item $B \cap C$ \solucion{$[3, 4]$}
+  \end{enumerate}
+
+  \item Escribe en forma de conjunto (desigualdad) los siguientes intervalos:
+  \begin{enumerate}[label=\alph*)]
+    \item $[3, 7)$ \solucion{$\{x \in \mathbb{R} \mid 3 \le x < 7\}$}
+    \item $(-\infty, -2)$ \solucion{$\{x \in \mathbb{R} \mid x < -2\}$}
+    \item $(-3, 4)$ \solucion{$\{x \in \mathbb{R} \mid -3 < x < 4\}$}
+    \item $[1, \infty)$ \solucion{$\{x \in \mathbb{R} \mid x \ge 1\}$}
+  \end{enumerate}
+
+  \item Representa gráficamente y expresa en forma de intervalo el conjunto de números que cumplen:
+  \begin{enumerate}[label=\alph*)]
+    \item $|x - 3| < 5$ \solucion{$(-2, 8)$}
+    \item $|x - 3| \ge 5$ \solucion{$(-\infty, -2] \cup [8, \infty)$}
+    \item $|x - 4| \le 1$ \solucion{$[3, 5]$}
+    \item $|2x - 3| > 5$ \solucion{$(-\infty, -1) \cup (4, \infty)$}
+  \end{enumerate}
+
+  \item Sin calculadora, calcula:
+  \begin{enumerate}[label=\alph*)]
+    \item $49^{\frac{3}{2}}$ \solucion{$343$}
+    \item $9^{-\frac{5}{2}}$ \solucion{$\frac{1}{243}$}
+    \item $4^{-0{,}5}$ \solucion{$\frac{1}{2}$}
+    \item $16^{1{,}5}$ \solucion{$64$}
+  \end{enumerate}
+
+  \item Calcula las siguientes potencias y simplifica el resultado:
+  \begin{enumerate}[label=\alph*)]
+    \item $(2\sqrt{6} - 3)^2$ \solucion{$33 - 12\sqrt{6}$}
+    \item $(5 + 3\sqrt{2})^2$ \solucion{$43 + 30\sqrt{2}$}
+  \end{enumerate}
+
+  \item Efectúa las siguientes operaciones con radicales:
+  \begin{enumerate}[label=\alph*)]
+    \item $(\sqrt{2} - \sqrt{3})(\sqrt{2} + \sqrt{3})$ \solucion{$-1$}
+    \item $(\sqrt{2} - \sqrt{3})(2\sqrt{2} + \sqrt{3})$ \solucion{$1 - \sqrt{6}$}
+    \item $(3\sqrt{5} - \sqrt{2})(5\sqrt{2} - 2\sqrt{5})$ \solucion{$-40 + 17\sqrt{10}$}
+  \end{enumerate}
+
+  \item Efectúa las siguientes sumas y restas de radicales extrayendo factores:
+  \begin{enumerate}[label=\alph*)]
+    \item $\sqrt{8} - 3\sqrt{50} + 5\sqrt{98} + \sqrt{200}$ \solucion{$32\sqrt{2}$}
+    \item $\sqrt{27} + \sqrt{12} - 3\sqrt{75} - 4\sqrt{3}$ \solucion{$-14\sqrt{3}$}
+    \item $2\sqrt{50} - 3\sqrt{40} - 5\sqrt{90} - 4\sqrt{128} - \sqrt{160}$ \solucion{$-22\sqrt{2} - 25\sqrt{10}$}
+    \item $\frac{\sqrt{50}}{5} - \frac{\sqrt{18}}{3} + \frac{\sqrt{72}}{4}$ \solucion{$\frac{3\sqrt{2}}{2}$}
+    \item $\sqrt{50} - \frac{\sqrt{18}}{3} + \frac{\sqrt{32}}{5} - \sqrt{72} + \sqrt{2}$ \solucion{$-\frac{\sqrt{2}}{5}$}
+  \end{enumerate}
+
+  \item Racionaliza los denominadores monómicos:
+  \begin{enumerate}[label=\alph*)]
+    \item $\frac{1}{\sqrt{5}}$ \solucion{$\frac{\sqrt{5}}{5}$}
+    \item $\frac{\sqrt{2}}{\sqrt{5}}$ \solucion{$\frac{\sqrt{10}}{5}$}
+    \item $\frac{1}{\sqrt[3]{5}}$ \solucion{$\frac{\sqrt[3]{25}}{5}$}
+    \item $\frac{1}{\sqrt[5]{5^3}}$ \solucion{$\frac{\sqrt[5]{25}}{5}$}
+    \item $\frac{3}{\sqrt[5]{3^2}}$ \solucion{$\sqrt[5]{27}$}
+    \item $\frac{2}{\sqrt[4]{2^3}}$ \solucion{$\sqrt[4]{2}$}
+    \item $\frac{ab}{\sqrt[6]{a^2b^3}}$ \solucion{$\sqrt[6]{a^4b^3}$}
+    \item $\frac{3a}{\sqrt{a}}$ \solucion{$3\sqrt{a}$}
+  \end{enumerate}
+
+  \item Racionaliza denominadores con binomios multiplicando por el conjugado:
+  \begin{enumerate}[label=\alph*)]
+    \item $\frac{1}{1+\sqrt{2}}$ \solucion{$\sqrt{2}-1$}
+    \item $\frac{\sqrt{3}}{\sqrt{3}-3}$ \solucion{$-\frac{1+\sqrt{3}}{2}$}
+    \item $\frac{\sqrt{2}-\sqrt{3}}{\sqrt{2}+\sqrt{3}}$ \solucion{$2\sqrt{6}-5$}
+    \item $\frac{5}{\sqrt{10}-\sqrt{5}}$ \solucion{$\sqrt{10}+\sqrt{5}$}
+  \end{enumerate}
+
+  \item Efectúa y simplifica expresando los radicales como potencias fraccionarias:
+  \begin{enumerate}[label=\alph*)]
+    \item $\frac{\sqrt{x^3}}{\sqrt{x^{-2}}}$ \solucion{$x^2\sqrt{x}$}
+    \item $\frac{a^{2/3}\cdot a^{6/4}}{a^{-1/2}\cdot a^{5/3}}$ \solucion{$a$}
+    \item $\frac{\sqrt[4]{a^3}\cdot a^{-1}}{a\sqrt{a}}$ \solucion{$a^{-7/4}$}
+    \item $16^{1/4}\cdot \sqrt[3]{1/4}\cdot \frac{1}{\sqrt[6]{4}}$ \solucion{$1$}
+  \end{enumerate}
+
+  \item Efectúa y simplifica:
+  \begin{enumerate}[label=\alph*)]
+    \item $\frac{1}{5+\sqrt{3}} + \frac{2}{5-\sqrt{3}}$ \solucion{$\frac{15+\sqrt{3}}{22}$}
+    \item $\frac{7}{4+\sqrt{2}} - \frac{6}{4-\sqrt{2}}$ \solucion{$\frac{4-13\sqrt{2}}{14}$}
+  \end{enumerate}
+
+  \item Racionaliza, calcula y simplifica:
+  \begin{enumerate}[label=\alph*)]
+    \item $\frac{1}{\sqrt{5}-\sqrt{3}} + \frac{1}{\sqrt{5}+\sqrt{3}}$ \solucion{$\sqrt{5}$}
+    \item $\frac{1-\sqrt{3}}{\sqrt{3}+1} - \frac{1+\sqrt{3}}{\sqrt{3}-1}$ \solucion{$-4$}
+  \end{enumerate}
+
+  \item Aplicando la definición de logaritmo, calcula sin calculadora:
+  \begin{enumerate}[label=\alph*)]
+    \item $\log_4 64$ \solucion{$3$}
+    \item $\log_{25} 5$ \solucion{$1/2$}
+    \item $\log_{1/2} 2$ \solucion{$-1$}
+    \item $\log 0{,}01$ \solucion{$-2$}
+    \item $\log 0{,}0001$ \solucion{$-4$}
+    \item $\log 10^{-6}$ \solucion{$-6$}
+  \end{enumerate}
+
+  \item Calcula el valor de la incógnita $x$ en cada igualdad:
+  \begin{enumerate}[label=\alph*)]
+    \item $3x^3 = 375$ \solucion{$x = 5$}
+    \item $8^{2x} = 45$ \solucion{$x = \frac{\log_8 45}{2}$}
+    \item $125 = x^2$ \solucion{$x = \pm 5\sqrt{5}$}
+    \item $x^6 = 64$ \solucion{$x = \pm 2$}
+    \item $3^{2x} = 6561$ \solucion{$x = 4$}
+    \item $\log_{200} x = 5$ \solucion{$x = 3{,}2\cdot 10^{11}$}
+    \item $\log_x 1024 = 10$ \solucion{$x = 2$}
+    \item $\ln 3x = 3$ \solucion{$x = \frac{e^3}{3}$}
+    \item $5^{2x} = 625$ \solucion{$x = 2$}
+    \item $3 + \log(x+1000) = 7$ \solucion{$x = 9000$}
+    \item $2^{x^2+1} = 32$ \solucion{$x = \pm 2$}
+    \item $4\log_2(2x+1) = 16$ \solucion{$x = 15/2$}
+  \end{enumerate}
+
+  \item Calcula sin usar calculadora:
+  \begin{enumerate}[label=\alph*)]
+    \item $\log_4 \frac{1}{16}$ \solucion{$-2$}
+    \item $\log_5 \sqrt[3]{25}$ \solucion{$2/3$}
+    \item $\log \frac{1}{\sqrt{10}}$ \solucion{$-1/2$}
+    \item $\log_4 \frac{1}{2}$ \solucion{$-1/2$}
+    \item $\log_9 \frac{1}{3}$ \solucion{$-1/2$}
+    \item $\log_{0{,}001} 0{,}1$ \solucion{$1/3$}
+  \end{enumerate}
+
+  \item Deduce la relación de conversión entre el logaritmo decimal y el natural:
+  $$\log 2 = \frac{\ln 2}{\ln 10} \quad \text{o bien} \quad \ln 2 = \frac{\log 2}{\log e}$$
+
+  \item Despeja $S$ utilizando las propiedades de los logaritmos:
+  \begin{enumerate}[label=\alph*)]
+    \item $\log S = 2\log x - 4\log y$ \solucion{$S = \frac{x^2}{y^4}$}
+    \item $\ln S = 5\ln(x+2)$ \solucion{$S = (x+2)^5$}
+    \item $\ln S = 5\ln x + 2$ \solucion{$S = e^2 x^5$}
+    \item $\log S = 3\log 2 - 2\log 3 + \log x$ \solucion{$S = \frac{8x}{9}$}
+  \end{enumerate}
+
+  \item Simplifica las siguientes expresiones logarítmicas aplicando propiedades:
+  \begin{enumerate}[label=\alph*)]
+    \item $\log_x \sqrt[3]{x} - \frac{1}{3}\log_x x^2 + \log_x \sqrt[4]{x^2} - \log_x \sqrt{x^5}$ \solucion{$-7/3$}
+    \item $\log_x \sqrt{x^3} + \log_x x^5 - \log_x x^2$ \solucion{$9/2$}
+  \end{enumerate}
+
+  \item Utiliza las propiedades de los logaritmos para simplificar y obtener el valor numérico exacto:
+  \begin{enumerate}[label=\alph*)]
+    \item $3\log_{90} 15 - 2\log_{90} 10 + 2\log_{90} 12 - 3\log_{90} 3 - \log_{90} 2$ \solucion{$1$}
+    \item $2\log_6 30 - \log_6 2 - 2\log_6 5 + 2\log_6 6 - \log_6 3$ \solucion{$3$}
+  \end{enumerate}
+
+  \item Calcula el valor de la base $x$ que cumple la igualdad:
+  $$2\log_x 5 + 3\log_x 2 + 4\log_x 3 - 2\log_x 6 - \log_x 15 = 1$$ \solucion{$x = 30$}
+
+  \item Determina el error absoluto y relativo cometido al aproximar la fracción $\frac{23}{7}$ mediante el número decimal $3{,}29$. \solucion{$E_a \approx 0{,}0043;\quad \varepsilon_r \approx 0{,}13\text{ \%}$}
+\end{enumerate}

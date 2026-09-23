@@ -1,0 +1,69 @@
+    Tema 12: GEOMETRÍA MÉTRICA                  Proye    ión de un punto sobre una re ta                           224
+
+
+                                                                         v       m
+Observa ión 40. Hemos visto on anterioridad que la pendiente m = 2 = ; así, un ve tor de dire -
+                                                                      v1    1
+ ión de r puede ser vr (1, m). También, una ondi ión de perpendi ularidad es
+
+                                                                         −1
+    r ⊥ s ⇐⇒ ~vr (1, mr ) ⊥ ~vs (1, ms ) ⇐⇒ 1 + mr · ms = 0 ⇐⇒ ms =
+                                                                         mr
+
+         Ejemplo 12.270
+
+        En uentra la re ta perpendi ular a r : y = 3x − 2 que pasa por el punto (3, −1)
+
+    Solu ión: Llamemos p a la re ta perpendi ular pedida:                                    r
+
+             (
+                 Ap = (3, −1)
+        p:                       =⇒ n : y = − 31 x + n
+                      −1
+                 mp = m   = −1                                     p
+                        r    3
+
+
+
+        Ap ∈ p =⇒ −1 = − 31 · 3 + n =⇒ −1 = −1 + n =⇒
+
+        =⇒ n = 0 =⇒ p : y = − 31 x
+          hapuza
+                                                     ◭
+
+
+
+3      Proyección (ortogonal) de un punto sobre una recta
+                                                                                                       r
+    La proye ión del punto A sobre la re ta r es el punto Ar
+                    −−→
+    que ha e que el AAr ⊥ r.
+                         (                                                           p
+                            Ap = A                                                                         A
+    A = p ∩ r, donde p :             es la re ta perpendi ular a r que                           Ar
+                           ~vp = ~nr
+    pasa por A.
+
+
+         Ejemplo 12.271
+
+        Cal ula la proye ión del punto P (−2, −1) sobre la re ta r : 2x + 3y − 6 = 0
+                                                                                                               p
+    Solu ión:
+                                                                             r
+           Re ta perpendi ular a r que pasa por P :
+              (                          (
+                 Ap = P (−2, −1)            x = −2 + 2t
+           p:                     =⇒ p :                                                              Pr
+                ~vp = ~nr (2, 3)            y = −1 + 3t
+
+           Pr = p ∩ r:
+
+           2(−2 + 2t) + 3(−1 + 3t) − 6 = 0 =⇒
+           =⇒ 13t −13 = 0 =⇒ t = 1 =⇒                                                   P
+                      x = −2 + 2 · 1
+           =⇒ Pr :                    =⇒ Pr (0, 2)
+                      y = −1 + 3 · 1
+          hapuza
+                                                     ◭
+

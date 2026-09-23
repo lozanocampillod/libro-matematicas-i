@@ -1,0 +1,72 @@
+Tema 7: LÍMITES DE FUNCIONES                             Límites en un punto                                                       109
+
+
+
+  Debido a la anterior observa ión, los límites que no son inmediatos lo son en aquellos
+  puntos que, o no están en el dominio de f , o son de ruptura (f ambia de deni ión,
+   omo o urre en las fun iones denidas a trozos).
+
+
+     Ejemplo 7.132
+
+    Cal ula o haz una estima ión, mediante una tabla, de los siguientes límites:
+           1                                              1                                             2 ln x
+   a) lı́m                                       b) lı́m                                          ) lı́m
+       x→1 x2                                         x→0 x2                                        x→1 x − 1
+
+                     1                                          1                                              1
+   d) lı́m                                       e) lı́m                                      f) lı́m
+       x→0 x3 − 2x2                                   x→2 x3 − 2x2                                  x→1 x3 − 2x2
+
+Solu ión:
+           11
+a) lı́m        =
+              =1
+    x→1 x2 12
+                 
+        1   1    1
+b) lı́m 2 = 2 =     =∞
+   x→0 x   0     0
+
+
+                           x    −0,1     −0,01        −0,001    →       0       ←         0,001      0,01      0,1
+                         1
+                         x2      100     10000     1000000      →       ∞       ←        1000000     10000     100
+
+                                 
+        2 ln x   2 ln 1   2·0    0
+ ) lı́m        =        =     =     =2
+   x→1 x − 1     1−1       0     0
+
+
+       x             0,9               0,99             0,999           →   1        ←       1,001             1,01               1,1
+     2 ln x
+     x−1       2,10721031         2,01006717       2,00100067           →   2        ←    1,99900067 1,99006617 1,90620356
+
+                            
+          1         1       1
+d) lı́m 3     2
+                = 3    2
+                         =     = −∞
+   x→0 x − 2x    0 −2·0     0
+
+               x         −0,1      −0,01           −0,001           →       0        ←       0,001           0,01          0,1
+               1
+           x3 −2x2       −47,6    −4975,1        −499750,1          →   −∞           ←     −500250,1       −5025,1        −52,6
+
+                              
+          1        1          1
+e) lı́m 3      = 3         =     =6∃
+   x→2 x − 2x2  2 − 2 · 22    0
+
+                         x         1,9         1,99        1,999        →       0    ←      2,001      2,01        2,1
+                         1
+                     x3 −2x2      −2,77       −25,25     −250,25        →       6∃   ←      249,75     24,75       2,27
+
+               1                   1          1
+ f) lı́m                 =                 =     = −1
+    x→1 x3 − 2x2               13 − 2 · 12   1−2
+
+      hapuza
+                                                                ◭
+

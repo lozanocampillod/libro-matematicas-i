@@ -1,0 +1,35 @@
+ Tema 5: NÚMEROS COMPLEJOS                Ejer i ios propuestos                                               83
+
+
+28. El número w = 3 − 2i es una raíz uarta del número omplejo z.
+     a ) Es ribe en forma binómi a las restantes raí es uartas de z .           → 2 + 3i; −3 + 2i; −2 − 3i
+
+     b ) Es ribe z en forma binómi a.                                                           → −119 − 120i
+
+      ) Representa las raí es uartas de z . ¾Qué gura se obtiene al unir los ajos de las raí es
+         uartas de z?
+                                    √
+29. Dado el número omplejo w = 3 2135◦ ,
+     a ) Expresa w en forma binómi a.                                                               → −3 + 3i
+
+     b ) Cal ula w4                                                                                   → −324
+
+       ) ¾es w una solu ión de la e ua ión z 4 = 324180◦ ? Justifí alo.
+     d ) Obtén la forma binómi a de las solu iones de la e ua ión z 4 = 324180◦
+                                                                         → 3 + 3i; 3 − 3i; −3 + 3i; −3 − 3i
+
+
+                                       i7 − i−7
+30. Cal ula el valor del o iente z =            y representa los ajos de sus raí es úbi as.
+                                          2i                                 √
+                                                                             3
+                                                                    → z = −1;   −1 = {1180◦ , 1300◦ , 160◦ }
+
+                                                                                        √                     √
+31. En uentra dos números reales para los que (a + bi)2 = i                  → a=b=
+                                                                                         2
+                                                                                            2
+                                                                                                ; a = b = −
+                                                                                                              2
+                                                                                                                  2
+

@@ -1,0 +1,281 @@
+\chapter{Aplicaciones de las derivadas}
+
+\section{Introducción}
+Dos son las aplicaciones más inmediatas e importantes de las derivadas en el análisis matemático: la \textbf{optimización} (cálculo de máximos y mínimos para maximizar beneficios o minimizar costes y recursos) y la \textbf{representación gráfica de funciones}. Ambas se fundamentan en el estudio del signo de las derivadas primera y segunda.
+
+\section{Monotonía y extremos relativos}
+\begin{definicion}[Monotonía y extremos]
+\begin{itemize}
+  \item $f$ es \textbf{creciente} en $x = a$ si en un entorno de $a$: $x < a \implies f(x) \le f(a)$, y $x > a \implies f(x) \ge f(a)$.
+  \item $f$ es \textbf{decreciente} en $x = a$ si en un entorno de $a$: $x < a \implies f(x) \ge f(a)$, y $x > a \implies f(x) \le f(a)$.
+  \item $f$ tiene un \textbf{máximo relativo} en $x = a$ si $f(x) \le f(a)$ para todo $x$ en un entorno de $a$ (pasa de creciente a decreciente).
+  \item $f$ tiene un \textbf{mínimo relativo} en $x = a$ si $f(x) \ge f(a)$ para todo $x$ en un entorno de $a$ (pasa de decreciente a creciente).
+\end{itemize}
+\end{definicion}
+
+\subsection{Criterio de la primera derivada}
+\begin{cajadestacada}
+$$f'(a) > 0 \implies f \text{ es \textbf{estrictamente creciente}} \text{ en } x = a$$
+$$f'(a) < 0 \implies f \text{ es \textbf{estrictamente decreciente}} \text{ en } x = a$$
+$$f'(a) = 0 \implies x = a \text{ es un \textbf{punto singular o crítico}} \text{ (recta tangente horizontal)}$$
+\end{cajadestacada}
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=1.1]
+  \begin{axis}[
+    width=8cm, height=6cm,
+    axis lines=middle,
+    xmin=-0.5, xmax=4.5,
+    ymin=-0.5, ymax=3.5,
+    xtick=\empty, ytick=\empty,
+    xlabel={$x$},
+    ylabel={$y$},
+    thick,
+    clip=false
+  ]
+    \addplot[color=black, line width=1.2pt, domain=0:4, samples=50] {0.5*((x-2)^3 - 3*(x-2) + 3)};
+    
+    % Máximo en (1, 2.5)
+    \addplot[color=gray, thick, domain=0.4:1.6] {2.5} node[above right, black] {$f'(x)=0$};
+    \filldraw[black] (axis cs: 1, 2.5) circle (1.5pt) node[above left] {Máx};
+    
+    % Mínimo en (3, 0.5)
+    \addplot[color=gray, thick, domain=2.4:3.6] {0.5} node[below right, black] {$f'(x)=0$};
+    \filldraw[black] (axis cs: 3, 0.5) circle (1.5pt) node[below right] {Mín};
+    
+    % Creciente en x=0.5 (punto 0.5, 2.06, m=1.875)
+    \addplot[color=colorPrimario, line width=1pt, domain=0.1:0.9] {1.875*(x-0.5) + 2.0625} node[above left, color=colorPrimario!80!black] {$f'(x)>0$};
+    
+    % Decreciente en x=2 (punto 2, 1.5, m=-1.5)
+    \addplot[color=colorAcento, line width=1pt, domain=1.5:2.5] {-1.5*(x-2) + 1.5} node[above right, color=colorAcento!80!black] {$f'(x)<0$};
+    
+    % Creciente en x=3.5 (punto 3.5, 2.06, m=1.875)
+    \addplot[color=colorPrimario, line width=1pt, domain=3.1:3.9] {1.875*(x-3.5) + 2.0625} node[below right, color=colorPrimario!80!black] {$f'(x)>0$};
+  \end{axis}
+\end{tikzpicture}
+\end{center}
+
+\begin{observacion}{32}
+Antes de construir la tabla de signos de $f'(x)$ es indispensable determinar el dominio $\operatorname{Dom}(f)$, pues los puntos que no pertenecen al dominio no pueden ser extremos ni intervalos de crecimiento aunque la expresión algebraica derivada parezca existir.
+\end{observacion}
+
+\begin{ejemplo}{10.224 y 10.226}
+\begin{itemize}
+  \item $y = 3x^4 - 8x^3 + 6x^2 - 15 \implies y' = 12x(x-1)^2 = 0 \implies x = 0, \ x = 1$.
+  Signo de $y'$: decreciente en $(-\infty, 0)$, creciente en $(0, 1) \cup (1, \infty)$. Mínimo en $(0, -15)$. En $x = 1$ no hay extremo (la función sigue creciendo).
+  \item $y = \frac{x^2}{x^2-1}$: $\operatorname{Dom} = \mathbb{R} \setminus \{\pm 1\}$.
+  $y' = \frac{-2x}{(x^2-1)^2} = 0 \implies x = 0$. Creciente en $(-\infty, 0) \setminus \{-1\}$, decreciente en $(0, \infty) \setminus \{1\}$. Máximo relativo en $(0, 0)$.
+\end{itemize}
+\end{ejemplo}
+
+\begin{ejemplo}{10.228}
+Calcula $a$ y $b$ para que $f(x) = x^3 - ax^2 + b$ tenga un extremo relativo en el punto $(2, 4)$:
+\begin{itemize}
+  \item Pasa por $(2, 4) \implies f(2) = 4 \implies 8 - 4a + b = 4 \implies b = 4a - 4$.
+  \item Extremo en $x = 2 \implies f'(2) = 0 \implies 3(2)^2 - 2a(2) = 0 \implies 12 - 4a = 0 \implies a = 3, \ b = 8$.
+\end{itemize}
+\end{ejemplo}
+
+\section{Curvatura y puntos de inflexión}
+\begin{definicion}[Curvatura y puntos de inflexión]
+\begin{itemize}
+  \item $f$ es \textbf{convexa} ($\smile$, curvatura hacia arriba) en $x = a$ si la gráfica queda por encima de la recta tangente en un entorno de $a$.
+  \item $f$ es \textbf{cóncava} ($\frown$, curvatura hacia abajo) en $x = a$ si la gráfica queda por debajo de la recta tangente.
+  \item Un \textbf{punto de inflexión} (P.\,I.) es aquel donde la función es continua y cambia de curvatura (de cóncava a convexa o viceversa).
+\end{itemize}
+\end{definicion}
+
+\subsection{Criterio de la segunda derivada}
+\begin{cajadestacada}
+$$f''(a) > 0 \implies f \text{ es \textbf{convexa}} \text{ en } x = a \quad (\smile)$$
+$$f''(a) < 0 \implies f \text{ es \textbf{cóncava}} \text{ en } x = a \quad (\frown)$$
+$$f''(a) = 0 \text{ y cambia de signo en } a \implies (a, f(a)) \text{ es un \textbf{Punto de Inflexión}}$$
+\end{cajadestacada}
+
+\begin{ejemplo}{10.229 y 10.231}
+\begin{itemize}
+  \item $y = x^4 - 6x^2 \implies y'' = 12x^2 - 12 = 0 \implies x = \pm 1$.
+  Convexa en $(-\infty, -1) \cup (1, \infty)$, cóncava en $(-1, 1)$. Puntos de inflexión en $(-1, -5)$ y $(1, -5)$.
+  \item $y = x e^x \implies y'' = e^x(x + 2) = 0 \implies x = -2$.
+  Cóncava en $(-\infty, -2)$, convexa en $(-2, \infty)$. Punto de inflexión en $\left(-2, -\frac{2}{e^2}\right)$.
+\end{itemize}
+\end{ejemplo}
+
+\subsection{Caracterización de extremos mediante la segunda derivada}
+\begin{cajadestacada}
+$$\text{Si } f'(a) = 0 \text{ y } f''(a) < 0 \implies x = a \text{ es un \textbf{máximo relativo}}.$$
+$$\text{Si } f'(a) = 0 \text{ y } f''(a) > 0 \implies x = a \text{ es un \textbf{mínimo relativo}}.$$
+\end{cajadestacada}
+
+\begin{ejemplo}{10.233}
+Extremos de $y = x^3 - 3x^2 + 4$:
+$y' = 3x(x - 2) = 0 \implies x = 0, \ x = 2$.
+$y'' = 6x - 6 \implies y''(0) = -6 < 0 \implies \text{Máximo en } (0, 4); \quad y''(2) = 6 > 0 \implies \text{Mínimo en } (2, 0)$.
+\end{ejemplo}
+
+\section{Problemas de optimización}
+Para resolver problemas de optimización geométrica o aplicada:
+\begin{enumerate}
+  \item Se dibuja un esquema y se identifican las variables del problema.
+  \item Se plantea la \textbf{función objetivo} a maximizar o minimizar.
+  \item Se identifican las \textbf{ecuaciones de ligadura} o restricciones entre variables para expresar la función objetivo con una sola variable: $y = f(x)$.
+  \item Se calcula la primera derivada, se iguala a cero ($f'(x) = 0$) y se comprueba si el valor óptimo es máximo o mínimo ($f''(x)$ o estudio de signos).
+  \item Se interpretan las soluciones en el contexto del problema (descartando soluciones sin sentido físico).
+\end{enumerate}
+
+\begin{ejemplo}{10.235}[Portería de área máxima]
+Se dispone de una barra de $10\text{ m}$ para construir los postes y el larguero de una portería ($2x + y = 10 \implies y = 10 - 2x$).
+$$A(x) = x \cdot y = x(10 - 2x) = 10x - 2x^2 \implies A'(x) = 10 - 4x = 0 \implies x = 2,5\text{ m}$$
+Como $A''(x) = -4 < 0$, se alcanza un máximo: postes de $x = 2,5\text{ m}$, larguero de $y = 5\text{ m}$, con área máxima $A = 12,5\text{ m}^2$.
+\end{ejemplo}
+
+\begin{ejemplo}{10.236}[Lata cilíndrica óptima]
+Envase cilíndrico con tapa de $V = \pi r^2 h = 1\text{ dm}^3 \implies h = \frac{1}{\pi r^2}$. Superficie de metal a minimizar:
+$$A(r) = 2\pi r h + 2\pi r^2 = \frac{2}{r} + 2\pi r^2 \implies A'(r) = -\frac{2}{r^2} + 4\pi r = 0 \implies r^3 = \frac{1}{2\pi} \implies r = \frac{1}{\sqrt[3]{2\pi}}\text{ dm}$$
+Radio $r \approx 0,54\text{ dm}$ y altura $h = \sqrt[3]{4/\pi} = 2r$ (altura igual al diámetro de la base).
+\end{ejemplo}
+
+\begin{ejemplo}{10.238}[Rendimiento agrícola máximo]
+Una huerta tiene 25 árboles que producen 675 frutos cada uno. Cada árbol adicional reduce la producción por árbol en 15 frutos:
+$$P(x) = (25 + x)(675 - 15x) = 16875 + 300x - 15x^2$$
+$$P'(x) = 300 - 30x = 0 \implies x = 10 \text{ árboles adicionales}$$
+El número óptimo total es $25 + 10 = 35$ árboles, con producción máxima $P(10) = 35 \cdot 525 = 18375$ frutos.
+\end{ejemplo}
+
+\section{Regla de L'Hôpital}
+\begin{teorema}[Regla de L'Hôpital]
+Sean $f$ y $g$ derivables en un entorno de $a$ (con $a$ finito o $\pm\infty$). Si $\lim_{x \to a} \frac{f(x)}{g(x)}$ produce una indeterminación del tipo $\left[\frac{0}{0}\right]$ o $\left[\frac{\pm\infty}{\pm\infty}\right]$, entonces:
+\begin{cajadestacada}
+$$\lim_{x \to a} \frac{f(x)}{g(x)} = \lim_{x \to a} \frac{f'(x)}{g'(x)}$$
+\end{cajadestacada}
+siempre que el límite de los cocientes de derivadas exista (finito o infinito).
+\end{teorema}
+
+\begin{ejemplo}{10.239}
+\begin{itemize}
+  \item $\lim_{x \to 0} \frac{\operatorname{sen} x}{x} = \left[\frac{0}{0}\right] \stackrel{\text{L'H}}{=} \lim_{x \to 0} \frac{\cos x}{1} = 1$.
+  \item $\lim_{x \to 0} \frac{\cos x - 1}{x^2} = \left[\frac{0}{0}\right] \stackrel{\text{L'H}}{=} \lim_{x \to 0} \frac{-\operatorname{sen} x}{2x} \stackrel{\text{L'H}}{=} \lim_{x \to 0} \frac{-\cos x}{2} = -\frac{1}{2}$.
+  \item $\lim_{x \to \infty} \frac{\ln x}{x} = \left[\frac{\infty}{\infty}\right] \stackrel{\text{L'H}}{=} \lim_{x \to \infty} \frac{1/x}{1} = 0$.
+\end{itemize}
+\end{ejemplo}
+
+\section{Representación gráfica completa de funciones}
+Para representar gráficamente una función $y = f(x)$ se sigue el protocolo:
+\begin{enumerate}
+  \item \textbf{Dominio y simetría:} Simetría par ($f(-x) = f(x)$) o impar ($f(-x) = -f(x)$).
+  \item \textbf{Puntos de corte con los ejes:} $(0, f(0))$ y raíces $f(x) = 0$.
+  \item \textbf{Asíntotas:} Verticales (en exclusiones del dominio), Horizontales y Oblicuas (en $\pm\infty$).
+  \item \textbf{Monotonía y extremos:} Signo de $f'(x)$ y puntos donde $f'(x) = 0$.
+  \item \textbf{Curvatura y puntos de inflexión:} Signo de $f''(x)$ y puntos donde $f''(x) = 0$.
+\end{enumerate}
+
+\begin{ejemplo}{10.240}
+Estudio de $f(x) = \frac{x^2}{x-2}$:
+\begin{itemize}
+  \item $\operatorname{Dom}(f) = \mathbb{R} \setminus \{2\}$. Corte con ejes: $(0, 0)$.
+  \item Asíntotas: A.\,V. en $x = 2$ ($\lim_{x \to 2^-} = -\infty, \lim_{x \to 2^+} = +\infty$). A.\,O. en $y = x + 2$ (pues $x^2 = (x-2)(x+2) + 4$).
+  \item Derivada primera: $f'(x) = \frac{x(x-4)}{(x-2)^2} = 0 \implies x = 0, \ x = 4$.
+  Máximo relativo en $(0, 0)$; Mínimo relativo en $(4, 8)$.
+\end{itemize}
+\end{ejemplo}
+
+\section{Ejercicios propuestos}
+\begin{enumerate}[label=\textbf{\arabic*.}, leftmargin=*]
+  \item Halla la ecuación de la curva que pasa por $P(0, 3)$ y $Q(-1, 4)$, sabiendo que $y'' = 6x - 2$. \solucion{$y = x^3 - x^2 - 3x + 3$}
+
+  \item Halla una función polinómica de tercer grado que corte al eje de abscisas en $x = 4$, tenga un máximo en $(1, 0)$ y pase por $(0, -8)$. \solucion{$y = 2x^3 - 12x^2 + 18x - 8$}
+
+  \item Halla la función polinómica de grado 3 que pasa por $(-2, 0)$ y $(1, 0)$ y tiene un máximo en $(-1, 4)$. \solucion{$y = x^3 - 3x + 2$}
+
+  \item Halla $a, b$ y $c$ sabiendo que $f(x) = x^3 + ax^2 + bx + c$ tiene en $x = 1$ derivada nula sin ser extremo relativo y pasa por $(1, 1)$. \solucion{$y = x^3 - 3x^2 + 3x$}
+
+  \item Encuentra una función de grado 3 con punto de inflexión en $(0, 1)$, mínimo en $x = 1$ y cuya tangente en $x = 2$ tiene pendiente 1. \solucion{$y = \frac{x^3}{9} - \frac{x}{3} + 1$}
+
+  \item Determina los intervalos de crecimiento y decrecimiento de:
+  \begin{enumerate}[label=\alph*)]
+    \item $f(x) = \frac{1}{x^2}$ \solucion{Creciente en $(-\infty, 0)$; decreciente en $(0, \infty)$}
+    \item $f(x) = \frac{1}{x}$ \solucion{Decreciente en $\mathbb{R} \setminus \{0\}$}
+  \end{enumerate}
+
+  \item Determina crecimiento, decrecimiento, extremos relativos y esbozo de:
+  \begin{enumerate}[label=\alph*)]
+    \item $f(x) = x^3 - 3x^2 + 4$ \solucion{Máx $(0, 4)$; Mín $(2, 0)$}
+    \item $f(x) = x^3 - 9x$ \solucion{Máx $(-\sqrt{3}, 6\sqrt{3})$; Mín $(\sqrt{3}, -6\sqrt{3})$}
+  \end{enumerate}
+
+  \item Determina la monotonía y extremos de $f(x) = x^3 - 6x^2 + 9x + 6$. ¿En qué punto corta al eje de ordenadas? \solucion{Máx $(1, 10)$; Mín $(3, 6)$; corte $OY$ $(0, 6)$}
+
+  \item Estudia monotonía y extremos de:
+  \begin{enumerate}[label=\alph*)]
+    \item $y = (x - 1)(x^2 - 4x)$
+    \item $y = 2x^3 - 3x^2 - 8x - 3$
+    \item $y = x^4 - 5x^2 + 4$
+  \end{enumerate}
+
+  \item Estudia curvatura y puntos de inflexión de:
+  \begin{multicols}{2}
+  \begin{enumerate}[label=\alph*)]
+    \item $y = x^3 - \frac{3x^2}{2}$ \solucion{P.\,I. en $(1/2, -1/4)$}
+    \item $y = \frac{6}{x^2 + 3}$ \solucion{P.\,I. en $(\pm 1, 3/2)$}
+    \item $y = \frac{x}{x^2 - 4}$ \solucion{P.\,I. en $(0, 0)$}
+    \item $y = (2 - x)e^x$ \solucion{P.\,I. en $(0, 2)$}
+    \item $y = \frac{x}{\ln x}$ \solucion{P.\,I. en $(e^2, e^2/2)$}
+  \end{enumerate}
+  \end{multicols}
+
+  \item Para cada función, halla dominio, cortes, asíntotas, monotonía y extremos:
+  \begin{multicols}{2}
+  \begin{enumerate}[label=\alph*)]
+    \item $y = \frac{x - 3}{x^2 - 4x}$
+    \item $y = \frac{x^2 - 1}{x}$
+    \item $y = \frac{x + 1}{4 - x^2}$
+    \item $y = \frac{x^3}{1 - x^2}$
+    \item $y = \frac{x^2(1 - x)}{x^2 - 1}$
+    \item $y = \sqrt{4 + x^2}$
+    \item $y = e^{-x^2}$
+    \item $y = 2e^x - 3$
+    \item $y = x\ln x$
+  \end{enumerate}
+  \end{multicols}
+
+  \item Determina dos números cuya suma sea 24 y tales que el producto de uno de ellos por el cubo del otro sea máximo. \solucion{$6 \text{ y } 18$}
+
+  \item Tenemos dos números positivos. La suma de uno más el cuadrado del otro es 48. Halla ambos números para que su producto sea máximo. \solucion{$4 \text{ y } 32$}
+
+  \item Calcula el área máxima que puede tener un triángulo rectángulo tal que la suma de las longitudes de sus dos catetos vale $4\text{ cm}$. \solucion{$2\text{ cm}^2$}
+
+  \item De entre todos los rectángulos de perímetro 8, calcula el que tiene área máxima. \solucion{Un cuadrado de lado $2$}
+
+  \item Se quiere vallar un campo rectangular junto a un camino. La valla del camino cuesta $80$ \euro/m y la de los otros tres lados $10$ \euro/m. Halla el área del mayor campo que puede cercarse con $28800$ \euro. \solucion{$115200\text{ m}^2$}
+
+  \item Entre todos los rectángulos inscritos en una circunferencia de radio $10\text{ cm}$, calcula las dimensiones del de área máxima. \solucion{Un cuadrado de lado $10\sqrt{2}\text{ cm}$}
+
+  \item Se quieren hacer dos chapas cuadradas de dos materiales distintos cuyos costes son 2 y 3 \euro/$\text{cm}^2$. Si la suma de sus perímetros debe ser $1\text{ metro}$, halla las dimensiones para coste mínimo. \solucion{Cuadrados de lado $10\text{ cm}$ y $15\text{ cm}$}
+
+  \item Se quiere construir un depósito abierto de base cuadrada y paredes verticales con capacidad de $13,5\text{ m}^3$. Calcula las dimensiones para que el gasto en chapa sea mínimo. \solucion{$3\text{ m} \times 3\text{ m} \times 1,5\text{ m}$}
+
+  \item De todos los prismas rectos de base cuadrada tales que el perímetro de una cara lateral es $30\text{ cm}$, halla las dimensiones del de volumen máximo. \solucion{$10\text{ cm} \times 10\text{ cm} \times 5\text{ cm}$}
+
+  \item Se construye un depósito prismático rectangular de base cuadrada de $360\text{ m}^3$. Costes: 40 \euro/$\text{m}^2$ fondo, 30 \euro/$\text{m}^2$ paredes y 60 \euro/$\text{m}^2$ techo. Dimensiones para coste mínimo. \solucion{$6\text{ m} \times 6\text{ m} \times 10\text{ m}$}
+
+  \item Calcula las dimensiones de un rectángulo inscrito en un semicírculo de $10\text{ cm}$ de radio para que su área sea máxima. \solucion{$\sqrt{50}\text{ cm} \times 2\sqrt{50}\text{ cm}$}
+
+  \item Una empresa vinícola tiene 1200 cepas que producen $16\text{ kg}$ de uva cada una. Cada cepa adicional plantada reduce la producción en $0,01\text{ kg}$ por cepa. ¿Cuántas cepas deben añadirse para producción máxima? \solucion{$200\text{ cepas}$}
+
+  \item Con una cartulina cuadrada de $60\text{ cm}$ de lado se construye una caja recortando cuatro cuadrados iguales en las esquinas. ¿El volumen máximo se obtiene cortando cuadrados de $10\text{ cm}$ de lado? \solucion{Sí ($V'(10) = 0, \ V''(10) < 0$)}
+
+  \item Calcula los siguientes límites utilizando la regla de L'Hôpital:
+  \begin{multicols}{2}
+  \begin{enumerate}[label=\alph*)]
+    \item $\lim_{x \to 2} \frac{3x^2-5x-2}{2x^2-6x+4}$ \solucion{$7/2$}
+    \item $\lim_{x \to 0} \frac{e^x-e^{-x}}{\operatorname{sen} x}$ \solucion{$2$}
+    \item $\lim_{x \to \pi/4} (\operatorname{tg} x - 1)\sec 2x$ \solucion{$-1$}
+    \item $\lim_{x \to \infty} \frac{\ln x}{x-1}$ \solucion{$0$}
+    \item $\lim_{x \to 0} \left(\frac{\operatorname{sen} 3x}{x} - \frac{3\operatorname{sen} 2x}{2}\right)$ \solucion{$-3/2$}
+    \item $\lim_{x \to 0} \operatorname{ctg} x \cdot \operatorname{arcsen} x$ \solucion{$1$}
+    \item $\lim_{x \to 0} \frac{\ln(1+x)-\operatorname{sen} x}{x\operatorname{sen} x}$ \solucion{$-1/2$}
+    \item $\lim_{x \to \infty} \frac{e^x}{x^n} \quad (\forall n \in \mathbb{N})$ \solucion{$\infty$}
+    \item $\lim_{x \to \infty} \frac{(\ln x)^n}{x} \quad (\forall n \in \mathbb{N})$ \solucion{$0$}
+  \end{enumerate}
+  \end{multicols}
+\end{enumerate}

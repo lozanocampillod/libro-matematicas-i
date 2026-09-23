@@ -1,0 +1,51 @@
+ Tema 1: NÚMEROS REALES                Logaritmos                                        12
+
+
+
+4 2      Propiedades de los logaritmos
+      loga a = 1
+
+      loga 1 = 0
+
+      loga x + loga y = loga (x · y)
+                                  x
+      loga x − loga y = loga
+                                  y
+
+      loga (xα) = α loga x
+           √     loga x
+      loga n x =
+                   n
+                 logb x
+      loga x =          ( ambio de base)
+                 logb a
+      6 ∃ loga A, A ≤ 0
+
+
+         Ejemplo 1.19
+
+
+          log 10 = 1
+
+          ln 1 = 0
+
+          log 2 + log 50 = log(2 · 50) = log 100 = 2
+
+          log2 8 − log2 4 = log2 48 = log2 2 = 1 (también log2 8 − log2 4 = 3 − 2 = 1)
+
+          log(x5 ) = 5 log x
+                  1
+          log5      = log5 1 − log5 25 = 0 − 2 = −2
+                 25
+            √      ln e   1
+          ln 3 e =      =
+                    3     3
+           log x
+                 = log2 x
+           log 2
+          6 ∃ log(−2), 6 ∃ ln 0
+
+  ¾En uentras otras formas de al ular o simpli ar estos ejer i ios?
+      hapuza
+                                                 ◭
+

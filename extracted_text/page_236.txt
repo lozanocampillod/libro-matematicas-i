@@ -1,0 +1,68 @@
+   Tema 12: GEOMETRÍA MÉTRICA                     Algunos problemas geométri os                                 236
+
+
+
+7 4      Área de un triángulo
+    Si no están alineados, tres puntos distintos son los vérti es de un triángulo. Su área se al ula on
+la ono ida fórmula Área = 12 · b · h, donde b es una de las tres bases que elegimos previamente y h su
+ orrespondiente altura.
+                                                                                         A
+
+   Podríamos, por ejemplo, dados tres puntos A, B y C , de ir
+   que el área del triángulo que forman es
+
+
+
+
+                                                                                     d(A, rBC
+                            1
+                   Área =     · d(B, C) · d(A, rBC )
+                            2
+
+
+
+
+                                                                                              )
+   donde rBC es la re ta que pasa por B y C                                                             C
+                                                                                          )
+                                                                                  d(B , C
+                                                           rBC      B
+
+
+         Ejemplo 12.290
+
+        Cal ula el área del triángulo uyos vérti es son A(−2, 3), B(1, −1) y C(2, 4)
+              −−→
+    Solu ión: BC = (2 − 1, 4 − (−1)) = (1, 5)
+
+                                −−→  √
+              Base: d(B, C) = |BC| = 26                                                                           C
+                    (
+                       Pr = B(1, −1)          x−1   y+1
+              rBC :         −−→      =⇒ rBC :     =                         A                     √19
+                      ~vr = BC(1, 5)           1     5                                             26
+
+              rBC : 5x − 5 = y + 1 =⇒ rBC : 5x − y − 6 = 0
+
+
+
+
+                                                                                                             26
+                                     |(5)(−2) + (−1)(3) − 6|
+              Altura: d(A, rBC ) =
+
+
+                                                                                                            √
+                                          p                  =
+                                           (5)2 + (−1)2
+                | − 19|   19
+              = √       =√
+                   26      26
+                      1 √ ✟ 19     19
+              Área = · ✟26  · √✟ =
+                      2       ✟26  2                                                                        B
+
+          hapuza
+                                                       ◭
+                                                                                                  rBC
+

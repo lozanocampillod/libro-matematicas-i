@@ -1,0 +1,57 @@
+    Tema 2: ÁLGEBRA          Polinomios y fra   iones algebrai as                                16
+
+
+
+
+D   ando por sentado los ono imientos previos sobre opera iones on polinomios y fra iones
+      algebrai as, resolu ión de e ua iones, ine ua iones y sistemas de ambos (lineales y no linea-
+les), en este tema tenemos omo objetivo pra ti ar este tipo de ejer i ios, on mayor arga de
+di ultad en algunos asos, para adquirir la uidez y seguridad ne esarias en el ál ulo algebrai o
+del ba hillerato.
+
+1      Polinomios y fracciones algebraicas
+1 1      Factorización de polinomios
+    Dado un polinomio P (x), el pro edimiento ompleto suele ser el siguiente, y pro ura ha erlo
+en el orden dado:
+
+  i) Sa ar fa tor omún
+
+         Ejemplo 2.20
+
+
+
+         3x4 − 6x2 = 3x2 (x2 − 2)
+           hapuza
+                                                  ◭
+
+ ii) Utilizar el produ to notable a2 − b2 = (a + b)(a − b)
+
+         Ejemplo 2.21
+
+
+              4x2 − 9 = (2x − 3)(2x + 3)
+
+              x3 − x = x(x2 − 1) = x(x + 1)(x − 1)
+           hapuza
+                                                  ◭
+
+iii) Si P (x) = ax2 + bx + c, al ular sus raí es (p, q ) on la fórmula uadráti a y utilizarlas
+     según la expresión P (x) = a(x − p)(x − q)
+
+         Ejemplo 2.22
+
+
+
+         6x2 + 7x − 3 = 6(x − 31 )(x − −3           1        3
+                                        2 ) = 3(x − 3 )2(x + 2 ) = (3x − 1)(2x + 3)
+
+
+         Raí es de 6x2 + 7x − 3:
+                                                    √                 ( 1
+                                           −7 ±       121   −7 ± 11     3
+         ∆ = 72 − 4 · 6 · (−3) = 121 → x =                =         =
+                                                   12         12       −3
+                                                                            2
+           hapuza
+                                                  ◭
+

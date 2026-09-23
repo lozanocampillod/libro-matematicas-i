@@ -1,0 +1,72 @@
+   Tema 7: LÍMITES DE FUNCIONES                 Cál ulo del límite de algunas fun iones               124
+
+
+
+    En el siguiente ejemplo no podemos ambiar los polinomios por sus términos prin ipales, ya que se
+anulan, y no sería ese, por tanto, el término prin ipal de la expresión ompleta. Utilizamos, de nuevo, el
+ onjugado:
+
+         Ejemplo 7.161
+
+                p         p                          p       p       √x3 + x + √x3 − 3x
+           lı́m    3          3
+                  x + x − x − 3x = [∞ − ∞] = lı́m         3       3
+                                                         x + x − x − 3x · √        √        =
+          x→∞                                    x→∞                       x3 + x + x3 − 3x
+                                                    
+                          4x             ∞ grado 1
+          = lı́m √          √        =    ,            =0
+              x→∞  x3 + x + x3 − 3x      ∞ grado 1,5
+
+                  p        p        
+           lı́m     x3 + x − x3 − 3x2 = [∞ − ∞] =
+          x→∞
+
+                 p         p          √x3 + x + √x3 − 3x2
+          = lı́m     3         3    2
+                   x + x − x − 3x · √             √         =
+           x→∞                            x3 + x + x3 − 3x2
+                                                    
+                       3x2 + x           ∞ grado 2
+          = lı́m √         √        =     ,            =∞
+           x→∞    x3 + x + x3 − 3x2      ∞ grado 1,5
+
+                p        p                      p        p      √x2 − 2x + √x2 + 1
+           lı́m    2        2
+                  x − 2x − x + 1 = [∞ − ∞] = lı́m    2        2
+                                                    x − 2x − x + 1 · √         √       =
+          x→∞                               x→∞                       x2 − 2x + x2 + 1
+                                                
+                     −2x − 1         −∞ grado 1              −2x
+          = lı́m √        √      =     ,           = lı́m √    √ =
+           x→∞     2         2
+                  x − 2x + x + 1     ∞   grado 1    x→∞      2
+                                                            x + x2
+
+                 −2x          −2x
+          = lı́m       = lı́m     = −1
+             x→∞ x + x  x→∞ 2x
+
+
+                  p          p       
+           lı́m     3x2 − 2x − 3x2 + 1 = [∞ − ∞] =
+          x→∞
+
+                 p         p       √3x2 − 2x + √3x2 + 1
+          = lı́m     2         2
+                   3x − 2x − 3x + 1 · √          √        =
+           x→∞                         3x2 − 2x + 3x2 + 1
+                                                  
+                      −2x − 1          −∞ grado 1               −2x
+          = lı́m √         √       =     ,           = lı́m √     √    =
+           x→∞      2         2
+                  3x − 2x + 3x + 1     ∞   grado 1    x→∞     3x + 3x2
+                                                                2
+
+
+                   −2x          −2x  1
+          = lı́m √    √ = lı́m √ = − √
+           x→∞    3x + 3x x→∞  2 3x   3
+          hapuza
+                                                    ◭
+

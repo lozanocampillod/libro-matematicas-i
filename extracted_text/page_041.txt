@@ -1,0 +1,64 @@
+    Tema 3: RAZONES TRIGONOMÉTRICAS                           Razones trigonométri as                           41
+
+
+
+        Ejemplo 3.55
+
+        Redu ir a la primera vuelta −30◦ :
+                                                     330◦         b
+
+
+                                                                                     −30 ◦
+
+
+
+
+    En general, ualquier ángulo de la primera vuelta negativa se redu e a la primera vuelta
+    positiva sumándole 360◦ : −30◦ + 360◦ = 330◦
+         hapuza
+                                                          ◭
+
+        Ejemplo 3.56
+
+        Si el ángulo es positivo y se pasa de vueltas, no tenemos más que al ular lo que sobra
+    de las vueltas que da: ha iendo la división entera entre 360◦ . Para pasar a la primera vuelta
+    positiva 765◦ ,
+
+                     765    360
+                     045    2
+
+    Por tanto, 765◦ ≡ 45◦
+         hapuza
+                                                          ◭
+
+
+3     Razones trigonométricas
+3 1     Razones trigonométricas de un ángulo agudo
+    Cualquier ángulo agudo (positivo) dene un triángulo re tángulo, sin más que trazando una
+perpendi ular a la semirre ta origen. Del urso pasado ono emos las razones trigonométri as
+de un ángulo en un triángulo re tángulo, razones que permane en onstantes para todos los
+triángulos que podamos onstruir:
+
+3 1 1     Definiciones
+                                                                      Cat. opuesto
+
+
+
+
+                                                     sa
+                                                 enu
+                                              ot
+                                         ip
+                                      H
+
+
+                                     α
+                                    Cat.        ontiguo
+
+
+
+
+                  Cat. opuesto                       Cat. ontiguo                                Cat. opuesto
+        sen α =                ;     cos α =                      ;                     tg α =
+                  Hipotenusa                          Hipotenusa                                 Cat. ontiguo
+

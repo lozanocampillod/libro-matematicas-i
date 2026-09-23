@@ -1,0 +1,72 @@
+  Tema 13: LUGARES GEOMÉTRICOS                       La elipse                                                     248
+
+
+
+
+         Ejemplo 13.298
+
+      Halla la e ua ión redu ida de la elipse horizontal entrada en el origen uya distan ia fo al es 6
+  y el eje mayor mide 8.
+
+  Solu ión:
+           
+           
+            Horizontal
+                                                                                       √                 4
+             C(0, 0)
+        e:              ; b 2 = a2 − c2 = 4 2 − 3 2 = 7                                  7
+           
+            a=4
+           
+             c=3
+                                                                                                         3
+                                     x2   y2
+                                  e:    +    =1
+                                     16   7
+
+
+         hapuza
+                                                       ◭
+
+
+3 1 2     Con eje mayor vertical
+                                                                                             A
+  Si C(0, 0) y la elipse es verti al (el eje mayor es verti al), enton es
+                                                                                P                    F
+         A(0, a), A′ (0, −a)
+                                                                                    a
+         B(b, 0), B ′ (0, −b)                                                                        c
+         F (0, c), F ′ (0, −c)                                                                       C
+                                                                            B                                 B′
+  La onstru ión es análoga a la anterior, pero on los ejes in-                          b
+  ter ambiados; si inter ambiamos, por tanto, las in ógnitas en la
+  e ua ión redu ida, queda:
+                                                                                                 a
+                                   2    2
+                                  x   y
+                             e:      + 2 =1                                                          F′
+                                  b2  a
+                                                                                            A′
+         Ejemplo 13.299
+
+      Halla la e ua ión redu ida de la elipse verti al entrada en el origen uyos ejes midan 6 y 10.
+  Halla las oordenadas de sus fo os.
+
+  Solu ión:
+           
+           
+            Verti al
+                          x2   y2
+             C(0, 0)                                                                         5
+        e:            ; e:    +    =1                                           4
+           
+            a=5           9    25
+           
+             b=3
+                                                                                            3
+        c2 = a2 − b2 = 52 − 32 = 16
+             √
+        c=    16 = 4 =⇒ F (0, 4), F ′ (0, −4)
+         hapuza
+                                                       ◭
+

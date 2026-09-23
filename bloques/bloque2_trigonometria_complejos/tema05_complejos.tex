@@ -1,0 +1,236 @@
+\chapter{Números complejos}
+
+\section{Introducción y definición del número $i$}
+Hasta ahora, nos hemos conformado con decir que la ecuación $x^2 + 1 = 0$ \textit{no tiene solución}. En el siglo XVI se vio la utilidad de considerar soluciones con raíces cuadradas de discriminantes negativos. Más tarde, Descartes bautizó a estas expresiones como \textit{números imaginarios}. Hoy en día, los números complejos ($\mathbb{C}$) son indispensables en física cuántica, electromagnetismo y teoría de circuitos de corriente alterna.
+
+\begin{definicion}[Unidad imaginaria]
+Llamamos $i$ al número tal que:
+$$i^2 = -1 \iff i = \sqrt{-1}$$
+\end{definicion}
+
+\subsection{Potencias de la unidad imaginaria}
+Calculando potencias sucesivas de $i$:
+$$i^0 = 1, \quad i^1 = i, \quad i^2 = -1, \quad i^3 = i^2 \cdot i = -i, \quad i^4 = (i^2)^2 = 1, \quad \dots$$
+Cualquier potencia entera de $i$ se reduce a una de las cuatro $\{1, i, -1, -i\}$ dividiendo el exponente entre 4:
+\begin{ejemplo}{5.75}
+\begin{itemize}
+  \item $i^{47} = i^{4 \cdot 11 + 3} = (i^4)^{11} \cdot i^3 = i^3 = -i$
+  \item $i^{34} = i^{4 \cdot 8 + 2} = i^2 = -1$
+  \item $i^{64} = i^{4 \cdot 16} = 1$
+  \item $i^{-3} = \frac{1}{i^3} = \frac{1}{-i} = \frac{i}{-i^2} = i$
+\end{itemize}
+\end{ejemplo}
+
+\section{Forma binómica}
+\begin{definicion}[Forma binómica]
+Todo número complejo $z \in \mathbb{C}$ en forma binómica se escribe como:
+$$z = a + bi \quad (a, b \in \mathbb{R})$$
+donde $a = \operatorname{Re}(z)$ es la \textbf{parte real} y $b = \operatorname{Im}(z)$ es la \textbf{parte imaginaria}.
+\end{definicion}
+
+Si $b = 0$, $z = a$ es un \textbf{número real puro}. Si $a = 0$ y $b \neq 0$, $z = bi$ es un \textbf{imaginario puro}. El \textbf{conjugado} de $z = a + bi$ es $\bar{z} = a - bi$.
+
+\subsection{Operaciones en forma binómica}
+\begin{itemize}
+  \item \textbf{Suma y Resta:} $(a + bi) \pm (c + di) = (a \pm c) + (b \pm d)i$
+  
+\begin{center}
+\begin{tikzpicture}[scale=1.5, >=Stealth, thick]
+  % Ejes
+  \draw[->, color=gray!80] (-0.5, 0) -- (4, 0) node[right, color=black] {Re};
+  \draw[->, color=gray!80] (0, -0.5) -- (0, 3.5) node[above, color=black] {Im};
+  
+  \coordinate (O) at (0,0);
+  \coordinate (Z1) at (2.5, 1);
+  \coordinate (Z2) at (1, 2);
+  \coordinate (Z3) at (3.5, 3);
+  
+  % Paralelogramo
+  \draw[dashed, color=gray] (Z1) -- (Z3) -- (Z2);
+  
+  % Vectores
+  \draw[->, color=colorPrimario, line width=1pt] (O) -- (Z1) node[midway, below right] {$z_1$};
+  \draw[->, color=colorSecundario, line width=1pt] (O) -- (Z2) node[midway, above left] {$z_2$};
+  \draw[->, color=colorAcento, line width=1pt] (O) -- (Z3) node[midway, above left] {$z_1 + z_2$};
+  
+  \filldraw[black] (Z1) circle (1pt) node[right] {$(a,b)$};
+  \filldraw[black] (Z2) circle (1pt) node[above] {$(c,d)$};
+  \filldraw[black] (Z3) circle (1pt) node[right] {$(a+c, b+d)$};
+\end{tikzpicture}
+\end{center}
+
+  \item \textbf{Multiplicación:} $(a + bi)(c + di) = (ac - bd) + (ad + bc)i$
+  \item \textbf{División:} Se multiplica numerador y denominador por el conjugado del denominador:
+  $$\frac{a + bi}{c + di} = \frac{(a + bi)(c - di)}{(c + di)(c - di)} = \frac{(ac + bd) + (bc - ad)i}{c^2 + d^2}$$
+\end{itemize}
+
+\begin{ejemplo}{5.82}[División en forma binómica]
+$$\frac{2 - i}{3 + i} = \frac{(2 - i)(3 - i)}{(3 + i)(3 - i)} = \frac{6 - 2i - 3i + i^2}{9 - i^2} = \frac{5 - 5i}{10} = \frac{1}{2} - \frac{1}{2}i$$
+\end{ejemplo}
+
+\section{Forma polar y trigonométrica}
+Cada complejo $z = a + bi$ se representa mediante el vector con origen en $(0,0)$ y extremo en el punto $(a,b)$, denominado \textbf{afijo} de $z$.
+
+\begin{center}
+\begin{tikzpicture}[scale=2, >=Stealth, thick]
+  % Ejes
+  \draw[->, color=gray!80] (-0.5, 0) -- (2.5, 0) node[right, color=black] {Re};
+  \draw[->, color=gray!80] (0, -0.5) -- (0, 2) node[above, color=black] {Im};
+  
+  \coordinate (O) at (0,0);
+  \coordinate (Z) at (2, 1.5);
+  
+  % Ángulo
+  \draw[fill=colorAcento!20, draw=colorAcento] (0,0) -- (0.4,0) arc (0:{atan(1.5/2)}:0.4) -- cycle;
+  \node[color=colorAcento!80!black] at ({atan(1.5/2)/2}:0.55) {$\alpha$};
+  
+  % Proyecciones
+  \draw[dashed, color=gray] (Z) -- (2,0) node[below, color=black] {$a$};
+  \draw[dashed, color=gray] (Z) -- (0,1.5) node[left, color=black] {$bi$};
+  
+  % Vector
+  \draw[->, color=colorPrimario, line width=1.2pt] (O) -- (Z) node[midway, above left] {$r$};
+  
+  \filldraw[black] (Z) circle (0.7pt) node[above right] {$z = a + bi = r_\alpha$};
+\end{tikzpicture}
+\end{center}
+
+\begin{definicion}[Forma polar y trigonométrica]
+Un número complejo queda unívocamente determinado por su \textbf{módulo} $r = |z|$ y su \textbf{argumento} $\alpha = \operatorname{Arg}(z)$:
+$$r = |z| = \sqrt{a^2 + b^2}, \qquad \alpha = \operatorname{arctg}\left(\frac{b}{a}\right)$$
+\begin{itemize}
+  \item \textbf{Forma polar:} $z = r_\alpha$
+  \item \textbf{Forma trigonométrica:} $z = r(\cos\alpha + i\operatorname{sen}\alpha)$
+\end{itemize}
+\end{definicion}
+
+\subsection{Operaciones en forma polar}
+\begin{cajadestacada}
+$$\text{Producto: } r_\alpha \cdot s_\beta = (r \cdot s)_{\alpha + \beta}$$
+$$\text{Cociente: } \frac{r_\alpha}{s_\beta} = \left(\frac{r}{s}\right)_{\alpha - \beta}$$
+$$\text{Potencia (Fórmula de Moivre): } (r_\alpha)^n = (r^n)_{n\alpha} \iff [r(\cos\alpha + i\operatorname{sen}\alpha)]^n = r^n(\cos n\alpha + i\operatorname{sen} n\alpha)$$
+$$\text{Raíces } n\text{-ésimas: } \sqrt[n]{r_\alpha} = (\sqrt[n]{r})_{\frac{\alpha + 360^\circ k}{n}}, \quad k = 0, 1, \dots, n-1$$
+\end{cajadestacada}
+Los afijos de las $n$ raíces $n$-ésimas de un número complejo forman los vértices de un polígono regular de $n$ lados centrado en el origen de coordenadas.
+
+\section{Anexo: la identidad de Euler}
+\begin{cajadestacada}
+$$e^{i\pi} + 1 = 0$$
+\end{cajadestacada}
+A menudo considerada la fórmula más bella de las matemáticas, vincula de forma exacta las cinco constantes numéricas fundamentales: $e$, $i$, $\pi$, $1$ y $0$.
+
+\section{Ejercicios propuestos}
+\begin{enumerate}[label=\textbf{\arabic*.}, leftmargin=*]
+  \item Obtén todas las soluciones, reales y complejas, de la ecuación:
+  \begin{enumerate}[label=\alph*)]
+    \item $2 - x(2 + x) = 12$ \solucion{$-1 \pm 3i$}
+    \item $80 = 16x(1 + x) + x^3(x - 4)$ \solucion{$-2;\ 2;\ 2 \pm 4i$}
+    \item $x^2(x^2 + 10) - 3x(x^2 + 2) = 20$ \solucion{$-1;\ 2;\ 1 \pm 3i$}
+  \end{enumerate}
+
+  \item Calcula: $1 + i + i^2 + i^3 + \dots + i^{100}$ \solucion{$1$}
+
+  \item Obtén un polinomio de grado dos cuyas raíces sean:
+  \begin{enumerate}[label=\alph*)]
+    \item $z = 2 - 4i$ y $\bar{z}$ \solucion{$x^2 - 4x + 20$}
+    \item $z = 3 + 2i$ y $\bar{z}$ \solucion{$x^2 - 6x + 13$}
+  \end{enumerate}
+
+  \item Determina una ecuación con coeficientes reales cuyas soluciones en $\mathbb{C}$ sean $-3, 2+i$ y $2-i$. \solucion{$x^3 - x^2 - 7x + 15 = 0$}
+
+  \item Dada la ecuación $2x^2 + 34 = 4x$, calcula sus soluciones y responde:
+  \begin{enumerate}[label=\alph*)]
+    \item ¿Cuál es la suma de sus soluciones? \solucion{$2$}
+    \item ¿Cuál es el producto de sus soluciones? \solucion{$17$}
+  \end{enumerate}
+
+  \item Encuentra los valores de $a \in \mathbb{R}$ para que $\operatorname{Re}\left(\frac{1+ai}{a+i}\right) = 1$. \solucion{$a = 1$}
+
+  \item Determina el número real $a$ tal que el afijo de $z = (2+i)(a-i)$ esté sobre la bisectriz del primer y tercer cuadrante. ¿Cuáles son su módulo y argumento? \solucion{$a = -3, \quad z = 5\sqrt{2}_{225^\circ}$}
+
+  \item Calcula $a$ para que $\frac{a+2i}{5+12i}$ sea un número imaginario puro. \solucion{$a = -24/5$}
+
+  \item Resuelve las siguientes ecuaciones complejas:
+  \begin{enumerate}[label=\alph*)]
+    \item $\frac{z-3}{2z-i} = 1 - i$ \solucion{$z = -\frac{4}{5} - \frac{3}{5}i$}
+    \item $\frac{z}{2i} - \frac{z+1}{2i-4} = 3$ \solucion{$z = 3 + \frac{11}{2}i$}
+  \end{enumerate}
+
+  \item Resuelve el sistema con incógnitas $z, w \in \mathbb{C}$:
+  $$\begin{cases} (2-i)z + 4w = 5 - 2i \\ (1+i)z + iw = 2i \end{cases} \solucion{z = i, \quad w = 1 - i}$$
+
+  \item Comprueba que el número de oro $\Phi = \frac{1+\sqrt{5}}{2}$ y el número complejo $i$ son soluciones de la ecuación $x^3 = \frac{x+1}{x-1}$.
+
+  \item Determina los números reales $b$ y $c$ sabiendo que $1 - i$ es raíz de $P(z) = 2z^3 + bz^2 - 4z + c$. \solucion{$b = 0;\ c = 8$}
+
+  \item Demuestra la identidad debida a Leibniz: $\sqrt{1+\sqrt{3}i} + \sqrt{1-\sqrt{3}i} = \sqrt{6}$.
+
+  \item Calcula expresando en forma binómica:
+  $$\left(\frac{2-2i}{1-\sqrt{3}i}\right)^{12} \solucion{-64}$$
+
+  \item Obtén $z$ tal que $(1-4i)z = -8-19i$ y exprésalo en forma polar. \solucion{$z = 4-3i = 5_{323,13^\circ}$}
+
+  \item Dados $z = -2 + 2\sqrt{3}i$ y $w = -\sqrt{3} - i$:
+  \begin{enumerate}[label=\alph*)]
+    \item Escríbelos en forma polar. \solucion{$z = 4_{120^\circ}, \quad w = 2_{210^\circ}$}
+    \item Calcula $\frac{z^4}{w^3}$ en forma binómica. \solucion{$-16\sqrt{3} - 16i$}
+  \end{enumerate}
+
+  \item Si $z = 2(\cos 30^\circ + i\operatorname{sen} 30^\circ)$ y $w = 3(\cos 60^\circ + i\operatorname{sen} 60^\circ)$:
+  \begin{enumerate}[label=\alph*)]
+    \item Expresa en forma binómica $z^3 + z : w$. \solucion{$\frac{\sqrt{3}}{3} + \frac{23}{3}i$}
+    \item Expresa en forma polar $\bar{z} \cdot \bar{w}$. \solucion{$6_{270^\circ}$}
+  \end{enumerate}
+
+  \item Justifica que $(1+i)^8$ es un número real positivo: $(1+i)^8 = (\sqrt{2}_{45^\circ})^8 = 16_{360^\circ} = 16 > 0$.
+
+  \item Si $z = 12_{30^\circ}$ y $w = 3_{10^\circ}$, calcula:
+  \begin{enumerate}[label=\alph*)]
+    \item $z \cdot w$ \solucion{$36_{40^\circ}$}
+    \item $z : w$ \solucion{$4_{20^\circ}$}
+    \item $z^3$ \solucion{$1728_{90^\circ}$}
+  \end{enumerate}
+
+  \item Expresa en forma polar $z = -12 + 5i$ y represéntalo. \solucion{$13_{157,38^\circ}$}
+
+  \item Expresa en forma binómica $z = 4_{150^\circ}$. \solucion{$-2\sqrt{3} + 2i$}
+
+  \item Si $z = 1+i$ y $w = \sqrt{3}-i$, calcula $\frac{(z \cdot w)^6}{(\bar{z} \cdot w)^4}$. \solucion{$8_{30^\circ}$}
+
+  \item Dados $z_1 = -1+\sqrt{3}i$, $z_2 = \frac{1}{2} + \frac{\sqrt{3}}{2}i$ y $z_3 = -\bar{z}_2$:
+  \begin{enumerate}[label=\alph*)]
+    \item En forma polar: \solucion{$z_1 = 2_{120^\circ}, \quad z_2 = 1_{60^\circ}, \quad z_3 = 1_{120^\circ}$}
+    \item Calcula en forma binómica $z_1^4 \cdot (z_2 \cdot z_3)^3$. \solucion{$8 - 8\sqrt{3}i$}
+  \end{enumerate}
+
+  \item Calcula las tres raíces cúbicas de $-64$: \solucion{$2 - 2\sqrt{3}i, \quad 2 + 2\sqrt{3}i, \quad -4$}
+
+  \item Resuelve en $\mathbb{C}$ la ecuación $z^4 + 625 = 0$. \solucion{$5_{45^\circ}, \quad 5_{135^\circ}, \quad 5_{225^\circ}, \quad 5_{315^\circ}$}
+
+  \item Resuelve $4\sqrt{2}i + z^3 = 4\sqrt{2}$. \solucion{$2_{345^\circ}, \quad 2_{105^\circ}, \quad 2_{225^\circ}$}
+
+  \item Resuelve en forma polar:
+  \begin{enumerate}[label=\alph*)]
+    \item $\sqrt{2}z^3 - 64 = 64i$ \solucion{$4_{15^\circ}, \quad 4_{135^\circ}, \quad 4_{255^\circ}$}
+    \item $(1-\sqrt{3}i)z^4 + 2 = 0$ \solucion{$1_{60^\circ}, \quad 1_{150^\circ}, \quad 1_{240^\circ}, \quad 1_{330^\circ}$}
+    \item $(2-3i)z^3 - 16i = 24$ \solucion{$2_{30^\circ}, \quad 2_{150^\circ}, \quad -2i$}
+  \end{enumerate}
+
+  \item El número $w = 3 - 2i$ es raíz cuarta de $z$:
+  \begin{enumerate}[label=\alph*)]
+    \item Restantes raíces cuartas: \solucion{$2 + 3i, \quad -3 + 2i, \quad -2 - 3i$}
+    \item Expresa $z$ en forma binómica: \solucion{$z = w^4 = -119 - 120i$}
+    \item Los afijos forman un cuadrado centrado en el origen.
+  \end{enumerate}
+
+  \item Para $w = 3\sqrt{2}_{135^\circ}$:
+  \begin{enumerate}[label=\alph*)]
+    \item Forma binómica: \solucion{$-3 + 3i$}
+    \item Calcula $w^4$: \solucion{$-324$}
+    \item Soluciones binómicas de $z^4 = 324_{180^\circ}$: \solucion{$3+3i, \quad 3-3i, \quad -3+3i, \quad -3-3i$}
+  \end{enumerate}
+
+  \item Calcula $z = \frac{i^7 - i^{-7}}{2i}$ y representa los afijos de sus raíces cúbicas. \solucion{$z = -1, \quad \sqrt[3]{-1} = \{1_{180^\circ}, 1_{300^\circ}, 1_{60^\circ}\}$}
+
+  \item Encuentra dos números reales tales que $(a+bi)^2 = i$. \solucion{$a = b = \frac{\sqrt{2}}{2} \quad \text{ó} \quad a = b = -\frac{\sqrt{2}}{2}$}
+\end{enumerate}

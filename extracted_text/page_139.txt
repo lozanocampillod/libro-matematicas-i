@@ -1,0 +1,58 @@
+Tema 8: ASÍNTOTAS. CONTINUIDAD                    Asíntotas                           139
+
+
+
+
+                 Grá a de f (x) = x ln(x + 1) −→
+
+
+    Ejemplo 8.173
+
+                                        x2
+   Cal ula las asíntotas de f (x) =
+                                      1 − x2
+Solu ión:
+      VERTICALES: Dom(f ) = R − {±1}
+                                                                 
+                                
+                                              x2         1       
+                  x2
+                        
+                          1
+                                • lı́m           2
+                                                     = − = −∞    
+                                     x→−1 1 − x
+                                           −             0
+        • lı́m        =       =                 2                   =⇒ x = −1 A. V.
+          x→−1 1 − x2     0     
+                                              x          1       
+                                                                  
+                                 • lı́m +           =      = ∞   
+                                     x→−1 1 − x2         0+
+                                                               
+                                         x2        1         
+                x2
+                        1       •  lı́m          =       = ∞   
+                                        − 1 − x2     0 +
+        • lı́m       =      =      x→1
+                                             2                    =⇒ x = 1 A. V.
+          x→1 1 − x2    0      
+                                • lı́m     x         1         
+                                                                
+                                                  =       = −∞
+                                   x→1+ 1 − x2       0−
+      HORIZONTALES:
+                    x2      1
+            • lı́m       =    = −1 =⇒          y = −1 A. H. (ha ia ambos lados)
+              x→∞ 1 − x2   −1
+      OBLICUAS: No tiene (ya tiene horizontales a ambos lados)
+     hapuza
+                                           ◭
+
+
+
+
+                           x2
+     Grá a de f (x) =          −→
+                         1 − x2
+

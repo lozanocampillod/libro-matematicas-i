@@ -1,0 +1,58 @@
+Tema 10: APLICACIONES DE LAS DERIVADAS                         Problemas de optimiza ión            193
+
+
+
+
+    Ejemplo 10.235
+
+    Se dispone de una barra de hierro de 10 metros para onstruir una portería, de manera que la
+portería tenga la máxima super ie interior posible.
+
+a) ¾Qué longitud deben tener los postes y el larguero?
+b) ¾Qué super ie máxima interior tiene la portería?
+
+Solu ión:
+   1. Ha er una grá a, si es posible, e identi ar las variables que intervienen:
+
+                                                     y
+
+
+
+
+                                                     A                        x
+
+
+
+
+   2. Identi ar el tipo de optimiza ión (máximo o mínimo), la fun ión a la que se reere y la rela-
+       ión (si hay más de una) que hay entre las variables:
+
+
+      MÁX A = x · y                     Es el área A la que hay que ha er máxima.
+                                        los postes y el larguero se ha en a partir de una
+      s.a. 2x + y = 10                  barra de 10 m.
+
+   3. Redenir la fun ión on una sola variable, utilizando la e ua ión de ligadura:
+
+      y = 10 − 2x =⇒ A = x(10 − 2x) = 10x − 2x2
+   4. En ontrar el valor de la variable para la ual se al anza el óptimo (en este aso, el máximo).
+      Como la fun ión es sen illa, vamos a utilizar el riterio de la segunda derivada:
+
+
+            A′ = 10 − 4x = 0 =⇒ x = 2,5             (                        )
+                                                         A′ (2,5) = 0                  A tiene un máximo
+                                               =⇒                                 =⇒
+                                                          ′′
+                                                         A (2,5) = −4 < 0              en x = 2,5
+            A′′ (x) = −4 =⇒ A′′ (2,5) = −4
+
+
+
+   5. Contrastar la(s) solu ión(es) obtenida(s) y responder.
+
+      a) Longitudes: x = 2,5 m =⇒ y = 10 − 2(2,5) = 5 m
+
+     b) Super ie máxima: A(2,5) = 2,5 · 5 = 12,5 m2
+     hapuza
+                                           ◭
+

@@ -1,0 +1,67 @@
+    Tema 7: LÍMITES DE FUNCIONES                          Cál ulo del límite de algunas fun iones        117
+
+
+
+4 2       Indeterminaciones
+    El límite puede ser distinto según la fun ión que dé lugar a esa expresión (las indetermina iones, laro
+está, no apare en en el uadro de opera iones determinadas). Las que nos podemos en ontrar son:
+
+                           ±∞               0
+          ∞−∞                                                0 · (±∞)            1(±∞)         00   ∞0
+                           ±∞               0
+
+          Ejemplo 7.144
+
+        La expresión ∞ − ∞ es indeterminada, pues representa a dos su esiones on distinto límite:
+
+            lı́m (x2 − x) = ∞2 − ∞ = [∞ − ∞] = ∞
+           x→∞
+
+
+               x      10   100       1000        →       ∞
+            x2 − x    90   9900     999000       →       ∞
+
+            lı́m (x2 − x2 ) = ∞2 − ∞2 = [∞ − ∞] = 0
+           x→∞
+
+
+               x      10   100      1000     →    ∞
+            x2 − x2    0    0        0       →       0
+
+           hapuza
+                                                               ◭
+
+    Veremos en el siguiente apartado ómo resolver algunas indetermina iones.
+
+
+5      Cálculo del límite de algunas funciones
+5 1       Límites en menos infinito
+    En ambas tablas, la su esión de imágenes es la misma:
+
+                           −∞       ←       −1000              −100        −10         x
+     lı́m f (x) = L ⇐⇒
+    x→−∞                    L       ←      f (−1000)         f (−100)    f (−10)   f (x)
+
+
+                                x          10            100            1000       →   ∞
+    lı́m f (−x) = L ⇐⇒
+    x→∞                    f (−x)       f (−10)      f (−100)      f (−1000)       →       L
+
+
+
+                                    Por tanto,           lı́m f (x) = lı́m f (−x)
+                                                     x→−∞               x→∞
+
+
+    Esto nos permitirá estudiar sólo las reglas de ál ulo de límites para uando x → ∞
+
+          Ejemplo 7.145
+
+                                                                                           1
+                                                                                       ∞2
+               √            p               √       √       z√}| {
+          lı́m  1 − x = lı́m 1 − (−x) = lı́m 1 + x = 1 + ∞ = ∞ = ∞
+        x→−∞               x→∞                       x→∞
+           hapuza
+                                                               ◭
+

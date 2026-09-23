@@ -1,0 +1,57 @@
+   Tema 8: ASÍNTOTAS. CONTINUIDAD                    Continuidad                                     147
+
+
+
+2 1 2     Inevitable
+   f presenta una dis ontinuidad inevitable en x = a si lı́m f (x) 6∈ R
+                                                           x→a
+
+
+
+de salto nito:    Si lı́m− f (x) = k 6= l = lı́m+ f (x), k, l ∈ R. El salto será |k − l|.
+                       x→a                   x→a
+
+
+
+
+                        l
+                             salto
+
+
+
+
+                        k
+
+
+                                                a
+
+
+
+         Ejemplo 8.185
+                                           
+                                           −1 − x          si x < −1
+        Estudia la ontinuidad de f (x) =                                 en x = −1
+                                           
+                                               log2 (x + 3) si x ≥ −1
+
+   Solu ión:
+                                               
+         • f (−1) = log2 (−1 + 3) = log2 2 = 1 
+                                               
+                                               
+                                                          f presenta una dis ontinuidad inevitable de
+         • lı́m f (x) = −1 − (−1) = 0            =⇒
+           x→−1 −
+                                               
+                                                          salto |0 − 1| = | − 1| = 1 en x = −1
+                                               
+                                               
+         • lı́m f (x) = log2 (−1 + 3) = 1
+           x→−1+
+
+
+
+
+         hapuza
+                                                     ◭
+

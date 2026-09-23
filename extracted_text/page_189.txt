@@ -1,0 +1,48 @@
+Tema 10: APLICACIONES DE LAS DERIVADAS                       Curvatura y puntos de inflexión   189
+
+
+
+
+    Ejemplo 10.231
+
+   Estudia la urvatura y puntos de inexión de y = xex
+
+Solu ión:
+
+   D(y) = R;
+
+   y ′ = 1 · ex + x · ex = ex (1 + x)
+
+   Signo de y ′′ = ex · 1 + ex · (1 + x) = ex (1 + 1 + x) = ex (2 + x) :
+                        
+                         ex = 0 (No)
+    x
+   e (2 + x) = 0 =⇒
+                         2 + x = 0 ⇒ x = −2
+
+
+
+                            −2                y ′′ (−3) = e−3 (2 − 3) = −e−3 = − e13 < 0
+
+                y ′′   −     0    +
+
+                 y     ⌢    PI    ⌣           y ′′ (0) = e0 (2 + 0) = 2 > 0
+
+
+
+    
+    
+     y ón ava en (−∞, −2)
+    
+    
+      y onvexa en (−2, ∞)
+    
+    
+    
+     PI (−2, y(−2)) = (−2, − 2 )
+                             e2
+
+
+     hapuza
+                                                  ◭
+

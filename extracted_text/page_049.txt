@@ -1,0 +1,59 @@
+  Tema 3: RAZONES TRIGONOMÉTRICAS                      Más identidades trigonométri as       49
+
+
+
+        Ejemplo 3.61
+                                                                               √         √
+                                                                           1    3   1 1    3+1
+        sen 75◦ = sen (45◦ + 30◦ ) = sen 45◦ ·cos 30◦ +cos 45◦ ·sen 30◦ = √       +√    = √
+                                                                             2 2     22   2 2
+         hapuza
+                                                   ◭
+
+
+5 1 2      cos (α + β)
+  Por la fórmula de los ángulos que dieren en 90◦ ,
+
+  cos (α + β) = sen (90◦ + α + β) = sen [(90◦ + α) + β] =
+
+  = sen (90◦ + α) · cos β + cos (90◦ + α) · sen β = cos α · cos β + (− sen α) · sen β =
+
+                                   = cos α · cos β − sen α · sen β
+
+
+5 1 3      tg (α + β)
+
+                  sen (α + β)   sen α · cos β + cos α · sen β
+  tg (α + β) =                =                               ;
+                  cos (α + β)   cos α · cos β − sen α · sen β
+  Dividiendo todos los términos por cos α · cos β ,
+               sen α · cos β cos α · sen β
+                             +
+               cos α · cos β   cos α · cos β    tg α + tg β
+  tg (α + β) =                               =
+               cos α · cos β sen α · sen β     1 − tg α · tg β
+                             −
+               cos α · cos β   cos α · cos β
+
+5 2     Razones de la diferencia
+5 2 1      sen (α − β)
+
+  sen (α − β) = sen [α + (−β)] = sen α · cos (−β) + cos α · sen (−β) =
+
+  = sen α · cos β + cos α · (− sen β) = sen α · cos β − cos α · sen β
+
+        Ejemplo 3.62
+                                                                               √         √
+                                                                           1    3   1 1    3−1
+        sen 15◦ = sen (45◦ − 30◦ ) = sen 45◦ ·cos 30◦ −cos 45◦ ·sen 30◦ = √       −√    = √
+                                                                             2 2     22   2 2
+         hapuza
+                                                   ◭
+
+
+5 2 2      cos (α − β)
+
+  cos (α − β) = cos [α + (−β)] = cos α · cos (−β) − sen α · sen (−β) =
+
+  = cos α · cos β − sen α · (− sen β) = cos α · cos β + sen α · sen β
+

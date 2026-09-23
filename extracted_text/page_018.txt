@@ -1,0 +1,75 @@
+   Tema 2: ÁLGEBRA           Polinomios y fra    iones algebrai as                              18
+
+
+
+         Ejemplo 2.24
+
+
+
+            2x2 − 12x + 18 = 2(x2 − 6x + 9) = 2(x − 3)2
+
+            x4 + 4x2 + 4 = (x2 + 2)2
+
+            4x3 − 12x2 + 9x = x(4x2 − 12x + 9) = x(2x − 3)2
+         hapuza
+                                                   ◭
+
+
+1 2      Fracciones algebraicas
+1 2 1       Simplificación
+   Fa toriza y elimina fa tores oin identes en numerador y denominador. Si los fa tores son
+opuestos, los puedes eliminar y poner −1 en su lugar.
+
+         Ejemplo 2.25
+
+
+                                     ✘
+                                     ✿ −1
+             9 − x2            −✘x)
+                             (3✘
+                      (3 + x)✘                   3+x
+                    =         ✘✘           = −
+              2
+            x − 3x        (x✘
+                         x✘  − 3)                 x
+
+            x3 − x2 − 12x   x(x2 − x − 12) ✚             ✘
+                                                      −✘4)
+                                                    (x✘
+                                            x(x + 3)✘        x+3
+                          =               =             ✘✘ =
+                3
+               x − 16x           2
+                              x(x − 16)     ✚       (x✘
+                                            x(x + 4)✘ − 4)   x+4
+                                                                                     
+                                                                         1±7              4
+            Raí es de x2 − x − 12: ∆ = (−1)2 − 4 · 1 · (−12) = 49 =⇒ x =     =
+                                                                             2           −3
+
+         hapuza
+                                                   ◭
+
+
+1 2 2       Operaciones
+    Para resolver produ tos y divisiones, re uerda, opia primero los fa tores en el lugar ade uado
+y simpli a (no te lan es a multipli ar polinomios en primer lugar).
+         Ejemplo 2.26
+                                
+        x2 − 1         x−1 x+3           x2 − 1 (x − 1)(x + 3)    (x2 − 1)x2 · 2
+               :           ·         =         :               =                 =
+          x             x2   2             x        x2 · 2       x(x − 1)(x + 3)
+                 ✘ + 1)x · x · 2
+              −✘1)(x
+            (x✘
+            ✘           ✚          2x(x + 1)
+        =          ✘ ✘           =
+              ✚
+              x✘(x✘
+                  − 1)(x + 3)        x+3
+         hapuza
+                                                   ◭
+
+   O sea, que multipli ar o dividir fra iones algebrai as onsiste en simpli ar. Para
+sumar o restar, pasa a omún denominador:
+

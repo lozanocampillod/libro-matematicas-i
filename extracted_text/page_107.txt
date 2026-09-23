@@ -1,0 +1,65 @@
+   Tema 7: LÍMITES DE FUNCIONES                     Límites en un punto                                                                107
+
+
+
+Observa ión 19. El número al que tienden las imágenes no varía si ambio la su esión de
+ab isas (no hay más que interpretarlo grá amente). Por ejemplo,
+
+    x           1,95          1,995             1,9995             →        2        ←       2,002          2,02        2,2        x
+    1                                                                                                                              1
+    x    0,51282051282 0,50125313283 0,50012503125 →                      0,5        ←    0.499500          0.495       0.45       x
+
+
+Observa ión 20. La su esión no depende de sus primeros términos; sólo interesan los innitos
+últimos, que son los que de iden su tenden ia.
+
+    La no ión de límite se usa, pre isamente, para expresar ómo se omportan las fun iones en
+los alrededores de una determinada ab isa. Para los anteriores ejemplos utilizaremos las siguientes
+nota iones:
+                     1                       1                            1                                 1
+              lı́m     = −∞           lı́m     =∞                 lı́m      = 0,5                    lı́m     = 0,5
+            x→0−     x               x→0+    x                 x→2−       x                         x→2+    x
+
+   que se leen así:
+                                                                                           1
+        El límite, uando x tiende a 0 por la izquierda, de la fun ión                        es −∞.
+                                                                                           x
+        Los demás, análogamente.
+
+Pin ha aquí para abrir Desmos on la anterior grá a. Puedes desplazarte sobre ella para ver
+ha ia dónde van las imágenes, y así obtener el límite. También puedes rees ribir ualquier otra
+fun ión.
+                           
+                            L∈R
+Deni ión 13. Sea L =  ∞ , an ualquier su esión de números menores que a (izquierda) o
+                                −∞
+mayores que a (dere ha) que tienden a a.
+
+                                                          x         a1            a2         a3       ···      →        a−
+   (Límite por la izquierda): lı́m− f (x) = L ⇐⇒
+                               x→a                     f (x)      f (a1 )       f (a2 )    f (a3 )    ···      →        L
+
+
+                                                     a+       ←     ···         a3          a2         a1           x
+   (Límite por la dere ha): lı́m+ f (x) = L ⇐⇒
+                              x→a                     L       ←     ···     f (a3 )       f (a2 )    f (a1 )       f (x)
+
+
+
+Deni ión 14. x→a
+              lı́m f (x) = L ⇐⇒              lı́m f (x) = L = lı́m f (x)
+                                             x→a−                    x→a+
+
+
+
+           Ejemplo 7.130
+
+                                                                                                               1               1
+                                    −∞         ∞                                                               2               2
+                               z }| { z }| {                                                            z }| { z }| {
+                 1                    1          1                    1  1                                     1         1
+          6 ∃ lı́m , porque     lı́m    6= lı́m ;                 lı́m  = , porque                       lı́m    = lı́m .
+             x→0 x             x→0 x−     x→0 x+                  x→2 x  2                              x→0 x−    x→0 x+
+            hapuza
+                                                       ◭
+

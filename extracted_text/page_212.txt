@@ -1,0 +1,69 @@
+   Tema 11: VECTORES                       Produ to es alar                                                                   212
+
+
+
+4 2       Ángulo entre dos vectores
+     Sean dos ve tores no nulos ~a y ~b; el ve tor ~b − ~a se interpreta omo en la grá a siguiente, ya que
+~a + (~b − ~a) = ~b.
+
+                                        ~b −                                                                    |~b −
+                                               ~a                                                                       ~a|
+
+
+
+
+                                                                                          |~a|
+                                                                 −→
+             ~a
+
+
+
+
+                  α                                                                                α
+                                 ~b                                                                      |~b|
+
+
+    Si, teniendo en uenta los módulos (longitudes) de ada ve tor, apli amos sobre el triángulo el teorema
+del oseno,
+                                                                            (1)
+                                                            z              }|               {
+                                               |~b − ~a|2 = |~a|2 + |~b|2 − 2|~a||~b| · cos α
+
+
+
+    También podemos al ular algebrai amente la expresión
+                                                                                                       (2)
+                                                                                           z          }|           {
+                      |~b − ~a|2 = (~b − ~a) · (~b − ~a) = ~b · ~b − 2 ~b · ~a + ~a · ~a = |~b|2 − 2 ~b · ~a + |~a|2
+
+
+
+    Igualando (1) = (2),
+
+                                      |~a✚
+                                      ✚                                                       |~a✚
+                                         |2 + |~b|2 − 2|~a||~b| · cos α = |~b|2 − 2 ~b · ~a + ✚  |2
+                                                                           ✟
+                                                                           −2✟~b · ~a
+                                                                  cos α =
+                                                                          ✟  ✟ a||~b|
+                                                                           −2|~
+
+                                                                                         ~a · ~b
+                                                                          cos α =
+                                                                                        |~a||~b|
+
+Deni ión 30. El ángulo α = (~ac
+                               , ~b) formado por los ve tores ~a y ~b es
+
+                                                                            ~a · ~b
+                                                           α = arc cos
+                                                                           |~a||~b|
+
+    También podemos extraer otra expresión, muy utilizada en físi a, del produ to es alar:
+
+                                                        ~a · ~b = |~a| · |~b| · cos α
+
+Observa ión 39. 0◦ ≤ (~ac
+                        , ~b) ≤ 180◦
+

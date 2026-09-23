@@ -1,0 +1,78 @@
+   Tema 5: NÚMEROS COMPLEJOS                       Opera iones on omplejos en forma polar       78
+
+
+Observa ión 16. Efe tivamente, si omprobamos las solu iones,
+                       
+                       
+                        (230◦ )3 = (23 )3·30◦ = 890◦
+                       
+                       
+                         (2150◦ )3 = (23 )3·150◦ = 8450◦ = 890◦ +360◦ = 890◦
+                       
+                       
+                       
+                        (2270◦ )3 = (23 )3·270◦ = 8810◦ = 890◦ +2·360◦ = 890◦
+
+
+
+
+   Generalizando el pro eso,
+    p
+    n   m(α+k·360◦ ) = rβ =⇒ (rβ )n = m(α+k·360◦ ) =⇒ [r n ] nβ = m(α+k·360◦ ) =⇒
+
+                                                          √                
+                                             r =        n
+                                                               m            
+             rn = m
+   =⇒                                    =⇒                α + k · 360◦ 
+             nβ = α + k · 360◦                 β =
+                                                                n
+   Los distintos ángulos β que podemos obtener vienen dados para k = 0, 1, . . . , n − 1. A partir
+de k = n los ángulos oin iden on alguno de los anteriores.
+
+   Cada omplejo tiene, enton es, exa tamente n raí es nésimas distintas:
+
+                             √                           √
+                             [ n m ] α +0· 360◦      = [ n m ] αn
+                            
+                                     n       n
+                            
+                               √                         √
+                            
+                            
+                            
+                             [ m ] α +1· 360◦
+                                n
+                                                      = [ n m ] α + 360◦
+                            
+                                     n       n                    n    n
+                            
+                                                            √
+                                                           [ n m ] α +2· 360◦
+                                                                   n        n
+                            
+                            
+                            
+                                                     ..
+                            
+                            
+                            
+                                                      .
+                            
+                            
+                            
+                                                            √
+                                                          [ n m ] α +(n−1)· 360◦
+                                                                   n            n
+
+
+   La siguiente, orrespondiente a
+                               √                    √                  √
+                             [ n m ] α +n· 360◦ = [ n m ] αn +360◦ = [ n m ] αn
+                                         ✁
+                                              ✁n
+                                     n
+
+
+ya es repetida.
+

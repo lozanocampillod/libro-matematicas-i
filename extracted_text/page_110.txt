@@ -1,0 +1,60 @@
+Tema 7: LÍMITES DE FUNCIONES                  Límites en un punto                             110
+
+
+
+
+    Ejemplo 7.133
+
+                 x
+   Sea f (x) =
+                 x
+                                                                                                    x
+                      0                                                                           x
+        6 ∃f (0) =        0
+                                                  x                   
+            x       ✚
+                    x
+        lı́m  = lı́m = lı́m 1 = 1                         = 1 si x 6= 0
+        x→0 x   x→0 ✚
+                    x x→0                             x
+     hapuza
+                                                  ◭
+
+    Ejemplo 7.134
+               2
+              x − 4
+                                si x 6= −2
+   Sea f (x) = x + 2
+              
+                0               si x = −2
+                                                
+                        x2 − 4     (−2)2 − 4   0
+      lı́m f (x) = lı́m        =             =     = −4
+     x→−2         x→−2 x + 2        −2 + 2     0
+
+                      x       −2,1   −2,01   −2,001   →      −2   ←   −1,999   −1,99   −1,9
+                     x2 −4
+                     x+2      −4,1   −4,01   −4,001   →      −4   ←   −3,999   −3,99   −3,9
+
+
+     Otra forma:
+                                               ✘ − 2)
+                         x2 − 4    0           +✘2)(x
+                                             (x✘
+                                             ✘
+      lı́m f (x) = lı́m         =     = lı́m      ✘✘
+                                                        = lı́m (x−2) = −2−2 = −4
+     x→−2          x→−2 x + 2      0   x→−2      ✘
+                                                 x+ 2    x→−2
+                                    
+                       x2 − 4
+       si x 6= −2 =⇒          =x−2
+                       x+2
+                                                                           f
+
+
+
+
+     hapuza
+                                                  ◭
+

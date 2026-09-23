@@ -1,0 +1,70 @@
+   Tema 9: DERIVADAS                   Derivabilidad                                                               171
+
+
+
+5 2         Relación entre continuidad y derivabilidad
+     Una fun ión que es ontinua en un punto no tiene por qué ser tambien derivable en ese punto (véase
+el ejemplo anterior).
+
+   Sin embargo, el re ípro o sí que es ierto:
+
+Teorema 3. f derivable en x = a =⇒ f ontinua en x = a
+Solu ión:
+                                          f (x) − f (a)
+   f derivable en x = a =⇒ lı́m                         = f ′ (a) ∈ R =⇒ lı́m [f (x) − f (a)] = 0
+                                    x→a       x−a                        x→a
+
+                                                      
+                                                  6= 0
+   (si no, sería un límite de la forma                   , que no da lugar a un número real). Por tanto,
+                                                    0
+
+                                           lı́m f (x) = f (a) (f ontinua en a)
+                                           x→a
+
+
+
+
+   Como onse uen ia, si f no es ontinua en x = a =⇒ f no es derivable en x = a
+
+Observa ión 31. Si quisiéramos al ular la derivada de una fun ión que no es ontinua en x = a, nos
+en ontraríamos que al al ular la derivada
+                                                              f (x) − f (a)   6=
+                                             f ′ (a) = lı́m                 =
+                                                       x→a        x−a          0
+que no puede ser un número real. (Al no ser ontinua en x = a, el numerador no puede ser 0)
+
+5 3         Derivadas de funciones definidas a trozos
+    La derivada de una fun ión en la ab isa del interior un trozo se puede derivar sin problemas utili-
+zando el ál ulo de derivadas. Es en el punto de ruptura, supuesta la ontinuidad, al a er arnos
+desde ada lado on diferentes deni iones, donde pueden no oin idir las derivadas laterales, e impedir
+la derivabilidad. En ualquier aso, podemos armar (y generalizar a ualquier número de trozos) que, si
+f es ontinua en x = a,
+
+
+
+                                                                              
+              u(x) si x < a                        u′ (x)    si x < a           ′              ′       ′
+                                                                                 f− (a) = lı́m− u (x) = u (a)
+                                                                                             x→a
+    f (x) =                         =⇒ f ′ (x) =                          =⇒
+                                                    ′                         
+                                                                                 f+
+                  v(x)   si x ≥ a                    v (x)     si x > a            ′
+                                                                                     (a) = lı́m u′ (x) = v ′ (a)
+                                                                                             x→a+
+
+
+
+
+   Obsérvese que no podemos es ribir la igualdad en f ′ (x) en primera instan ia, hasta que no ompro-
+bemos si oin iden las derivadas laterales. Debemos insistir en que, previamente, habría que omprobar
+la ontinuidad.
+
+                                                                               
+                                                                               u′ (x)   si x < a
+                            ′        ′
+                           f− (a) = f+ (a) = f ′ (a)       =⇒      f ′ (x) =
+                                                                                ′
+                                                                                v (x)    si x ≥ a
+

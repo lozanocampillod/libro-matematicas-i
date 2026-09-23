@@ -1,0 +1,65 @@
+   Tema 7: LÍMITES DE FUNCIONES                Cál ulo del límite de algunas fun iones       123
+
+
+
+5 4     Límites de funciones con radicales
+    La úni a novedad es la utiliza ión del onjugado (de un binomio on un radi al) uando no sirve
+alguno de los métodos anteriores.
+
+En un punto
+
+        Ejemplo 7.158
+
+                  √          p      
+           lı́m        x−2−    x2 − 4 = 0 − 0 = 0
+           x→2+
+
+                   x−2    1−2   −1
+            lı́m− √     =√     = + = −∞
+           x→1      1−x    1−1  0
+         hapuza
+                                                    ◭
+
+
+        Ejemplo 7.159
+
+               √                 √       √                  √    2
+            2− x−2    0         2− x−2 2+ x−2            22 −   x−2
+       lı́m        =     = lı́m       ·    √     = lı́m          √      =
+       x→6    x−6     0    x→6    x−6   2 + x − 2 x→6 (x − 6) 2 + x − 2
+
+                    4 − (x − 2)                 ✘
+                                                6−✘x✿ −1
+                                                    ✘                  −1
+       = lı́m               √     = lı́m    ✘✘     √       = lı́m    √    =
+           x→6 (x − 6) 2 +   x−2     x→6 ✘(x✘
+                                            − 6) 2 + x − 2     x→6 2 +  x−2
+
+             −1     1
+       =     √   =−
+          2+ 6−2    4
+         hapuza
+                                                    ◭
+
+
+En innito
+
+        Ejemplo 7.160
+
+                                           
+               −3x2 − x + 2     −∞ grado 2
+           lı́m √           =     ,           = −∞
+           x→∞    2x3 + x       ∞ grado 1,5
+
+                                             
+                 −3x2 − x + 2     −∞ grado 2           −3x2         −3x2    3
+            lı́m √            =     ,           = lı́m √     = lı́m √    = −√
+           x→∞      4
+                  2x + 1 + x      ∞   grado 2    x→∞     2x4  x→∞    2x2     2
+                                         
+                   x+2        ∞ grado 1
+            lı́m √        =    ,            =0
+           x→∞    2x3 + x     ∞ grado 1,5
+         hapuza
+                                                    ◭
+

@@ -1,0 +1,31 @@
+                                                         3
+
+                                                  TEMA
+                                             I
+                                             M
+                                          TE
+                                        MA
+    RAZONES TRIGONOMÉTRICAS
+Índi e
+         1   Introdu ión . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .     38
+         2   Ángulos . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   38
+             1       Orienta ión de ángulos . . . . . . . . . . . . . . . . . . . . . . . . . . .      38
+             2       Medida de ángulos . . . . . . . . . . . . . . . . . . . . . . . . . . . . .       39
+             3       Redu ión de ángulos a la primera vuelta positiva . . . . . . . . . . . .          40
+         3   Razones trigonométri as . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .       41
+             1       Razones trigonométri as de un ángulo agudo . . . . . . . . . . . . . .            41
+             2       Razones trigonométri as de ualquier ángulo . . . . . . . . . . . . . . .          43
+         4   Rela ión entre las razones en diferentes uadrantes . . . . . . . . . . . . . . . .        46
+             1       Ángulos omplementarios . . . . . . . . . . . . . . . . . . . . . . . . .          46
+             2       Ángulos que dieren en 90◦ . . . . . . . . . . . . . . . . . . . . . . . .        46
+             3       Ángulos suplementarios . . . . . . . . . . . . . . . . . . . . . . . . . .        46
+             4       Ángulos que dieren en 180◦ . . . . . . . . . . . . . . . . . . . . . . . .       47
+             5       Ángulos opuestos (o que suman 360◦ ) . . . . . . . . . . . . . . . . . .          47
+         5   Más identidades trigonométri as . . . . . . . . . . . . . . . . . . . . . . . . . .       48
+             1       Razones de la suma . . . . . . . . . . . . . . . . . . . . . . . . . . . . .      48
+             2       Razones de la diferen ia . . . . . . . . . . . . . . . . . . . . . . . . . .      49
+             3       Razones del ángulo doble y mitad . . . . . . . . . . . . . . . . . . . . .        50
+         6   Manejando expresiones trigonométri as . . . . . . . . . . . . . . . . . . . . . .         51
+         7   E ua iones trigonométri as . . . . . . . . . . . . . . . . . . . . . . . . . . . . .      52
+         8   Ejer i ios propuestos . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .     54
+

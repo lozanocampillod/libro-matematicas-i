@@ -1,0 +1,49 @@
+   Tema 11: VECTORES             Produ to es alar                                                              211
+
+
+
+Observa ión 38.
+     Todos los ve tores unitarios son de la forma ~uα (cos α, sen α) ( ompletan todas las dire iones y
+                        √                  √
+     sentidos y |~uα | = cos2 α + sen2 α = 1 = 1)
+     Un ve tor unitario, on la misma dire ión y sentido que ~x(x1 , x2 ) es
+                                                                                    
+                                                   1                     x1 x2
+                                           ~ux =      (x1 , x2 ) =           ,
+                                                 |~x|                    |~x| |~x|
+
+
+                                                                                                           )
+                                                                                                       , x2
+                                                                                                ~x (x 1
+
+
+                                    ~u α                                                 ~u x
+                                           α
+
+
+
+
+        Ejemplo 11.255
+
+       Sea ~x(−3, 2). Cal ula:
+   a) Un ve tor unitario on su misma dire ión y sentido
+   b) Un ve tor de módulo 3 on su misma dire ión y sentido
+    ) Un ve tor de longitud 2 on su misma dire ión y sentido ontrario.
+
+   Solu ión:
+                                                                    
+                 p            √                        −3  2
+   a) Como |~x| = (−3)2 + 22 = 13, ~ux =               √ ,√
+                                                        13 13
+                        
+               −9     6
+   b) 3~ux =  √    , √
+                13    13
+                          
+                 6     −4
+    ) −2~ux = √ , √
+                  13    13
+         hapuza
+                                                         ◭
+

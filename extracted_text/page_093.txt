@@ -1,0 +1,70 @@
+ Tema 6: FUNCIONES ELEMENTALES                          Algunas transforma iones elementales       93
+
+
+
+      Ejemplo 6.110                                                                     x2 + 2
+
+
+                                                                                        x2
+
+       x        x2       x        x2 + 2       x   x2 − 1                               x2 − 1
+      −2        4       −2        6           −2   3
+      −1        1       −1        4           −1   0
+                                                              −→
+       0        0        0        2            0   −1
+       1        1        1        4            1   0
+       2        4        2        6            2   3
+
+
+
+
+       hapuza
+                                                        ◭
+
+      Ejemplo 6.111
+            √                     √                √                                     √       √
+      x         x        x            x+3      x       x−1                                x+3     x √
+                                                                                                     x−1
+      0     0           −3        0            1   0
+      1     1           −2        1            2   1          −→
+      4     2            1        2            5   2
+      9     3            6        3           10   3
+       hapuza
+                                                        ◭
+
+
+4 2   Simetría respecto al eje de abcisas
+ La fun ión y = −f (x) es la simétri a de y = f (x) respe to al eje X .
+      Ejemplo 6.112
+
+
+       x cos x               x − cos x
+          0 1                 0 −1
+                √                         √
+                 2
+       π
+        4       2
+                              π
+                              4       − 22
+       π                      π                                                                  cos x
+        2       0             2       0
+                    √                 √
+      3π
+       4        − 22         3π
+                              4       2
+                                       2
+                                              −→
+       π 0                   π 0
+                    √                 √                                                          − cos x
+      5π
+       4        − 22         5π
+                              4       2
+                                       2
+
+      3π                     3π
+       2        −1            2       1
+        .. ..                 .. ..
+         . .                   . .
+       hapuza
+                                                        ◭
+

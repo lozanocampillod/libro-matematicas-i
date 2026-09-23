@@ -1,0 +1,78 @@
+   Tema 11: VECTORES                    Combina ión lineal                                                                    207
+
+
+
+   Un riterio numéri o puede ser:
+
+    ~a(a1 , a2 ) k ~b(b1 , b2 ) ⇐⇒ (a1 , a2 ) = t(b1 , b2 ) ⇐⇒ (a1 , a2 ) = (t · b1 , t · b2 ) ⇐⇒
+
+         
+          a1 = tb1 =⇒ t = ab 1               a1   a2
+                                   1
+   ⇐⇒                                    ⇐⇒      =    ⇐⇒ a1 · b2 − a2 · b1 = 0
+          a2 = tb2 =⇒ t = a2                 b1   b2
+                                  b2
+
+
+Observa ión 35. La expresión que de ide el paralelismo de los ve tores se llama determinante de
+orden dos, y se suele ordenar así:
+                                               a1    a2
+                                                        = a1 · b 2 − a2 · b 1
+                                               b1    b2
+Los ve tores formarán base, enton es, si el determinante que forman es distinto de ero, riterio que se
+mantendrá para ualquier dimensión. La generaliza ión de este on epto es una herramienta fundamental
+para estudiar la dependen ia lineal de ve tores en dimensiones mayores que 2, que se estudiará en el
+siguiente urso.
+
+          Ejemplo 11.247
+
+
+
+
+                                                                                                             , 6)
+                                       2 −4
+    (2, −4) k (−3, 6), porque               = 2 · 6 − (−4) · (−3) = 12 − 12 = 0
+
+
+
+
+                                                                                                                    3
+                                                                                                                 (−
+                                       −3 6
+                                3 0                                                                     (−4,
+    (3, 0) k (2, 0), porque         =3·0−0·2 =0−0 = 0                                                        1   )      (2, 0)
+                                2 0
+                                       2 −4                                                                                  (3, 0)
+    (2, −4) ∦ (−4, 1), porque               = 2 − 16 = −14 6= 0
+                                       −4 1
+
+                                                                                                                     (2,
+                                                                                                                         −
+          hapuza
+                                                                                                                        4)
+                                                              ◭
+
+
+          Ejemplo 11.248
+
+        Averigua si los siguientes puntos están alineados:
+
+       a) A(2, 3), B(−2, 13) y C(12, −22)                           b) P (3, 1), Q(11, −12) y R(−7, 15)
+
+    Solu ión:
+    Estarán alineados si los ve tores que unen uno de los                                                C
+    puntos on los otros dos son paralelos:
+                                                                                A                                               C
+                                                                                                    B
+
+        ~ = (−4, 10), AC
+                       ~ = (10, −25) =⇒               −4    10                      ~ k AC
+                                                                                         ~ (SÍ)
+    a) AB                                                       = 100 − 100 = 0 =⇒ AB
+                                                      10    −25
+                                                       8  −13
+    b) P~Q = (8, −13), P~R = (−10, 14) =⇒                     = 112 − 130 6= 0 =⇒ P~Q ∦ P~R (NO)
+                                                      −10 14
+          hapuza
+                                                              ◭
+

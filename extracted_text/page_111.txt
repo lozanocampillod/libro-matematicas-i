@@ -1,0 +1,58 @@
+Tema 7: LÍMITES DE FUNCIONES                  Límites en un punto                                           111
+
+
+
+
+       Ejemplo 7.135
+                  (
+                   sen x + 1    si x ≤ π2
+      Sea f (x) =                         . Cal ula:
+                   log(x − π2 ) si x > π2
+
+     a) f ( π2 )              b) lı́m f (x)                ) lı́mπ f (x)                d)     lı́m f (x)
+                                 x→0                            x→ 2                         x→ π2 +1
+
+Solu ión:
+
+a) f ( π2 ) = sen π2 + 1 = 1 + 1 = 2
+b) lı́m f (x) = sen 0 + 1 = 0 + 1 = 1
+     x→0
+
+ ) lı́mπ f (x) =6 ∃
+     x→ 2
+
+
+       lı́m f (x) = sen π2 + 1 = 1 + 1 = 2;            lı́m f (x) = log( π2 − π2 ) = [log 0] = −∞
+     x→ π2 −                                          x→ π2 +
+
+
+                                                   π+
+            π                            x         2       ←      1,570797        1,5708          1,58
+            2 ≈ 1,57079632679 −→
+                                    log(x − π2 )   −∞      ←      −6,17185       −5,434955    −2,036039
+
+
+d)      lı́m f (x) = log( π2 + 1 − π2 ) = log 1 = 0
+     x→ π2 +1
+
+
+
+
+                          f
+
+
+                                                                                    f
+
+                                                                          π +1
+                                                                          2
+
+
+
+
+                                                                 x = π2
+
+
+
+        hapuza
+                                                   ◭
+

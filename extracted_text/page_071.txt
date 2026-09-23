@@ -1,0 +1,83 @@
+   Tema 5: NÚMEROS COMPLEJOS                                Forma binómi a                               71
+
+
+
+3 2     Interpretación gráfica
+    Cada omplejo z = a + bi se puede representar mediante un ve tor on origen en O(0, 0) y
+extremo en (a, b) (ajo de z ).
+
+
+
+                                                                                       b   (a, b)
+                                 b
+                                                                   i
+                                                          a   +b
+                                                       z=
+
+
+                              O                                                        a
+
+
+
+        Ejemplo 5.85
+                            z3
+                              =
+                              −
+                                      5
+
+
+
+
+                                                                         z2 = 3i
+                                          +
+
+
+
+
+                                                                                                    2i
+                                              5i
+
+
+
+
+                                                                                               +
+                                                                                            =4
+                                                                                       z1
+
+
+                                          z4 = −4                                  z8 = 2,5
+                                                              z6 = −4i
+
+
+
+
+                                                       4i
+                                                                              z7 = 1
+
+
+
+
+                                              −   5−
+                                          =
+                                                                              − 5i
+
+
+
+
+                                     z5
+
+
+
+
+         hapuza
+                                                                  ◭
+
+    Podemos de ir, enton es, que los números reales son aquellos omplejos uya representa ión
+ve torial es horizontal, o uyo ajo tiene la segunda oordenada nula ( ae en el eje X). Es
+ urioso observar que, pensando desde el punto de vista omplejo, todas las e ua iones de segundo
+grado tienen solu ión; si no en ontrábamos las solu iones de mu has de ellas era porque nos
+empeñábamos en seguir mirando en el lugar equivo ado (en la re ta, en vez de ampliar nuestra
+mirada al plano). Es más, se puede demostrar que ualquier e ua ión polinómi a de grado mayor
+o igual que 1, in luso on oe ientes omplejos, tiene al menos una solu ión ompleja (Teorema
+fundamental del Álgebra).
+

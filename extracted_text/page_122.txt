@@ -1,0 +1,60 @@
+   Tema 7: LÍMITES DE FUNCIONES              Cál ulo del límite de algunas fun iones             122
+
+
+
+En innito
+                                                              (
+                                     
+                                                    p           −∞ si pq < 0
+                                     
+                                      n > m =⇒ lı́m · x n−m
+                                                             =
+                                     
+                                              x→∞ q              ∞ si pq > 0
+                                   
+                                     
+         P (x)     ±∞          pxn   
+    lı́m       =        = lı́m     =                 p   p
+   x→∞ Q(x)        ±∞    x→∞ qxm      n = m =⇒ lı́m   =
+                                     
+                                              x→∞   q   q
+                                     
+                                     
+                                     
+                                                      p       p
+                                     
+                                      n < m =⇒ lı́m       =     =0
+                                               x→∞ qx  m−n    ±∞
+         Ejemplo 7.156
+
+
+                2 − 3x3
+           lı́m           = −∞ ( −3
+                                  2 < 0)
+          x→∞ 2x2 − x + 1
+
+                5x2 − 3x    5    5
+           lı́m          =    =−
+          x→∞ 1 − 3x2      −3    3
+                1−x
+           lı́m       =0
+          x→∞ x2
+
+         hapuza
+                                                 ◭
+
+    Al igual que o urre on los polinomios, mu hos límites en innito on radi ales se pueden resolver
+teniendo en uenta su grado fra ionario:
+
+         Ejemplo 7.157
+
+
+                −2x + 1         −2x         −2x   −2
+           lı́m √        = lı́m √    = lı́m     =    = −1
+          x→∞    1 + 4x2  x→∞    4x2  x→∞ 2x      2
+                 2x − 1          2x          2x1
+           lı́m √        = lı́m √    = lı́m √ 3 = 0
+          x→∞    1 + 3x3  x→∞    3x3  x→∞    3 x2
+         hapuza
+                                                 ◭
+

@@ -1,0 +1,80 @@
+Tema 9: DERIVADAS              Cál ulo de derivadas                                                           169
+
+
+
+
+    Ejemplo 9.214
+
+   Deriva la fun ión y = xln x
+
+Solu ión:
+                                    d(ln y)      d((ln x)2 )
+         ln y = ln xln x                      =
+                                       dx            dx
+                                    1 ′                                       2xln x ln x
+         ln y = ln x · ln x            · y = 2 · ln x · x1             y′ =
+                                    y                                             x
+                                    y′     2 ln x
+         ln y = (ln x)2                 =
+                                    y         x
+     hapuza
+                                                   ◭
+
+
+    Ejemplo 9.215
+
+   Deriva la fun ión y = senx x
+
+Solu ión:
+                                 1 ′
+     ln y = ln senx x               · y = 1 · ln sen x + x · sen1 x cos x
+                                 y
+                                 y′
+     ln y = x · ln sen x             = [ln sen x + x ctg x]                 y ′ = senx x · [ln sen x + x ctg x]
+                                 y
+     d(ln y)   d(x · ln sen x)
+             =                   y ′ = y · [ln sen x + x ctg x]
+       dx            dx
+     hapuza
+                                                   ◭
+
+
+    Ejemplo 9.216
+                                                           √
+   ¾En qué ab isas la tangente a la fun ión f (x) =         2x2 + 2 es paralela a la bise triz del primer
+ uadrante?
+
+Solu ión: Las pendientes de re tas paralelas son iguales; en este aso, la de la tangente
+         f ′ (x) = pendiente de la bise triz = 1 (la bise triz del primer uadrante es y = x).
+                                                          2       √         2
+                           2
+                                         (2x)                  =    2x2 + 2
+             1             2x               2
+                                                               = 2x2 + 2
+ ′
+f (x) = √            ✕ = √
+                     ✁
+                  · ✁4x           = 1 =⇒ 4x2                                   =⇒
+        ✁ 2x2 + 2
+        2                 2x2 + 2        2x                    =2
+                                         x2                    =1
+    (
+        x=1
+=⇒
+       x = −1 (No)
+      hapuza
+                                        ◭
+
+
+    Ejemplo 9.217
+
+   ¾En qué ab isa está el vérti e de la parábola f (x) = ax2 + bx + c?
+
+Solu ión: El vérti e de una parábola es un punto de tangente horizontal; por tanto, su pendiente
+(derivada) debe ser 0:
+                                           −b
+   f ′ (x) = 2ax + b =⇒ 2ax + b = 0 =⇒ x =
+                                           2a
+     hapuza
+                                            ◭
+

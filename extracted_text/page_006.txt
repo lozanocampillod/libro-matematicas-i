@@ -1,0 +1,65 @@
+     Tema 1: NÚMEROS REALES            Valor absoluto                                                           6
+
+
+                     Intervalo                Desigualdad                   Grá a
+
+      (0, ∞) − {1} = (0, 1) ∪ (1, ∞)      {x/ x > 0, x 6= 1}
+                                                                            0           1
+
+     O los números uyo uadrado es mayor o igual que 3 : sabiendo que
+                                                      √
+                                       x2 = 3 ⇐⇒ x = ± 3
+
+,
+
+                  √      √              √      √
+      {x/    x ≤ − 3, x ≥ 3}      (−∞, − 3] ∪ [ 3, ∞)
+                                                                       √                √
+                                                                      − 3       0               3
+
+
+ 2     Valor absoluto
+Deni ión 1.                              
+                                              −x si x ≤ 0
+                                  |x| =
+                                              x si x > 0
+            Ejemplo 1.2
+
+              √    √
+             | 2| = 2, |0| = 0, | − 2,3| = 2,3
+                 √            √       √        √
+             |1 − 2| = −(1 − 2) = 2 − 1, pues 2 > 1
+
+            hapuza
+                                                 ◭
+
+            Ejemplo 1.3
+
+        ¾Para qué valores de x se umplen las siguientes igualdades o desigualdades?
+                          
+                         x=3
+             |x| = 3 ⇐⇒
+                         x = −3
+                             2
+                            
+                             x −1
+                            
+                                   = 4 ⇐⇒ x2 = 9 ⇐⇒ x = ±3
+             x2 − 1               2
+                    = 4 ⇐⇒
+                2           
+                               2
+                             x − 1 = −4 ⇐⇒ x2 = −7 (no sol.)
+                            
+                                  2
+             |x| < 3 ⇐⇒ −3 < x < 3 ⇐⇒ x ∈ (−3, 3)
+
+             |x| ≥ 3 ⇐⇒ x ≤ −3 o     x ≥ 3 ⇐⇒ x ∈ (−∞, −3] ∪ [3, ∞)
+
+             |x − 5| ≤ 3 ⇐⇒ −3 ≤ x − 5 ≤ 3 ⇐⇒ −3 + 5 ≤ x − 5 + 5 ≤ 3 + 5 ⇐⇒
+
+             ⇐⇒ 2 ≤ x ≤ 8 ⇐⇒ x ∈ [2, 8] (entorno errado de entro 5 y radio 3)
+                                                                                    2               5       8
+            hapuza
+                                                 ◭                                          3           3
+

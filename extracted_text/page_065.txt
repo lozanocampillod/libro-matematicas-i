@@ -1,0 +1,46 @@
+ Tema 4: RESOLUCIÓN DE TRIÁNGULOS                   Ejer i ios propuestos                       65
+
+
+
+
+28. Una persona de 2 m está parada a 10 m de un
+    pedestal de altura p. Desde la altura de su mira-
+    da, los ángulos de eleva ión ha ia los puntos más
+    altos de ambos son, respe tivamente, α = 10◦ y
+    β = 15◦ . Cal ula la altura de pedestal y estatua.
+
+    → p = 3,76 m; m = 2,9 m
+
+
+
+
+                                                                                                C
+29. Cal ula x y h.
+
+
+
+
+                                                                                         42 ◦
+           √
+    → h = 6 3; x = 14,6
+
+                                                                                                    h
+
+
+
+
+                                                                                         72 ◦
+                                                                            x
+                                                          A                                         B
+                                                                                     D
+                                                                                18
+
+
+
+
+30. Para al ular la altura de la torre Eiel sin llegar
+    hasta su base, un ingeniero mide los ángulos tal
+     omo se indi a en la gura. ¾Cuál es su altura?
+
+    → 276,1 m
+

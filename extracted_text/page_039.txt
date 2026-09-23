@@ -1,0 +1,63 @@
+   Tema 3: RAZONES TRIGONOMÉTRICAS                  Ángulos                                      39
+
+
+
+2 2      Medida de ángulos
+2 2 1     Grados sexagesimales
+    Es la medida más ono ida, heren ia de los babilonios; utilizaban un sistema de numera ión
+sexagesimal (sesenta ifras distintas) y es por ello que, al dividir el horizonte para sus obser-
+va iones astronómi as en tres partes distintas izquierda, entral y dere ha, lógi amente,
+subdividían ada una en otras sesenta (grados). Así, un ángulo llano tiene 180◦ , uno re to 90◦ y
+una vuelta ompleta 360◦ . Mantenemos también esta forma de medir para el tiempo.
+
+2 2 2     Radianes
+Deni ión 7. Ins ribiendo un ángulo en una ir unferen ia, de imos que mide 1 radián si la
+longitud del ar o que delimita oin ide on el radio.
+
+
+
+
+                                                         R
+                                                     d
+                                                    ra
+                                                   1
+
+
+                                              b
+
+
+
+                                                     R
+
+
+
+
+    Si la ir unferen ia tiene radio 1, enton es la antidad de radianes y de longitud de ar o
+ orrespondiente oin iden. Para en ontrar la rela ión entre grados y radianes, ins ribamos un
+ángulo de 360◦ (una vuelta) en una ir unferen ia de radio 1: el ar o que des ribe mide 2·π·1 = 2π ;
+si el ángulo es de 180◦ (media vuelta), el ar o orrespondiente mide π , que orresponde on π
+radianes.
+                                                                                     1
+                                                                                   d
+                                                                                ra
+                                                                               1
+
+
+
+
+    π    π rad
+                      b                                                   b
+
+
+
+          180◦               1                                                   1
+
+
+
+
+    La grá a de la izquierda ya nos da una equivalen ia que permitirá, on una simple regla de
+tres dire ta, pasar de una a otra medida.
+                                   Radianes              Grados
+                                      π                   180
+                                      x                    y
+

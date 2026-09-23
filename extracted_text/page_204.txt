@@ -1,0 +1,61 @@
+    Tema 11: VECTORES             Ve tores numéri os y geométri os                                        204
+
+
+
+
+L   a geometría del plano que vamos a estudiar trata de las interse   iones, posi iones relativas, ángulos y
+     distan ias entre los objetos elementales del plano: ve tores, puntos y re tas. Todo lo veremos desde
+un punto de vista numéri o y algebrai o, para dar pre isión y fa ilidad a los ál ulos, sin perder de vista
+el signi ado geométri o que nos aporta intui ión y estrategia.
+
+
+1       Vectores numéricos y geométricos
+     Un par ordenado de números (a, b) representa un punto del plano referido a un sistema de ejes
+  artesiano; pero también al ve tor on origen (0, 0) y extremo (a, b). Los puntos se suelen denominar on
+ letras mayús ulas, mientras los ve tores on minús ulas bajo una e ha. Los ve tores ~i(1, 0), ~j(0, 1) y
+~0(0, 0) (ve tor sin longitud) son espe í os.
+
+
+          Ejemplo 11.242
+
+
+
+
+                                                 ~v (2, 3)
+
+
+                                                                                        ~j(0, 1)
+                       A(−3, 1)
+                                                                                             ~i(1, 0)
+
+
+
+
+                                       ~ −4)
+                                       w(0,
+          hapuza
+                                                        ◭
+
+
+Ve tor denido por dos puntos:           Es el que resulta de restar sus respe tivas oordenadas (extremo
+menos origen) quedando el ve tor (lo que avanza, lo que sube ), indistinguible (tiene la misma longitud,
+dire ión y sentido) del que se dibuja desde el origen de oordenadas; por eso los onsideramos iguales.
+                                                        
+                                          A(a1 , a2 )            ~ = (b1 − a1 , b2 − a2 )
+          Ejemplo 11.243                                     =⇒ AB
+                                          B(b1 , b2 )
+                      A(2, 3)
+
+                                          B(6, 2)                                       (4, 2)
+                                           ~
+                                          AB(4,  −1)                                             (4, 2)
+
+
+
+
+                                 ~
+                                AB(4, −1)
+                                                                         (−4, −2)
+          hapuza
+                                                        ◭
+

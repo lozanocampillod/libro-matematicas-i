@@ -1,0 +1,62 @@
+Tema 12: GEOMETRÍA MÉTRICA                     E ua iones de la re ta                                222
+
+
+
+
+    Ejemplo 12.265
+                                           
+                                                Ar (0, 0)
+   E ua iones del eje de ab isas: OX :
+                                               ~vr (1, 0)
+
+     E . ve torial: r : (x, y) = (0, 0) + t(1, 0)
+
+                                                                
+                                 x   = 0    +       1t               x=t
+     E . paramétri as: r :                             =⇒ r :
+                                 y   = 0    +       0t               y=0
+
+                        x−0   y−0            y
+     E . ontinua: r :       =     =⇒ r : x =
+                         1     0             0
+
+     E . general: y = 0                                                                      [~nr (0, 1)℄
+
+
+     E . explí ita: r : y = 0                                              [m = 0, α = arc tg(0) = 0◦ ℄
+
+
+     E . puntopendiente: r : y = 0 + 0(x − 0)
+
+    hapuza
+                                                     ◭
+
+
+    Ejemplo 12.266
+                                               
+                                                     Ar (0, 0)
+   E ua iones del eje de ordenadas: OY :
+                                                    ~vr (0, 1)
+
+     E . ve torial: r : (x, y) = (0, 0) + t(0, 1)
+
+                                                                
+                                 x   = 0    +       0t               x=0
+     E . paramétri as: r :                             =⇒ r :
+                                 y   = 0    +       1t               y=t
+
+                        x−0   y−0       x
+     E . ontinua: r :       =     =⇒ r : = y
+                         0     1        0
+
+     E . general: x = 0                                                                      [~nr (1, 0)℄
+
+
+     E . explí ita: No tiene (pendiente innita)                                             [α = 90◦ ℄
+
+
+     E . puntopendiente: No tiene (pendiente innita)
+
+    hapuza
+                                                     ◭
+

@@ -1,0 +1,74 @@
+   Tema 1: NÚMEROS REALES              Radi ales                                               9
+
+      √     r
+      n
+        a     a
+      √   = n   (división de radi ales on el mismo índi e)
+      n
+        b     b
+
+        Ejemplo 1.11
+
+                √       r                              √          √3✚
+                3
+                   16   3 16
+                               √                        3
+                                                           16   2✚  2
+              • √3
+                      =      = 3
+                                 8=2        (o también √ 3
+                                                              =  √3✚
+                                                                      = 2)
+                    2      2                               2     ✚2
+                                              r       √
+                                                 1      1       1
+              • Sa amos fa tores del radi al:      =√ = √
+                                                4x     4x     2 x
+                r
+                      6   √
+                 3 4x     3
+              •         = 24 x2
+                    8
+           hapuza
+                                                    ◭
+
+
+Observa ión 1. Si lo que nos interesa es, por el ontrario, introdu ir fa tores en el radi al, no
+tenemos más que elevar al índi e los fa tores que están fuera:
+
+        Ejemplo 1.12
+
+          √      r
+            x3     x3 √
+               =       = x
+           x       x2
+           r      r         r       r
+          2 3 x       3        2
+                  3 2 x     3 2       4
+                =       3
+                          =     2
+                                  = 3 2
+          x 2       2x        x       x
+
+         hapuza
+                                                    ◭
+
+
+3 3     Suma de radicales
+    Sólo podremos sumar (o restar, laro) aquellos que sean semejantes, es de ir, on mismo
+índi e y radi ando.
+
+        Ejemplo 1.13
+
+          √
+          5
+                  √       √
+            2+352=452
+            √        √      √        √
+          3 n x + 10 n x − n x = 12 n x
+            √       √       √                 √
+          a n x + b n x − c n x = (a + b − c) n x
+
+         hapuza
+                                                    ◭
+

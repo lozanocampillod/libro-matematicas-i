@@ -1,0 +1,71 @@
+    Tema 12: GEOMETRÍA MÉTRICA                 Ángulo entre dos re tas                                               228
+
+
+
+5      Ángulo entre dos rectas
+                                                                                        s
+
+                                                                                    ~vs
+Deni ión 32. Es el menor de los dos posibles án-
+gulos que forman dos de sus ve tores dire tores.                                                           ~vr · ~vs
+                                                                                                cos α =
+                                                                         α                                |~vr | |~vs |
+Di hos ángulos son suplementarios y su oseno, por                  ◦ −
+
+tanto, será un número entre 0 y 1 ( uadrante I) o                180         α
+                                                           ~vr                    ~vr
+su opuesto negativo ( uadrante II). Debemos elegir                                          r
+el positivo, que nos da el ángulo menor, por eso la
+expresión viene en errada en valor absoluto
+                                                            ~vs
+
+
+
+         Ejemplo 12.277
+
+                                                      x+1
+        Cal ula el ángulo que forman las re tas r :       = y − 3 y s : 2x − y = 3
+                                                       −2
+                                                                                                                          r
+    Solu ión: ~vr = (−2, 1); ~vs = (1, 2)
+                                                                       s
+
+                    (−2, 1) · (1, 2)      0
+        cos α =                       = √ √ = 0 =⇒
+                   |(−2, 1)| |(1, 2)|    5· 5
+
+        =⇒ α = arc cos 0 = 90◦
+
+          hapuza
+                                                      ◭
+
+
+         Ejemplo 12.278
+                                                                             (
+                                                                                 x=t
+        Cal ula el ángulo que forman las re tas r : 2x − 3y + 8 = 0 y s :
+                                                                                 y = −2 − 5t
+
+    Solu ión: ~vr = (3, 2); ~vs = (1, −5)
+                                                                                            s                                 r
+
+
+
+                                                                                                 α
+                 (3, 2) · (1, −5)         −7           −7
+        cos α =                     = √      √     =    √ =
+                |(3, 2)| |(1, −5)|       13 · 26      13 2
+                                         
+             7                         7
+        = √ =⇒ α = arc cos             √     ≈ 67,62◦
+           13 2                      13 2
+
+
+
+          hapuza
+                                                      ◭
+
+
+   Otra expresión, en o a iones útil, la podemos en ontrar usando las pendientes. Una vez más, utiliza-
+mos el valor absoluto para asegurarnos de elegir el ángulo menor entre los dos posibles:
+

@@ -1,0 +1,64 @@
+       Tema 3: RAZONES TRIGONOMÉTRICAS                         Rel. entre razones en dif. uadrantes   47
+
+
+
+    4 4        Ángulos que difieren en 180◦
+       Aquellos uya resta es 180◦ ( 3π
+                                     2 rad.) El que diere en 180 de α es 180 + α (π + α).
+                                                                 ◦           ◦
+
+
+
+
+                                b   Pα        
+                                                       ◦
+                                              sen (180 + α) = − sen α
+                                                cos (180◦ + α) = − cos α
+                                              
+                                              
+           b
+                                                tg (180◦ + α) = tg α
+P180◦ +α
+
+
+
+
+    4 5        Ángulos opuestos (o que suman 360◦ )
+       El opuesto de α es −α .
+
+
+
+
+                                b   Pα          
+                                                
+                                                sen (−α) = − sen α
+                                                  cos (−α) = cos α
+                                                
+                                                
+                                b
+                                                  tg (−α) = − tg α
+                                     P−α
+
+
+
+
+   Observa ión 5. No es a onsejable memorizar las fórmulas de ambio. Es más sen illo dibujar
+   o imaginar, uando se sea apaz, el ángulo en la ir unferen ia al estilo de lo que a abamos de
+   ha er, pero para el ejemplo on reto.
+
+
+               Ejemplo 3.60
+
+
+                cos 120◦ = − cos 60◦ = − 12
+
+                sen 225◦ = − sen 45◦ = − √12
+
+                tg 510◦ = tg 150◦ = − tg 30◦ = − √13
+                                                     √
+                                                       3
+                cos 330◦ = cos (−30◦ ) = cos 30◦ =    2
+
+               hapuza
+                                                           ◭
+

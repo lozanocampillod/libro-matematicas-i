@@ -1,0 +1,304 @@
+\chapter{Asíntotas. Continuidad}
+
+\section{Asíntotas de una función}
+Desde el punto de vista gráfico, las \textbf{asíntotas} son rectas hacia las cuales la gráfica de la función se aproxima indefinidamente cuando los puntos se alejan en alguna dirección del plano. Se clasifican según su posición en verticales, horizontales y oblicuas.
+
+\subsection{Asíntotas verticales}
+\begin{definicion}[Asíntota vertical]
+La recta vertical $x = a$ es una \textbf{asíntota vertical} (A.\,V.) de $f$ si se verifica al menos una de las siguientes condiciones:
+\begin{cajadestacada}
+$$\lim_{x \to a^-} f(x) = \pm\infty \qquad \text{o bien} \qquad \lim_{x \to a^+} f(x) = \pm\infty$$
+\end{cajadestacada}
+\end{definicion}
+
+\begin{observacion}{25 y 26}
+Para funciones no definidas a trozos, los candidatos a asíntota vertical son exclusivamente los valores $x = a$ que no pertenecen al dominio (anulan denominadores o argumentos logarítmicos). En funciones definidas a trozos, deben examinarse también los puntos de cambio de definición (ruptura).
+\end{observacion}
+
+\begin{ejemplo}{8.165 y 8.166}
+\begin{itemize}
+  \item $f(x) = \frac{x}{x^2 + 1}$: como $x^2 + 1 \neq 0$ para todo $x \in \mathbb{R}$, $\operatorname{Dom}(f) = \mathbb{R} \implies \text{\textbf{No tiene asíntotas verticales}}$.
+  \item $f(x) = \frac{x}{x^2 - 1}$: $\operatorname{Dom}(f) = \mathbb{R} \setminus \{\pm 1\}$.
+  $$\lim_{x \to 1^-} \frac{x}{x^2 - 1} = \frac{1}{0^-} = -\infty, \quad \lim_{x \to 1^+} \frac{x}{x^2 - 1} = \frac{1}{0^+} = +\infty \implies x = 1 \text{ es A.\,V.}$$
+  $$\lim_{x \to -1^-} \frac{x}{x^2 - 1} = \frac{-1}{0^+} = -\infty, \quad \lim_{x \to -1^+} \frac{x}{x^2 - 1} = \frac{-1}{0^-} = +\infty \implies x = -1 \text{ es A.\,V.}$$
+\end{itemize}
+\end{ejemplo}
+
+\begin{ejemplo}{8.167}[Asíntota en función a trozos]
+$f(x) = \begin{cases} \frac{2x - 1}{x^2 - x} & \text{si } x < 1 \\ 2 & \text{si } x \ge 1 \end{cases}$:
+$\operatorname{Dom}(f) = \mathbb{R} \setminus \{0\}$.
+\begin{itemize}
+  \item En $x = 0$: $\lim_{x \to 0^-} \frac{2x-1}{x(x-1)} = -\infty$ y $\lim_{x \to 0^+} = +\infty \implies x = 0$ es A.\,V.
+  \item En $x = 1$: $\lim_{x \to 1^-} \frac{2x-1}{x(x-1)} = \frac{1}{0^-} = -\infty$, mientras que $\lim_{x \to 1^+} f(x) = 2 \implies x = 1$ es A.\,V. (por la izquierda).
+\end{itemize}
+\end{ejemplo}
+
+\subsection{Asíntotas horizontales}
+\begin{definicion}[Asíntota horizontal]
+La recta horizontal $y = b$ es una \textbf{asíntota horizontal} (A.\,H.) de $f$ si:
+\begin{cajadestacada}
+$$\lim_{x \to +\infty} f(x) = b \qquad \text{o bien} \qquad \lim_{x \to -\infty} f(x) = b \qquad (b \in \mathbb{R})$$
+\end{cajadestacada}
+\end{definicion}
+
+\begin{observacion}{27}
+En funciones racionales $P(x)/Q(x)$, si existe asíntota horizontal es la misma hacia $+\infty$ y hacia $-\infty$.
+\end{observacion}
+
+\begin{ejemplo}{8.168 y 8.169}
+\begin{itemize}
+  \item $f(x) = \frac{x}{x^2 - 1} \implies \lim_{x \to \pm\infty} \frac{x}{x^2 - 1} = 0 \implies y = 0 \text{ es A.\,H. hacia ambos lados}$.
+  \item $f(x) = \frac{1 - x^2}{x^2} \implies \lim_{x \to \pm\infty} \frac{1 - x^2}{x^2} = -1 \implies y = -1 \text{ es A.\,H. hacia ambos lados}$.
+\end{itemize}
+\end{ejemplo}
+
+\subsection{Asíntotas oblicuas}
+\begin{definicion}[Asíntota oblicua]
+La recta $y = mx + n$ ($m \neq 0$) es una \textbf{asíntota oblicua} (A.\,O.) de $f$ si:
+\begin{cajadestacada}
+$$m = \lim_{x \to \pm\infty} \frac{f(x)}{x} \quad (m \in \mathbb{R}, m \neq 0), \qquad n = \lim_{x \to \pm\infty} [f(x) - mx] \quad (n \in \mathbb{R})$$
+\end{cajadestacada}
+\end{definicion}
+
+\begin{observacion}{28}[Reglas para funciones racionales $P(x)/Q(x)$]
+\begin{itemize}
+  \item \textbf{A.\,H.:} Existen si $\operatorname{grado}(P) \le \operatorname{grado}(Q)$ (si son de igual grado, $y = p/q$; si $\operatorname{grado}(P) < \operatorname{grado}(Q)$, $y = 0$).
+  \item \textbf{A.\,O.:} Existen si y solo si $\operatorname{grado}(P) = \operatorname{grado}(Q) + 1$. La ecuación de la asíntota coincide con el cociente de la división polinómica $P(x) : Q(x)$.
+  \item Si una función posee A.\,H. hacia un extremo ($\pm\infty$), no puede tener A.\,O. hacia ese mismo extremo.
+\end{itemize}
+\end{observacion}
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=0.9]
+  % AV
+  \begin{scope}[xshift=-4.5cm]
+    \draw[->, color=gray] (-1.5,0) -- (1.5,0) node[right, black] {$x$};
+    \draw[->, color=gray] (0,-1.5) -- (0,2.5) node[above, black] {$y$};
+    \draw[dashed, color=colorPrimario, thick] (0.5,-1.5) -- (0.5,2.5) node[above] {A.V.};
+    \draw[color=black, thick, domain=-1.5:0.3, samples=50] plot (\x, {0.2/(\x-0.5) + 1});
+    \draw[color=black, thick, domain=0.7:1.5, samples=50] plot (\x, {0.2/(\x-0.5) + 1});
+    \node[below left] at (0.5,0) {$a$};
+  \end{scope}
+
+  % AH
+  \begin{scope}[xshift=0cm]
+    \draw[->, color=gray] (-1.5,0) -- (1.5,0) node[right, black] {$x$};
+    \draw[->, color=gray] (0,-1.5) -- (0,2.5) node[above, black] {$y$};
+    \draw[dashed, color=colorSecundario, thick] (-1.5,1) -- (1.5,1) node[right] {A.H.};
+    \draw[color=black, thick, domain=-1.5:1.5, samples=50] plot (\x, {-\x/(\x*\x+0.5) + 1});
+    \node[below left] at (0,1) {$b$};
+  \end{scope}
+
+  % AO
+  \begin{scope}[xshift=4.5cm]
+    \draw[->, color=gray] (-1.5,0) -- (1.5,0) node[right, black] {$x$};
+    \draw[->, color=gray] (0,-1.5) -- (0,2.5) node[above, black] {$y$};
+    \draw[dashed, color=colorAcento, thick] (-1, -1) -- (1.5, 1.5) node[right] {A.O.};
+    \draw[color=black, thick, domain=-1.5:1.5, samples=50] plot (\x, {\x + 0.2/(\x*\x+0.2)});
+  \end{scope}
+\end{tikzpicture}
+\end{center}
+
+\begin{ejemplo}{8.170}
+Calcular las asíntotas oblicuas de $f(x) = \frac{x^2 - x}{4x + 1}$:
+$$m = \lim_{x \to \infty} \frac{\frac{x^2-x}{4x+1}}{x} = \lim_{x \to \infty} \frac{x^2 - x}{4x^2 + x} = \frac{1}{4}$$
+$$n = \lim_{x \to \infty} \left[\frac{x^2 - x}{4x + 1} - \frac{1}{4}x\right] = \lim_{x \to \infty} \frac{4(x^2 - x) - x(4x + 1)}{4(4x + 1)} = \lim_{x \to \infty} \frac{-5x}{16x + 4} = -\frac{5}{16}$$
+Por tanto, $y = \frac{1}{4}x - \frac{5}{16}$ es asíntota oblicua hacia ambos lados.
+\end{ejemplo}
+
+\begin{ejemplo}{8.171 y 8.174}
+\begin{itemize}
+  \item $f(x) = \frac{x}{\sqrt{x^2 + 1}}$: $\lim_{x \to \infty} f(x) = 1$ ($y = 1$ A.\,H. por la derecha); $\lim_{x \to -\infty} f(x) = -1$ ($y = -1$ A.\,H. por la izquierda). No tiene A.\,O. ni A.\,V.
+  \item $f(x) = \frac{-x^3}{x^2 - 4}$: $\operatorname{Dom} = \mathbb{R} \setminus \{\pm 2\} \implies$ A.\,V. en $x = -2$ y $x = 2$.
+  Grado num = Grado den $+ 1 \implies$ Dividiendo $-x^3$ entre $x^2 - 4$:
+  $$-x^3 = (x^2 - 4)(-x) - 4x \implies \frac{-x^3}{x^2 - 4} = -x - \frac{4x}{x^2 - 4} \implies y = -x \text{ es A.\,O.}$$
+\end{itemize}
+\end{ejemplo}
+
+\section{Continuidad}
+\begin{definicion}[Función continua en un punto]
+Decimos que una función $f(x)$ es \textbf{continua en el punto} $x = a$ si y solo si se verifican las tres condiciones siguientes:
+\begin{enumerate}
+  \item Existe la imagen de $a$: $\exists f(a) \in \mathbb{R}$ ($a \in \operatorname{Dom}(f)$).
+  \item Existe el límite finito en el punto: $\exists \lim_{x \to a} f(x) \in \mathbb{R}$.
+  \item Ambos valores coinciden:
+  \begin{cajadestacada}
+  $$\lim_{x \to a} f(x) = f(a)$$
+  \end{cajadestacada}
+\end{enumerate}
+En caso contrario, se dice que la función es \textbf{discontinua} en $x = a$.
+\end{definicion}
+
+\subsection{Continuidad en intervalos}
+\begin{itemize}
+  \item $f$ es continua en $(a, b)$ si es continua en todo punto $x \in (a, b)$.
+  \item $f$ es continua en $[a, b]$ si es continua en $(a, b)$, $\lim_{x \to a^+} f(x) = f(a)$ y $\lim_{x \to b^-} f(x) = f(b)$.
+  \item Todas las funciones elementales (polinómicas, racionales, exponenciales, logarítmicas, trigonométricas y radicales) son continuas en todos los puntos de su dominio de definición.
+\end{itemize}
+
+\begin{ejemplo}{8.179 y 8.181}[Cálculo de parámetros para continuidad]
+\begin{itemize}
+  \item $f(x) = \begin{cases} \frac{2}{x-1} & x < 0 \\ m & x = 0 \\ 3x - 2 & x > 0 \end{cases}$:
+  $$\lim_{x \to 0^-} f(x) = \frac{2}{-1} = -2, \quad \lim_{x \to 0^+} f(x) = 3(0) - 2 = -2, \quad f(0) = m \implies m = -2$$
+  \item $f(x) = \begin{cases} x + a & x < 1 \\ 2a - x & 1 \le x < 3 \\ b & x \ge 3 \end{cases}$:
+  $$\text{En } x = 1: \ 1 + a = 2a - 1 \implies a = 2; \qquad \text{En } x = 3: \ 2a - 3 = b \implies b = 2(2) - 3 = 1$$
+\end{itemize}
+\end{ejemplo}
+
+\section{Clasificación de discontinuidades}
+Si falla alguna de las condiciones de continuidad en $x = a$, la discontinuidad se clasifica en:
+
+\subsection{Discontinuidad evitable}
+Existe el límite finito en el punto, $\lim_{x \to a} f(x) = L \in \mathbb{R}$, pero:
+\begin{itemize}
+  \item O bien no existe imagen ($\not\exists f(a)$),
+  \item O bien la imagen no coincide con el límite ($f(a) \neq L$).
+\end{itemize}
+Se denomina \textit{evitable} porque redefiniendo $f(a) = L$ la función resulta continua.
+
+\begin{ejemplo}{8.182}
+$f(x) = \frac{x^2 - 3x + 2}{x - 1}$ en $x = 1$:
+$f(1) = \frac{0}{0} \implies \not\exists f(1)$, pero $\lim_{x \to 1} \frac{(x-1)(x-2)}{x-1} = \lim_{x \to 1} (x - 2) = -1$.
+Presenta una \textbf{discontinuidad evitable} en $x = 1$. Se evita asignando $f(1) = -1$.
+\end{ejemplo}
+
+\subsection{Discontinuidad inevitable}
+No existe el límite finito $\lim_{x \to a} f(x)$ en $\mathbb{R}$. Se distinguen tres subtipos:
+\begin{enumerate}
+  \item \textbf{De salto finito:} Ambos límites laterales existen y son reales, pero distintos:
+  $$\lim_{x \to a^-} f(x) = k \neq l = \lim_{x \to a^+} f(x) \quad (k, l \in \mathbb{R}) \implies \text{Salto} = |k - l|$$
+  \begin{ejemplo}{8.185}
+  $f(x) = \begin{cases} -1 - x & x < -1 \\ \log_2(x+3) & x \ge -1 \end{cases}$:
+  $\lim_{x \to -1^-} f(x) = 0$, $\lim_{x \to -1^+} f(x) = \log_2 2 = 1 \implies \text{Salto } |0 - 1| = 1$.
+  \end{ejemplo}
+
+  \item \textbf{Asintótica:} Al menos uno de los límites laterales es infinito ($\pm\infty$). Coincide con una asíntota vertical en $x = a$.
+  \begin{ejemplo}{8.186}
+  $f(x) = \begin{cases} \frac{-1}{x-1} & x < 1 \\ 2 & x \ge 1 \end{cases} \implies \lim_{x \to 1^-} f(x) = \frac{-1}{0^-} = +\infty \implies \text{\textbf{Discontinuidad asintótica en }} x = 1$.
+  \end{ejemplo}
+
+  \item \textbf{Esencial:} Al menos uno de los límites laterales no existe (por ejemplo, por oscilación infinita).
+  \begin{ejemplo}{8.187}
+  $f(x) = \begin{cases} x + 2 & x < 0 \\ \operatorname{sen}(1/x) & x \ge 0 \end{cases} \implies \lim_{x \to 0^+} \operatorname{sen}(1/x) = \not\exists \implies \text{\textbf{Discontinuidad esencial en }} x = 0$.
+  \end{ejemplo}
+\end{enumerate}
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=0.8]
+  % Evitable
+  \begin{scope}[xshift=-5cm]
+    \draw[->, color=gray] (-2,0) -- (2,0) node[right, black] {$x$};
+    \draw[->, color=gray] (0,-1) -- (0,3.5) node[above, black] {$y$};
+    \draw[color=black, thick, domain=-1.5:1.5, samples=50] plot (\x, {\x*\x+0.5});
+    \filldraw[fill=white, draw=black, thick] (0.5, 0.75) circle (3pt);
+    \filldraw[fill=colorPrimario, draw=colorPrimario, thick] (0.5, 2.5) circle (3pt);
+    \draw[dashed, color=gray] (0.5,0) node[below, black] {$a$} -- (0.5, 2.5);
+    \node[below] at (0,-1.2) {\textbf{Evitable}};
+  \end{scope}
+
+  % Salto finito
+  \begin{scope}[xshift=0cm]
+    \draw[->, color=gray] (-2,0) -- (2,0) node[right, black] {$x$};
+    \draw[->, color=gray] (0,-1) -- (0,3.5) node[above, black] {$y$};
+    \draw[color=black, thick, domain=-1.5:0.5, samples=50] plot (\x, {\x+1});
+    \draw[color=black, thick, domain=0.5:1.5, samples=50] plot (\x, {-\x+3});
+    \filldraw[fill=white, draw=black, thick] (0.5, 1.5) circle (3pt);
+    \filldraw[fill=colorSecundario, draw=colorSecundario, thick] (0.5, 2.5) circle (3pt);
+    \draw[dashed, color=gray] (0.5,0) node[below, black] {$a$} -- (0.5, 2.5);
+    \node[below] at (0,-1.2) {\textbf{Salto finito}};
+  \end{scope}
+
+  % Asintótica
+  \begin{scope}[xshift=5cm]
+    \draw[->, color=gray] (-2,0) -- (2,0) node[right, black] {$x$};
+    \draw[->, color=gray] (0,-1) -- (0,3.5) node[above, black] {$y$};
+    \draw[dashed, color=colorAcento, thick] (0.5,-1) -- (0.5,3.5);
+    \draw[color=black, thick, domain=-1.5:0.25, samples=50] plot (\x, {0.1/(\x-0.5)^2});
+    \draw[color=black, thick, domain=0.5:1.5, samples=50] plot (\x, {-\x+1.5});
+    \filldraw[fill=colorAcento, draw=colorAcento, thick] (0.5, 1) circle (3pt);
+    \node[below left] at (0.5,0) {$a$};
+    \node[below] at (0,-1.2) {\textbf{Asintótica}};
+  \end{scope}
+\end{tikzpicture}
+\end{center}
+
+\section{Ejercicios propuestos}
+\begin{enumerate}[label=\textbf{\arabic*.}, leftmargin=*]
+  \item Calcula las asíntotas y haz un esbozo gráfico:
+  \begin{multicols}{2}
+  \begin{enumerate}[label=\alph*)]
+    \item $f(x) = \frac{2x}{x - 3}$ \solucion{$x = 3; \ y = 2$}
+    \item $f(x) = \frac{2x^2}{x + 3}$ \solucion{$x = -3; \ y = 2x - 6$}
+    \item $f(x) = \frac{2x^2 - 4x}{x^2 + 2x}$ \solucion{$x = -2; \ y = 2$}
+    \item $f(x) = \frac{1}{1 - 2x + x^2}$ \solucion{$x = 1; \ y = 0$}
+    \item $f(x) = \frac{x^3}{x^2 - 4}$ \solucion{$x = \pm 2; \ y = x$}
+    \item $f(x) = \frac{3}{x^2 + 1}$ \solucion{$y = 0$}
+    \item $f(x) = \frac{x^2}{2 - 2x}$ \solucion{$x = 1; \ y = -\frac{1}{2}x - \frac{1}{2}$}
+    \item $f(x) = \frac{x^2}{x^2 - 1}$ \solucion{$x = \pm 1; \ y = 1$}
+    \item $f(x) = \frac{x^2 - 1}{x^2}$ \solucion{$x = 0; \ y = 1$}
+    \item $f(x) = \frac{x^2}{x + 1}$ \solucion{$x = -1; \ y = x - 1$}
+    \item $f(x) = \frac{8}{4 - x^2}$ \solucion{$x = \pm 2; \ y = 0$}
+    \item $f(x) = \frac{x^2 - 2x + 1}{x}$ \solucion{$x = 0; \ y = x - 2$}
+  \end{enumerate}
+  \end{multicols}
+
+  \item Calcula las asíntotas de $f$:
+  \begin{enumerate}[label=\alph*)]
+    \item $f(x) = \frac{\sqrt{x^2 - 9}}{x - 1}$ \solucion{$y = -1 \text{ (izq.); } y = 1 \text{ (der.)}$}
+    \item $f(x) = \frac{\log(x + 3)}{x - 1}$ \solucion{$x = -3^+; \ x = 1; \ y = 0 \text{ (der.)}$}
+    \item $f(x) = \frac{x + 3}{\log(x - 1)}$ \solucion{$x = 2$}
+    \item $f(x) = e^{\frac{x-3}{x-2}}$ \solucion{$x = 2^-; \ y = e$}
+    \item $f(x) = e^{\frac{x-3}{x^2-2}}$ \solucion{$x = -\sqrt{2}^+; \ x = \sqrt{2}^-; \ y = 1$}
+  \end{enumerate}
+
+  \item Halla el valor de los parámetros para que las funciones sean continuas:
+  \begin{enumerate}[label=\alph*)]
+    \item $f(x) = \begin{cases} ax + 2 & x \le -1 \\ ax^2 - 2 & x > -1 \end{cases}$ \solucion{$a = 2$}
+    \item $f(x) = \begin{cases} -4x + a & x \le -2 \\ x^2 - 5 & -2 < x < 1 \\ bx + 3 & x \ge 1 \end{cases}$ \solucion{$a = -9, \ b = -7$}
+    \item $f(x) = \begin{cases} \frac{x^2 - (a+3)x + 3a}{x - 3} & x \neq 3 \\ 1 & x = 3 \end{cases}$ \solucion{$a = 2$}
+  \end{enumerate}
+
+  \item Demuestra que $f(x) = \begin{cases} 3x^2 + ax + 2 & x < 0 \\ -x^2 + 5x + 2 & x \ge 0 \end{cases}$ es continua $\forall a \in \mathbb{R}$.
+
+  \item La función $f(x) = \frac{x^3 - 3x^2 - x + 3}{x^2 - 1}$ no está definida para $x = \pm 1$. ¿Qué valores hay que adjudicar a $f(1)$ y $f(-1)$ para que sea continua en $\mathbb{R}$? \solucion{$f(1) = -2, \quad f(-1) = -4$}
+
+  \item Estudia la continuidad de $f(x) = \frac{x^2 - 1}{|x - 1|}$ en $x = 1$. \solucion{Discontinuidad de salto 4 en $x = 1$ (laterales $-2$ y $2$)}
+
+  \item Halla el valor de $a$ para que las funciones sean continuas:
+  \begin{enumerate}[label=\alph*)]
+    \item $f(x) = \begin{cases} a + \ln(1 - x) & x < 0 \\ x^2 e^{-x} & x \ge 0 \end{cases}$ \solucion{$a = 0$}
+    \item $f(x) = \begin{cases} x + 1 & x \ge 4 \\ \sqrt{x^2 + a^2} & x < 4 \end{cases}$ \solucion{$a = \pm 3$}
+    \item $f(x) = \begin{cases} (x + \sqrt{3})(x - \sqrt{3}) & x \le 2 \\ \log(a + x) & x > 2 \end{cases}$ \solucion{$a = 8$}
+  \end{enumerate}
+
+  \item ¿Existe algún valor de $a$ que haga a $f(x)$ continua en $\mathbb{R}$? Justifícalo:
+  $$f(x) = \begin{cases} \operatorname{sen} x & x < \pi/6 \\ a & x = \pi/6 \\ \cos(3x) & x > \pi/6 \end{cases}$$ \solucion{No, en $x = \pi/6$ hay discontinuidad de salto $1/2$}
+
+  \item Determina $a$ y $b$ para que $f$ sea continua en $\mathbb{R}$:
+  $$f(x) = \begin{cases} ax^2 + b & x < 0 \\ x - a & 0 \le x < 1 \\ \frac{a}{x} + b & x \ge 1 \end{cases}$$ \solucion{$a = 1, \quad b = -1$}
+
+  \item Determina $a$ para que $f$ sea continua en $\mathbb{R}$:
+  $$f(x) = \begin{cases} e^{x-1} & x < 1 \\ (x + a)^2 & x \ge 1 \end{cases}$$ \solucion{$a = 0, \quad a = -2$}
+
+  \item Determina $a$ y $b$ para que $f$ sea continua en $\mathbb{R}$:
+  $$f(x) = \begin{cases} x + a & x \le 0 \\ \frac{\sqrt{1+x}-\sqrt{1-x}}{3x} & 0 < x < 1 \\ bx & x \ge 1 \end{cases}$$ \solucion{$a = \frac{1}{3}, \quad b = \frac{\sqrt{2}}{3}$}
+
+  \item Estudia la continuidad de $f$:
+  \begin{enumerate}[label=\alph*)]
+    \item $f(x) = \begin{cases} \frac{x^2 - 4}{x - 2} & x \neq 2 \\ 0 & x = 2 \end{cases}$ \solucion{Continua en $\mathbb{R} \setminus \{2\}$; $x = 2$ disc. evitable}
+    \item $f(x) = \begin{cases} \frac{x^2 - 4}{x - 2} & x \neq 2 \\ 4 & x = 2 \end{cases}$ \solucion{Continua en $\mathbb{R}$}
+    \item $f(x) = \begin{cases} \frac{x^2 - 1}{x - 1} & x \neq 1 \\ 0 & x = 1 \end{cases}$ \solucion{Continua en $\mathbb{R} \setminus \{1\}$; $x = 1$ disc. evitable}
+    \item $f(x) = \begin{cases} x^2 - 1 & x \le 0 \\ (x - 1)^2 & x > 0 \end{cases}$ \solucion{Continua en $\mathbb{R} \setminus \{0\}$; $x = 0$ disc. de salto 2}
+  \end{enumerate}
+
+  \item Di para qué valores de $x$ es continua la función $f(x)$ y clasifica sus discontinuidades:
+  \begin{enumerate}[label=\alph*)]
+    \item $f(x) = \begin{cases} 2^x & x < -2 \\ -4 & x = -2 \\ \frac{1}{2-x} & x > -2 \end{cases}$ \solucion{Continua en $\mathbb{R} \setminus \{\pm 2\}$; $x = -2$ evitable, $x = 2$ asintótica}
+    \item $f(x) = \begin{cases} 1 + \operatorname{sen}^2 x & x < \pi \\ 1 & x = \pi \\ \cos^2 x & x > \pi \end{cases}$ \solucion{Continua en $\mathbb{R}$}
+    \item $f(x) = \begin{cases} \frac{1}{x-1} & x < -1 \\ \frac{1}{x+2} & x > -1 \end{cases}$ \solucion{Continua en $\mathbb{R} \setminus \{-1\}$; $x = -1$ disc. de salto $3/2$}
+    \item $f(x) = \frac{x^2 + 4x + 3}{x^2 - 1}$ \solucion{Continua en $\mathbb{R} \setminus \{\pm 1\}$; $x = -1$ evitable, $x = 1$ asintótica}
+    \item $f(x) = \begin{cases} e^x & x < 0 \\ 1 & x = 0 \\ e^{-x} & x > 0 \end{cases}$ \solucion{Continua en $\mathbb{R}$}
+    \item $f(x) = \begin{cases} \log(x - 1) & x > 2 \\ (1 - x)^2 - x^2 & x \le 2 \end{cases}$ \solucion{Continua en $\mathbb{R} \setminus \{2\}$; $x = 2$ disc. de salto 3}
+    \item $f(x) = \begin{cases} \frac{1}{x^2 + 6x + 9} & x \neq -3 \\ 0 & x = -3 \end{cases}$ \solucion{Continua en $\mathbb{R} \setminus \{-3\}$; $x = -3$ asintótica}
+  \end{enumerate}
+\end{enumerate}

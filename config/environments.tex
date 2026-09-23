@@ -1,0 +1,141 @@
+% Entornos estilo Libro Escolar Editorial 1º Bachillerato - Acabado Minimalista Moderno
+
+% Entorno para DEFINICIONES
+\NewTColorBox{definicion}{ o }{
+  enhanced,
+  breakable,
+  colback=colorFondoTeorema,
+  colframe=colorPrimario,
+  coltitle=colorPrimario,
+  colupper=black,
+  boxrule=0pt,
+  leftrule=3.5pt,
+  arc=3pt,
+  sharp corners=west,
+  top=3mm,
+  bottom=3mm,
+  left=4mm,
+  right=4mm,
+  before skip=3.5mm,
+  after skip=3.5mm,
+  title={%
+    \montserratsemi\fontsize{8.5}{11}\selectfont\color{colorPrimario}\faBookOpen\hspace{0.5em}\textls[60]{DEFINICIÓN}%
+    \IfValueT{#1}{\hspace{0.6em}{\color{colorPrimario!40}\textbar}\hspace{0.6em}{\normalfont\mdseries\itshape\color{colorPrimario!80!black}#1}}%
+  },
+  attach title to upper={\par\vspace{1.8mm}\normalfont\color{black}},
+  fontupper=\normalfont\color{black}
+}
+
+% Entorno para TEOREMAS
+\NewTColorBox{teorema}{ o }{
+  enhanced,
+  breakable,
+  colback=colorSecundario!6!white,
+  colframe=colorSecundario,
+  coltitle=colorSecundario,
+  colupper=black,
+  boxrule=0pt,
+  leftrule=3.5pt,
+  arc=3pt,
+  sharp corners=west,
+  top=3mm,
+  bottom=3mm,
+  left=4mm,
+  right=4mm,
+  before skip=3.5mm,
+  after skip=3.5mm,
+  title={%
+    \montserratsemi\fontsize{8.5}{11}\selectfont\color{colorSecundario}\faAward\hspace{0.5em}\textls[60]{TEOREMA}%
+    \IfValueT{#1}{\hspace{0.6em}{\color{colorSecundario!40}\textbar}\hspace{0.6em}{\normalfont\mdseries\itshape\color{colorSecundario!80!black}#1}}%
+  },
+  attach title to upper={\par\vspace{1.8mm}\normalfont\color{black}},
+  fontupper=\normalfont\color{black}
+}
+
+% Entorno para EJEMPLOS
+\NewTColorBox{ejemplo}{ m o }{
+  enhanced,
+  breakable,
+  colback=white,
+  colframe=colorPrimario!20!white,
+  colupper=black,
+  boxrule=0.6pt,
+  arc=3.5pt,
+  top=3mm,
+  bottom=3mm,
+  left=4mm,
+  right=4mm,
+  before skip=3.5mm,
+  after skip=3.5mm,
+  colbacktitle=colorPrimario!5!white,
+  coltitle=colorPrimario,
+  fonttitle=\montserratsemi\fontsize{8.5}{11}\selectfont\color{colorPrimario},
+  title={%
+    \faPen*\hspace{0.45em}\textls[60]{EJEMPLO #1}%
+    \IfValueT{#2}{\hspace{0.6em}{\color{colorPrimario!35}\textbar}\hspace{0.6em}{\normalfont\mdseries\itshape\color{colorPrimario!80!black}#2}}%
+  },
+  titlerule=0.4pt,
+  titlerule style={colorPrimario!18!white},
+  fontupper=\normalfont\color{black}
+}
+
+% Entorno para OBSERVACIONES
+\NewTColorBox{observacion}{ m o }{
+  enhanced,
+  breakable,
+  colback=colorObsFondo,
+  colframe=colorObsBorde,
+  coltitle=colorObsBorde!90!black,
+  colupper=black,
+  boxrule=0pt,
+  leftrule=3.5pt,
+  arc=3pt,
+  sharp corners=west,
+  top=2.5mm,
+  bottom=2.5mm,
+  left=4mm,
+  right=4mm,
+  before skip=3mm,
+  after skip=3mm,
+  title={%
+    \montserratsemi\fontsize{8.5}{11}\selectfont\color{colorObsBorde!90!black}\faLightbulb\hspace{0.5em}\textls[60]{OBSERVACIÓN #1}%
+    \IfValueT{#2}{\hspace{0.6em}{\color{colorObsBorde!40}\textbar}\hspace{0.6em}{\normalfont\mdseries\itshape\color{colorObsBorde!80!black}#2}}%
+  },
+  attach title to upper={\par\vspace{1.5mm}\normalfont\color{black}},
+  fontupper=\normalfont\color{black}
+}
+
+% Entorno para Fórmulas o conceptos clave
+\NewTColorBox{cajadestacada}{}{
+  enhanced,
+  breakable,
+  colback=colorPrimario!4!white,
+  colframe=colorPrimario!35!white,
+  colupper=black,
+  boxrule=0.6pt,
+  arc=3pt,
+  top=2.5mm,
+  bottom=2.5mm,
+  left=3.5mm,
+  right=3.5mm,
+  before skip=2.5mm,
+  after skip=2.5mm,
+  halign=center,
+  fontupper=\normalfont\color{black}
+}
+
+\newenvironment{cajadefinicion}[1][]{%
+  \begin{definicion}[#1]%
+}{%
+  \end{definicion}%
+}
+
+% Macro para respuestas a la derecha en ejercicios propuestos
+\newcommand{\solucion}[1]{%
+  \ifmmode
+    \text{\hfill\fontsize{8}{10}\selectfont\montserratsemi\color{colorSolucion}[\,Sol:\,\normalfont#1\montserratsemi\,]}%
+  \else
+    \hfill{\fontsize{8}{10}\selectfont\montserratsemi\color{colorSolucion}[\,Sol:\,\normalfont#1\montserratsemi\,]}%
+  \fi
+}
+\newcommand{\sol}[1]{\solucion{#1}}

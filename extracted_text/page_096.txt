@@ -1,0 +1,69 @@
+   Tema 6: FUNCIONES ELEMENTALES                     Fun ión inversa                         96
+
+
+Deni ión 12. f −1 es la fun ión inversa de f si f (f −1(x)) = x = f −1 (f (x))
+   Es su iente on omprobar una de las dos igualdades anteriores.
+
+        Ejemplo 6.116
+
+
+                                        x                                x      x
+       1. Si f (x) = 2x =⇒ f −1 (x) = , porque f (f −1 (x)) = f ( ) = 2 ·         =x
+                                        2                                2      2
+       2. Si f (x) = ex =⇒ f −1 (x) = ln x, porque f −1 (f (x)) = f −1(ex ) = ln ex = x
+       3. Si f (x) = tg x =⇒ f −1 (x) = arc tg x,
+          porque f (f −1(x)) = f (arc tg x) = tg(arc tg x) = x
+                     √
+       4. Si f (x) = x − 2 =⇒ f −1 (x) = x√
+                                          2 + 2,
+                                                     √
+          porque f (f (x)) = f (x + 2) = x2 + 2 − 2 = x2 = x
+                     −1          2
+
+
+         hapuza
+                                                     ◭
+
+    El ál ulo de la fun ión inversa onsiste, simplemente, en despejar la variable independiente
+en fun ión de la dependiente:
+        Ejemplo 6.117
+
+                                                         √
+        Sea y = x2 − 2 =⇒ x2 = y + 2 =⇒ x = y + 2, lo que nos di e que la inversa de y es
+    `la fun ión que suma dos y luego ha e la raíz uadrada'. Rees ribiéndola para mantener la
+                                               √
+    variable independiente original (x), y −1 = x + 2
+                                        √                    √
+        Comproba ión: y(y −1 (x)) = y( x + 2 ) = ( x + 2 )2 − 2 = x + 2 − 2 = x
+         hapuza
+                                                     ◭
+
+        Ejemplo 6.118
+
+
+                  2x + 3
+        Sea y =          =⇒ 2x + 3 = 5y − xy =⇒ xy + 2x = 5y − 3 =⇒ x(y + 2) = 5y − 3 =⇒
+                   5−x
+
+                  5y − 3           5x − 3
+        =⇒ x =           =⇒ y −1 =
+                   y+2              x+2
+                                                                5x − 3     10x − 6
+                                            5x − 3           2·          +3          +3
+        Comproba ión: y(y −1 (x)) = y                    =         x+2      = x+2       =
+                                             x+2                    5x − 3       5x − 3
+                                                                 5−           5−
+                                                                     x+2          x+2
+          10x − 6 + 3x + 6   13x
+                              ✘✘    ✚
+                                 2 =✚
+                                    13x
+        =      x+2         = ✘
+                             x+         =x
+          5x + 10 − 5x + 3    13    ✚✚
+                                     13
+               x+2           ✘✘✘
+                             x+  2
+         hapuza
+                                                     ◭
+

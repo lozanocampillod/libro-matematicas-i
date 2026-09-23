@@ -1,0 +1,48 @@
+    Tema 6: FUNCIONES ELEMENTALES              Algunas transforma iones elementales           92
+
+
+
+         Ejemplo 6.109
+
+
+
+
+                                                                                      y = tg x
+                     b                           b
+
+
+
+
+                                  3π                          7π
+                                   4     π                     4
+              b                           b                           b
+
+                    π      π                    5π     3π
+                    4      2                     4      2
+                                                                     2π
+
+                                   b                           b
+
+
+
+
+         hapuza
+                                               ◭
+
+   Las fun iones trigonométri as son periódi as (se pueden onstruir on un solo trozo de grá a
+añadiéndolo ontinuamente a izquierda y dere ha).
+
+Pin ha aquí si quieres ir a una anima ión on la onstru ión de las tres anteriores grá as a
+partir de la ir unferen ia de unidad.
+
+
+4      Algunas transformaciones elementales
+4 1      Traslaciones verticales y horizontales
+    Sea la fun ión y = f (x). Las siguientes fun iones no ambian la forma de la fun ión, sólo la
+trasladan:
+
+      y = f (x) + k traslada f k unidades verti almente, ha ia arriba o ha ia abajo según el
+      signo de k.
+       y = f (x + k) traslada f k unidades horizontalmente, ha ia la izquierda o ha ia la de-
+      re ha según el signo de k.
+

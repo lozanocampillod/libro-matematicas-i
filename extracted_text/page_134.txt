@@ -1,0 +1,71 @@
+    Tema 8: ASÍNTOTAS. CONTINUIDAD                    Asíntotas                                   134
+
+
+
+1      Asíntotas
+
+D   esde el punto de vista grá o (e informal), las asíntotas de f son re tas on las uales la fun ión
+     `se onfunde' uando se aleja en ualquier dire ión del plano. Según di ha dire ión, las podemos
+lasi ar en:
+
+1 1      Verticales
+
+
+
+                              x = a es una asíntota verti al de f si se veri a una
+                             de estas uatro ondi iones:
+
+                                                 lı́m f (x) = ±∞
+                                                x→a±
+
+
+
+
+          x=a
+
+Observa ión 25. Lógi amente, si bus amos un límite en x = a que sea ±∞ para f no denida a trozos,
+lo debemos bus ar fuera de su dominio.
+
+         Ejemplo 8.165
+
+                                                        x
+        Cal ula las asíntotas verti ales de f (x) =
+                                                      x2 + 1
+    Solu ión: Dom(f ) = R =⇒ f no tiene A. V.
+          hapuza
+                                                       ◭
+
+
+         Ejemplo 8.166
+
+                                                        x
+        Cal ula las asíntotas verti ales de f (x) =
+                                                      x2 − 1
+    Solu ión:
+
+        Dom(f ) = R − {±1}
+
+                                          x      1       
+                             • lı́m 2      = − = −∞  
+                  x      1        x→1− x − 1     0
+           lı́m 2     =     =                               =⇒ x = 1 A. V.
+           x→1 x − 1     0     
+                                • lı́m    x      1       
+                                                          
+                                               =     =  ∞
+                                  x→1+ x2 − 1    0+
+                                                            
+                                               x      −1
+                              
+                                   • lı́m − 2      = + = −∞ 
+                                                             
+                                                             
+                    x      −1          x→−1 x − 1     0
+            lı́m 2     =       =                               =⇒ x = −1 A. V.
+           x→−1 x − 1      0     
+                                              x      −1     
+                                  • lı́m + 2       = − =∞  
+                                       x→−1 x − 1     0
+          hapuza
+                                                 ◭
+

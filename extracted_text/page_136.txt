@@ -1,0 +1,53 @@
+   Tema 8: ASÍNTOTAS. CONTINUIDAD                    Asíntotas                                        136
+
+
+
+1 2      Horizontales
+                                                  y = b es una asíntota horizontal de f si se veri-
+                                       y=b        a una de estas dos ondi iones:
+
+                                                                    lı́m f (x) = b
+                                                                  x→±∞
+
+
+
+
+         Ejemplo 8.168
+
+                                                          x
+        Cal ula las asíntotas horizontales de f (x) =
+                                                        x2 − 1
+    Solu ión:
+                   x
+           lı́m            = 0 =⇒ y = 0 A. H.
+          x→∞ x2 − 1
+                       x
+            lı́m            =0   (La misma asíntota ha ia la izquierda).
+          x→−∞ x2 − 1
+          hapuza
+                                                     ◭
+
+Observa ión 27. Las fun iones ra ionales ( o iente de polinomios), si tienen una asíntota horizontal,
+lo es ha ia dere ha e izquierda (si el límite uando x → ∞ es un número real, no ambia si lo al ulamos
+ uando x → −∞). En adelante, sólo será ne esario al ular las A. H. para x → ∞. Lo mismo o urrirá
+ on las asíntotas obli uas.
+
+         Ejemplo 8.169
+
+                                                        1 − x2
+        Cal ula las asíntotas horizontales de f (x) =
+                                                          x2
+    Solu ión:
+               1 − x2
+           lı́m       = −1 =⇒ y = −1 A. H.           (La misma ha ia ambos lados)            .
+           x→∞   x2
+          hapuza
+                                                     ◭
+
+
+
+
+                           1 − x2
+      Grá a de f (x) =           −→
+                             x2
+

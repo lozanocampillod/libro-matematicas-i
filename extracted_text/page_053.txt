@@ -1,0 +1,40 @@
+   Tema 3: RAZONES TRIGONOMÉTRICAS                     E ua iones trigonométri as            53
+
+
+   En general, las e ua iones no tienen por qué poder ser resueltas tan inmediatamente; pue-
+den apare er varias razones trigonométri as, distintos ángulos. . . En ualquier aso, el pro eso
+ onsistirá en simpli ar la e ua ión ini ial para llegar a alguna omo las anteriores:
+        Ejemplo 3.69
+
+       Resuelve cos 2x = sen x
+    Solu ión:
+
+
+      i) Apli ar las identidades trigonométri as ono idas para tener sólo una in ógnita dentro
+         de las razones: cos2 x − sen2 x = sen x
+     ii) Apli arlas de nuevo para onseguir que solo aparez a una razón trigonométri a:
+         1 − sen2 x − sen2 x = sen x ⇐⇒ 1 − 2 sen2 x = sen x
+
+     iii) Ha er un ambio de variable (razón trogonométri a=t ) para resolver una e ua ión no
+         trigonométri a:
+         sen x = t =⇒ 1 − 2t2 = t ⇐⇒ 2t2 + t − 1 = 0 (e ua ión polinómi a de 2◦ grado).
+
+     iv) Resolver la e ua ión no trigonométri a:
+                     p
+              −1 ±       12 − 4 · 2 · (−1)   −1 ± 3
+         t=                                =        =⇒ t = 12 ,   t = −1
+                           2·2                 4
+     v) Con los valores obtenidos para t, desha emos el ambio y resolvemos la e ua ión simple
+         que quede:
+                                  (
+                                   30◦ + k · 360◦
+                sen x = 12 =⇒ x =                       ,   k∈Z
+                                   150◦ + k · 360◦
+
+                sen x = −1 =⇒ x = 270◦ + k · 360◦ ,     k∈Z
+
+
+
+         hapuza
+                                                   ◭
+

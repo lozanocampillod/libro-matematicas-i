@@ -1,0 +1,176 @@
+Tema 9: DERIVADAS               Ejer i ios propuestos                                                                                              178
+
+
+
+5. Deriva y simpli a al máximo:
+                                                      3ax2 − 2bx                                                                          5 ln4 3x
+     a) y = ln (ax3 − bx2 + c)              →                                  b) y = ln5 (3x)                                       →
+                                                  ax3 − bx2 + c                                                                       x
+
+      ) y = x ln x
+              5
+                                                                               d) y = x ln(2 − x)
+                                                                                        2                                               
+                                                            4                                                                         x
+                                                  → x (5 ln +1)                                                    → x 2 ln(2 − x) − 2−x
+
+            ln x
+     e) y =                                                 → 1−ln
+                                                                 2
+                                                                   x
+                                                                               f) y = log3 (1 + x2 )                            →       2x
+                                                                                                                                     (1+x2 ) ln 3
+              x                                                       x
+
+
+     g) y = loga (3x2 + 5)                        →         6x
+                                                       (3x2 +5) ln a
+                                                                               h) y = x ln x − x                                              → ln x
+
+              √                                                                         x2 + 1
+     i) y = ln 1 + x2                                       →
+                                                                      x
+                                                                               j) y = ln                                              →
+                                                                                                                                               −4x
+                                                                  1 + x2                x2 − 1                                                x4 − 1
+
+     k) y = sen 2x                                          → 2 cos 2x         l) y = cos(2x + 1)                           → −2 sen(2x + 1)
+                                                                                        √
+     m) y = tg(x − 2x + 1)
+                  2
+                                      →
+                                                       2x − 2
+                                                                               n) y = tg x                                   →    √
+                                                                                                                                      1
+                                                                                                                                         √
+                                           cos2 (x2 − 2x + 1)                                                                    2 x cos2 x
+                x                                                 sen x
+                                                                                        √
+     ñ) y = cos                                           → −         a
+                                                                               o) y =       sen 3x                               →
+                                                                                                                                       3 cos 3x
+                                                                                                                                       √
+                a                                                     a                                                               2 sen 3x
+            √
+     p) y = sen2 x                                               2 cos x
+                                                                               q) y = x cos x
+             3
+                                                       →          √                                                         → cos x − x sen x
+                                                                3 3 sen x
+
+     r) y = ln cos x                                          → − tg x         s) y = sen x · cos 2x           → cos x cos 2x − 2 sen x sen 2x
+
+     t) y = ex tg x                  → ex (tg2 x + tg x + 1)                   u) y = arc sen 2x                                 → p
+                                                                                                                                              2
+                                                                                                                                          1 − 4x2
+                   √
+     v) y = arc sen x                                 →      p
+                                                               1
+                                                                               w) y = arc cos(x2 + 1)                      → p
+                                                                                                                                      −2x
+                                                            2 x − x2                                                             1 − (x2 + 1)2
+                                                                                                 2
+                          1+x                                                           1 − sen x
+     x) y = arc tg                                          →
+                                                                      1
+                                                                               y) y =                                  →
+                                                                                                                           −4(1 − sen x) cos x
+                          1−x                                     1 + x2                1 + sen x                             (1 + sen x)3
+
+
+     z) y = ln tg x                               →
+                                                                  1
+                                                            sen x cos x
+
+6. Deriva y simpli a al máximo:
+             √
+     a) y = 3 2 + 5x2                       →
+                                                        10x
+                                                                               b) y = cos2 x2                                  → −2x sen 2x2
+                                                  3 3 (2 + 5x2 )2
+                                                    p
+
+                      3
+      ) y = x2 e(x )                                    3
+                                          → xe(x ) (2 + 3x3 )                  d) y = − ln cos x                                              → tg x
+                                                                                      √    √
+     e) y = ln ln x                                                   1
+                                                                               f) y = x2 x                                                   9
+                                                                                       5
+                                                              →                                                                       →       √
+                                                                   x ln x                                                                 10 10 x
+                                                                     ex
+                                                                                             √
+     g) y = arc tg ex                                     →                    h) y = arc tg x2 − 1                              →
+                                                                                                                                              1
+                                                                1 + e2x
+                                                                                                                                          p
+                                                                                                                                      x       x2 − 1
+                    √                                                                    √
+     i) y = arc sen 1 − x2                             → p
+                                                                  −1
+                                                                               j) y = ln sen x                                            →
+                                                                                                                                               ctg x
+                                                                 1 − x2                                                                            2
+                                                                                         r
+                                                                                           sen x + cos x
+     k) y = arc tg(2x + 1)                   →
+                                                                −2
+                                                                               l) y = ln                                              →
+                                                                                                                                                   1
+                                                      1 + (2x + 1)2                        sen x − cos x                                      cos 2x
+                                                                                             r
+                   1 − x2                                                                      1−x
+     m) y = arc tg                                          →
+                                                                   −2x
+                                                                               n) y = arc tg                                     →
+                                                                                                                                         −1
+                   1 + x2                                         1 + x4                       1+x
+                                                                                                                                       p
+                                                                                                                                      2 1 − x2
+                   r
+                     1 − x2                                                                      √         
+     ñ) y = arc tg                                     → p
+                                                                  −x
+                                                                               o) y = ln x +         x2 − 1                       → p
+                                                                                                                                               1
+                     1 + x2                                      1 − x4                                                                       x2 − 1
+
+                                                                                                    1
+     p) y = sen(sen 2x)               → 2 cos 2x cos(sen 2x)                   q) y = arc sen                           →
+                                                                                                                                      −2
+                                                                                                 1 + x2
+                                                                                                                                       p
+                                                                                                                             (1 + x2 )        2 + x2
+                       
+                  log x
+     r) y = log                             →
+                                                  1 − ln 10 log x
+                                                                               s) y = x2 cos 3x                     → 2x cos 3x − 3x2 sen 3x
+                    x                                 x log x ln2 10
+            √
+     t) y = ln sen 2x                             → √
+                                                                ctg 2x
+                                                                               u) y = xex sen x                → ex (x cos x + (x + 1) sen x)
+                                                              ln sen 2x
+                                                                                             x
+                                                                                            1                  1 x
+     v) y = xx+1                                  x+1
+                                                                               w) y = 1 +                                  1      1
+                                                                                                                              
+                                    → xx+1 ln x +                                                      →    1+      ln 1 +     −
+                                                   x                                        x                  x           x     x+1
+
+            √                                         √
+                                                      x                                                                (ln x)ln x [ln(ln x) + 1]
+     x) y = x x                              →
+                                                          x
+                                                              [1 − ln x]       y) y = (ln x)ln x                   →
+                                                      x2                                                                          x
+                                                                      ex
+                                                  "                        #
+              (ex )
+     z) y = x                       → x   (ex )       x
+                                                      e ln x +
+                                                                      x
+

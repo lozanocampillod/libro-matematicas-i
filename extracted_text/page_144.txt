@@ -1,0 +1,97 @@
+Tema 8: ASÍNTOTAS. CONTINUIDAD                    Continuidad                                  144
+
+
+
+                       
+                         2
+                       
+                                   si x < 0                     m
+                       x − 1
+ Grá a de f (x) =      m           si x = 0 −→
+                       
+                       
+                       
+                       
+                        3x − 2 si x > 0
+
+
+
+
+    Ejemplo 8.180
+
+                                         √
+                                          kx
+                                                     si 0 ≤ x ≤ 8
+   Cal ula k > 0 para que f (x) =            2                       sea ontinua en [0, ∞]
+                                          2x − 16x
+                                         
+                                                      si x > 8
+                                             x−8
+Solu ión: Como podemos al ular la imagen de ualquier número [0, ∞], in luido
+             √
+   f (8) =       8k ∈ R, enton es
+
+   Dom(f ) = [0, ∞] =⇒ sólo puede ser dis ontinua en el punto de ruptura x = 8.
+              √                                
+    • f (8) = 8k                               
+                                               
+                                               
+                                               
+                    √                          
+                                               
+    • lı́m f (x) = 8k                                   √
+      x→8−                                       =⇒       8k = 16 =⇒ k = 32
+                                     ✘       
+                                    −✘
+                                               
+                     0            (x✘
+                                2x✘    8)      
+                                               
+    • lı́m+ f (x) =     = lı́m+     ✘
+                                    ✘     = 16 
+                                               
+      x→8            0   x→8      ✘
+                                  x− 8
+
+     hapuza
+                                                  ◭
+
+
+    Ejemplo 8.181
+
+                                                
+                                                
+                                                 x + a si x < 1
+                                                
+   Cal ula los valores de a y b para que f (x) = 2a − x si 1 ≤ x < 3            sea ontinua.
+                                                
+                                                
+                                                
+                                                  b     si x ≥ 3
+
+Solu ión:
+
+   Dom(f ) = R =⇒ f sólo puede ser dis ontinua en x = 1 o x = 3 (puntos de ruptura)
+                          
+    • f (1) = 2a − 1      
+                          
+                          
+    • lı́m− f (x) = 1 + a   =⇒ 2a − 1 = 1 + a =⇒ a = 2
+      x→1                 
+                          
+    • lı́m f (x) = 2a − 1 
+       x→1+
+
+                                
+     • f (3) = b                
+                                
+                                
+     • lı́m− f (x) = 2a − 3         =⇒ b = 2a − 3 = 2 · 2 − 3 = 1
+       x→3                      
+                                
+     • lı́m f (x) = b           
+       x→3+
+
+     hapuza
+                                                  ◭
+

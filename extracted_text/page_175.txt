@@ -1,0 +1,69 @@
+    Tema 9: DERIVADAS                  Cál ulo de las re tas tangente y normal                               175
+
+
+
+
+            Ejemplo 9.222
+                                                               
+                                                               cos x    si x ≤ π2
+        Cal ula p y q para que la fun ión f (x) =                                    sea derivable.
+                                                               
+                                                                px + q   si x > π2
+
+    Solu ión:
+                    
+                    − sen x      si x < π2
+            ′
+        f (x) =
+                    
+                     p            si x > π2
+
+                                               π    
+            • f ( π2 ) = lı́m f (x) = cos        =0 
+                                                                                           p·π
+                            π
+                         x→ 2 −                2              f ontinua en x = π2 ⇐⇒           + q = 0 ⇐⇒
+                                                                                             2
+                                    π                    =⇒               p·π
+            •    lı́m f (x) = p ·     +q             
+                                                     
+                                                              ⇐⇒ q = −
+                    π
+                x→ 2 +              2                                      2
+
+                                  π      )
+               ′ π
+            • f− ( 2 ) = − sen      = −1
+                                  2        =⇒ f es derivable en x = π2 ⇐⇒ p = −1
+               ′ π
+            • f+ (2) = p
+
+                                                                    (−1) · π   π
+                                               Enton es, q = −               =
+                                                                       2       2
+
+
+
+            hapuza
+                                                                ◭
+
+
+
+6      Cálculo de las rectas tangente y normal
+    La e ua ión de una re ta se en uentra si se ono e un punto (a, b) por el que pasa y su pendiente m:
+
+
+                                                    f    (x)
+                                                 y=
+       y
+
+                                               y−b
+
+        b                                                        y−b
+                             x−a                                     = m =⇒ y = b + m(x − a)
+                                                                 x−a
+
+
+                    a                      x
+    Si la re ta en uestión es la tangente a la grá a de f en x = a, enton es podemos espe i ar:
+

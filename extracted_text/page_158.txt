@@ -1,0 +1,71 @@
+     Tema 9: DERIVADAS             Fun ión derivada                                                    158
+
+
+
+3       Función derivada
+    El pro eso del ál ulo de la derivada a partir de su deni ión es lento. Además, no podemos abordar
+el pro eso ontrario, que será fundamental para la apli a ión de las derivadas: ¾en qué punto de f la
+derivada es 0? (los máximos y mínimos relativos de la fun ión estarán entre ellos). Ne esitamos, pues,
+apli ar la derivada a un punto genéri o, es de ir, al ular la fun ión que adjudi a a ada x su derivada
+para f , no espe i ando ninguna ab isa en on reto.
+
+          Ejemplo 9.193
+
+         Si f (x) = x2 ,
+
+                      (x + h)2 − x2        x2 + 2xh + h2 − x2          ✁ + h✄
+                                                                            2
+                                                                     2xh
+         f ′ (x) = lı́m             = lı́m                    = lı́m          =
+                  h→0       h         h→0          h            h→0      ✁
+                                                                         h
+         = lı́m (2x + h) = 2x
+            h→0
+
+                                                      Como onse uen ia, por ejemplo, f ′ (5) = 2 · 5 = 10
+           hapuza
+                                                      ◭
+
+
+          Ejemplo 9.194
+                      √
+         Si f (x) =     x,
+                        √      √             √    √ √     √
+                           x+h− x    0          x+h− x x+h+ x
+         f ′ (x) = lı́m           =     = lı́m        ·√    √ =
+                   h→0       h       0    h→0     h     x+h+ x
+
+                      √     ✁
+                            h               1       1
+         = lı́m               √  = lı́m √    √ = √
+                ✁
+            h→0 h         x+h+ x    h→0   x +  x  2   x
+                                                                                                1   1
+                                                       Como onse uen ia, por ejemplo, f ′ (4) = √ =
+                                                                                               2 4  4
+           hapuza
+                                                      ◭
+
+
+          Ejemplo 9.195
+
+         Si f (x) = x2 − 3x + 1,
+
+                      (x + h)2 − 3(x + h) + 1 − (x2 − 3x + 1)
+         f ′ (x) = lı́m                                       =
+                  h→0                    h
+                x2 + 2xh + h2 − 3x − 3h + 1 − x2 + 3x − 1          ✁ + h ✄ − 3h
+                                                                         2
+                                                                 2xh          ✁
+         = lı́m                                           = lı́m                =
+            h→0                     h                       h→0        h
+         = lı́m (2x + h − 3) = 2x − 3
+            h→0
+
+                                              Como onse uen ia, por ejemplo, f ′ (−2) = 2(−2) − 3 = −9
+           hapuza
+                                                      ◭
+
+     Si utilizamos la otra deni ión (en asos omo los siguientes será ne esario) la generaliza ión será on
+a.
+

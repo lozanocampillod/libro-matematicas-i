@@ -1,0 +1,49 @@
+   Tema 2: ÁLGEBRA          Método de Gauss para sistemas lineales                              25
+
+
+
+4 2     Sistemas escalonados
+    Si el sistema apare e de forma que en la e ua ión siguiente se elimina al menos una in ógnita
+de la anterior, el sistema está es alonado.
+        Ejemplo 2.43
+
+        El sistema orrespondiente a la siguiente matriz esá es alonado:
+                                       
+          1  2  0  5    x + 2y      =  5 
+         0 −2  3  5 ∼   − 2y + 3z =  5
+                                         
+          0  0 −2 −6           − 2z = −6
+         hapuza
+                                                ◭
+
+   La importan ia de estos sistemas estriba en la fa ilidad para resolverlos: empezando desde la
+e ua ión on una sola in ógnita,
+                                                                            
+   [e 3℄: −2z = −6 =⇒ z = 3                                                 
+                                                                            
+                                                                            
+                                                                            
+                                                                            
+                                                                            
+   [e 2℄: −2y + 3z = 5 =⇒ −2y + 3 · 3 = 5 =⇒ −2y + 9 = 5 =⇒ y = 2                 Sol. :{(1,2,3)}
+                                                                            
+                                                                            
+                                                                            
+                                                                            
+                                                                            
+                                                                            
+   [e 1℄: x + 2y = 5 =⇒ x + 2 · 2 = 5 =⇒ x + 4 = 5 =⇒ x = 1
+
+4 3     Operaciones con filas que mantienen la equivalencia
+   Es evidente que en ualquier sistema puedes:
+
+
+      i) inter ambiar dos e ua iones (dos las de la matriz aso iada)
+      ii) sustituir una e ua ión (parte izquierda y dere ha, respe tivamente) por un múltiplo
+          suyo no nulo (multipli ar una la de la matriz aso iada por un número)
+     iii) Sustituir una e ua ión (parte izquierda y dere ha, respe tivamente) por la suma de
+          ella y ualquier otra (sustituir una la por la suma de ella y ualquier otra). Esto es lo
+         que ono es por método de redu ión
+
+   y la solu ión no ambia (el sistema resultante es equivalente).
+
