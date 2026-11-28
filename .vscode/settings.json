@@ -1,3 +1,17 @@
 {
-  "latex-workshop.view.pdf.internal.port": 8484
+  "latex-workshop.view.pdf.internal.port": 8484,
+  "latex-workshop.latex.recipes": [
+    {
+      "name": "latexmk (LuaLaTeX)",
+      "tools": ["latexmk-lualatex"]
+    }
+  ],
+  "latex-workshop.latex.tools": [
+    {
+      "name": "latexmk-lualatex",
+      "command": "latexmk",
+      "args": ["-synctex=1", "-interaction=nonstopmode", "-file-line-error", "-lualatex", "%DOC%"],
+      "env": {}
+    }
+  ]
 }

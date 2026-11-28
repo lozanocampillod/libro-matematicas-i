@@ -1,0 +1,633 @@
+% Formulario de trigonometría (tema 3) — dos caras, A4 apaisado.
+% Usa las figuras de config/florilegium como decoración: hay que compilar con LuaLaTeX
+% desde esta carpeta con  latexmk  (ver .latexmkrc), o bien:
+%   TEXINPUTS=../config/florilegium//: LUAINPUTS=../config/florilegium//: lualatex formulario_trigonometria.tex
+\documentclass[9pt]{extarticle}
+\usepackage[spanish,es-nodecimaldot]{babel}
+\usepackage[utf8]{luainputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{montserrat}
+\usepackage{amsmath,amssymb}
+\usepackage[a4paper,landscape,left=8mm,right=8mm,top=25mm,bottom=10mm]{geometry}
+\usepackage[table]{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{angles,quotes,arrows.meta,calc,babel}
+\usepackage[most]{tcolorbox}
+\usepackage{multicol}
+\usepackage{array,tabularx}
+\usepackage{enumitem}
+\usepackage{fontawesome5}
+\usepackage{microtype}
+\usepackage{needspace}
+\usepackage[nomargin,theme=math]{florilegium}
+
+% ---------- Paleta del libro (config/styles.tex) ----------
+\definecolor{colorPrimario}{HTML}{14365D}
+\definecolor{colorSecundario}{HTML}{007A78}
+\definecolor{colorAcento}{HTML}{D97706}
+\colorlet{ink}{colorPrimario}
+\colorlet{accent}{colorAcento}
+
+\newcommand{\montserratbold}{\fontfamily{Montserrat-LF}\fontseries{eb}\selectfont}
+\newcommand{\montserratsemi}{\fontfamily{Montserrat-LF}\fontseries{sb}\selectfont}
+\newcommand{\montserratmed}{\fontfamily{Montserrat-LF}\fontseries{m}\selectfont}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\columnsep}{4mm}
+\setlength{\multicolsep}{0pt}
+\raggedcolumns
+\setlength{\abovedisplayskip}{1.5pt}\setlength{\belowdisplayskip}{1.5pt}
+\setlength{\abovedisplayshortskip}{1pt}\setlength{\belowdisplayshortskip}{1pt}
+\setlist{nosep,leftmargin=*,label=\color{colorSecundario}$\bullet$}
+
+\newcommand{\sen}{\operatorname{sen}}
+\newcommand{\tg}{\operatorname{tg}}
+\newcommand{\cotg}{\operatorname{cotg}}
+\newcommand{\cosec}{\operatorname{cosec}}
+
+% ---------- Secciones y apartados (estilo \section del libro) ----------
+% \seccion{número}{color}{Título}: cabecera de una temática del tema
+\colorlet{seccolor}{colorPrimario}
+\newcommand{\seccion}[3]{\par\needspace{30mm}\colorlet{seccolor}{#2}\vspace{1.2mm}%
+  \noindent\tikz[baseline=(n.base)]\node[fill=#2, text=white, rounded corners=1.5pt, inner sep=0pt,
+    minimum width=7mm, minimum height=7mm, font=\montserratbold\fontsize{12.5}{12.5}\selectfont] (n) {#1};%
+  \hspace{2.2mm}{\montserratbold\fontsize{14}{16}\selectfont\color{colorPrimario}#3}\par
+  \vspace{0.9mm}{\color{#2}\rule{\linewidth}{1pt}}\par\vspace{0.4mm}}
+% \apartado{Título}: subtítulo ligero dentro de una sección
+\newcommand{\apartado}[1]{\par\needspace{14mm}\vspace{1.3mm}\noindent
+  {\color{seccolor}\rule[0.1ex]{1.5mm}{1.5mm}}\hspace{1.4mm}%
+  {\montserratsemi\fontsize{9}{11}\selectfont\color{seccolor!80!black}#1}\hspace{1.5mm}%
+  {\color{seccolor!28}\leaders\hrule height 0.4pt\hfill}\kern0pt\par\vspace{0.9mm}}
+% Cada antiguo «bloque» es ahora un apartado sin caja: [color]{icono}{etiqueta}{Nombre}
+% (cada apartado va entero en la misma columna)
+\NewDocumentEnvironment{bloque}{ O{} m m m }
+  {\par\noindent\begin{minipage}{\linewidth}\setlength{\parindent}{0pt}\apartado{#4}}
+  {\end{minipage}\par\vspace{0.6mm}}
+
+% Fórmula clave (como cajadestacada)
+\newtcbox{\clave}{on line, colback=colorPrimario!4!white, colframe=colorPrimario!35!white,
+  boxrule=0.5pt, arc=1.5pt, left=1mm, right=1mm, top=0.7mm, bottom=0.7mm, boxsep=0pt}
+\newtcbox{\claveA}{on line, colback=colorAcento!8!white, colframe=colorAcento!60!white,
+  boxrule=0.5pt, arc=1.5pt, left=1mm, right=1mm, top=0.7mm, bottom=0.7mm, boxsep=0pt}
+% Subtítulo dentro de una caja
+\newcommand{\subt}[2][colorPrimario]{\par\vspace{0.6mm}{\montserratsemi\fontsize{6.5}{8}\selectfont\color{#1}\textls[40]{#2}}\par\vspace{0.2mm}}
+\newcommand{\separa}[1][colorPrimario]{\par\vspace{0.4mm}{\color{#1!25}\rule{\linewidth}{0.4pt}}\par\vspace{-0.6mm}}
+
+% ---------- Minicircunferencia para la tabla de ángulos relacionados ----------
+% \minicirc{ángulo relacionado (con alpha = 30)}{trazos extra}
+\newcommand{\minicirc}[2]{%
+  \begin{tikzpicture}[scale=0.46, baseline={(0,-0.12)}, >={Stealth[length=2pt]}]
+    \draw[black!30] (-1.18,0)--(1.18,0) (0,-1.18)--(0,1.18);
+    \draw[colorPrimario!70] (0,0) circle (1);
+    #2
+    \draw[thick,colorAcento] (0,0)--(30:1); \fill[colorAcento] (30:1) circle (1.6pt);
+    \draw[thick,colorSecundario] (0,0)--(#1:1); \fill[colorSecundario] (#1:1) circle (1.6pt);
+    \draw[colorSecundario,->] (0.5,0) arc (0:#1:0.5);
+  \end{tikzpicture}}
+\newcommand{\rel}[2]{$#1$\newline{\scriptsize\color{black!60}#2}}
+
+% ---------- Diagramas de la tabla de ángulos relacionados ----------
+% Cateto azul: mide cos(alpha); cateto ámbar: mide sen(alpha). Triángulo de alpha siempre dibujado.
+\newcommand{\Cs}{\textcolor{colorPrimario}{\cos\alpha}}
+\newcommand{\Sn}{\textcolor{colorAcento!90!black}{\sen\alpha}}
+\tikzset{
+  rel/cos/.style={line width=1.7pt, colorPrimario, line cap=round},
+  rel/sen/.style={line width=1.7pt, colorAcento, line cap=round},
+  rel/radio/.style={semithick, black!60},
+  rel/tri/.style={fill=colorSecundario!14},
+  rel/recto/.style={draw, black!50, angle radius=1.3mm, thin},
+  rel/ang/.style={draw, black!60, thin, angle radius=2.6mm},
+}
+\newcommand{\reltri}[4]{%
+  \fill[rel/tri] (O)--(#1)--(#2)--cycle;
+  \draw[#3] (O)--(#1); \draw[#4] (#1)--(#2); \draw[rel/radio] (O)--(#2);
+  \pic[rel/recto] {right angle = O--#1--#2};
+  \fill[black!70] (#2) circle (0.9pt);}
+% \reldiag{trazos del ángulo relacionado}: circunferencia con el triángulo de alpha (alpha = 32) y el del otro ángulo
+\newcommand{\reldiag}[1]{%
+  \begin{tikzpicture}[scale=0.92, baseline={([yshift=-0.6ex]current bounding box.center)}, >={Stealth[length=3pt]}]
+    \def\a{32}
+    \draw[black!30] (-1.08,0)--(1.08,0) (0,-1.08)--(0,1.08);
+    \draw[colorPrimario!40] (0,0) circle (1);
+    \coordinate (O) at (0,0); \coordinate (P) at (\a:1); \coordinate (A) at ({cos(\a)},0);
+    #1
+    \reltri{A}{P}{rel/cos}{rel/sen}
+    \pic[rel/ang] {angle = A--O--P};
+  \end{tikzpicture}}
+% \relang{ángulo}{descripción}{coordenadas de P}
+\newcommand{\relang}[3]{{\normalsize$#1$}\par\vspace{0.3mm}{\scriptsize\color{black!60}#2}\par\vspace{0.3mm}{\scriptsize$P=#3$}}
+
+% ---------- Cabecera de cada cara ----------
+% \cabecera{subtítulo}{número de cara}{figuras (6 nombres de florilegium)}
+\newcommand{\cabecera}[8]{%
+\begin{tikzpicture}[remember picture, overlay]
+  \begin{scope}[shift={([xshift=8mm,yshift=-14mm]current page.north west)}]
+    \draw[colorPrimario!10, line width=0.8pt, domain=0:28.1, samples=220, smooth] plot (\x, {0.42*sin(\x*90)});
+    \draw[colorAcento!18, line width=0.6pt, domain=0:28.1, samples=220, smooth] plot (\x, {0.42*cos(\x*90)});
+  \end{scope}
+  \node[anchor=north west, inner sep=0] at ([xshift=8mm, yshift=-5.5mm]current page.north west) {%
+    \begin{minipage}{160mm}
+      {\montserratsemi\fontsize{8}{10}\selectfont\color{colorSecundario}\textls[130]{TEMA 3 \,·\, FORMULARIO \,·\, #1}}\\[1mm]
+      {\montserratbold\fontsize{20}{24}\selectfont\color{colorPrimario}Trigonometría}%
+      \hspace{3mm}{\montserratmed\fontsize{7.5}{9}\selectfont\color{black!55}\textls[70]{MATEMÁTICAS I \textbar\ 1º DE BACHILLERATO}}
+    \end{minipage}};
+  \begin{scope}[shift={([xshift=-128mm,yshift=-12mm]current page.north east)}] \florilegiumdraw{#3}{0.8} \end{scope}
+  \begin{scope}[shift={([xshift=-107mm,yshift=-11.5mm]current page.north east)}] \florilegiumdraw{#4}{0.95} \end{scope}
+  \begin{scope}[shift={([xshift=-85mm,yshift=-12mm]current page.north east)}] \florilegiumdraw{#5}{0.9} \end{scope}
+  \begin{scope}[shift={([xshift=-63mm,yshift=-11.5mm]current page.north east)}] \florilegiumdraw{#6}{0.85} \end{scope}
+  \begin{scope}[shift={([xshift=-42mm,yshift=-12mm]current page.north east)}] \florilegiumdraw{#7}{0.85} \end{scope}
+  \begin{scope}[shift={([xshift=-20mm,yshift=-11.5mm]current page.north east)}] \florilegiumdraw{#8}{1.0} \end{scope}
+  \node[text=colorPrimario!40, scale=1.5, rotate=-8] at ([xshift=-118mm,yshift=-19mm]current page.north east) {$\theta$};
+  \node[text=colorAcento!70, scale=1.5, rotate=6] at ([xshift=-74mm,yshift=-19mm]current page.north east) {$\pi$};
+  \node[text=colorPrimario!40, scale=1.2, rotate=-4] at ([xshift=-31mm,yshift=-19mm]current page.north east) {$\sqrt{3}$};
+  \draw[colorPrimario!25, line width=0.5pt] ([xshift=8mm,yshift=-22mm]current page.north west) -- ([xshift=-8mm,yshift=-22mm]current page.north east);
+  \node[anchor=south west, inner sep=0, font=\montserratmed\fontsize{6.5}{8}\selectfont, text=black!45]
+    at ([xshift=8mm,yshift=4mm]current page.south west) {\textls[60]{DEPARTAMENTO DE MATEMÁTICAS}};
+  \node[anchor=south, inner sep=0, font=\montserratsemi\fontsize{7}{8}\selectfont, text=colorPrimario]
+    at ([yshift=4mm]current page.south) {#2\,/\,2};
+  \node[anchor=south east, inner sep=0, font=\montserratmed\fontsize{6.5}{8}\selectfont, text=black!45]
+    at ([xshift=-8mm,yshift=4mm]current page.south east) {\textls[60]{PROF. DAVID LOZANO CAMPILLO}};
+\end{tikzpicture}}
+
+\begin{document}
+\normalsize
+
+% #####################################################################################
+%                         CARA 1 · ÁNGULOS Y RAZONES
+% #####################################################################################
+\cabecera{ÁNGULOS Y RAZONES}{1}{lissajous}{maurer}{hypotrochoid}{koch}{polyhedron}{gasket}
+
+\begin{multicols*}{3}
+
+% ======================================= COLUMNA 1 =======================================
+\seccion{1}{colorPrimario}{Ángulos y su medida}
+\begin{bloque}{}{}{Grados y radianes}
+$1^\circ = 60'$,\ \ $1'=60''$ \hfill \clave{$\pi\text{ rad} = 180^\circ$}
+\[
+\alpha_{\text{rad}} = \frac{\alpha^\circ\cdot\pi}{180^\circ}\qquad
+\alpha^\circ = \frac{\alpha_{\text{rad}}\cdot 180^\circ}{\pi}
+\]
+{\raggedright\textbf{Reducción a una vuelta:} $\alpha=k\cdot360^\circ+r\ \Rightarrow\ \alpha\equiv r$, \ con $0^\circ\le r<360^\circ$.\par}
+
+\vspace{1mm}
+\centering\renewcommand{\arraystretch}{1.35}\setlength{\tabcolsep}{3.3pt}
+\begin{tabular}{>{\columncolor{colorPrimario!8}}c|ccccccccc}
+$\alpha^\circ$ & $30$ & $45$ & $60$ & $90$ & $120$ & $135$ & $180$ & $270$ & $360$\\\hline
+rad & $\frac{\pi}{6}$ & $\frac{\pi}{4}$ & $\frac{\pi}{3}$ & $\frac{\pi}{2}$ & $\frac{2\pi}{3}$ & $\frac{3\pi}{4}$ & $\pi$ & $\frac{3\pi}{2}$ & $2\pi$
+\end{tabular}
+\end{bloque}
+
+\seccion{2}{colorSecundario}{Razones trigonométricas}
+\begin{bloque}{}{}{En el triángulo rectángulo}
+\begin{minipage}[c]{0.4\linewidth}\centering
+\begin{tikzpicture}[scale=0.75]
+  \coordinate (A) at (0,0); \coordinate (C) at (0,2.2); \coordinate (B) at (3.4,0);
+  \fill[colorPrimario!8] (A)--(B)--(C)--cycle;
+  \draw[thick,colorPrimario] (A)--(B)--(C)--cycle;
+  \draw[colorPrimario] (0.22,0)--(0.22,0.22)--(0,0.22);
+  \node[left,font=\scriptsize] at (C){$C$};
+  \node[left,font=\scriptsize] at (A){$A$};
+  \node[right,font=\scriptsize] at (B){$B$};
+  \node[above right,font=\scriptsize] at (1.7,1.1){$a$};
+  \node[left,font=\scriptsize] at (0,1.1){$b$};
+  \node[below,font=\scriptsize] at (1.7,0){$c$};
+  \pic[draw,colorAcento,thick,angle radius=0.55cm,"$\scriptstyle B$",angle eccentricity=0.6] {angle=C--B--A};
+\end{tikzpicture}
+\end{minipage}%
+\begin{minipage}[c]{0.6\linewidth}
+\[\sen B=\frac{\text{opuesto}}{\text{hipotenusa}}=\frac{b}{a}\]
+\[\cos B=\frac{\text{contiguo}}{\text{hipotenusa}}=\frac{c}{a}\]
+\[\tg B=\frac{\text{opuesto}}{\text{contiguo}}=\frac{b}{c}\]
+\end{minipage}
+
+\vspace{0.8mm}
+\centering\(\cosec\alpha=\dfrac{1}{\sen\alpha}\qquad \sec\alpha=\dfrac{1}{\cos\alpha}\qquad \cotg\alpha=\dfrac{1}{\tg\alpha}\)
+\end{bloque}
+
+\begin{bloque}{}{}{Relaciones fundamentales}
+\centering
+\clave{$\sen^2\alpha+\cos^2\alpha=1$}\qquad \clave{$\tg\alpha=\dfrac{\sen\alpha}{\cos\alpha}$}
+\[1+\tg^2\alpha=\frac{1}{\cos^2\alpha}\qquad 1+\cotg^2\alpha=\frac{1}{\sen^2\alpha}\]
+\end{bloque}
+
+\begin{bloque}{}{}{Ángulos notables}
+\centering\renewcommand{\arraystretch}{1.6}\setlength{\tabcolsep}{6pt}
+\begin{tabular}{>{\columncolor{colorPrimario!8}}c|ccccc}
+$\alpha$ & $0^\circ$ & $30^\circ$ & $45^\circ$ & $60^\circ$ & $90^\circ$\\[-4pt]
+ & \scriptsize$0$ & \scriptsize$\frac{\pi}{6}$ & \scriptsize$\frac{\pi}{4}$ & \scriptsize$\frac{\pi}{3}$ & \scriptsize$\frac{\pi}{2}$\\\hline
+$\sen$ & $0$ & $\frac12$ & $\frac{\sqrt2}{2}$ & $\frac{\sqrt3}{2}$ & $1$\\
+\rowcolor{colorPrimario!3}$\cos$ & $1$ & $\frac{\sqrt3}{2}$ & $\frac{\sqrt2}{2}$ & $\frac12$ & $0$\\
+$\tg$ & $0$ & $\frac{\sqrt3}{3}$ & $1$ & $\sqrt3$ & $\nexists$
+\end{tabular}
+
+\vspace{1mm}\raggedright
+{\footnotesize\textit{Para recordarla:} el seno vale $\frac{\sqrt0}{2},\frac{\sqrt1}{2},\frac{\sqrt2}{2},\frac{\sqrt3}{2},\frac{\sqrt4}{2}$; el coseno, lo mismo al revés.}
+
+
+\end{bloque}
+
+% ======================================= COLUMNA 2 =======================================
+\columnbreak
+\seccion{3}{colorAcento}{La circunferencia goniométrica}
+\begin{bloque}{}{}{Coordenadas y signos ($r=1$)}
+\centering
+\newcommand{\mas}{\textcolor{colorSecundario}{\boldsymbol{+}}}
+\newcommand{\menos}{\textcolor{colorAcento!90!black}{\boldsymbol{-}}}
+\newcommand{\signos}[4]{{\renewcommand{\arraystretch}{0.95}\setlength{\tabcolsep}{1pt}%
+  \begin{tabular}{@{}lc@{}}\multicolumn{2}{c}{\textbf{#1}}\\ $\sen$ & $#2$\\ $\cos$ & $#3$\\ $\tg$ & $#4$\end{tabular}}}
+\begin{tikzpicture}[scale=2.7, >=Stealth]
+  \fill[colorPrimario!7] (0,0) -- (1,0) arc (0:90:1) -- cycle;
+  \fill[colorAcento!9] (0,0) -- (0,1) arc (90:180:1) -- cycle;
+  \fill[colorSecundario!9] (0,0) -- (-1,0) arc (180:270:1) -- cycle;
+  \fill[colorPrimario!3] (0,0) -- (0,-1) arc (270:360:1) -- cycle;
+  \foreach \a in {30,45,60,120,135,150,210,225,240,300,315,330}
+    \draw[colorPrimario!18] (0,0)--(\a:1);
+  \draw[black!45] (-1,0)--(1,0) (0,-1)--(0,1);
+  \draw[thick,colorPrimario] (0,0) circle (1);
+  % signo de sen, cos y tg en cada cuadrante
+  \node[font=\footnotesize,fill=white,fill opacity=0.75,text opacity=1,rounded corners=2pt,inner sep=1.5pt] at (0.4,0.36) {\signos{I}{\mas}{\mas}{\mas}};
+  \node[font=\footnotesize,fill=white,fill opacity=0.75,text opacity=1,rounded corners=2pt,inner sep=1.5pt] at (-0.4,0.36) {\signos{II}{\mas}{\menos}{\menos}};
+  \node[font=\footnotesize,fill=white,fill opacity=0.75,text opacity=1,rounded corners=2pt,inner sep=1.5pt] at (-0.4,-0.36) {\signos{III}{\menos}{\menos}{\mas}};
+  \node[font=\footnotesize,fill=white,fill opacity=0.75,text opacity=1,rounded corners=2pt,inner sep=1.5pt] at (0.4,-0.36) {\signos{IV}{\menos}{\mas}{\menos}};
+  \node[font=\tiny,colorSecundario,fill=white,inner sep=0.6pt,rounded corners=1pt] at (0.72,0.05) {$0=2\pi$};
+  \node[font=\tiny,colorSecundario,fill=white,inner sep=0.6pt,rounded corners=1pt] at (0.08,0.72) {$\frac{\pi}{2}$};
+  \node[font=\tiny,colorSecundario,fill=white,inner sep=0.6pt,rounded corners=1pt] at (-0.72,0.05) {$\pi$};
+  \node[font=\tiny,colorSecundario,fill=white,inner sep=0.6pt,rounded corners=1pt] at (0.09,-0.72) {$\frac{3\pi}{2}$};
+  \foreach \a/\c in {
+      0/{(1,0)},
+      30/{\left(\frac{\sqrt3}{2},\frac12\right)},
+      45/{\left(\frac{\sqrt2}{2},\frac{\sqrt2}{2}\right)},
+      60/{\left(\frac12,\frac{\sqrt3}{2}\right)},
+      90/{(0,1)},
+      120/{\left(-\frac12,\frac{\sqrt3}{2}\right)},
+      135/{\left(-\frac{\sqrt2}{2},\frac{\sqrt2}{2}\right)},
+      150/{\left(-\frac{\sqrt3}{2},\frac12\right)},
+      180/{(-1,0)},
+      210/{\left(-\frac{\sqrt3}{2},-\frac12\right)},
+      225/{\left(-\frac{\sqrt2}{2},-\frac{\sqrt2}{2}\right)},
+      240/{\left(-\frac12,-\frac{\sqrt3}{2}\right)},
+      270/{(0,-1)},
+      300/{\left(\frac12,-\frac{\sqrt3}{2}\right)},
+      315/{\left(\frac{\sqrt2}{2},-\frac{\sqrt2}{2}\right)},
+      330/{\left(\frac{\sqrt3}{2},-\frac12\right)}} {
+    \fill[colorPrimario] (\a:1) circle (0.7pt);
+    \node[font=\scriptsize, inner sep=0pt, text=colorPrimario!85!black] at (\a:0.86) {$\a^\circ$};
+    % etiquetas de 0, 30 y 45 (y simétricos) en horizontal; las de 60 y 90, hacia fuera
+    \pgfmathsetmacro{\anc}{ifthenelse(abs(cos(\a))>0.6, ifthenelse(cos(\a)>0,180,0), \a+180)}
+    \node[font=\scriptsize, inner sep=1pt, anchor=\anc, text=black!85] at (\a:1.03) {$\c$};
+  }
+\end{tikzpicture}
+
+\vspace{1mm}
+\clave{$P_\alpha=(\cos\alpha,\ \sen\alpha)$}\qquad
+$\tg\alpha=\dfrac{y}{x}=\dfrac{\sen\alpha}{\cos\alpha}$
+
+\vspace{1.2mm}\raggedright
+$-1\le\sen\alpha\le1$,\ \ $-1\le\cos\alpha\le1$,\ \ $\tg\alpha\in\mathbb R$ (no existe en $90^\circ$ ni $270^\circ$).\\[0.6mm]
+Cosec, sec y cotg tienen el mismo signo que sen, cos y tg.
+\end{bloque}
+
+\begin{bloque}{}{}{Representación de las razones}
+\begin{minipage}[c]{0.42\linewidth}\centering
+\begin{tikzpicture}[scale=1.15,>=Stealth]
+  \def\t{35}
+  \clip (-1.12,-0.5) rectangle (1.7,1.12);
+  \draw[black!40] (-1.1,0)--(1.25,0) (0,-0.45)--(0,1.1);
+  \draw[colorPrimario!70] (0,0) circle (1);
+  \draw[colorSecundario!70] (1,-0.4)--(1,1.05);
+  \coordinate (O) at (0,0); \coordinate (P) at (\t:1); \coordinate (T) at (1,{tan(\t)}); \coordinate (X) at (1,0);
+  \draw[thick,colorPrimario!80] (O)--(T);
+  \draw[very thick,colorAcento] ({cos(\t)},0)--(P) node[midway,left,font=\scriptsize]{$\sen\alpha$};
+  \draw[very thick,colorPrimario] (O)--({cos(\t)},0) node[midway,below,font=\scriptsize]{$\cos\alpha$};
+  \draw[very thick,colorSecundario] (X)--(T) node[midway,right,font=\scriptsize]{$\tg\alpha$};
+  \fill[colorAcento] (P) circle (1.1pt);
+  \node[above left,font=\scriptsize] at (P){$P$};
+  \pic[draw,colorAcento,angle radius=0.25cm,"$\scriptscriptstyle\alpha$",angle eccentricity=1.6] {angle=X--O--P};
+\end{tikzpicture}
+\end{minipage}%
+\begin{minipage}[c]{0.58\linewidth}
+\begin{itemize}
+  \item $\sen\alpha$: altura (ordenada) de $P$.
+  \item $\cos\alpha$: abscisa de $P$.
+  \item $\tg\alpha$: altura en la recta tangente $x=1$.
+\end{itemize}
+\end{minipage}
+\end{bloque}
+
+\begin{bloque}{}{}{Ejemplo: de una razón a las demás}
+\setlist[enumerate]{nosep, leftmargin=4mm, label=\textcolor{colorSecundario}{\arabic*.}}
+\textbf{a)} $\sen\alpha=\frac35$, \ $\alpha$ en el \textbf{II} cuadrante:
+\begin{enumerate}
+  \item $\cos^2\alpha=1-\sen^2\alpha=1-\frac{9}{25}=\frac{16}{25}\ \Rightarrow\ \cos\alpha=\pm\frac45$
+  \item En II el coseno es negativo $\Rightarrow$ \clave{$\cos\alpha=-\frac45$}
+  \item $\tg\alpha=\frac{\sen\alpha}{\cos\alpha}=\frac{3/5}{-4/5}=-\frac34$ \ {\footnotesize(en II, $\tg<0$ \checkmark)}
+  \item Inversas: \ $\cosec\alpha=\frac53$,\ \ $\sec\alpha=-\frac54$,\ \ $\cotg\alpha=-\frac43$
+\end{enumerate}
+\textbf{b)} $\tg\alpha=2$, \ $\alpha$ en el \textbf{III} cuadrante:
+\begin{enumerate}
+  \item $\frac{1}{\cos^2\alpha}=1+\tg^2\alpha=5\ \Rightarrow\ \cos\alpha=\pm\frac{1}{\sqrt5}=\pm\frac{\sqrt5}{5}$
+  \item En III el coseno es negativo $\Rightarrow$ \clave{$\cos\alpha=-\frac{\sqrt5}{5}$}
+  \item $\sen\alpha=\tg\alpha\cdot\cos\alpha=2\cdot\bigl(-\frac{\sqrt5}{5}\bigr)=-\frac{2\sqrt5}{5}$ \ {\footnotesize(en III, $\sen<0$ \checkmark)}
+\end{enumerate}
+\end{bloque}
+
+% ======================================= COLUMNA 3 =======================================
+\columnbreak
+\seccion{4}{colorPrimario}{Ángulos relacionados}
+\begin{bloque}{}{}{Razones de ángulos relacionados con $\alpha$}
+{\small Los dos triángulos son \textbf{iguales} (hipotenusa $1$ y ángulo $\alpha$): sus catetos miden
+\textcolor{colorPrimario}{\rule[0.45ex]{0.9em}{1.6pt}}\,$\Cs$ y \textcolor{colorAcento}{\rule[0.45ex]{0.9em}{1.6pt}}\,$\Sn$.
+El cateto \textbf{horizontal} da el coseno; el \textbf{vertical}, el seno; hacia dónde apuntan, el signo.\par}
+\vspace{0.6mm}
+\centering
+\renewcommand{\arraystretch}{1}\setlength{\tabcolsep}{2.6pt}
+\begin{tabular}{@{}m{2.15cm}>{\raggedright\arraybackslash}m{2.55cm}>{\centering\arraybackslash}m{1.05cm}>{\centering\arraybackslash}m{1.05cm}>{\centering\arraybackslash}m{1.15cm}@{}}
+ & \textbf{Ángulo} & \textbf{sen} & \textbf{cos} & \textbf{tg}\\\hline
+% ---- 90 - alpha
+\reldiag{
+  \draw[dashed,black!35] (-0.3,-0.3)--(1.1,1.1);
+  \coordinate (Q) at ({90-\a}:1); \coordinate (B) at (0,{sin(90-\a)});
+  \reltri{B}{Q}{rel/cos}{rel/sen}
+  \pic[rel/ang] {angle = Q--O--B};}
+ & \relang{90^\circ-\alpha}{complementarios\newline simetría en $y=x$}{(\Sn,\ \Cs)}
+ & $\Cs$ & $\Sn$ & $\cotg\alpha$\\
+% ---- 90 + alpha
+\rowcolor{colorSecundario!7}\reldiag{
+  \draw[-{Stealth[length=3pt]},black!40,dashed] (\a+6:1.12) arc (\a+6:{84+\a}:1.12);
+  \coordinate (Q) at ({90+\a}:1); \coordinate (B) at (0,{sin(90+\a)});
+  \reltri{B}{Q}{rel/cos}{rel/sen}
+  \pic[rel/ang] {angle = B--O--Q};}
+ & \relang{90^\circ+\alpha}{difieren en $90^\circ$\newline giro de $90^\circ$}{(-\Sn,\ \Cs)}
+ & $\Cs$ & $-\Sn$ & $-\cotg\alpha$\\
+% ---- 180 - alpha
+\reldiag{
+  \draw[dashed,black!35] (\a:1)--({180-\a}:1);
+  \coordinate (Q) at ({180-\a}:1); \coordinate (B) at ({cos(180-\a)},0);
+  \reltri{B}{Q}{rel/cos}{rel/sen}
+  \pic[rel/ang] {angle = Q--O--B};}
+ & \relang{180^\circ-\alpha}{suplementarios\newline simetría en $OY$}{(-\Cs,\ \Sn)}
+ & $\Sn$ & $-\Cs$ & $-\tg\alpha$\\
+% ---- 180 + alpha
+\rowcolor{colorSecundario!7}\reldiag{
+  \draw[dashed,black!35] (\a:1)--({180+\a}:1);
+  \coordinate (Q) at ({180+\a}:1); \coordinate (B) at ({cos(180+\a)},0);
+  \reltri{B}{Q}{rel/cos}{rel/sen}
+  \pic[rel/ang] {angle = B--O--Q};}
+ & \relang{180^\circ+\alpha}{difieren en $180^\circ$\newline simetría en $O$}{(-\Cs,\ -\Sn)}
+ & $-\Sn$ & $-\Cs$ & $\tg\alpha$\\
+% ---- -alpha
+\reldiag{
+  \draw[dashed,black!35] (\a:1)--(-\a:1);
+  \coordinate (Q) at (-\a:1);
+  \fill[rel/tri] (O)--(A)--(Q)--cycle;
+  \draw[rel/sen] (A)--(Q); \draw[rel/radio] (O)--(Q);
+  \pic[rel/recto] {right angle = O--A--Q};
+  \pic[rel/ang] {angle = Q--O--A};}
+ & \relang{-\alpha\equiv360^\circ-\alpha}{opuestos\newline simetría en $OX$}{(\Cs,\ -\Sn)}
+ & $-\Sn$ & $\Cs$ & $-\tg\alpha$\\
+\end{tabular}
+\end{bloque}
+
+\begin{bloque}{}{}{Reducción al primer cuadrante}
+II: $\beta=180^\circ-\alpha$\hfill III: $\beta=\alpha-180^\circ$\hfill IV: $\beta=360^\circ-\alpha$\\[0.5mm]
+\renewcommand{\arraystretch}{1.45}
+\begin{tabular}{@{}l@{\quad}l@{}}
+$\cos150^\circ=-\cos30^\circ=-\frac{\sqrt3}{2}$ & $\sen240^\circ=-\sen60^\circ=-\frac{\sqrt3}{2}$\\
+$\tg315^\circ=-\tg45^\circ=-1$ & $\sen(-30^\circ)=-\sen30^\circ=-\frac12$\\
+\multicolumn{2}{@{}l}{$\cos1110^\circ=\cos30^\circ=\frac{\sqrt3}{2}$ \ {\footnotesize($1110=3\cdot360+30$)}}
+\end{tabular}
+\end{bloque}
+
+\end{multicols*}
+
+% #####################################################################################
+%                         CARA 2 · FÓRMULAS, ECUACIONES Y TRIÁNGULOS
+% #####################################################################################
+\newpage
+\cabecera{FÓRMULAS, ECUACIONES Y TRIÁNGULOS}{2}{golden}{knot}{maurer}{hilbert}{lissajous}{vogel}
+
+\begin{multicols*}{3}
+
+% ======================================= COLUMNA 1 =======================================
+\seccion{5}{colorSecundario}{Fórmulas trigonométricas}
+\begin{bloque}{}{}{Suma y diferencia de ángulos}
+\[\sen(\alpha\pm\beta)=\sen\alpha\cos\beta\pm\cos\alpha\sen\beta\]
+\[\cos(\alpha\pm\beta)=\cos\alpha\cos\beta\mp\sen\alpha\sen\beta\]
+\[\tg(\alpha\pm\beta)=\frac{\tg\alpha\pm\tg\beta}{1\mp\tg\alpha\tg\beta}\]
+{\footnotesize\textit{Ojo:} en el coseno los signos se \textbf{cambian}.}
+\end{bloque}
+
+\begin{bloque}{}{}{Ángulo doble \ (se hace $\beta=\alpha$)}
+\[\sen2\alpha=2\sen\alpha\cos\alpha\qquad \tg2\alpha=\frac{2\tg\alpha}{1-\tg^2\alpha}\]
+\[\cos2\alpha=\cos^2\alpha-\sen^2\alpha=2\cos^2\alpha-1=1-2\sen^2\alpha\]
+\end{bloque}
+
+\begin{bloque}{}{}{Reducción de potencias}
+\[\sen^2\alpha=\frac{1-\cos2\alpha}{2}\qquad \cos^2\alpha=\frac{1+\cos2\alpha}{2}\]
+\end{bloque}
+
+\begin{bloque}{}{}{Ángulo mitad}
+\[\sen\frac{\alpha}{2}=\pm\sqrt{\frac{1-\cos\alpha}{2}}\qquad
+\cos\frac{\alpha}{2}=\pm\sqrt{\frac{1+\cos\alpha}{2}}\]
+\[\tg\frac{\alpha}{2}=\pm\sqrt{\frac{1-\cos\alpha}{1+\cos\alpha}}\]
+{\footnotesize El signo $\pm$ lo da el cuadrante de $\alpha/2$.}
+
+\vspace{1mm}
+\centering{\footnotesize\textcolor{colorSecundario!80!black}{\textbf{suma}} $\xrightarrow{\ \beta=\alpha\ }$ \textcolor{colorSecundario!80!black}{\textbf{doble}} $\xrightarrow{\ \alpha\to\alpha/2\ }$ \textcolor{colorSecundario!80!black}{\textbf{mitad}}}
+\end{bloque}
+
+\begin{bloque}{}{}{Ejemplos}
+\renewcommand{\arraystretch}{1.6}
+\begin{tabular}{@{}l@{}}
+$\sen75^\circ=\sen(45^\circ+30^\circ)=\frac{\sqrt2}{2}\cdot\frac{\sqrt3}{2}+\frac{\sqrt2}{2}\cdot\frac12=\frac{\sqrt6+\sqrt2}{4}$\\
+$\cos15^\circ=\cos(45^\circ-30^\circ)=\frac{\sqrt6+\sqrt2}{4}$\\
+$\sen22{,}5^\circ=\sqrt{\frac{1-\cos45^\circ}{2}}=\frac{\sqrt{2-\sqrt2}}{2}$
+\end{tabular}
+\end{bloque}
+
+\begin{bloque}{}{}{Simplificar y demostrar identidades}
+\begin{itemize}
+  \item Pasar todo a $\sen$ y $\cos$.
+  \item Usar $\sen^2x+\cos^2x=1$ y sus formas: $1-\cos^2x=\sen^2x$.
+  \item Factorizar y reducir a común denominador.
+  \item Expresar todo con el \textbf{mismo ángulo}.
+\end{itemize}
+\end{bloque}
+
+% ======================================= COLUMNA 2 =======================================
+\columnbreak
+\seccion{6}{colorAcento}{Ecuaciones trigonométricas}
+\begin{bloque}{}{}{Ecuaciones elementales \ ($k\in\mathbb Z$)}
+\centering
+\begin{tikzpicture}[scale=0.74]
+  \foreach \cx/\tit in {0/{$\sen x=a$},3.3/{$\cos x=a$},6.6/{$\tg x=a$}} {
+    \begin{scope}[xshift=\cx cm]
+      \draw[black!30] (-1.15,0)--(1.15,0) (0,-1.15)--(0,1.15);
+      \draw[colorPrimario!70] (0,0) circle (1);
+      \node[font=\scriptsize,colorAcento!90!black] at (0,-1.5) {\tit};
+    \end{scope}}
+  % seno: recta horizontal y = 1/2
+  \draw[thick,colorAcento] (-1.15,0.5)--(1.15,0.5);
+  \draw[colorPrimario] (0,0)--(30:1) (0,0)--(150:1);
+  \fill[colorAcento] (30:1) circle (1.6pt) (150:1) circle (1.6pt);
+  \node[font=\tiny,right] at (30:1){$x_1$}; \node[font=\tiny,left] at (150:1){$180^\circ\!-\!x_1$};
+  % coseno: recta vertical x = 1/2
+  \begin{scope}[xshift=3.3cm]
+  \draw[thick,colorAcento] (0.5,-1.15)--(0.5,1.15);
+  \draw[colorPrimario] (0,0)--(60:1) (0,0)--(-60:1);
+  \fill[colorAcento] (60:1) circle (1.6pt) (-60:1) circle (1.6pt);
+  \node[font=\tiny,above right] at (60:1){$x_1$}; \node[font=\tiny,below right] at (-60:1){$-x_1$};
+  \end{scope}
+  % tangente: recta por el origen
+  \begin{scope}[xshift=6.6cm]
+  \draw[thick,colorAcento] (225:1.2)--(45:1.2);
+  \fill[colorAcento] (45:1) circle (1.6pt) (225:1) circle (1.6pt);
+  \node[font=\tiny,above left] at (45:1){$x_1$}; \node[font=\tiny,below right] at (225:1){$x_1\!+\!180^\circ$};
+  \end{scope}
+\end{tikzpicture}
+
+\vspace{0.8mm}\raggedright
+Con $x_1$ la solución de la calculadora:\\[0.6mm]
+\renewcommand{\arraystretch}{1.4}
+\begin{tabular}{@{}l@{\ \ }l@{}}
+$\sen x=a$ & $x=x_1+360^\circ k$ \ o \ $x=180^\circ-x_1+360^\circ k$\\
+$\cos x=a$ & $x=\pm x_1+360^\circ k$\\
+$\tg x=a$ & $x=x_1+180^\circ k$
+\end{tabular}
+
+\vspace{0.6mm}
+{\footnotesize Si $|a|>1$, $\sen x=a$ y $\cos x=a$ no tienen solución.}
+\end{bloque}
+
+\begin{bloque}{}{}{Tipos frecuentes}
+\renewcommand{\arraystretch}{1.4}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{3.15cm}>{\raggedright\arraybackslash}X@{}}
+\rowcolor{colorAcento!7}\textbf{Factorizables} & Cada factor $=0$ (\textbf{no dividir}).\\
+\textbf{2.º grado} & Cambio $t=\sen x$ (o $\cos x$).\\
+\rowcolor{colorAcento!7}\textbf{Dos razones} & Pasar a una con $\sen^2x+\cos^2x=1$.\\
+\textbf{Ángulos distintos} & Pasar todo a $x$ (doble, suma).\\
+\rowcolor{colorAcento!7}$\sen x=k\cos x$ & Dividir entre $\cos x$: $\tg x=k$.\\
+$a\sen x+b\cos x=c$ & Aislar, elevar al cuadrado y \textbf{comprobar}.\\
+\rowcolor{colorAcento!7}\textbf{Ángulo compuesto} & $\sen(2x)=\frac12\Rightarrow 2x=30^\circ+360^\circ k$\dots{} y se divide \textbf{todo} entre 2.
+\end{tabularx}
+\end{bloque}
+
+\begin{bloque}{}{}{Ejemplo resuelto}
+$2\sen^2x-\sen x-1=0$. \ Cambio $t=\sen x$: \ $2t^2-t-1=0\Rightarrow t=1,\ t=-\frac12$.\\[1mm]
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{@{}l@{\ \ }l@{}}
+$\sen x=1$: & $x=90^\circ+360^\circ k$\\
+$\sen x=-\frac12$: & $x=210^\circ+360^\circ k$ \ o \ $x=330^\circ+360^\circ k$
+\end{tabular}
+\end{bloque}
+
+\begin{bloque}{}{}{Errores frecuentes}
+\begin{itemize}
+  \item $\sen(\alpha+\beta)\neq\sen\alpha+\sen\beta$;\ \ $\sen2\alpha\neq2\sen\alpha$.
+  \item El $\sen^{-1}$ de la calculadora solo da el ángulo \textbf{agudo}: falta $180^\circ-x_1$.
+  \item Calculadora en modo \textbf{DEG} o \textbf{RAD} según los datos.
+\end{itemize}
+\end{bloque}
+
+% ======================================= COLUMNA 3 =======================================
+\columnbreak
+\seccion{7}{colorPrimario}{Resolución de triángulos}
+\begin{bloque}{}{}{Triángulos rectángulos ($A=90^\circ$)}
+\begin{minipage}[c]{0.38\linewidth}\centering
+\begin{tikzpicture}[scale=0.62]
+  \coordinate (A) at (0,0); \coordinate (C) at (0,2.2); \coordinate (B) at (3.4,0);
+  \fill[colorPrimario!8] (A)--(B)--(C)--cycle;
+  \draw[thick,colorPrimario] (A)--(B)--(C)--cycle;
+  \draw[colorPrimario] (0.22,0)--(0.22,0.22)--(0,0.22);
+  \node[left,font=\scriptsize] at (C){$C$};
+  \node[left,font=\scriptsize] at (A){$A$};
+  \node[right,font=\scriptsize] at (B){$B$};
+  \node[above right,font=\scriptsize] at (1.7,1.1){$a$};
+  \node[left,font=\scriptsize] at (0,1.1){$b$};
+  \node[below,font=\scriptsize] at (1.7,0){$c$};
+  \pic[draw,colorAcento,thick,angle radius=0.55cm,"$\scriptstyle B$",angle eccentricity=0.6] {angle=C--B--A};
+\end{tikzpicture}
+\end{minipage}%
+\begin{minipage}[c]{0.62\linewidth}
+\clave{$a^2=b^2+c^2$},\ \ $B+C=90^\circ$\\[1mm]
+$b=a\sen B$,\ \ $c=a\cos B$\\[0.8mm]
+$b=c\tg B$
+\end{minipage}
+
+\vspace{1mm}
+\begin{minipage}[c]{0.48\linewidth}
+\textbf{Doble observación:}
+\[\begin{cases} h=x\tg\beta\\ h=(x+d)\tg\alpha\end{cases}\]
+\end{minipage}%
+\begin{minipage}[c]{0.52\linewidth}\centering
+\begin{tikzpicture}[scale=0.054]
+  \coordinate (P) at (0,0); \coordinate (Q) at (20,0); \coordinate (F) at (48.49,0); \coordinate (T) at (48.49,33.95);
+  \fill[colorPrimario!12] (48.49,0) rectangle (54,33.95);
+  \draw[black!60] (-2,0)--(56,0);
+  \draw[thick,colorPrimario] (P)--(T);
+  \draw[thick,colorSecundario] (Q)--(T);
+  \draw[thick,colorAcento] (F)--(T) node[midway,right,font=\scriptsize]{$h$};
+  \pic[draw,colorPrimario,angle radius=0.45cm,"$\scriptstyle\alpha$",angle eccentricity=1.6] {angle=F--P--T};
+  \pic[draw,colorSecundario,angle radius=0.45cm,"$\scriptstyle\beta$",angle eccentricity=1.6] {angle=F--Q--T};
+  \draw[<->,black!60] (0,-3)--node[below,font=\scriptsize]{$d$}(20,-3);
+  \draw[<->,black!60] (20,-3)--node[below,font=\scriptsize]{$x$}(48.49,-3);
+\end{tikzpicture}
+\end{minipage}
+\end{bloque}
+
+\begin{bloque}{}{}{Teoremas del seno y del coseno}
+\begin{minipage}[c]{0.36\linewidth}\centering
+\begin{tikzpicture}[scale=0.68]
+  \coordinate (A) at (0,0); \coordinate (B) at (3.4,0); \coordinate (C) at (1.1,2.1);
+  % circunferencia circunscrita
+  \pgfmathsetmacro{\ox}{1.7}
+  \pgfmathsetmacro{\oy}{((1.1*1.1+2.1*2.1)-3.4*1.1)/(2*2.1)}
+  \pgfmathsetmacro{\R}{sqrt(\ox*\ox+\oy*\oy)}
+  \draw[dashed,colorSecundario!60] (\ox,\oy) circle (\R);
+  \fill[colorSecundario!60] (\ox,\oy) circle (1pt);
+  \draw[colorSecundario!70] (\ox,\oy)--(A) node[pos=0.45,above,font=\tiny]{$R$};
+  \fill[colorPrimario!8] (A)--(B)--(C)--cycle;
+  \draw[thick,colorPrimario] (A)--(B)--(C)--cycle;
+  \node[below left,font=\scriptsize] at (A){$A$};
+  \node[below right,font=\scriptsize] at (B){$B$};
+  \node[above,font=\scriptsize] at (C){$C$};
+  \node[below,font=\scriptsize] at (1.7,0){$c$};
+  \node[above right,font=\scriptsize] at (2.25,1.05){$a$};
+  \node[left,font=\scriptsize] at (0.55,1.05){$b$};
+\end{tikzpicture}
+\end{minipage}%
+\begin{minipage}[c]{0.64\linewidth}
+\textbf{Seno:}\ \clave{$\dfrac{a}{\sen A}=\dfrac{b}{\sen B}=\dfrac{c}{\sen C}=2R$}\\[1.4mm]
+\textbf{Coseno:}\ \clave{$a^2=b^2+c^2-2bc\cos A$}
+\end{minipage}
+\[\cos A=\frac{b^2+c^2-a^2}{2bc}\qquad A+B+C=180^\circ\]
+\end{bloque}
+
+\begin{bloque}{}{}{Área}
+\centering\claveA{$S=\tfrac12\,bc\sen A=\tfrac12\,ac\sen B=\tfrac12\,ab\sen C$}\\[1.6mm]
+\raggedright\textbf{Herón:} \ $S=\sqrt{p(p-a)(p-b)(p-c)}$, \ con $p=\tfrac{a+b+c}{2}$
+\end{bloque}
+
+\begin{bloque}{}{}{Los cuatro casos}
+\renewcommand{\arraystretch}{1.25}\setlength{\tabcolsep}{2pt}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{3.6cm}>{\raggedright\arraybackslash}X c@{}}
+\textbf{Datos} & \textbf{Se usa} & \textbf{Sol.}\\[-1pt]\hline
+\rowcolor{colorAcento!7}Lado y dos ángulos & $180^\circ$ y t.\ del seno & 1\\
+Dos lados y su ángulo & T.\ del coseno & 1\\
+\rowcolor{colorAcento!7}Tres lados & T.\ del coseno & 1\\
+Dos lados y un opuesto & T.\ del seno & 0, 1, 2
+\end{tabularx}
+
+\vspace{0.6mm}
+{\footnotesize Si se usa el t.\ del seno para un ángulo, comprobar también $180^\circ-X$.}
+\end{bloque}
+
+\begin{bloque}{}{}{Ejemplo resuelto}
+$b=5$, $c=7$, $A=60^\circ$: \ $a^2=25+49-2\cdot5\cdot7\cdot\tfrac12=39\Rightarrow a\approx6{,}24$;\\[0.6mm]
+$S=\tfrac12\cdot5\cdot7\cdot\sen60^\circ=\tfrac{35\sqrt3}{4}\approx15{,}16$.
+\end{bloque}
+
+\end{multicols*}
+\end{document}

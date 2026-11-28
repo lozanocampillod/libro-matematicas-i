@@ -10,6 +10,7 @@
 % Portada Minimalista Monocromática de Alta Precisión Editorial
 \begin{titlepage}
   \thispagestyle{empty}
+  \global\margenmatematicofalse
   \begin{tikzpicture}[remember picture, overlay]
 
     % --- 1. CABECERA Y BLOQUE DE TÍTULO ---
@@ -30,10 +31,27 @@
       \end{minipage}
     };
 
-    % --- 2. ILUSTRACIÓN CENTRAL: CURVA DEL DRAGÓN (ESTILO MINIMALISTA TIPO SPIVAK) ---
-    \node at ([xshift=0mm, yshift=-10mm]current page.center) {
-      \includegraphics[width=135mm]{dragon_curve_12_cropped.pdf}
-    };
+    % --- 2. ILUSTRACIÓN CENTRAL: MEZCLA DE FIGURAS, SÍMBOLOS Y FÓRMULAS (TEMA MATEMÁTICO DE FLORILEGIUM) ---
+    \begin{scope}[shift={([yshift=-8mm]current page.center)}]
+      % Figuras (tamaño en cm)
+      \begin{scope}[shift={(-3.0,0.3)}] \florilegiumdraw{gasket}{2.6} \end{scope}
+      \begin{scope}[shift={(3.4,2.9)}] \florilegiumdraw{koch}{1.7} \end{scope}
+      \begin{scope}[shift={(4.3,-1.9)}] \florilegiumdraw{polyhedron}{1.3} \end{scope}
+      \begin{scope}[shift={(-5.0,4.7)}] \florilegiumdraw{knot}{1.1} \end{scope}
+      \begin{scope}[shift={(0.8,-4.9)}] \florilegiumdraw{maurer}{1.5} \end{scope}
+      \begin{scope}[shift={(5.5,-5.4)}] \florilegiumdraw{lissajous}{0.9} \end{scope}
+      \begin{scope}[shift={(0.4,4.6)}] \florilegiumdraw{hilbert}{0.8} \end{scope}
+      \begin{scope}[shift={(-5.6,-4.6)}] \florilegiumdraw{vogel}{1.0} \end{scope}
+      % Símbolos y fórmulas
+      \node[text=colorPrimario!55, scale=3.2, rotate=-8] at (1.3,1.0) {$\pi$};
+      \node[text=colorAcento!80, scale=2.4, rotate=6] at (-0.6,-2.4) {$\displaystyle\int$};
+      \node[text=colorPrimario!45, scale=2.0, rotate=-5] at (6.0,0.9) {$\theta$};
+      \node[text=colorPrimario!40, scale=2.2] at (-6.3,1.6) {$\displaystyle\sum$};
+      \node[text=colorAcento!75, scale=1.6] at (-2.6,-4.3) {$\sqrt{2}$};
+      \node[text=colorPrimario!60, scale=1.15, rotate=4] at (-1.2,6.6) {$\operatorname{sen}^2\alpha + \cos^2\alpha = 1$};
+      \node[text=colorPrimario!60, scale=1.15, rotate=-3] at (2.9,-7.4) {$a^2 = b^2 + c^2 - 2bc\cos A$};
+      \node[text=colorPrimario!60, scale=1.15, rotate=3] at (-4.0,-7.3) {$e^{i\pi} + 1 = 0$};
+    \end{scope}
 
     % --- 3. PIE DE PÁGINA EDITORIAL E INSTITUCIONAL ---
     \node[anchor=south west, inner sep=0] at ([xshift=28mm, yshift=26mm]current page.south west) {
@@ -48,6 +66,7 @@
 
   \end{tikzpicture}
 \end{titlepage}
+\global\margenmatematicotrue
 
 % \tableofcontents
 % \cleardoublepage
@@ -59,8 +78,7 @@
 
 % Bloque II: Trigonometría y Complejos
 % \part{Trigonometría y números complejos}
-% \input{bloques/bloque2_trigonometria_complejos/tema03_razones.tex}
-% \input{bloques/bloque2_trigonometria_complejos/tema04_triangulos.tex}
+\input{bloques/bloque2_trigonometria_complejos/tema03_trigonometria.tex}
 % \input{bloques/bloque2_trigonometria_complejos/tema05_complejos.tex}
 
 % Bloque III: Análisis

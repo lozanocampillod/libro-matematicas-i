@@ -1,0 +1,2110 @@
+\chapter{Trigonometría}
+
+\section{Introducción}
+La palabra \textit{trigonometría} significa, etimológicamente, \textit{medida de triángulos}: procede del griego $\tau\rho\acute{\iota}\gamma\omega\nu o\nu$ (triángulo, a su vez de $\tau\rho\acute{\iota}\alpha$, tres, y $\gamma\omega\nu\acute{\iota}\alpha$, ángulo) y $\mu\acute{\epsilon}\tau\rho o\nu$ (medida). Durante siglos designó a la parte de las matemáticas que \textbf{resolvía triángulos}: dados suficientes elementos de un triángulo (lados y ángulos), calcular los restantes.
+
+Sus orígenes están ligados a la astronomía. Hiparco de Nicea (siglo \textsc{ii} a.\,C.) construyó la primera tabla de cuerdas para predecir la posición de los astros, Ptolomeo la amplió en el \textit{Almagesto} y los matemáticos indios y árabes introdujeron el seno tal como hoy lo conocemos. Con el tiempo, la trigonometría dejó de ser una herramienta exclusiva de astrónomos y agrimensores: hoy la empleamos para medir distancias inaccesibles, en los sistemas de navegación y posicionamiento (GPS, radar), en la descripción de fenómenos periódicos (ondas, sonido, corriente alterna) y en buena parte del análisis matemático que estudiaremos más adelante.
+
+En este tema ampliamos su significado al estudio de los \textbf{ángulos y sus razones trigonométricas}, de las relaciones entre ellas y de sus aplicaciones, y terminamos con su objetivo original: la \textbf{resolución de triángulos} cualesquiera.
+
+\section{Ángulos}
+
+\subsection{Ángulos orientados}
+\begin{definicion}[Ángulo]
+Sean dos semirrectas con origen común, inicialmente superpuestas. Al giro producido al desplazarse una de ellas a partir de la otra se le llama \textbf{ángulo}. La semirrecta que permanece fija es el \textbf{lado origen} y la que gira, el \textbf{lado extremo}.
+\end{definicion}
+
+Como los giros pueden hacerse en dos sentidos, los ángulos están \textbf{orientados}, y su orientación se indica con el signo:
+\begin{itemize}
+  \item \textbf{Ángulo positivo:} el giro que lo define es en sentido \textbf{contrario} al de las agujas del reloj (antihorario).
+  \item \textbf{Ángulo negativo:} el giro es en el \textbf{mismo} sentido que las agujas del reloj (horario).
+\end{itemize}
+Gráficamente, el sentido se indica con una flecha; cuando no la hay, se supone que el ángulo es positivo.
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth]
+  % Ángulo positivo
+  \begin{scope}
+    \draw[thick, black!60] (0,0) -- (2.6,0) node[pos=0.55, below, font=\footnotesize\sffamily\color{black!60}] {lado origen};
+    \draw[thick, colorPrimario] (0,0) -- (50:2.6) node[pos=0.72, sloped, above, font=\footnotesize\sffamily] {lado extremo};
+    \fill[colorPrimario] (0,0) circle (1.5pt);
+    \draw[->, thick, colorSecundario] (0.9,0) arc (0:50:0.9);
+    \node[font=\small\color{colorSecundario}] at (25:1.5) {$\alpha\,(+)$};
+    \node[font=\small\montserratsemi\color{colorPrimario}] at (1.3,-2.55) {Sentido antihorario: positivo};
+  \end{scope}
+  % Ángulo negativo
+  \begin{scope}[shift={(6,0)}]
+    \draw[thick, black!60] (0,0) -- (2.6,0) node[pos=0.55, above, font=\footnotesize\sffamily\color{black!60}] {lado origen};
+    \draw[thick, colorAcento] (0,0) -- (-50:2.6) node[pos=0.58, sloped, below, font=\footnotesize\sffamily] {lado extremo};
+    \fill[colorAcento] (0,0) circle (1.5pt);
+    \draw[->, thick, colorAcento!80!black] (0.9,0) arc (0:-50:0.9);
+    \node[font=\small\color{colorAcento!80!black}] at (-25:1.5) {$\alpha\,(-)$};
+    \node[font=\small\montserratsemi\color{colorAcento!90!black}] at (1.3,-2.55) {Sentido horario: negativo};
+  \end{scope}
+\end{tikzpicture}
+\end{center}
+
+\begin{definicion}[Ángulos coincidentes]
+Dos ángulos son \textbf{coincidentes} si, al efectuar el giro desde una misma posición inicial, sus lados extremos vuelven a coincidir. Dos ángulos coincidentes difieren en un número entero de vueltas completas: por ejemplo, $30^\circ$, $390^\circ$ y $-330^\circ$ son coincidentes.
+\end{definicion}
+
+\subsection{Medida de ángulos}
+
+\subsubsection{Grados sexagesimales}
+Es la medida más conocida, herencia de los babilonios, que utilizaban un sistema de numeración de base sesenta. Una vuelta completa mide $360^\circ$, un ángulo llano $180^\circ$ y un ángulo recto $90^\circ$. Cada grado se divide en $60$ \textbf{minutos} y cada minuto en $60$ \textbf{segundos}:
+\begin{cajadestacada}
+$$1^\circ = 60', \qquad 1' = 60'', \qquad 1^\circ = 3600''$$
+\end{cajadestacada}
+Es el mismo sistema que usamos para medir el tiempo (horas, minutos y segundos), y por eso la tecla \texttt{°\,'\,''} de la calculadora sirve para ambas cosas. Las calculadoras, sin embargo, trabajan internamente con grados en \textbf{forma decimal}, de modo que conviene saber pasar de una forma a otra.
+
+\begin{ejemplo}{3.1}[Paso entre grados, minutos y segundos y grados decimales]
+\begin{itemize}
+  \item \textbf{De forma compleja a decimal:} dividimos los minutos entre $60$ y los segundos entre $3600$:
+  $$37^\circ\,15'\,36'' = 37^\circ + \left(\frac{15}{60}\right)^\circ + \left(\frac{36}{3600}\right)^\circ = 37^\circ + 0{,}25^\circ + 0{,}01^\circ = 37{,}26^\circ$$
+  \item \textbf{De decimal a forma compleja:} multiplicamos sucesivamente la parte decimal por $60$:
+  $$23{,}58^\circ = 23^\circ + 0{,}58 \cdot 60' = 23^\circ + 34{,}8' = 23^\circ\,34' + 0{,}8 \cdot 60'' = 23^\circ\,34'\,48''$$
+\end{itemize}
+\end{ejemplo}
+
+\subsubsection{Radianes}
+Los grados son una unidad arbitraria (¿por qué $360$ y no $100$?). En matemáticas y en física se prefiere una unidad «natural», ligada a la propia geometría de la circunferencia: el radián.
+
+\begin{definicion}[Radián]
+Inscribiendo un ángulo en una circunferencia con el vértice en el centro, decimos que mide \textbf{1 radián} si la longitud del arco que delimita coincide con el radio de la circunferencia.
+\end{definicion}
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=1.05]
+  \def\R{2.3}
+  \draw[thick, black!30] (0,0) circle (\R);
+  \fill[colorPrimario!8] (0,0) -- (\R,0) arc (0:57.2958:\R) -- cycle;
+  \draw[thick, colorPrimario] (0,0) -- (\R,0) node[midway, below, font=\small] {$R$};
+  \draw[thick, colorPrimario] (0,0) -- (57.2958:\R) node[midway, above left, font=\small] {$R$};
+  \draw[line width=2.2pt, colorAcento] (\R,0) arc (0:57.2958:\R);
+  \node[font=\small\color{colorAcento!90!black}, right] at (28.6:\R+0.05) {arco $= R$};
+  \draw[->, colorSecundario, thick] (0.65,0) arc (0:57.2958:0.65);
+  \node[font=\small\color{colorSecundario}] at (28.6:1.1) {$1$ rad};
+  \fill[black] (0,0) circle (1.4pt);
+  % Media vuelta
+  \begin{scope}[shift={(6.6,0)}]
+    \draw[thick, black!30] (0,0) circle (\R);
+    \fill[colorSecundario!10] (\R,0) arc (0:180:\R) -- cycle;
+    \draw[thick, colorSecundario] (-\R,0) -- (\R,0);
+    \draw[line width=2.2pt, colorAcento] (\R,0) arc (0:180:\R);
+    \node[above, font=\small\color{colorAcento!90!black}] at (90:\R) {arco $= \pi R$};
+    \draw[->, colorSecundario, thick] (0.6,0) arc (0:180:0.6);
+    \node[font=\small\color{colorSecundario}, align=center] at (0,1.1) {$180^\circ = \pi$ rad};
+    \fill[black] (0,0) circle (1.4pt);
+  \end{scope}
+\end{tikzpicture}
+\end{center}
+
+Si la circunferencia tiene radio $1$, la medida en radianes de un ángulo coincide con la longitud del arco que abarca. Una vuelta completa ($360^\circ$) abarca toda la circunferencia, de longitud $2\pi \cdot 1 = 2\pi$; por tanto, $360^\circ$ equivalen a $2\pi$ radianes y media vuelta ($180^\circ$) a $\pi$ radianes. Esta equivalencia permite pasar de una unidad a otra con una simple \textbf{regla de tres directa}:
+\begin{cajadestacada}
+$$\pi \text{ rad} = 180^\circ \qquad\Longrightarrow\qquad \alpha \text{ (rad)} = \frac{\alpha^\circ \cdot \pi}{180^\circ}, \qquad \alpha^\circ = \frac{\alpha \text{ (rad)} \cdot 180^\circ}{\pi}$$
+$$1 \text{ rad} = \left(\frac{180}{\pi}\right)^\circ \approx 57^\circ\,17'\,45''$$
+\end{cajadestacada}
+
+\begin{observacion}{1}[Convenio sobre las unidades]
+Cuando no se especifican las unidades de un ángulo, se sobreentiende que está medido en \textbf{radianes}. Así, $\operatorname{sen} 2$ significa el seno de $2$ radianes, no de $2^\circ$. Por la misma razón, antes de usar la calculadora hay que comprobar en qué modo está: \texttt{DEG} (grados) o \texttt{RAD} (radianes). Es una de las fuentes de error más habituales.
+\end{observacion}
+
+\begin{ejemplo}{3.2}[Conversión entre grados y radianes]
+Para que la equivalencia en grados sea una cantidad entera o fraccionaria, los radianes deben expresarse en función de $\pi$:
+$$2\pi \text{ rad} = \frac{2\pi \cdot 180^\circ}{\pi} = 360^\circ, \quad \frac{3\pi}{4} \text{ rad} = \frac{3 \cdot 180^\circ}{4} = 135^\circ, \quad 30^\circ = \frac{30 \cdot \pi}{180} \text{ rad} = \frac{\pi}{6} \text{ rad}$$
+En la práctica, la mayoría de los ángulos no requieren muchas cuentas: basta con tomar las mismas partes o múltiplos de $\pi$ que de $180^\circ$:
+$$60^\circ = \frac{180^\circ}{3} = \frac{\pi}{3}, \qquad 120^\circ = 2 \cdot 60^\circ = \frac{2\pi}{3}, \qquad 225^\circ = 180^\circ + 45^\circ = \pi + \frac{\pi}{4} = \frac{5\pi}{4}$$
+Si el ángulo en radianes no está expresado en función de $\pi$, se obtiene un valor aproximado:
+$$2{,}5 \text{ rad} = \frac{2{,}5 \cdot 180^\circ}{\pi} \approx 143{,}24^\circ \approx 143^\circ\,14'\,22''$$
+\end{ejemplo}
+
+La siguiente tabla recoge las equivalencias de los ángulos más utilizados, que conviene conocer de memoria:
+\begin{center}
+\renewcommand{\arraystretch}{1.6}
+\begin{tabular}{|c|c|c|c|c|c|c|c|c|c|c|}
+\hline
+\textbf{Grados} & $0^\circ$ & $30^\circ$ & $45^\circ$ & $60^\circ$ & $90^\circ$ & $120^\circ$ & $135^\circ$ & $180^\circ$ & $270^\circ$ & $360^\circ$ \\ \hline
+\textbf{Radianes} & $0$ & $\dfrac{\pi}{6}$ & $\dfrac{\pi}{4}$ & $\dfrac{\pi}{3}$ & $\dfrac{\pi}{2}$ & $\dfrac{2\pi}{3}$ & $\dfrac{3\pi}{4}$ & $\pi$ & $\dfrac{3\pi}{2}$ & $2\pi$ \\ \hline
+\end{tabular}
+\end{center}
+
+\subsection{Reducción de ángulos a la primera vuelta positiva}
+Como veremos más adelante, las razones trigonométricas de ángulos coincidentes son iguales, por lo que resulta útil encontrar, para cualquier ángulo, su coincidente en el intervalo $[0^\circ, 360^\circ)$, llamado \textbf{primera vuelta positiva}. Esta operación se denomina \textbf{reducción a la primera vuelta}.
+
+\begin{cajadestacada}
+\textbf{Regla práctica de reducción:}
+\begin{itemize}
+  \item \textbf{Ángulo mayor que $360^\circ$:} se efectúa la división entera entre $360^\circ$; el \textbf{resto} es el ángulo reducido y el cociente, el número de vueltas completas:
+  $$\alpha = k \cdot 360^\circ + r, \quad 0^\circ \le r < 360^\circ \implies \alpha \equiv r$$
+  \item \textbf{Ángulo negativo:} se le suman tantas vueltas de $360^\circ$ como sean necesarias hasta obtener un ángulo de $[0^\circ, 360^\circ)$.
+  \item \textbf{En radianes:} se quitan o añaden múltiplos de $2\pi$, escribiendo $2\pi$ con el mismo denominador que el ángulo.
+\end{itemize}
+\end{cajadestacada}
+
+\begin{ejemplo}{3.3}[Reducción a la primera vuelta]
+\begin{multicols}{2}
+\begin{itemize}
+  \item $765^\circ = 2 \cdot 360^\circ + 45^\circ \implies 765^\circ \equiv 45^\circ$
+  \item $1920^\circ = 5 \cdot 360^\circ + 120^\circ \implies 1920^\circ \equiv 120^\circ$
+  \item $-30^\circ + 360^\circ = 330^\circ \implies -30^\circ \equiv 330^\circ$
+  \columnbreak
+  \item $-500^\circ + 720^\circ = 220^\circ \implies -500^\circ \equiv 220^\circ$
+  \item $\dfrac{17\pi}{4} = \dfrac{16\pi}{4} + \dfrac{\pi}{4} = 2 \cdot 2\pi + \dfrac{\pi}{4} \equiv \dfrac{\pi}{4}$
+  \item $-\dfrac{2\pi}{3} \equiv -\dfrac{2\pi}{3} + 2\pi = -\dfrac{2\pi}{3} + \dfrac{6\pi}{3} = \dfrac{4\pi}{3}$
+\end{itemize}
+\end{multicols}
+\vspace{-0.6em}
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=0.85]
+  \begin{scope}
+    \draw[black!35] (-1.6,0) -- (1.6,0) (0,-1.6) -- (0,1.6);
+    \draw[thick, colorPrimario] (0,0) -- (-30:1.4);
+    \draw[->, thick, colorAcento] (0.55,0) arc (0:-30:0.55) node[pos=0.5, right, font=\scriptsize] {$-30^\circ$};
+    \draw[->, thick, colorSecundario] (0.95,0) arc (0:330:0.95);
+    \node[font=\scriptsize\color{colorSecundario}] at (135:1.3) {$330^\circ$};
+  \end{scope}
+  \begin{scope}[shift={(5,0)}]
+    \draw[black!35] (-1.6,0) -- (1.6,0) (0,-1.6) -- (0,1.6);
+    \draw[thick, colorPrimario] (0,0) -- (45:1.4);
+    \draw[->, thick, colorAcento, domain=0:765, samples=120, variable=\t] plot ({(0.35+0.0011*\t)*cos(\t)}, {(0.35+0.0011*\t)*sin(\t)});
+    \node[font=\scriptsize\color{colorAcento!90!black}] at (-1.55,1.3) {$765^\circ$};
+    \node[font=\scriptsize\color{colorPrimario}] at (45:1.65) {$45^\circ$};
+  \end{scope}
+\end{tikzpicture}
+\end{center}
+\end{ejemplo}
+
+\section{Razones trigonométricas de un ángulo agudo}
+
+\subsection{Definiciones}
+Cualquier ángulo agudo $\alpha$ (positivo) determina un triángulo rectángulo sin más que trazar una perpendicular a uno de sus lados. Del curso pasado conocemos las razones trigonométricas de un ángulo agudo como \textbf{cocientes entre los lados} de dicho triángulo:
+
+\begin{center}
+\begin{minipage}{0.4\linewidth}
+\centering
+\begin{tikzpicture}[scale=1.1]
+  \coordinate (A) at (0,0);
+  \coordinate (B) at (4,0);
+  \coordinate (C) at (4,2.4);
+  \fill[colorPrimario!6] (A) -- (B) -- (C) -- cycle;
+  \draw[thick, colorPrimario] (A) -- (B) -- (C) -- cycle;
+  \draw[black!60] (3.75,0) -- (3.75,0.25) -- (4,0.25);
+  \pic[draw, colorAcento, thick, angle radius=0.8cm, "$\alpha$", angle eccentricity=1.35] {angle = B--A--C};
+  \node[below, font=\small\sffamily] at (2,0) {Cateto contiguo};
+  \node[right, font=\small\sffamily, align=left] at (4,1.2) {Cateto\\opuesto};
+  \path (A) -- (C) node[midway, sloped, above, font=\small\sffamily] {Hipotenusa};
+\end{tikzpicture}
+\end{minipage}%
+\begin{minipage}{0.55\linewidth}
+\begin{cajadestacada}
+$$\operatorname{sen}\alpha = \frac{\text{cateto opuesto}}{\text{hipotenusa}}$$
+$$\cos\alpha = \frac{\text{cateto contiguo}}{\text{hipotenusa}}$$
+$$\operatorname{tg}\alpha = \frac{\text{cateto opuesto}}{\text{cateto contiguo}}$$
+\end{cajadestacada}
+\end{minipage}
+\end{center}
+
+Estas razones \textbf{no dependen del triángulo elegido}, sino solo del ángulo: todos los triángulos rectángulos con un ángulo agudo $\alpha$ son \textbf{semejantes} (tienen los mismos ángulos), y por el teorema de Tales sus lados son proporcionales, de modo que los cocientes anteriores son los mismos en todos ellos.
+
+A partir de ellas se definen también las \textbf{razones recíprocas} (inversas de las anteriores):
+\begin{cajadestacada}
+$$\operatorname{cosec}\alpha = \frac{1}{\operatorname{sen}\alpha} = \frac{\text{hipotenusa}}{\text{cat. opuesto}}, \qquad \sec\alpha = \frac{1}{\cos\alpha} = \frac{\text{hipotenusa}}{\text{cat. contiguo}}$$
+$$\operatorname{cotg}\alpha = \frac{1}{\operatorname{tg}\alpha} = \frac{\text{cat. contiguo}}{\text{cat. opuesto}}$$
+\end{cajadestacada}
+Se leen \textit{cosecante}, \textit{secante} y \textit{cotangente}. Dividiendo las definiciones de seno y coseno se obtiene directamente:
+$$\frac{\operatorname{sen}\alpha}{\cos\alpha} = \frac{\text{cat. opuesto}/\text{hipotenusa}}{\text{cat. contiguo}/\text{hipotenusa}} = \frac{\text{cat. opuesto}}{\text{cat. contiguo}} \implies \operatorname{tg}\alpha = \frac{\operatorname{sen}\alpha}{\cos\alpha}$$
+
+\subsection{Relaciones fundamentales}
+Como la hipotenusa es mayor que cualquiera de los catetos, para un ángulo agudo se cumple:
+$$0 < \operatorname{sen}\alpha < 1 \qquad \text{y} \qquad 0 < \cos\alpha < 1$$
+Llamemos $a$ y $b$ a los catetos (opuesto y contiguo a $\alpha$) y $h$ a la hipotenusa. Por el teorema de Pitágoras, $a^2 + b^2 = h^2$; dividiendo ambos miembros entre $h^2$:
+$$\frac{a^2}{h^2} + \frac{b^2}{h^2} = \frac{h^2}{h^2} \iff \left(\frac{a}{h}\right)^2 + \left(\frac{b}{h}\right)^2 = 1 \iff (\operatorname{sen}\alpha)^2 + (\cos\alpha)^2 = 1$$
+Es la \textbf{relación fundamental de la trigonometría}. Dividiéndola entre $\cos^2\alpha$ y entre $\operatorname{sen}^2\alpha$, respectivamente, obtenemos otras dos igualdades que utilizaremos con frecuencia:
+$$\frac{\operatorname{sen}^2\alpha}{\cos^2\alpha} + \frac{\cos^2\alpha}{\cos^2\alpha} = \frac{1}{\cos^2\alpha} \iff \operatorname{tg}^2\alpha + 1 = \frac{1}{\cos^2\alpha}$$
+$$\frac{\operatorname{sen}^2\alpha}{\operatorname{sen}^2\alpha} + \frac{\cos^2\alpha}{\operatorname{sen}^2\alpha} = \frac{1}{\operatorname{sen}^2\alpha} \iff 1 + \operatorname{cotg}^2\alpha = \frac{1}{\operatorname{sen}^2\alpha}$$
+
+\begin{teorema}[Identidades trigonométricas fundamentales]
+Para cualquier ángulo $\alpha$ (en el que estén definidas las razones que intervienen):
+\begin{cajadestacada}
+$$\operatorname{sen}^2\alpha + \cos^2\alpha = 1, \qquad \operatorname{tg}\alpha = \frac{\operatorname{sen}\alpha}{\cos\alpha}$$
+$$1 + \operatorname{tg}^2\alpha = \frac{1}{\cos^2\alpha} = \sec^2\alpha, \qquad 1 + \operatorname{cotg}^2\alpha = \frac{1}{\operatorname{sen}^2\alpha} = \operatorname{cosec}^2\alpha$$
+\end{cajadestacada}
+\end{teorema}
+
+\begin{observacion}{2}[Notación: $\operatorname{sen}^2\alpha$ frente a $\operatorname{sen}(\alpha^2)$]
+La expresión $\operatorname{sen}^2\alpha$ es una abreviatura de $(\operatorname{sen}\alpha)^2$: primero se calcula el seno y después se eleva al cuadrado. No debe confundirse con $\operatorname{sen}(\alpha^2)$, que es el seno del ángulo $\alpha^2$. Por ejemplo, $\operatorname{sen}^2 30^\circ = \left(\frac{1}{2}\right)^2 = \frac{1}{4}$.
+\end{observacion}
+
+\begin{ejemplo}{3.4}[Razones de un ángulo agudo a partir de una de ellas]
+Sabiendo que $\alpha$ es agudo y $\cos\alpha = \frac{4}{5}$, calculemos sus restantes razones.
+
+\textbf{Mediante la identidad fundamental:}
+$$\operatorname{sen}^2\alpha = 1 - \cos^2\alpha = 1 - \frac{16}{25} = \frac{9}{25} \implies \operatorname{sen}\alpha = \frac{3}{5} \quad (\text{positivo, por ser } \alpha \text{ agudo})$$
+$$\operatorname{tg}\alpha = \frac{\operatorname{sen}\alpha}{\cos\alpha} = \frac{3/5}{4/5} = \frac{3}{4}, \qquad \sec\alpha = \frac{5}{4}, \qquad \operatorname{cosec}\alpha = \frac{5}{3}, \qquad \operatorname{cotg}\alpha = \frac{4}{3}$$
+\textbf{Mediante un triángulo:} $\cos\alpha = \frac{4}{5}$ significa que podemos tomar un triángulo rectángulo de cateto contiguo $4$ e hipotenusa $5$. Por Pitágoras, el cateto opuesto mide $\sqrt{25 - 16} = 3$, y basta leer las razones en el dibujo (es el conocido triángulo $3$--$4$--$5$).
+\end{ejemplo}
+
+\subsection{Razones trigonométricas de los ángulos de 30°, 45° y 60°}
+Estos tres ángulos aparecen con mucha frecuencia y sus razones pueden calcularse de forma \textbf{exacta}, sin calculadora, con dos triángulos muy sencillos.
+
+\textbf{Ángulo de $45^\circ$.} Un triángulo rectángulo con un ángulo de $45^\circ$ tiene el otro ángulo agudo también de $45^\circ$: es \textbf{isósceles}. Como las razones no dependen del tamaño, elegimos catetos de longitud $1$; por Pitágoras, la hipotenusa mide $h = \sqrt{1^2 + 1^2} = \sqrt{2}$ (descartamos la solución negativa por tratarse de una longitud).
+
+\textbf{Ángulos de $30^\circ$ y $60^\circ$.} Si en un triángulo equilátero de lado $1$ trazamos una altura, lo dividimos en dos triángulos rectángulos con ángulos de $30^\circ$ y $60^\circ$ (los tres ángulos del equilátero son iguales y suman $180^\circ$, luego miden $60^\circ$; la altura divide en dos el ángulo superior). La altura divide la base por la mitad, así que el cateto menor mide $\frac{1}{2}$, y la altura vale:
+$$\left(\frac{1}{2}\right)^2 + a^2 = 1^2 \iff a^2 = 1 - \frac{1}{4} = \frac{3}{4} \iff a = \frac{\sqrt{3}}{2}$$
+
+\begin{center}
+\begin{tikzpicture}[scale=2.1]
+  % Triángulo de 45
+  \begin{scope}
+    \coordinate (A) at (0,0); \coordinate (B) at (1.4,0); \coordinate (C) at (1.4,1.4);
+    \fill[colorPrimario!6] (A) -- (B) -- (C) -- cycle;
+    \draw[thick, colorPrimario] (A) -- (B) -- (C) -- cycle;
+    \draw[black!60] (1.3,0) -- (1.3,0.1) -- (1.4,0.1);
+    \pic[draw, colorAcento, thick, angle radius=0.38cm, "\scriptsize$45^\circ$", angle eccentricity=1.9] {angle = B--A--C};
+    \pic[draw, colorAcento, thick, angle radius=0.38cm, "\scriptsize$45^\circ$", angle eccentricity=1.9] {angle = A--C--B};
+    \node[below, font=\small] at (0.7,0) {$1$};
+    \node[right, font=\small] at (1.4,0.7) {$1$};
+    \node[above left, font=\small] at (0.7,0.7) {$\sqrt{2}$};
+  \end{scope}
+  % Triángulo equilátero partido
+  \begin{scope}[shift={(2.6,0)}]
+    \coordinate (P) at (0,0); \coordinate (Q) at (1.6,0); \coordinate (R) at (0.8,1.3856); \coordinate (M) at (0.8,0);
+    \fill[colorSecundario!8] (M) -- (Q) -- (R) -- cycle;
+    \draw[thick, black!35, dashed] (P) -- (M) -- (R) -- cycle;
+    \draw[thick, colorSecundario] (M) -- (Q) -- (R) -- cycle;
+    \draw[black!60] (0.9,0) -- (0.9,0.1) -- (0.8,0.1);
+    \pic[draw, colorAcento, thick, angle radius=0.32cm, "\scriptsize$60^\circ$", angle eccentricity=1.8] {angle = R--Q--M};
+    \pic[draw, colorAcento, thick, angle radius=0.48cm, "\scriptsize$30^\circ$", angle eccentricity=1.65, pic text options={xshift=1.5pt}] {angle = M--R--Q};
+    \node[below, font=\small] at (1.2,0) {$\frac{1}{2}$};
+    \node[below, font=\small, black!50] at (0.4,0) {$\frac{1}{2}$};
+    \node[above right, font=\small] at (1.2,0.69) {$1$};
+    \node[left, font=\small] at (0.8,0.55) {$\frac{\sqrt{3}}{2}$};
+  \end{scope}
+\end{tikzpicture}
+\end{center}
+
+Aplicando las definiciones en cada triángulo y racionalizando cuando es necesario ($\frac{1}{\sqrt{2}} = \frac{\sqrt{2}}{2}$, $\frac{1}{\sqrt{3}} = \frac{\sqrt{3}}{3}$):
+$$\operatorname{sen}45^\circ = \frac{1}{\sqrt{2}} = \frac{\sqrt{2}}{2}, \qquad \cos45^\circ = \frac{1}{\sqrt{2}} = \frac{\sqrt{2}}{2}, \qquad \operatorname{tg}45^\circ = \frac{1}{1} = 1$$
+$$\operatorname{sen}30^\circ = \frac{1/2}{1} = \frac{1}{2}, \qquad \cos30^\circ = \frac{\sqrt{3}/2}{1} = \frac{\sqrt{3}}{2}, \qquad \operatorname{tg}30^\circ = \frac{1/2}{\sqrt{3}/2} = \frac{1}{\sqrt{3}} = \frac{\sqrt{3}}{3}$$
+$$\operatorname{sen}60^\circ = \frac{\sqrt{3}/2}{1} = \frac{\sqrt{3}}{2}, \qquad \cos60^\circ = \frac{1/2}{1} = \frac{1}{2}, \qquad \operatorname{tg}60^\circ = \frac{\sqrt{3}/2}{1/2} = \sqrt{3}$$
+
+\begin{cajadestacada}
+\textbf{Razones trigonométricas de los ángulos notables}\\[0.4em]
+\renewcommand{\arraystretch}{1.7}
+\begin{tabular}{|c|c|c|c|c|c|}
+\hline
+$\alpha$ & $0^\circ \ (0)$ & $30^\circ \ \left(\frac{\pi}{6}\right)$ & $45^\circ \ \left(\frac{\pi}{4}\right)$ & $60^\circ \ \left(\frac{\pi}{3}\right)$ & $90^\circ \ \left(\frac{\pi}{2}\right)$ \\ \hline
+$\operatorname{sen}\alpha$ & $0$ & $\frac{1}{2}$ & $\frac{\sqrt{2}}{2}$ & $\frac{\sqrt{3}}{2}$ & $1$ \\ \hline
+$\cos\alpha$ & $1$ & $\frac{\sqrt{3}}{2}$ & $\frac{\sqrt{2}}{2}$ & $\frac{1}{2}$ & $0$ \\ \hline
+$\operatorname{tg}\alpha$ & $0$ & $\frac{\sqrt{3}}{3}$ & $1$ & $\sqrt{3}$ & $\nexists$ \\ \hline
+\end{tabular}
+\end{cajadestacada}
+
+\begin{observacion}{3}[Una regla para recordar la tabla]
+Los senos de $0^\circ$, $30^\circ$, $45^\circ$, $60^\circ$ y $90^\circ$ pueden escribirse como $\frac{\sqrt{0}}{2}, \frac{\sqrt{1}}{2}, \frac{\sqrt{2}}{2}, \frac{\sqrt{3}}{2}, \frac{\sqrt{4}}{2}$: los radicandos van de $0$ a $4$. Los cosenos son los mismos valores en orden inverso, ya que $30^\circ$ y $60^\circ$ son complementarios (y el seno de un ángulo es el coseno de su complementario). Los valores de $0^\circ$ y $90^\circ$ se justificarán en la siguiente sección.
+\end{observacion}
+
+\section{Razones trigonométricas de cualquier ángulo}
+
+\subsection{La circunferencia goniométrica}
+Un triángulo rectángulo solo contiene ángulos estrictamente comprendidos entre $0^\circ$ y $90^\circ$, de modo que la definición anterior no sirve para ángulos como $150^\circ$, $270^\circ$ o $-40^\circ$. Necesitamos ampliar el concepto de razón trigonométrica para que tenga sentido para \textbf{cualquier ángulo}.
+
+Para ello, dibujamos los ángulos en una \textbf{circunferencia de radio $1$}, llamada \textbf{circunferencia goniométrica} (o unidad), centrada en el origen de un sistema de coordenadas: el vértice del ángulo se sitúa en el origen $O$ y su lado origen sobre el semieje positivo $OX$. El lado extremo del ángulo $\alpha$ corta a la circunferencia en un punto $P_\alpha$.
+
+\begin{definicion}[Razones trigonométricas de cualquier ángulo]
+Si $P_\alpha = (x, y)$ es el punto en el que el lado extremo de $\alpha$ corta a la circunferencia goniométrica, se definen:
+\begin{cajadestacada}
+$$\cos\alpha = x, \qquad \operatorname{sen}\alpha = y, \qquad \operatorname{tg}\alpha = \frac{y}{x} = \frac{\operatorname{sen}\alpha}{\cos\alpha} \quad (x \neq 0)$$
+$$P_\alpha = (\cos\alpha, \ \operatorname{sen}\alpha)$$
+\end{cajadestacada}
+Es decir, el \textbf{coseno} es la \textbf{abscisa} (proyección sobre el eje $OX$) y el \textbf{seno} la \textbf{ordenada} (proyección sobre el eje $OY$) del punto $P_\alpha$. Las razones recíprocas se definen igual que antes.
+\end{definicion}
+
+Si $\alpha$ es agudo, el punto $P_\alpha$ determina un triángulo rectángulo de hipotenusa $1$, cateto contiguo $x$ y cateto opuesto $y$, de modo que $\operatorname{sen}\alpha = \frac{y}{1} = y$ y $\cos\alpha = \frac{x}{1} = x$: la nueva definición \textbf{coincide} con la anterior. Pero ahora, además, tiene sentido para cualquier ángulo.
+
+\begin{center}
+\begin{tikzpicture}[scale=2.5, >=Stealth]
+  \def\a{40}
+  % Ejes y circunferencia
+  \draw[->, black!50] (-1.3,0) -- (1.65,0) node[right, font=\small] {$X$};
+  \draw[->, black!50] (0,-1.25) -- (0,1.3) node[above, font=\small] {$Y$};
+  \draw[thick, colorPrimario!70] (0,0) circle (1);
+  % Recta tangente x = 1
+  \draw[black!35, dashed] (1,-0.6) -- (1,1.15);
+  % Radio y prolongación
+  \draw[thick, colorPrimario] (0,0) -- (\a:1);
+  \draw[black!40] (\a:1) -- (1,{tan(\a)});
+  % Proyecciones
+  \draw[dashed, black!50] (\a:1) -- ({cos(\a)},0);
+  \draw[line width=2.2pt, colorSecundario] (0,0) -- ({cos(\a)},0);
+  \draw[line width=2.2pt, colorAcento] ({cos(\a)},0) -- ({cos(\a)},{sin(\a)});
+  \draw[line width=2.2pt, colorPrimario!60!black] (1,0) -- (1,{tan(\a)});
+  % Ángulo
+  \draw[->, thick, colorPrimario] (0.26,0) arc (0:\a:0.26);
+  \node[font=\small] at ({\a/2}:0.36) {$\alpha$};
+  % Puntos y etiquetas
+  \fill[colorPrimario] (\a:1) circle (0.025);
+  \draw[thin, colorPrimario!55] (\a:1) ++(115:0.035) -- (0.58,1.03);
+  \node[anchor=west, font=\small] at (0.06,1.12) {$P_\alpha = (\cos\alpha, \operatorname{sen}\alpha)$};
+  \node[below, font=\small\color{colorSecundario}] at ({cos(\a)/2},0) {$\cos\alpha$};
+  \node[left=-1pt, font=\small\color{colorAcento!90!black}] at ({cos(\a)},{sin(\a)*0.48}) {$\operatorname{sen}\alpha$};
+  \node[right, font=\small\color{colorPrimario!60!black}] at (1,{tan(\a)/2}) {$\operatorname{tg}\alpha$};
+  \fill[colorPrimario!60!black] (1,{tan(\a)}) circle (0.022) node[right, font=\small] {$T$};
+  \node[above left, font=\small] at ({0.6*cos(\a)},{0.6*sin(\a)}) {$1$};
+  \node[below left, font=\small] at (0,0) {$O$};
+  \node[below right, font=\scriptsize, black!60] at (1,0) {$1$};
+\end{tikzpicture}
+\end{center}
+
+\begin{observacion}{4}[Interpretación geométrica de la tangente]
+Si prolongamos el lado extremo de $\alpha$ hasta cortar a la recta tangente a la circunferencia en el punto $(1, 0)$, obtenemos un punto $T$ cuya ordenada es precisamente $\operatorname{tg}\alpha$ (por semejanza de triángulos: $\frac{\operatorname{tg}\alpha}{1} = \frac{\operatorname{sen}\alpha}{\cos\alpha}$). De ahí procede su nombre. Esta interpretación explica que la tangente pueda tomar \textbf{cualquier valor real} y que no exista para $90^\circ$ y $270^\circ$: en esos casos el lado extremo es vertical y nunca corta a dicha recta.
+\end{observacion}
+
+\begin{ejemplo}{3.5}[Razones de los ángulos situados sobre los ejes]
+Los ángulos de $0^\circ$, $90^\circ$, $180^\circ$ y $270^\circ$ definen sobre la circunferencia goniométrica los puntos $(1, 0)$, $(0, 1)$, $(-1, 0)$ y $(0, -1)$, respectivamente. Leyendo sus coordenadas:
+\begin{center}
+\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{|c|c|c|c|c|}
+\hline
+$\alpha$ & $0^\circ$ & $90^\circ \ \left(\frac{\pi}{2}\right)$ & $180^\circ \ (\pi)$ & $270^\circ \ \left(\frac{3\pi}{2}\right)$ \\ \hline
+$P_\alpha$ & $(1, 0)$ & $(0, 1)$ & $(-1, 0)$ & $(0, -1)$ \\ \hline
+$\operatorname{sen}\alpha$ & $0$ & $1$ & $0$ & $-1$ \\ \hline
+$\cos\alpha$ & $1$ & $0$ & $-1$ & $0$ \\ \hline
+$\operatorname{tg}\alpha$ & $0$ & $\nexists$ & $0$ & $\nexists$ \\ \hline
+\end{tabular}
+\end{center}
+La tangente de $90^\circ$ y de $270^\circ$ no existe porque obligaría a dividir entre $\cos\alpha = 0$.
+\end{ejemplo}
+
+\begin{observacion}{5}[Ángulos coincidentes]
+Las razones trigonométricas de ángulos coincidentes son \textbf{iguales}, ya que definen el mismo punto sobre la circunferencia. Por tanto, basta con conocer las razones de los ángulos de la primera vuelta: cualquier otro ángulo se reduce a ella. Por ejemplo:
+$$\operatorname{sen}630^\circ = \operatorname{sen}270^\circ = -1, \qquad \cos(-360^\circ) = \cos0^\circ = 1, \qquad \operatorname{tg}\frac{9\pi}{4} = \operatorname{tg}\frac{\pi}{4} = 1$$
+\end{observacion}
+
+\subsection{Signo de las razones trigonométricas}
+Los ejes dividen el plano en cuatro \textbf{cuadrantes}, numerados en sentido antihorario a partir del semieje positivo $OX$. Según el cuadrante en el que se encuentre el punto $P_\alpha$, sus coordenadas (y por tanto el seno y el coseno) tendrán un signo u otro; el signo de la tangente es el del cociente $\frac{\operatorname{sen}\alpha}{\cos\alpha}$.
+
+\begin{center}
+\begin{tikzpicture}[scale=1.6, >=Stealth]
+  \fill[colorPrimario!7] (0,0) -- (2.15,0) arc (0:90:2.15) -- cycle;
+  \fill[colorSecundario!7] (0,0) -- (0,2.15) arc (90:180:2.15) -- cycle;
+  \fill[colorAcento!8] (0,0) -- (-2.15,0) arc (180:270:2.15) -- cycle;
+  \fill[black!4] (0,0) -- (0,-2.15) arc (270:360:2.15) -- cycle;
+  \draw[thick, black!40] (0,0) circle (2.15);
+  \draw[->, black!60] (-2.5,0) -- (2.5,0) node[right, font=\small] {$X$};
+  \draw[->, black!60] (0,-2.5) -- (0,2.5) node[above, font=\small] {$Y$};
+  \node[font=\footnotesize, align=center] at (1.08,0.95) {\textbf{I} \ $(0^\circ, 90^\circ)$\\[0.15em] $\operatorname{sen} > 0$\\ $\cos > 0$\\ $\operatorname{tg} > 0$};
+  \node[font=\footnotesize, align=center] at (-1.08,0.95) {\textbf{II} \ $(90^\circ, 180^\circ)$\\[0.15em] $\operatorname{sen} > 0$\\ $\cos < 0$\\ $\operatorname{tg} < 0$};
+  \node[font=\footnotesize, align=center] at (-1.08,-0.95) {\textbf{III} \ $(180^\circ, 270^\circ)$\\[0.15em] $\operatorname{sen} < 0$\\ $\cos < 0$\\ $\operatorname{tg} > 0$};
+  \node[font=\footnotesize, align=center] at (1.08,-0.95) {\textbf{IV} \ $(270^\circ, 360^\circ)$\\[0.15em] $\operatorname{sen} < 0$\\ $\cos > 0$\\ $\operatorname{tg} < 0$};
+\end{tikzpicture}
+\end{center}
+
+\begin{cajadestacada}
+\textbf{Regla práctica:} en el primer cuadrante todas las razones son positivas; en el segundo solo el \textbf{seno}; en el tercero solo la \textbf{tangente}; y en el cuarto solo el \textbf{coseno}. Las razones recíprocas tienen el mismo signo que sus inversas.
+\end{cajadestacada}
+
+\begin{ejemplo}{3.6}[Signos y cuadrantes]
+\begin{enumerate}[label=\alph*)]
+  \item \textbf{Signo de una razón:} $\cos 200^\circ < 0$, porque $200^\circ$ está en el tercer cuadrante, donde las abscisas son negativas. En cambio, $\operatorname{tg}200^\circ > 0$ (cociente de dos negativos).
+  \item \textbf{Signo con ángulos fuera de la primera vuelta:} $\operatorname{sen}(-100^\circ) = \operatorname{sen}260^\circ < 0$ (tercer cuadrante).
+  \item \textbf{Cuadrante a partir de los signos:} si $\operatorname{sen}\alpha < 0$ y $\operatorname{tg}\alpha < 0$, entonces $\cos\alpha = \frac{\operatorname{sen}\alpha}{\operatorname{tg}\alpha} > 0$. El seno es negativo en III y IV, y el coseno es positivo en I y IV; el único cuadrante común es el \textbf{cuarto}.
+\end{enumerate}
+\end{ejemplo}
+
+\subsection{Valores posibles de las razones}
+Como las coordenadas de los puntos de la circunferencia goniométrica están comprendidas entre $-1$ y $1$:
+\begin{cajadestacada}
+$$-1 \le \operatorname{sen}\alpha \le 1, \qquad -1 \le \cos\alpha \le 1, \qquad \operatorname{tg}\alpha \in \mathbb{R}$$
+\end{cajadestacada}
+mientras que la tangente, como hemos visto, puede tomar cualquier valor real. Además, las identidades fundamentales siguen siendo válidas para cualquier ángulo: el punto $P_\alpha = (\cos\alpha, \operatorname{sen}\alpha)$ está a distancia $1$ del origen, de modo que, por Pitágoras, $\cos^2\alpha + \operatorname{sen}^2\alpha = 1$; las demás se deducen de esta igual que antes.
+
+\begin{ejemplo}{3.7}[¿Puede valer...?]
+\begin{itemize}
+  \item ¿Existe algún ángulo con $2\cos\alpha = 3$? Despejando, $\cos\alpha = \frac{3}{2} = 1{,}5 > 1$, que es imposible: \textbf{no existe}.
+  \item ¿Puede ser $\operatorname{tg}\alpha = -7$? \textbf{Sí}: la tangente toma cualquier valor real. Con la calculadora, $\alpha = \operatorname{arctg}(-7) \approx -81{,}87^\circ$.
+  \item ¿Puede ser $\operatorname{sen}\alpha = \frac{\sqrt{5}}{2}$? Como $\sqrt{5} \approx 2{,}24 > 2$, el valor es mayor que $1$: \textbf{no}.
+\end{itemize}
+\end{ejemplo}
+
+\subsection{Cálculo de todas las razones a partir de una de ellas}
+Las identidades fundamentales permiten calcular todas las razones de un ángulo conociendo una sola de ellas \textbf{y el cuadrante} en que se encuentra. El procedimiento es siempre el mismo:
+\begin{enumerate}
+  \item Si el dato es una razón recíproca, se pasa a su inversa ($\sec\alpha = 2 \implies \cos\alpha = \frac{1}{2}$).
+  \item Con $\operatorname{sen}^2\alpha + \cos^2\alpha = 1$ (si conocemos el seno o el coseno) o con $1 + \operatorname{tg}^2\alpha = \frac{1}{\cos^2\alpha}$ (si conocemos la tangente) se obtiene el \textbf{cuadrado} de otra razón.
+  \item Al extraer la raíz cuadrada aparecen dos signos: el \textbf{cuadrante} decide cuál es el correcto.
+  \item Las razones restantes se obtienen con $\operatorname{tg}\alpha = \frac{\operatorname{sen}\alpha}{\cos\alpha}$ y con las recíprocas.
+\end{enumerate}
+
+\begin{ejemplo}{3.8}[Dato: el seno y el cuadrante]
+Calcula las razones trigonométricas de un ángulo $\alpha$, con $\frac{\pi}{2} < \alpha < \pi$, sabiendo que $\operatorname{sen}\alpha = \frac{3}{7}$.
+
+\textit{Solución:} $\alpha$ está en el segundo cuadrante, donde el coseno es negativo.
+$$\cos^2\alpha = 1 - \operatorname{sen}^2\alpha = 1 - \frac{9}{49} = \frac{40}{49} \implies \cos\alpha = -\frac{\sqrt{40}}{7} = -\frac{2\sqrt{10}}{7}$$
+$$\operatorname{tg}\alpha = \frac{\operatorname{sen}\alpha}{\cos\alpha} = \frac{3/7}{-2\sqrt{10}/7} = -\frac{3}{2\sqrt{10}} = -\frac{3\sqrt{10}}{20}$$
+\end{ejemplo}
+
+\begin{ejemplo}{3.9}[Dato: la tangente y el cuadrante]
+Sabiendo que $\operatorname{tg}\alpha = -2$ y que $\alpha$ está en el cuarto cuadrante, calcula $\operatorname{sen}\alpha$ y $\cos\alpha$.
+
+\textit{Solución:} usamos la identidad que relaciona tangente y coseno:
+$$1 + \operatorname{tg}^2\alpha = \frac{1}{\cos^2\alpha} \implies 1 + 4 = \frac{1}{\cos^2\alpha} \implies \cos^2\alpha = \frac{1}{5} \implies \cos\alpha = +\frac{1}{\sqrt{5}} = \frac{\sqrt{5}}{5}$$
+(positivo por estar en el cuarto cuadrante). Despejando el seno de la definición de tangente:
+$$\operatorname{sen}\alpha = \operatorname{tg}\alpha \cdot \cos\alpha = -2 \cdot \frac{\sqrt{5}}{5} = -\frac{2\sqrt{5}}{5}$$
+Comprobamos que el signo es coherente: en el cuarto cuadrante el seno es negativo.
+\end{ejemplo}
+
+\section{Relaciones entre las razones de ángulos de distintos cuadrantes}
+Todos los valores que pueden tomar las razones trigonométricas, salvo el signo, se alcanzan ya en el primer cuadrante. Gracias a las \textbf{simetrías de la circunferencia}, las razones de cualquier ángulo pueden expresarse a partir de las de un ángulo del primer cuadrante con el que está relacionado, añadiendo el signo oportuno. Esta operación se llama \textbf{reducción al primer cuadrante}.
+
+En lo que sigue, $\alpha$ representa un ángulo agudo (aunque las fórmulas son válidas para cualquier ángulo).
+
+% ---------------------------------------------------------------------------
+% Herramientas gráficas comunes a las figuras de esta sección
+%   Color verde azulado: segmento de LONGITUD cos(alpha)
+%   Color ámbar:         segmento de LONGITUD sen(alpha)
+% ---------------------------------------------------------------------------
+\shorthandoff{<>}% babel-spanish activa < y >: se desactivan al definir macros con flechas
+\tikzset{
+  rel/ejes/.style={->, black!55},
+  rel/circ/.style={thick, colorPrimario!40},
+  rel/cos/.style={line width=2.4pt, colorSecundario, line cap=round},
+  rel/sen/.style={line width=2.4pt, colorAcento, line cap=round},
+  rel/radio/.style={thick, colorPrimario},
+  rel/tri/.style={fill=colorPrimario!10, fill opacity=0.75},
+  rel/punto/.style={circle, fill=colorPrimario, inner sep=1.6pt},
+  rel/recto/.style={draw, black!55, angle radius=2.3mm},
+  rel/ang/.style={draw, colorPrimario, thick, angle radius=6.5mm, angle eccentricity=1.4, font=\footnotesize},
+  rel/lcos/.style={font=\small, text=colorSecundario!85!black},
+  rel/lsen/.style={font=\small, text=colorAcento!85!black},
+}
+% Ejes y circunferencia goniométrica
+\newcommand{\relbase}{%
+  \draw[rel/ejes] (-1.3,0) -- (1.35,0) node[right, font=\small] {$X$};
+  \draw[rel/ejes] (0,-1.3) -- (0,1.35) node[above, font=\small] {$Y$};
+  \draw[rel/circ] (0,0) circle (1);
+  \coordinate (O) at (0,0);
+}
+% Triángulo rectángulo O--#1--#2 con el cateto O--#1 de estilo #3 y el cateto #1--#2 de estilo #4
+\newcommand{\reltri}[4]{%
+  \fill[rel/tri] (O) -- (#1) -- (#2) -- cycle;
+  \draw[#3] (O) -- (#1);
+  \draw[#4] (#1) -- (#2);
+  \draw[rel/radio] (O) -- (#2);
+  \pic[rel/recto] {right angle = O--#1--#2};
+}
+\shorthandon{<>}
+
+\begin{cajadestacada}
+\begin{minipage}{\linewidth}
+\textbf{La idea clave.} En cada caso dibujaremos el triángulo rectángulo que forma $P_\alpha$ con su proyección sobre un eje y el que forma el punto del otro ángulo, $P_\beta$. Ambos tienen \textbf{hipotenusa $1$} (el radio) y un ángulo agudo igual a $\alpha$, así que son \textbf{triángulos iguales}: sus catetos miden siempre
+\[
+\textcolor{colorSecundario!85!black}{\rule[0.5ex]{1.4em}{2.4pt}}\ \ \cos\alpha
+\qquad\text{y}\qquad
+\textcolor{colorAcento!85!black}{\rule[0.5ex]{1.4em}{2.4pt}}\ \ \operatorname{sen}\alpha .
+\]
+Lo único que cambia es \textbf{qué cateto queda horizontal} (ese da el coseno de $\beta$) y \textbf{cuál vertical} (ese da el seno de $\beta$), y \textbf{hacia dónde apunta} cada uno (eso da el signo). En las figuras, los segmentos verdes miden $\cos\alpha$ y los ámbar miden $\operatorname{sen}\alpha$.
+\end{minipage}
+\end{cajadestacada}
+
+% ===========================================================================
+\subsection{Ángulos complementarios}
+Son los que suman $90^\circ$: el complementario de $\alpha$ es $90^\circ - \alpha$ $\left(\frac{\pi}{2} - \alpha\right)$. Los puntos $P_\alpha$ y $P_{90^\circ - \alpha}$ son simétricos respecto de la bisectriz del primer cuadrante ($y = x$).
+
+\begin{center}
+\begin{minipage}[c]{0.57\linewidth}
+\centering
+\begin{tikzpicture}[scale=2.8, >=Stealth]
+  \def\a{33}
+  \relbase
+  \draw[dashed, black!35] (-0.25,-0.25) -- (1.15,1.15) node[above right, font=\footnotesize, black!60] {$y = x$};
+  \coordinate (P) at (\a:1);            \coordinate (A) at ({cos(\a)},0);
+  \coordinate (Q) at ({90-\a}:1);       \coordinate (B) at (0,{sin(90-\a)});
+  \reltri{A}{P}{rel/cos}{rel/sen}
+  \reltri{B}{Q}{rel/cos}{rel/sen}
+  \pic[rel/ang, "$\alpha$"] {angle = A--O--P};
+  \pic[rel/ang, "$\alpha$"] {angle = Q--O--B};
+  % Etiquetas de los catetos
+  \node[rel/lcos, below] at ($(O)!0.5!(A)$) {$\cos\alpha$};
+  \node[rel/lsen, left]  at ($(A)!0.45!(P)$) {$\operatorname{sen}\alpha$};
+  \node[rel/lcos, left]  at ($(O)!0.5!(B)$) {$\cos\alpha$};
+  \node[rel/lsen, below=1pt] at ($(B)!0.55!(Q)$) {$\operatorname{sen}\alpha$};
+  % Puntos
+  \node[rel/punto] at (P) {}; \node[right, font=\small] at (P) {$P_\alpha$};
+  \node[rel/punto] at (Q) {}; \node[above right, font=\small] at (Q) {$P_{90^\circ-\alpha}$};
+\end{tikzpicture}
+\end{minipage}%
+\hfill
+\begin{minipage}[c]{0.41\linewidth}
+\small
+$P_\alpha = (\textcolor{colorSecundario!85!black}{\cos\alpha},\ \textcolor{colorAcento!85!black}{\operatorname{sen}\alpha})$\\[0.3em]
+$P_{90^\circ-\alpha} = (\textcolor{colorAcento!85!black}{\operatorname{sen}\alpha},\ \textcolor{colorSecundario!85!black}{\cos\alpha})$
+\begin{cajadestacada}
+$$\operatorname{sen}(90^\circ - \alpha) = \cos\alpha$$
+$$\cos(90^\circ - \alpha) = \operatorname{sen}\alpha$$
+$$\operatorname{tg}(90^\circ - \alpha) = \operatorname{cotg}\alpha$$
+\end{cajadestacada}
+\end{minipage}
+\end{center}
+
+\textbf{¿De dónde sale?} Al reflejar el triángulo de $P_\alpha$ en la recta $y = x$, el cateto horizontal (que mide $\cos\alpha$) pasa a ser vertical y el vertical (que mide $\operatorname{sen}\alpha$) pasa a ser horizontal: las coordenadas se \textbf{intercambian} y ambas siguen siendo positivas. Para la tangente, $\operatorname{tg}(90^\circ - \alpha) = \frac{\cos\alpha}{\operatorname{sen}\alpha} = \operatorname{cotg}\alpha$.
+
+Esta relación explica los nombres: el \textit{co}seno es el seno del ángulo \textit{co}mplementario (y lo mismo ocurre con la \textit{co}tangente y la \textit{co}secante).
+
+% ===========================================================================
+\subsection{Ángulos que difieren en 90°}
+El ángulo que difiere $90^\circ$ de $\alpha$ es $90^\circ + \alpha$ $\left(\frac{\pi}{2} + \alpha\right)$. El punto $P_{90^\circ + \alpha}$ se obtiene \textbf{girando $90^\circ$} el punto $P_\alpha$ (y su triángulo) alrededor del origen.
+
+\begin{center}
+\begin{minipage}[c]{0.57\linewidth}
+\centering
+\begin{tikzpicture}[scale=2.8, >=Stealth]
+  \def\a{33}
+  \relbase
+  \coordinate (P) at (\a:1);            \coordinate (A) at ({cos(\a)},0);
+  \coordinate (Q) at ({90+\a}:1);       \coordinate (B) at (0,{sin(90+\a)});
+  % Giro de 90 grados
+  \draw[->, black!45, dashed] (\a+4:1.13) arc (\a+4:{90+\a-4}:1.13);
+  \node[font=\footnotesize, black!60] at ({45+\a}:1.25) {$+90^\circ$};
+  \reltri{A}{P}{rel/cos}{rel/sen}
+  \reltri{B}{Q}{rel/cos}{rel/sen}
+  \pic[rel/ang, "$\alpha$"] {angle = A--O--P};
+  \pic[rel/ang, "$\alpha$"] {angle = B--O--Q};
+  % Etiquetas de los catetos
+  \node[rel/lcos, below] at ($(O)!0.5!(A)$) {$\cos\alpha$};
+  \node[rel/lsen, left]  at ($(A)!0.45!(P)$) {$\operatorname{sen}\alpha$};
+  \node[rel/lcos, right] at ($(O)!0.62!(B)$) {$\cos\alpha$};
+  \node[rel/lsen, below=1pt] at ($(B)!0.55!(Q)$) {$\operatorname{sen}\alpha$};
+  % Puntos
+  \node[rel/punto] at (P) {}; \node[right, font=\small] at (P) {$P_\alpha$};
+  \node[rel/punto] at (Q) {}; \node[above left, font=\small] at (Q) {$P_{90^\circ+\alpha}$};
+\end{tikzpicture}
+\end{minipage}%
+\hfill
+\begin{minipage}[c]{0.41\linewidth}
+\small
+$P_\alpha = (\textcolor{colorSecundario!85!black}{\cos\alpha},\ \textcolor{colorAcento!85!black}{\operatorname{sen}\alpha})$\\[0.3em]
+$P_{90^\circ+\alpha} = (\textcolor{colorAcento!85!black}{-\operatorname{sen}\alpha},\ \textcolor{colorSecundario!85!black}{\cos\alpha})$
+\begin{cajadestacada}
+$$\operatorname{sen}(90^\circ + \alpha) = \cos\alpha$$
+$$\cos(90^\circ + \alpha) = -\operatorname{sen}\alpha$$
+$$\operatorname{tg}(90^\circ + \alpha) = -\operatorname{cotg}\alpha$$
+\end{cajadestacada}
+\end{minipage}
+\end{center}
+
+\textbf{¿De dónde sale?} Al girar $90^\circ$, el cateto horizontal del triángulo (longitud $\cos\alpha$) se pone \textbf{vertical} hacia arriba, y el vertical (longitud $\operatorname{sen}\alpha$) se pone \textbf{horizontal} pero apuntando hacia la \textbf{izquierda}. Por eso el seno y el coseno se intercambian y la nueva abscisa es negativa: $P_{90^\circ+\alpha}$ está en el segundo cuadrante. La tangente es $\frac{\cos\alpha}{-\operatorname{sen}\alpha} = -\operatorname{cotg}\alpha$.
+
+% ===========================================================================
+\subsection{Ángulos suplementarios}
+Son los que suman $180^\circ$: el suplementario de $\alpha$ es $180^\circ - \alpha$ $(\pi - \alpha)$. Los puntos $P_\alpha$ y $P_{180^\circ - \alpha}$ son simétricos respecto del \textbf{eje $OY$}.
+
+\begin{center}
+\begin{minipage}[c]{0.57\linewidth}
+\centering
+\begin{tikzpicture}[scale=2.8, >=Stealth]
+  \def\a{35}
+  \relbase
+  \coordinate (P) at (\a:1);            \coordinate (A) at ({cos(\a)},0);
+  \coordinate (Q) at ({180-\a}:1);      \coordinate (B) at ({cos(180-\a)},0);
+  \draw[dashed, black!40] (P) -- (Q);
+  \reltri{A}{P}{rel/cos}{rel/sen}
+  \reltri{B}{Q}{rel/cos}{rel/sen}
+  \pic[rel/ang, "$\alpha$"] {angle = A--O--P};
+  \pic[rel/ang, "$\alpha$"] {angle = Q--O--B};
+  % Etiquetas de los catetos
+  \node[rel/lcos, below] at ($(O)!0.5!(A)$) {$\cos\alpha$};
+  \node[rel/lsen, left]  at ($(A)!0.45!(P)$) {$\operatorname{sen}\alpha$};
+  \node[rel/lcos, below] at ($(O)!0.5!(B)$) {$\cos\alpha$};
+  \node[rel/lsen, right] at ($(B)!0.45!(Q)$) {$\operatorname{sen}\alpha$};
+  % Puntos
+  \node[rel/punto] at (P) {}; \node[above right, font=\small] at (P) {$P_\alpha$};
+  \node[rel/punto] at (Q) {}; \node[above left, font=\small] at (Q) {$P_{180^\circ-\alpha}$};
+\end{tikzpicture}
+\end{minipage}%
+\hfill
+\begin{minipage}[c]{0.41\linewidth}
+\small
+$P_\alpha = (\textcolor{colorSecundario!85!black}{\cos\alpha},\ \textcolor{colorAcento!85!black}{\operatorname{sen}\alpha})$\\[0.3em]
+$P_{180^\circ-\alpha} = (\textcolor{colorSecundario!85!black}{-\cos\alpha},\ \textcolor{colorAcento!85!black}{\operatorname{sen}\alpha})$
+\begin{cajadestacada}
+$$\operatorname{sen}(180^\circ - \alpha) = \operatorname{sen}\alpha$$
+$$\cos(180^\circ - \alpha) = -\cos\alpha$$
+$$\operatorname{tg}(180^\circ - \alpha) = -\operatorname{tg}\alpha$$
+\end{cajadestacada}
+\end{minipage}
+\end{center}
+
+\textbf{¿De dónde sale?} El triángulo de $P_{180^\circ-\alpha}$ es el reflejo del de $P_\alpha$ en el eje $OY$, como en un espejo. El cateto vertical (el \textbf{seno}) queda \textbf{igual}, a la misma altura; el horizontal (el \textbf{coseno}) mide lo mismo pero ahora apunta hacia la \textbf{izquierda}, así que cambia de signo. La tangente, cociente de ambos, cambia de signo: $\frac{\operatorname{sen}\alpha}{-\cos\alpha} = -\operatorname{tg}\alpha$.
+
+% ===========================================================================
+\subsection{Ángulos que difieren en 180°}
+El ángulo que difiere $180^\circ$ de $\alpha$ es $180^\circ + \alpha$ $(\pi + \alpha)$. Los puntos $P_\alpha$ y $P_{180^\circ + \alpha}$ son simétricos respecto del \textbf{origen}: están en extremos opuestos de un mismo diámetro.
+
+\begin{center}
+\begin{minipage}[c]{0.57\linewidth}
+\centering
+\begin{tikzpicture}[scale=2.8, >=Stealth]
+  \def\a{35}
+  \relbase
+  \coordinate (P) at (\a:1);            \coordinate (A) at ({cos(\a)},0);
+  \coordinate (Q) at ({180+\a}:1);      \coordinate (B) at ({cos(180+\a)},0);
+  \reltri{A}{P}{rel/cos}{rel/sen}
+  \reltri{B}{Q}{rel/cos}{rel/sen}
+  \pic[rel/ang, "$\alpha$"] {angle = A--O--P};
+  \pic[rel/ang, "$\alpha$"] {angle = B--O--Q};
+  % Etiquetas de los catetos
+  \node[rel/lcos, below] at ($(O)!0.5!(A)$) {$\cos\alpha$};
+  \node[rel/lsen, left]  at ($(A)!0.45!(P)$) {$\operatorname{sen}\alpha$};
+  \node[rel/lcos, above] at ($(O)!0.5!(B)$) {$\cos\alpha$};
+  \node[rel/lsen, right] at ($(B)!0.45!(Q)$) {$\operatorname{sen}\alpha$};
+  % Puntos
+  \node[rel/punto] at (P) {}; \node[above right, font=\small] at (P) {$P_\alpha$};
+  \node[rel/punto] at (Q) {}; \node[below left, font=\small] at (Q) {$P_{180^\circ+\alpha}$};
+\end{tikzpicture}
+\end{minipage}%
+\hfill
+\begin{minipage}[c]{0.41\linewidth}
+\small
+$P_\alpha = (\textcolor{colorSecundario!85!black}{\cos\alpha},\ \textcolor{colorAcento!85!black}{\operatorname{sen}\alpha})$\\[0.3em]
+$P_{180^\circ+\alpha} = (\textcolor{colorSecundario!85!black}{-\cos\alpha},\ \textcolor{colorAcento!85!black}{-\operatorname{sen}\alpha})$
+\begin{cajadestacada}
+$$\operatorname{sen}(180^\circ + \alpha) = -\operatorname{sen}\alpha$$
+$$\cos(180^\circ + \alpha) = -\cos\alpha$$
+$$\operatorname{tg}(180^\circ + \alpha) = \operatorname{tg}\alpha$$
+\end{cajadestacada}
+\end{minipage}
+\end{center}
+
+\textbf{¿De dónde sale?} El triángulo de $P_{180^\circ+\alpha}$ es el de $P_\alpha$ \textbf{girado media vuelta}: los dos catetos miden lo mismo, pero el horizontal apunta ahora a la izquierda y el vertical hacia abajo. Ambas coordenadas cambian de signo. La tangente, en cambio, \textbf{no cambia}, porque es el cociente de dos números que han cambiado de signo: $\frac{-\operatorname{sen}\alpha}{-\cos\alpha} = \operatorname{tg}\alpha$.
+
+% ===========================================================================
+\subsection{Ángulos opuestos}
+El opuesto de $\alpha$ es $-\alpha$, que es coincidente con $360^\circ - \alpha$ (por eso también se habla de ángulos \textbf{que suman $360^\circ$}). Los puntos $P_\alpha$ y $P_{-\alpha}$ son simétricos respecto del \textbf{eje $OX$}.
+
+\begin{center}
+\begin{minipage}[c]{0.57\linewidth}
+\centering
+\begin{tikzpicture}[scale=2.8, >=Stealth]
+  \def\a{35}
+  \relbase
+  \coordinate (P) at (\a:1);            \coordinate (A) at ({cos(\a)},0);
+  \coordinate (Q) at (-\a:1);
+  \draw[dashed, black!40] (P) -- (Q);
+  \fill[rel/tri] (O) -- (A) -- (Q) -- cycle;
+  \draw[rel/sen] (A) -- (Q);
+  \draw[rel/radio] (O) -- (Q);
+  \pic[rel/recto] {right angle = O--A--Q};
+  \reltri{A}{P}{rel/cos}{rel/sen}
+  \pic[rel/ang, "$\alpha$"] {angle = A--O--P};
+  \pic[rel/ang, "$\alpha$"] {angle = Q--O--A};
+  % Etiquetas de los catetos
+  \node[rel/lcos, above=1pt, fill=white, fill opacity=0.8, text opacity=1, inner sep=1pt] at ($(O)!0.56!(A)$) {$\cos\alpha$};
+  \node[rel/lsen, left] at ($(A)!0.55!(P)$) {$\operatorname{sen}\alpha$};
+  \node[rel/lsen, left] at ($(A)!0.55!(Q)$) {$\operatorname{sen}\alpha$};
+  % Puntos
+  \node[rel/punto] at (P) {}; \node[above right, font=\small] at (P) {$P_\alpha$};
+  \node[rel/punto] at (Q) {}; \node[below right, font=\small] at (Q) {$P_{-\alpha}$};
+\end{tikzpicture}
+\end{minipage}%
+\hfill
+\begin{minipage}[c]{0.41\linewidth}
+\small
+$P_\alpha = (\textcolor{colorSecundario!85!black}{\cos\alpha},\ \textcolor{colorAcento!85!black}{\operatorname{sen}\alpha})$\\[0.3em]
+$P_{-\alpha} = (\textcolor{colorSecundario!85!black}{\cos\alpha},\ \textcolor{colorAcento!85!black}{-\operatorname{sen}\alpha})$
+\begin{cajadestacada}
+$$\operatorname{sen}(-\alpha) = -\operatorname{sen}\alpha$$
+$$\cos(-\alpha) = \cos\alpha$$
+$$\operatorname{tg}(-\alpha) = -\operatorname{tg}\alpha$$
+\end{cajadestacada}
+\end{minipage}
+\end{center}
+
+\textbf{¿De dónde sale?} El triángulo de $P_{-\alpha}$ es el reflejo del de $P_\alpha$ en el eje $OX$: \textbf{comparten el cateto horizontal} (el coseno es el mismo) y el vertical, que mide $\operatorname{sen}\alpha$, apunta ahora \textbf{hacia abajo}, así que el seno cambia de signo. La tangente también: $\frac{-\operatorname{sen}\alpha}{\cos\alpha} = -\operatorname{tg}\alpha$.
+
+% ===========================================================================
+\subsection{Resumen: la tabla de los ángulos relacionados}
+Reunimos todas las relaciones en una sola tabla, que conviene tener siempre a mano. En las tres primeras filas el seno y el coseno conservan su papel; en las de $90^\circ \pm \alpha$ (y $270^\circ \pm \alpha$) se \textbf{intercambian}.
+
+\begin{center}
+{\large
+\renewcommand{\arraystretch}{1.9}
+\setlength{\tabcolsep}{10pt}
+\begin{tabular}{llccc}
+\toprule
+\textbf{Ángulo} & \textbf{Relación geométrica} & $\boldsymbol{\operatorname{sen}}$ & $\boldsymbol{\cos}$ & $\boldsymbol{\operatorname{tg}}$ \\ \midrule
+\multicolumn{5}{l}{\normalsize\textit{\color{colorPrimario}Seno y coseno conservan su papel (solo puede cambiar el signo)}} \\
+$180^\circ - \alpha$ & {\normalsize simetría respecto de $OY$} & $\operatorname{sen}\alpha$ & $-\cos\alpha$ & $-\operatorname{tg}\alpha$ \\
+$180^\circ + \alpha$ & {\normalsize simetría respecto de $O$} & $-\operatorname{sen}\alpha$ & $-\cos\alpha$ & $\operatorname{tg}\alpha$ \\
+$-\alpha$ \ {\normalsize($360^\circ - \alpha$)} & {\normalsize simetría respecto de $OX$} & $-\operatorname{sen}\alpha$ & $\cos\alpha$ & $-\operatorname{tg}\alpha$ \\ \midrule
+\multicolumn{5}{l}{\normalsize\textit{\color{colorPrimario}Seno y coseno se intercambian}} \\
+$90^\circ - \alpha$ & {\normalsize simetría respecto de $y = x$} & $\cos\alpha$ & $\operatorname{sen}\alpha$ & $\operatorname{cotg}\alpha$ \\
+$90^\circ + \alpha$ & {\normalsize giro de $90^\circ$} & $\cos\alpha$ & $-\operatorname{sen}\alpha$ & $-\operatorname{cotg}\alpha$ \\
+$270^\circ - \alpha$ & {\normalsize simetría respecto de $y = -x$} & $-\cos\alpha$ & $-\operatorname{sen}\alpha$ & $\operatorname{cotg}\alpha$ \\
+$270^\circ + \alpha$ & {\normalsize giro de $270^\circ$} & $-\cos\alpha$ & $\operatorname{sen}\alpha$ & $-\operatorname{cotg}\alpha$ \\ \bottomrule
+\end{tabular}
+}
+\end{center}
+
+\begin{observacion}{6}[No memorices: dibuja]
+No es aconsejable memorizar todas estas fórmulas. Es mucho más sencillo \textbf{dibujar el ángulo} en la circunferencia goniométrica junto con su triángulo, localizar el ángulo agudo con el que está relacionado y decidir el signo según el cuadrante. En la práctica, para reducir un ángulo $\beta$ de la primera vuelta al primer cuadrante:
+\begin{center}
+{\large
+\renewcommand{\arraystretch}{2}
+\setlength{\tabcolsep}{8pt}
+\begin{tabular}{|c|c|c|}
+\hline
+\textbf{Cuadrante de $\beta$} & \textbf{Ángulo agudo relacionado} & \textbf{Ejemplo} \\ \hline
+II & $180^\circ - \beta$ \ {\normalsize(suplementario)} & $\cos150^\circ = -\cos30^\circ$ \\ \hline
+III & $\beta - 180^\circ$ \ {\normalsize(difieren en $180^\circ$)} & $\operatorname{sen}210^\circ = -\operatorname{sen}30^\circ$ \\ \hline
+IV & $360^\circ - \beta$ \ {\normalsize(opuestos)} & $\operatorname{tg}300^\circ = -\operatorname{tg}60^\circ$ \\ \hline
+\end{tabular}
+}
+\end{center}
+El valor absoluto de la razón es el del ángulo agudo, y el signo lo da el cuadrante de $\beta$. Del mismo modo, en expresiones del tipo $270^\circ \pm \alpha$ $\left(\frac{3\pi}{2} \pm \alpha\right)$ el seno y el coseno se intercambian (como en $90^\circ \pm \alpha$) con el signo que corresponda al cuadrante: por ejemplo, $\operatorname{sen}\left(\frac{3\pi}{2} - \alpha\right) = -\cos\alpha$ y $\cos\left(\frac{3\pi}{2} + \alpha\right) = \operatorname{sen}\alpha$.
+\end{observacion}
+
+\begin{ejemplo}{3.10}[Razones exactas de ángulos de cualquier cuadrante]
+\begin{itemize}
+  \item $\cos120^\circ = -\cos60^\circ = -\dfrac{1}{2}$ \hfill (II: suplementario de $60^\circ$; coseno negativo)
+  \item $\operatorname{sen}225^\circ = -\operatorname{sen}45^\circ = -\dfrac{\sqrt{2}}{2}$ \hfill (III: $225^\circ = 180^\circ + 45^\circ$; seno negativo)
+  \item $\cos330^\circ = \cos(-30^\circ) = \cos30^\circ = \dfrac{\sqrt{3}}{2}$ \hfill (IV: opuesto de $30^\circ$; coseno positivo)
+  \item $\operatorname{tg}510^\circ = \operatorname{tg}150^\circ = -\operatorname{tg}30^\circ = -\dfrac{\sqrt{3}}{3}$ \hfill (reducimos primero a la primera vuelta)
+  \item $\operatorname{sen}(-1110^\circ) = -\operatorname{sen}1110^\circ = -\operatorname{sen}30^\circ = -\dfrac{1}{2}$ \hfill ($1110^\circ = 3 \cdot 360^\circ + 30^\circ$)
+  \item $\cos\dfrac{17\pi}{6} = \cos\dfrac{5\pi}{6} = -\cos\dfrac{\pi}{6} = -\dfrac{\sqrt{3}}{2}$ \hfill ($\frac{17\pi}{6} = 2\pi + \frac{5\pi}{6}$ y $\frac{5\pi}{6} = \pi - \frac{\pi}{6}$)
+\end{itemize}
+\end{ejemplo}
+
+\begin{ejemplo}{3.11}[Razones de ángulos relacionados a partir de datos]
+Sabiendo que $\cos\alpha = \frac{3}{4}$ y que $\alpha$ es del primer cuadrante, calcula $\operatorname{sen}\left(\frac{\pi}{2} + \alpha\right)$, $\cos(\pi + \alpha)$ y $\operatorname{tg}(-\alpha)$.
+
+\textit{Solución:} primero obtenemos $\operatorname{sen}\alpha = \sqrt{1 - \frac{9}{16}} = \frac{\sqrt{7}}{4}$ y $\operatorname{tg}\alpha = \frac{\sqrt{7}}{3}$. Después aplicamos las relaciones:
+$$\operatorname{sen}\left(\frac{\pi}{2} + \alpha\right) = \cos\alpha = \frac{3}{4}, \qquad \cos(\pi + \alpha) = -\cos\alpha = -\frac{3}{4}, \qquad \operatorname{tg}(-\alpha) = -\operatorname{tg}\alpha = -\frac{\sqrt{7}}{3}$$
+\end{ejemplo}
+
+\begin{ejemplo}{3.12}[Expresiones en función de $\operatorname{sen}\alpha$ y $\cos\alpha$]
+Si $\cos\alpha = a$ y $\operatorname{sen}\alpha = b$, simplifica $E = \operatorname{sen}\alpha + \operatorname{sen}(\pi - \alpha) - \cos\left(\frac{\pi}{2} - \alpha\right) + \operatorname{sen}(\pi + \alpha)$.
+
+\textit{Solución:} traducimos cada término a una razón de $\alpha$:
+$$E = \operatorname{sen}\alpha + \underbrace{\operatorname{sen}\alpha}_{\text{suplem.}} - \underbrace{\operatorname{sen}\alpha}_{\text{complem.}} + \underbrace{(-\operatorname{sen}\alpha)}_{\text{difieren } \pi} = 0$$
+Por tanto, $E = 0$ para cualquier ángulo $\alpha$, independientemente de los valores de $a$ y $b$.
+\end{ejemplo}
+
+\section{Fórmulas trigonométricas}
+Hasta ahora solo conocemos con exactitud las razones de unos pocos ángulos ($0^\circ$, $30^\circ$, $45^\circ$, $60^\circ$, $90^\circ$ y los relacionados con ellos en los demás cuadrantes). Estudiando el comportamiento de las razones respecto de la \textbf{suma}, la \textbf{diferencia}, el \textbf{doble} y la \textbf{mitad} de ángulos cuyas razones conocemos, podremos calcular exactamente las de muchos más (como $15^\circ$, $75^\circ$ o $22^\circ\,30'$) y, sobre todo, transformar expresiones y resolver ecuaciones.
+
+\subsection{Razones de la suma de dos ángulos}
+
+\subsubsection{Seno de la suma}
+En la figura dibujamos dos ángulos, $\alpha$ y $\beta$, uno a continuación del otro, de modo que el ángulo $\widehat{AOC}$ es la suma $\alpha + \beta$. Escogemos sobre su lado extremo el punto $C$ con $OC = 1$, y trazamos las perpendiculares $CB$ (sobre el lado $OB$), $BA$ y $CE$ (sobre el eje horizontal) y $BD$ (sobre $CE$).
+
+\begin{center}
+\begin{tikzpicture}[scale=5.6, >=Stealth]
+  \coordinate (O) at (0,0);
+  \coordinate (C) at ({cos(60)},{sin(60)});
+  \coordinate (B) at ({cos(35)*cos(25)},{cos(35)*sin(25)});
+  \coordinate (A) at ({cos(35)*cos(25)},0);
+  \coordinate (E) at ({cos(60)},0);
+  \coordinate (D) at ({cos(60)},{cos(35)*sin(25)});
+  \fill[colorPrimario!10] (O) -- (A) -- (B) -- cycle;
+  \fill[colorAcento!18] (C) -- (D) -- (B) -- cycle;
+  \draw[->, black!50] (-0.05,0) -- (0.95,0);
+  \draw[thick, colorPrimario] (O) -- (B) -- (A);
+  \draw[thick, colorSecundario] (O) -- (C) node[midway, above left, font=\small] {$1$};
+  \draw[thick, colorAcento] (C) -- (B);
+  \draw[thick, dashed, black!60] (C) -- (E);
+  \draw[thick, colorAcento!80!black] (B) -- (D);
+  \draw[black!60] ($(A)+(-0.035,0)$) -- ++(0,0.035) -- ++(0.035,0);
+  \draw[black!60] ($(E)+(0.035,0)$) -- ++(0,0.035) -- ++(-0.035,0);
+  \draw[black!60] ($(D)+(0.035,0)$) -- ++(0,0.035) -- ++(-0.035,0);
+  \pic[draw, colorPrimario, thick, angle radius=0.9cm, "$\alpha$", angle eccentricity=1.3] {angle = A--O--B};
+  \pic[draw, colorSecundario, thick, angle radius=1.5cm, "$\beta$", angle eccentricity=1.2] {angle = B--O--C};
+  \pic[draw, colorAcento!90!black, thick, angle radius=0.7cm, "$\alpha$", angle eccentricity=1.4] {angle = D--C--B};
+  \pic[draw, black!60, angle radius=0.18cm] {right angle = O--B--C};
+  \foreach \p/\pos in {O/below left, A/below, B/right, C/above, D/left, E/below} \node[\pos, font=\small] at (\p) {$\p$};
+\end{tikzpicture}
+\end{center}
+
+Los triángulos $OAB$ y $CDB$ (sombreados) tienen sus lados respectivamente perpendiculares, de modo que sus ángulos son iguales: en concreto, el ángulo en $C$ del triángulo $CDB$ es igual a $\alpha$. Razonamos así:
+\begin{itemize}
+  \item En el triángulo rectángulo $OEC$, de hipotenusa $1$: $\operatorname{sen}(\alpha + \beta) = \dfrac{EC}{1} = EC = ED + DC = AB + DC$.
+  \item En el triángulo rectángulo $OBC$, de hipotenusa $1$: $OB = \cos\beta$ y $BC = \operatorname{sen}\beta$.
+  \item En el triángulo $OAB$: $\operatorname{sen}\alpha = \dfrac{AB}{OB} \implies AB = OB \cdot \operatorname{sen}\alpha = \operatorname{sen}\alpha \cos\beta$.
+  \item En el triángulo $CDB$: $\cos\alpha = \dfrac{DC}{BC} \implies DC = BC \cdot \cos\alpha = \cos\alpha \operatorname{sen}\beta$.
+\end{itemize}
+Sustituyendo en la primera igualdad:
+\begin{cajadestacada}
+$$\operatorname{sen}(\alpha + \beta) = \operatorname{sen}\alpha \cos\beta + \cos\alpha \operatorname{sen}\beta$$
+\end{cajadestacada}
+Aunque la figura corresponde a ángulos agudos con suma menor que $90^\circ$, puede demostrarse que la fórmula es válida para ángulos cualesquiera.
+
+\subsubsection{Coseno de la suma}
+Usando la relación de los ángulos que difieren en $90^\circ$, $\cos x = \operatorname{sen}(90^\circ + x)$, y la fórmula anterior:
+\begin{align*}
+  \cos(\alpha + \beta) &= \operatorname{sen}\left[(90^\circ + \alpha) + \beta\right] = \operatorname{sen}(90^\circ + \alpha)\cos\beta + \cos(90^\circ + \alpha)\operatorname{sen}\beta \\
+  &= \cos\alpha \cos\beta + (-\operatorname{sen}\alpha)\operatorname{sen}\beta
+\end{align*}
+\begin{cajadestacada}
+$$\cos(\alpha + \beta) = \cos\alpha \cos\beta - \operatorname{sen}\alpha \operatorname{sen}\beta$$
+\end{cajadestacada}
+
+\subsubsection{Tangente de la suma}
+Dividiendo las dos fórmulas anteriores y, después, numerador y denominador entre $\cos\alpha\cos\beta$:
+$$\operatorname{tg}(\alpha + \beta) = \frac{\operatorname{sen}\alpha\cos\beta + \cos\alpha\operatorname{sen}\beta}{\cos\alpha\cos\beta - \operatorname{sen}\alpha\operatorname{sen}\beta} = \frac{\dfrac{\operatorname{sen}\alpha\cos\beta}{\cos\alpha\cos\beta} + \dfrac{\cos\alpha\operatorname{sen}\beta}{\cos\alpha\cos\beta}}{\dfrac{\cos\alpha\cos\beta}{\cos\alpha\cos\beta} - \dfrac{\operatorname{sen}\alpha\operatorname{sen}\beta}{\cos\alpha\cos\beta}}$$
+\begin{cajadestacada}
+$$\operatorname{tg}(\alpha + \beta) = \frac{\operatorname{tg}\alpha + \operatorname{tg}\beta}{1 - \operatorname{tg}\alpha \operatorname{tg}\beta}$$
+\end{cajadestacada}
+
+\subsection{Razones de la diferencia de dos ángulos}
+Basta escribir $\alpha - \beta = \alpha + (-\beta)$ y aplicar las fórmulas de la suma junto con las de los ángulos opuestos ($\cos(-\beta) = \cos\beta$, $\operatorname{sen}(-\beta) = -\operatorname{sen}\beta$, $\operatorname{tg}(-\beta) = -\operatorname{tg}\beta$):
+$$\operatorname{sen}(\alpha - \beta) = \operatorname{sen}\alpha\cos(-\beta) + \cos\alpha\operatorname{sen}(-\beta) = \operatorname{sen}\alpha\cos\beta - \cos\alpha\operatorname{sen}\beta$$
+$$\cos(\alpha - \beta) = \cos\alpha\cos(-\beta) - \operatorname{sen}\alpha\operatorname{sen}(-\beta) = \cos\alpha\cos\beta + \operatorname{sen}\alpha\operatorname{sen}\beta$$
+\begin{cajadestacada}
+$$\operatorname{sen}(\alpha - \beta) = \operatorname{sen}\alpha \cos\beta - \cos\alpha \operatorname{sen}\beta, \qquad \cos(\alpha - \beta) = \cos\alpha \cos\beta + \operatorname{sen}\alpha \operatorname{sen}\beta$$
+$$\operatorname{tg}(\alpha - \beta) = \frac{\operatorname{tg}\alpha - \operatorname{tg}\beta}{1 + \operatorname{tg}\alpha \operatorname{tg}\beta}$$
+\end{cajadestacada}
+
+\begin{ejemplo}{3.13}[Razones exactas de 75°, 15° y 105°]
+Descomponemos cada ángulo como suma o diferencia de ángulos notables:
+$$\operatorname{sen}75^\circ = \operatorname{sen}(45^\circ + 30^\circ) = \operatorname{sen}45^\circ\cos30^\circ + \cos45^\circ\operatorname{sen}30^\circ = \frac{\sqrt{2}}{2}\cdot\frac{\sqrt{3}}{2} + \frac{\sqrt{2}}{2}\cdot\frac{1}{2} = \frac{\sqrt{6} + \sqrt{2}}{4}$$
+$$\cos15^\circ = \cos(45^\circ - 30^\circ) = \cos45^\circ\cos30^\circ + \operatorname{sen}45^\circ\operatorname{sen}30^\circ = \frac{\sqrt{6}}{4} + \frac{\sqrt{2}}{4} = \frac{\sqrt{6} + \sqrt{2}}{4}$$
+Como era de esperar, $\cos15^\circ = \operatorname{sen}75^\circ$, ya que $15^\circ$ y $75^\circ$ son complementarios. Para la tangente:
+$$\operatorname{tg}105^\circ = \operatorname{tg}(60^\circ + 45^\circ) = \frac{\sqrt{3} + 1}{1 - \sqrt{3}\cdot 1} = \frac{(\sqrt{3} + 1)(1 + \sqrt{3})}{(1 - \sqrt{3})(1 + \sqrt{3})} = \frac{4 + 2\sqrt{3}}{-2} = -2 - \sqrt{3}$$
+El resultado es negativo, coherente con que $105^\circ$ está en el segundo cuadrante.
+\end{ejemplo}
+
+\begin{ejemplo}{3.14}[Razones de la suma y la diferencia a partir de datos]
+Sabiendo que $\operatorname{sen}\alpha = \frac{3}{5}$ con $\alpha \in \text{II}$ y que $\cos\beta = -\frac{5}{13}$ con $\beta \in \text{III}$, calcula $\operatorname{sen}(\alpha + \beta)$, $\cos(\alpha + \beta)$ y $\cos(\alpha - \beta)$.
+
+\textit{Solución:} primero completamos las razones que faltan, eligiendo el signo según el cuadrante:
+$$\cos\alpha = -\sqrt{1 - \frac{9}{25}} = -\frac{4}{5} \ (\alpha \in \text{II}), \qquad \operatorname{sen}\beta = -\sqrt{1 - \frac{25}{169}} = -\frac{12}{13} \ (\beta \in \text{III})$$
+Aplicamos ahora las fórmulas:
+$$\operatorname{sen}(\alpha + \beta) = \frac{3}{5}\cdot\left(-\frac{5}{13}\right) + \left(-\frac{4}{5}\right)\cdot\left(-\frac{12}{13}\right) = \frac{-15 + 48}{65} = \frac{33}{65}$$
+$$\cos(\alpha + \beta) = \left(-\frac{4}{5}\right)\cdot\left(-\frac{5}{13}\right) - \frac{3}{5}\cdot\left(-\frac{12}{13}\right) = \frac{20 + 36}{65} = \frac{56}{65}$$
+$$\cos(\alpha - \beta) = \left(-\frac{4}{5}\right)\cdot\left(-\frac{5}{13}\right) + \frac{3}{5}\cdot\left(-\frac{12}{13}\right) = \frac{20 - 36}{65} = -\frac{16}{65}$$
+\textit{Comprobación:} $\left(\frac{33}{65}\right)^2 + \left(\frac{56}{65}\right)^2 = \frac{1089 + 3136}{4225} = 1$, como debe ocurrir.
+\end{ejemplo}
+
+\subsection{Razones del ángulo doble}
+Haciendo $\beta = \alpha$ en las fórmulas de la suma:
+$$\operatorname{sen}2\alpha = \operatorname{sen}(\alpha + \alpha) = \operatorname{sen}\alpha\cos\alpha + \cos\alpha\operatorname{sen}\alpha = 2\operatorname{sen}\alpha\cos\alpha$$
+$$\cos2\alpha = \cos(\alpha + \alpha) = \cos\alpha\cos\alpha - \operatorname{sen}\alpha\operatorname{sen}\alpha = \cos^2\alpha - \operatorname{sen}^2\alpha$$
+$$\operatorname{tg}2\alpha = \operatorname{tg}(\alpha + \alpha) = \frac{\operatorname{tg}\alpha + \operatorname{tg}\alpha}{1 - \operatorname{tg}\alpha\operatorname{tg}\alpha} = \frac{2\operatorname{tg}\alpha}{1 - \operatorname{tg}^2\alpha}$$
+Sustituyendo en la fórmula del coseno $\operatorname{sen}^2\alpha = 1 - \cos^2\alpha$, o bien $\cos^2\alpha = 1 - \operatorname{sen}^2\alpha$, obtenemos otras dos expresiones de $\cos 2\alpha$ que dependen de una sola razón, muy útiles en las ecuaciones:
+\begin{cajadestacada}
+$$\operatorname{sen}2\alpha = 2\operatorname{sen}\alpha\cos\alpha, \qquad \operatorname{tg}2\alpha = \frac{2\operatorname{tg}\alpha}{1 - \operatorname{tg}^2\alpha}$$
+$$\cos2\alpha = \cos^2\alpha - \operatorname{sen}^2\alpha = 2\cos^2\alpha - 1 = 1 - 2\operatorname{sen}^2\alpha$$
+\end{cajadestacada}
+
+\begin{ejemplo}{3.15}[Razones del ángulo doble a partir de datos]
+Con los datos del ejemplo anterior ($\operatorname{sen}\alpha = \frac{3}{5}$, $\cos\alpha = -\frac{4}{5}$), calcula las razones de $2\alpha$.
+$$\operatorname{sen}2\alpha = 2\cdot\frac{3}{5}\cdot\left(-\frac{4}{5}\right) = -\frac{24}{25}, \qquad \cos2\alpha = \frac{16}{25} - \frac{9}{25} = \frac{7}{25}, \qquad \operatorname{tg}2\alpha = \frac{-24/25}{7/25} = -\frac{24}{7}$$
+Los signos indican que $2\alpha$ está en el cuarto cuadrante. En efecto: $\alpha \approx 143{,}13^\circ$, luego $2\alpha \approx 286{,}26^\circ$.
+\end{ejemplo}
+
+\subsection{Razones del ángulo mitad}
+De las dos últimas expresiones de $\cos2\alpha$ podemos despejar los cuadrados del seno y del coseno:
+$$\cos2\alpha = 2\cos^2\alpha - 1 \implies \cos^2\alpha = \frac{1 + \cos2\alpha}{2}$$
+$$\cos2\alpha = 1 - 2\operatorname{sen}^2\alpha \implies \operatorname{sen}^2\alpha = \frac{1 - \cos2\alpha}{2}$$
+Estas igualdades, que reaparecerán en el cálculo de integrales, permiten expresar un cuadrado como una expresión de primer grado. Si en ellas cambiamos $\alpha$ por $\frac{\alpha}{2}$ (y, por tanto, $2\alpha$ por $\alpha$) y extraemos la raíz cuadrada, obtenemos las razones del ángulo mitad:
+\begin{cajadestacada}
+$$\operatorname{sen}\frac{\alpha}{2} = \pm\sqrt{\frac{1 - \cos\alpha}{2}}, \qquad \cos\frac{\alpha}{2} = \pm\sqrt{\frac{1 + \cos\alpha}{2}}, \qquad \operatorname{tg}\frac{\alpha}{2} = \pm\sqrt{\frac{1 - \cos\alpha}{1 + \cos\alpha}}$$
+\end{cajadestacada}
+El signo que debe elegirse es el correspondiente al \textbf{cuadrante en el que se encuentra $\frac{\alpha}{2}$} (no $\alpha$).
+
+\begin{ejemplo}{3.16}[Razones del ángulo mitad]
+\begin{enumerate}[label=\alph*)]
+  \item \textbf{Valores exactos de $22^\circ\,30'$:} como $22^\circ\,30' = \frac{45^\circ}{2}$ está en el primer cuadrante, tomamos las raíces positivas:
+  $$\operatorname{sen}22^\circ\,30' = \sqrt{\frac{1 - \frac{\sqrt{2}}{2}}{2}} = \sqrt{\frac{2 - \sqrt{2}}{4}} = \frac{\sqrt{2 - \sqrt{2}}}{2}, \qquad \cos22^\circ\,30' = \frac{\sqrt{2 + \sqrt{2}}}{2}$$
+  \item \textbf{A partir de datos:} si $\cos\alpha = -\frac{4}{5}$ con $90^\circ < \alpha < 180^\circ$, entonces $45^\circ < \frac{\alpha}{2} < 90^\circ$, en el primer cuadrante, y todas sus razones son positivas:
+  $$\operatorname{sen}\frac{\alpha}{2} = \sqrt{\frac{1 + \frac{4}{5}}{2}} = \sqrt{\frac{9}{10}} = \frac{3\sqrt{10}}{10}$$
+  $$\cos\frac{\alpha}{2} = \sqrt{\frac{1 - \frac{4}{5}}{2}} = \sqrt{\frac{1}{10}} = \frac{\sqrt{10}}{10}, \qquad \operatorname{tg}\frac{\alpha}{2} = 3$$
+\end{enumerate}
+\end{ejemplo}
+
+\begin{observacion}{7}[¡Errores frecuentes a evitar!]
+Las razones trigonométricas \textbf{no son lineales}: no se «reparten» sobre sumas ni «sacan» factores.
+\begin{itemize}
+  \item $\operatorname{sen}(\alpha + \beta) \neq \operatorname{sen}\alpha + \operatorname{sen}\beta$. Por ejemplo, $\operatorname{sen}(30^\circ + 60^\circ) = \operatorname{sen}90^\circ = 1$, mientras que $\operatorname{sen}30^\circ + \operatorname{sen}60^\circ = \frac{1 + \sqrt{3}}{2} \approx 1{,}37$.
+  \item $\operatorname{sen}2\alpha \neq 2\operatorname{sen}\alpha$: para $\alpha = 90^\circ$, $\operatorname{sen}180^\circ = 0$ pero $2\operatorname{sen}90^\circ = 2$.
+  \item $\cos\frac{\alpha}{2} \neq \frac{\cos\alpha}{2}$: para $\alpha = 0^\circ$, $\cos0^\circ = 1$ pero $\frac{\cos0^\circ}{2} = \frac{1}{2}$.
+\end{itemize}
+\end{observacion}
+
+\begin{cajadestacada}
+\textbf{Cuadro resumen de fórmulas trigonométricas}
+\begin{align*}
+  \operatorname{sen}(\alpha \pm \beta) &= \operatorname{sen}\alpha\cos\beta \pm \cos\alpha\operatorname{sen}\beta & \operatorname{sen}2\alpha &= 2\operatorname{sen}\alpha\cos\alpha \\
+  \cos(\alpha \pm \beta) &= \cos\alpha\cos\beta \mp \operatorname{sen}\alpha\operatorname{sen}\beta & \cos2\alpha &= \cos^2\alpha - \operatorname{sen}^2\alpha \\
+  \operatorname{tg}(\alpha \pm \beta) &= \frac{\operatorname{tg}\alpha \pm \operatorname{tg}\beta}{1 \mp \operatorname{tg}\alpha\operatorname{tg}\beta} & \operatorname{tg}2\alpha &= \frac{2\operatorname{tg}\alpha}{1 - \operatorname{tg}^2\alpha}
+\end{align*}
+$$\operatorname{sen}\frac{\alpha}{2} = \pm\sqrt{\frac{1 - \cos\alpha}{2}}, \qquad \cos\frac{\alpha}{2} = \pm\sqrt{\frac{1 + \cos\alpha}{2}}, \qquad \operatorname{tg}\frac{\alpha}{2} = \pm\sqrt{\frac{1 - \cos\alpha}{1 + \cos\alpha}}$$
+\end{cajadestacada}
+
+\section{Simplificación de expresiones y demostración de identidades}
+Con las identidades estudiadas podemos \textbf{simplificar} expresiones trigonométricas y \textbf{demostrar igualdades}, es decir, comprobar que dos expresiones son iguales para todos los ángulos en que ambas están definidas. Para demostrar una identidad, en general, se parte de uno de sus miembros (normalmente el más complicado) y se transforma hasta llegar al otro; si esto no es sencillo, se simplifican ambos miembros por separado hasta llegar a la misma expresión.
+
+\begin{cajadestacada}
+\textbf{Estrategias habituales}
+\begin{enumerate}
+  \item \textbf{Pasar todo a senos y cosenos} ($\operatorname{tg}x = \frac{\operatorname{sen}x}{\cos x}$, $\sec x = \frac{1}{\cos x}$, \dots).
+  \item \textbf{Usar la identidad fundamental} en cualquiera de sus formas: $\operatorname{sen}^2x + \cos^2x = 1$, $1 - \cos^2x = \operatorname{sen}^2x$, $1 - \operatorname{sen}^2x = \cos^2x$.
+  \item \textbf{Factorizar} (factor común, productos notables: $1 - \operatorname{sen}^2x = (1 - \operatorname{sen}x)(1 + \operatorname{sen}x)$) y simplificar.
+  \item \textbf{Operar fracciones} reduciendo a común denominador.
+  \item \textbf{Expresar todo con el mismo ángulo}, aplicando las fórmulas del ángulo doble o de la suma.
+\end{enumerate}
+\end{cajadestacada}
+
+\begin{ejemplo}{3.17}[Simplificación de expresiones]
+\begin{enumerate}[label=\alph*)]
+  \item Desarrollando los cuadrados, los dobles productos se cancelan:
+  \begin{align*}
+    (\operatorname{sen}\alpha + \cos\alpha)^2 + (\operatorname{sen}\alpha - \cos\alpha)^2 &= \operatorname{sen}^2\alpha + \cancel{2\operatorname{sen}\alpha\cos\alpha} + \cos^2\alpha \\
+    &\quad + \operatorname{sen}^2\alpha - \cancel{2\operatorname{sen}\alpha\cos\alpha} + \cos^2\alpha \\
+    &= 2(\operatorname{sen}^2\alpha + \cos^2\alpha) = 2
+  \end{align*}
+  \item Escribimos el numerador como diferencia de cuadrados:
+  $$\frac{\cos^2x}{1 - \operatorname{sen}x} = \frac{1 - \operatorname{sen}^2x}{1 - \operatorname{sen}x} = \frac{\cancel{(1 - \operatorname{sen}x)}(1 + \operatorname{sen}x)}{\cancel{1 - \operatorname{sen}x}} = 1 + \operatorname{sen}x$$
+  \item Expresamos el ángulo doble en función del ángulo simple:
+  $$\frac{\operatorname{sen}2x}{1 + \cos2x} = \frac{2\operatorname{sen}x\cos x}{1 + (2\cos^2x - 1)} = \frac{2\operatorname{sen}x\cos x}{2\cos^2x} = \frac{\operatorname{sen}x}{\cos x} = \operatorname{tg}x$$
+\end{enumerate}
+\end{ejemplo}
+
+\begin{ejemplo}{3.18}[Demostración de identidades]
+\begin{enumerate}[label=\alph*)]
+  \item Demuestra que $\dfrac{1}{\sec^2a} = \operatorname{sen}^2a\cos^2a + \cos^4a$.
+
+  \textit{Solución:} transformamos cada miembro por separado. Sacando factor común en el segundo:
+  $$\operatorname{sen}^2a\cos^2a + \cos^4a = \cos^2a\,(\operatorname{sen}^2a + \cos^2a) = \cos^2a \cdot 1 = \cos^2a$$
+  Y el primero vale $\frac{1}{\sec^2a} = \frac{1}{1/\cos^2a} = \cos^2a$. Ambos miembros coinciden.
+
+  \item Demuestra que $(1 - \cos^2x)(1 + \operatorname{tg}^2x) = \operatorname{tg}^2x$.
+
+  \textit{Solución:} partimos del primer miembro y usamos dos identidades fundamentales:
+  $$(1 - \cos^2x)(1 + \operatorname{tg}^2x) = \operatorname{sen}^2x \cdot \frac{1}{\cos^2x} = \frac{\operatorname{sen}^2x}{\cos^2x} = \operatorname{tg}^2x$$
+
+  \item Demuestra que $\dfrac{\cos x + \operatorname{sen}x}{\cos x - \operatorname{sen}x} \cdot \cos2x = 1 + \operatorname{sen}2x$.
+
+  \textit{Solución:} empezamos por el lado más complejo y factorizamos $\cos2x$ como diferencia de cuadrados:
+  $$\frac{\cos x + \operatorname{sen}x}{\cos x - \operatorname{sen}x}(\cos^2x - \operatorname{sen}^2x)$$
+  $$= \frac{\cos x + \operatorname{sen}x}{\cancel{\cos x - \operatorname{sen}x}}(\cos x + \operatorname{sen}x)\cancel{(\cos x - \operatorname{sen}x)} = (\cos x + \operatorname{sen}x)^2$$
+  $$= \cos^2x + 2\operatorname{sen}x\cos x + \operatorname{sen}^2x = 1 + \operatorname{sen}2x$$
+\end{enumerate}
+\end{ejemplo}
+
+\begin{observacion}{8}[Cómo no se demuestra una identidad]
+Para demostrar una igualdad \textbf{no} se puede partir de ella y operar en ambos miembros hasta llegar a algo cierto (como $1 = 1$), ya que eso sería dar por supuesto lo que se quiere demostrar. Además, operaciones como elevar al cuadrado no son reversibles: de $-1 = 1$ se llega a $1 = 1$, que es cierto. Comprobar la igualdad con un ángulo concreto tampoco la demuestra (aunque es una buena forma de detectar errores).
+\end{observacion}
+
+\section{Ecuaciones trigonométricas}
+Se llaman \textbf{ecuaciones trigonométricas} las ecuaciones en las que la incógnita aparece dentro de alguna razón trigonométrica, como $2\operatorname{sen}x = 1$ o $\cos2x = \operatorname{sen}x$. A diferencia de las ecuaciones polinómicas, como las razones se repiten cada vuelta, si una ecuación trigonométrica tiene alguna solución, en realidad tiene \textbf{infinitas}.
+
+\subsection{Ecuaciones elementales}
+Son las de la forma $\operatorname{sen}x = k$, $\cos x = k$ o $\operatorname{tg}x = k$. En la circunferencia goniométrica se ve que, salvo casos particulares, cada una tiene \textbf{dos soluciones en cada vuelta}:
+
+\begin{center}
+\begin{tikzpicture}[scale=1.25, >=Stealth]
+  % sen x = k
+  \begin{scope}
+    \draw[->, black!50] (-1.35,0) -- (1.4,0); \draw[->, black!50] (0,-1.3) -- (0,1.35);
+    \draw[black!40] (0,0) circle (1);
+    \draw[colorAcento, thick] (-1.3,0.5) -- (1.3,0.5) node[right, font=\scriptsize] {$y = k$};
+    \draw[thick, colorPrimario] (0,0) -- (30:1); \draw[thick, colorSecundario] (0,0) -- (150:1);
+    \fill[colorPrimario] (30:1) circle (0.04); \fill[colorSecundario] (150:1) circle (0.04);
+    \draw[colorSecundario, ->] (0.24,0) arc (0:150:0.24);
+    \node[font=\scriptsize, colorPrimario] at (13:0.62) {$x_1$};
+    \node[font=\scriptsize, colorSecundario] at (130:0.38) {$x_2$};
+    \node[font=\small] at (0,-1.65) {$\operatorname{sen}x = k$};
+    \node[font=\scriptsize, black!70] at (0,-2.05) {$x_2 = 180^\circ - x_1$};
+  \end{scope}
+  % cos x = k
+  \begin{scope}[shift={(3.6,0)}]
+    \draw[->, black!50] (-1.35,0) -- (1.4,0); \draw[->, black!50] (0,-1.3) -- (0,1.35);
+    \draw[black!40] (0,0) circle (1);
+    \draw[colorAcento, thick] (0.5,-1.25) -- (0.5,1.25) node[above, font=\scriptsize] {$x = k$};
+    \draw[thick, colorPrimario] (0,0) -- (60:1); \draw[thick, colorSecundario] (0,0) -- (-60:1);
+    \fill[colorPrimario] (60:1) circle (0.04); \fill[colorSecundario] (-60:1) circle (0.04);
+    \draw[colorPrimario, ->] (0.25,0) arc (0:60:0.25);
+    \draw[colorSecundario, ->] (0.25,0) arc (0:-60:0.25);
+    \node[font=\scriptsize, colorPrimario] at (28:0.42) {$x_1$};
+    \node[font=\scriptsize, colorSecundario] at (-30:0.42) {$x_2$};
+    \node[font=\small] at (0,-1.65) {$\cos x = k$};
+    \node[font=\scriptsize, black!70] at (0,-2.05) {$x_2 = -x_1 \equiv 360^\circ - x_1$};
+  \end{scope}
+  % tg x = k
+  \begin{scope}[shift={(7.2,0)}]
+    \draw[->, black!50] (-1.35,0) -- (1.4,0); \draw[->, black!50] (0,-1.3) -- (0,1.35);
+    \draw[black!40] (0,0) circle (1);
+    \draw[colorAcento, thick] ({-1.25*cos(35)},{-1.25*sin(35)}) -- ({1.25*cos(35)},{1.25*sin(35)});
+    \draw[thick, colorPrimario] (0,0) -- (35:1); \draw[thick, colorSecundario] (0,0) -- (215:1);
+    \fill[colorPrimario] (35:1) circle (0.04); \fill[colorSecundario] (215:1) circle (0.04);
+    \node[font=\scriptsize, colorPrimario] at (15:0.6) {$x_1$};
+    \draw[colorSecundario, ->] (0.25,0) arc (0:215:0.25);
+    \node[font=\scriptsize, colorSecundario] at (120:0.42) {$x_2$};
+    \node[font=\small] at (0,-1.65) {$\operatorname{tg}x = k$};
+    \node[font=\scriptsize, black!70] at (0,-2.05) {$x_2 = x_1 + 180^\circ$};
+  \end{scope}
+\end{tikzpicture}
+\end{center}
+
+\begin{cajadestacada}
+\textbf{Solución general de las ecuaciones elementales} ($k \in \mathbb{Z}$)
+\begin{itemize}
+  \item $\operatorname{sen}x = a$ \ (con $-1 \le a \le 1$): \quad $x = x_1 + 360^\circ k$ \ o \ $x = (180^\circ - x_1) + 360^\circ k$.
+  \item $\cos x = a$ \ (con $-1 \le a \le 1$): \quad $x = x_1 + 360^\circ k$ \ o \ $x = -x_1 + 360^\circ k$.
+  \item $\operatorname{tg}x = a$ \ (con $a \in \mathbb{R}$): \quad $x = x_1 + 180^\circ k$.
+\end{itemize}
+\end{cajadestacada}
+En estas fórmulas, $x_1$ es una solución conocida (un ángulo notable o el que da la calculadora). En radianes, $360^\circ$ se sustituye por $2\pi$ y $180^\circ$ por $\pi$.
+
+\begin{observacion}{9}[Lo que da la calculadora y lo que falta]
+Las teclas $\operatorname{sen}^{-1}$, $\cos^{-1}$ y $\operatorname{tg}^{-1}$ (funciones $\operatorname{arcsen}$, $\operatorname{arccos}$ y $\operatorname{arctg}$) devuelven \textbf{una sola} solución: $\operatorname{arcsen}$ y $\operatorname{arctg}$ dan un ángulo entre $-90^\circ$ y $90^\circ$, y $\operatorname{arccos}$ uno entre $0^\circ$ y $180^\circ$. La segunda solución de cada vuelta la tenemos que encontrar nosotros, con el dibujo o con las fórmulas anteriores. Hay además casos especiales: si $|a| > 1$, $\operatorname{sen}x = a$ y $\cos x = a$ \textbf{no tienen solución}, y si $a = \pm 1$ las dos soluciones de la vuelta coinciden (por ejemplo, $\operatorname{sen}x = 1$ solo tiene $x = 90^\circ + 360^\circ k$).
+\end{observacion}
+
+\begin{ejemplo}{3.19}[Ecuaciones elementales]
+\begin{enumerate}[label=\alph*)]
+  \item $\cos x = \frac{1}{2}$. Conocemos dos ángulos de la primera vuelta con coseno $\frac{1}{2}$, uno en cada cuadrante en que el coseno es positivo: $60^\circ$ y $-60^\circ \equiv 300^\circ$. Teniendo en cuenta todas las vueltas:
+  $$x = \begin{cases} 60^\circ + 360^\circ k \\ 300^\circ + 360^\circ k \end{cases} \quad k \in \mathbb{Z}$$
+  \item $\operatorname{tg}x = -2$. No es un valor notable: la calculadora da $x_1 = \operatorname{arctg}(-2) \approx -63{,}43^\circ$ (cuarto cuadrante). La otra solución de cada vuelta está en el segundo cuadrante, sumando $180^\circ$: $x_2 \approx 116{,}57^\circ$. Como la tangente se repite cada $180^\circ$, todas las soluciones son $x \approx 116{,}57^\circ + 180^\circ k$. En la primera vuelta: $x \approx 116{,}57^\circ$ y $x \approx 296{,}57^\circ$.
+  \item $\operatorname{sen}x = -0{,}4$. La calculadora da $x_1 \approx -23{,}58^\circ \equiv 336{,}42^\circ$ (cuarto cuadrante). La otra solución es la de su suplementario: $x_2 = 180^\circ - (-23{,}58^\circ) = 203{,}58^\circ$ (tercer cuadrante). Ambas tienen seno negativo, como debe ser.
+\end{enumerate}
+\end{ejemplo}
+
+\subsection{Ecuaciones con el ángulo compuesto}
+Si la incógnita aparece en la forma $\operatorname{sen}(ax + b) = k$, primero se resuelve la ecuación elemental \textbf{para el ángulo completo} $ax + b$, con su solución general, y después se despeja $x$.
+
+\begin{ejemplo}{3.20}[Ecuación con ángulo doble]
+Resuelve $\operatorname{sen}2x = -\frac{\sqrt{3}}{2}$ y da las soluciones de $[0^\circ, 360^\circ)$.
+
+\textit{Solución:} los ángulos con seno $-\frac{\sqrt{3}}{2}$ son $240^\circ$ y $300^\circ$ (tercer y cuarto cuadrantes). Por tanto:
+$$2x = \begin{cases} 240^\circ + 360^\circ k \\ 300^\circ + 360^\circ k \end{cases} \implies x = \begin{cases} 120^\circ + 180^\circ k \\ 150^\circ + 180^\circ k \end{cases} \quad k \in \mathbb{Z}$$
+Dando valores $k = 0$ y $k = 1$, las soluciones de la primera vuelta son $x = 120^\circ, 150^\circ, 300^\circ, 330^\circ$.
+\end{ejemplo}
+
+\begin{observacion}{10}[Al dividir, las vueltas también se dividen]
+Es un error frecuente despejar $x$ y añadir después «$+\,360^\circ k$». Al dividir entre $2$, el periodo $360^\circ k$ también se divide y queda $180^\circ k$: por eso $\operatorname{sen}2x = k$ tiene \textbf{cuatro} soluciones en la primera vuelta y no dos. Equivalentemente, si $x \in [0^\circ, 360^\circ)$, el ángulo $2x$ recorre \textbf{dos vueltas}, $[0^\circ, 720^\circ)$.
+\end{observacion}
+
+\subsection{Método general de resolución}
+En general, las ecuaciones no se pueden resolver tan directamente: pueden aparecer varias razones trigonométricas y distintos ángulos. En cualquier caso, el proceso consiste en transformar la ecuación inicial hasta llegar a ecuaciones elementales.
+
+\begin{ejemplo}{3.21}[Método general paso a paso]
+Resuelve $\cos2x = \operatorname{sen}x$.
+\begin{enumerate}[label=\roman*)]
+  \item \textbf{Mismo ángulo:} aplicamos la fórmula del ángulo doble para que solo aparezca $x$:
+  $$\cos^2x - \operatorname{sen}^2x = \operatorname{sen}x$$
+  \item \textbf{Una sola razón:} usamos la identidad fundamental para dejarlo todo en función del seno:
+  $$1 - \operatorname{sen}^2x - \operatorname{sen}^2x = \operatorname{sen}x \iff 1 - 2\operatorname{sen}^2x = \operatorname{sen}x$$
+  \item \textbf{Cambio de variable:} con $t = \operatorname{sen}x$, la ecuación se convierte en una ecuación polinómica de segundo grado:
+  $$1 - 2t^2 = t \iff 2t^2 + t - 1 = 0$$
+  \item \textbf{Resolución de la ecuación algebraica:}
+  $$t = \frac{-1 \pm \sqrt{1 + 8}}{4} = \frac{-1 \pm 3}{4} \implies t = \frac{1}{2}, \quad t = -1$$
+  \item \textbf{Deshacer el cambio} y resolver las ecuaciones elementales:
+  $$\operatorname{sen}x = \frac{1}{2} \implies x = \begin{cases} 30^\circ + 360^\circ k \\ 150^\circ + 360^\circ k \end{cases} \qquad \operatorname{sen}x = -1 \implies x = 270^\circ + 360^\circ k$$
+\end{enumerate}
+\end{ejemplo}
+
+\subsection{Tipos frecuentes de ecuaciones}
+
+\subsubsection{Ecuaciones que se resuelven factorizando}
+Si, tras pasar todos los términos a un miembro, se puede extraer factor común, se aplica la propiedad del producto nulo, exactamente igual que en las ecuaciones polinómicas.
+
+\begin{ejemplo}{3.22}[Resolución mediante factor común]
+Resuelve $\operatorname{sen}2x = \cos x$ en $[0^\circ, 360^\circ)$.
+$$2\operatorname{sen}x\cos x - \cos x = 0 \iff \cos x\,(2\operatorname{sen}x - 1) = 0$$
+$$\implies \begin{cases} \cos x = 0 \implies x = 90^\circ, \ 270^\circ \\[0.3em] \operatorname{sen}x = \frac{1}{2} \implies x = 30^\circ, \ 150^\circ \end{cases}$$
+\end{ejemplo}
+
+\begin{observacion}{11}[¡Nunca dividas entre una razón que puede anularse!]
+En la ecuación $2\operatorname{sen}^2x = \operatorname{sen}x$, dividir entre $\operatorname{sen}x$ da $\operatorname{sen}x = \frac{1}{2}$ y \textbf{pierde} las soluciones de $\operatorname{sen}x = 0$. Lo correcto es factorizar:
+$$2\operatorname{sen}^2x - \operatorname{sen}x = 0 \iff \operatorname{sen}x\,(2\operatorname{sen}x - 1) = 0$$
+$$\implies x \in \{0^\circ, 30^\circ, 150^\circ, 180^\circ\} \text{ en la primera vuelta}$$
+Es la misma advertencia que hicimos en el tema de álgebra con la incógnita $x$.
+\end{observacion}
+
+\subsubsection{Ecuaciones de segundo grado en una razón}
+Si en la ecuación aparecen el seno y el coseno, pero uno de ellos solo al cuadrado (o aparece $\cos2x$), la identidad fundamental permite expresarlo todo con una sola razón y obtener una ecuación de segundo grado.
+
+\begin{ejemplo}{3.23}[Ecuación de segundo grado en el seno]
+Resuelve $2\cos^2x + 3\operatorname{sen}x - 3 = 0$ en $[0^\circ, 360^\circ)$.
+
+\textit{Solución:} sustituimos $\cos^2x = 1 - \operatorname{sen}^2x$:
+$$2(1 - \operatorname{sen}^2x) + 3\operatorname{sen}x - 3 = 0 \iff 2\operatorname{sen}^2x - 3\operatorname{sen}x + 1 = 0$$
+Con $t = \operatorname{sen}x$: $\ t = \dfrac{3 \pm \sqrt{9 - 8}}{4} = \dfrac{3 \pm 1}{4} \implies t = 1, \ t = \dfrac{1}{2}$.
+$$\operatorname{sen}x = 1 \implies x = 90^\circ; \qquad \operatorname{sen}x = \frac{1}{2} \implies x = 30^\circ, \ 150^\circ$$
+\end{ejemplo}
+
+\subsubsection{Ecuaciones del tipo $\operatorname{sen}x = k\cos x$}
+Si todos los términos son de primer grado en $\operatorname{sen}x$ y $\cos x$ y no hay término independiente, se divide entre $\cos x$ para obtener una ecuación en $\operatorname{tg}x$. A diferencia del caso anterior, \textbf{aquí sí se puede dividir}, pero hay que justificarlo: si $\cos x = 0$, entonces $\operatorname{sen}x = \pm 1$, y la ecuación diría $\pm 1 = 0$, lo que es imposible. Por tanto, ninguna solución anula el coseno y no se pierde nada al dividir.
+
+\begin{ejemplo}{3.24}[Ecuación reducible a una tangente]
+Resuelve $\operatorname{sen}x = \sqrt{3}\cos x$.
+$$\frac{\operatorname{sen}x}{\cos x} = \sqrt{3} \iff \operatorname{tg}x = \sqrt{3} \implies x = 60^\circ + 180^\circ k, \quad k \in \mathbb{Z}$$
+En la primera vuelta: $x = 60^\circ$ y $x = 240^\circ$.
+\end{ejemplo}
+
+\subsubsection{Ecuaciones del tipo $a\operatorname{sen}x + b\cos x = c$}
+Cuando hay término independiente ya no se puede pasar a la tangente. Un método general consiste en \textbf{aislar} una de las razones, \textbf{elevar al cuadrado} y sustituir con la identidad fundamental. Como elevar al cuadrado puede introducir soluciones falsas (igual que en las ecuaciones irracionales), es \textbf{obligatorio comprobar} todas las soluciones en la ecuación original.
+
+\begin{ejemplo}{3.25}[Elevar al cuadrado y comprobar]
+Resuelve $\operatorname{sen}x + \cos x = 1$ en $[0^\circ, 360^\circ)$.
+
+\textit{Solución:} aislamos el seno, elevamos al cuadrado y sustituimos $\operatorname{sen}^2x = 1 - \cos^2x$:
+$$\operatorname{sen}x = 1 - \cos x \implies \operatorname{sen}^2x = (1 - \cos x)^2 \implies 1 - \cos^2x = 1 - 2\cos x + \cos^2x$$
+$$\iff 2\cos^2x - 2\cos x = 0 \iff 2\cos x\,(\cos x - 1) = 0$$
+De aquí, $\cos x = 0 \implies x = 90^\circ, 270^\circ$; y $\cos x = 1 \implies x = 0^\circ$. Comprobamos en la ecuación original:
+\begin{itemize}
+  \item $x = 0^\circ$: $\ 0 + 1 = 1$ \ \checkmark
+  \item $x = 90^\circ$: $\ 1 + 0 = 1$ \ \checkmark
+  \item $x = 270^\circ$: $\ -1 + 0 = -1 \neq 1$ \ (\textbf{solución falsa}, introducida al elevar al cuadrado)
+\end{itemize}
+Las soluciones son $x = 0^\circ$ y $x = 90^\circ$ (más sus vueltas: $x = 360^\circ k$, $x = 90^\circ + 360^\circ k$).
+\end{ejemplo}
+
+\section{Resolución de triángulos rectángulos}
+La resolución de triángulos es una de las herramientas matemáticas más amplia y diversamente aplicadas: desde las antiguas mediciones topográficas (cálculo de alturas y distancias, sobre todo a lugares inaccesibles) hasta los modernos sistemas de posicionamiento y localización. Disponemos ya de la base teórica necesaria (los ángulos y sus razones trigonométricas) para acometer su estudio.
+
+\begin{definicion}[Resolver un triángulo]
+\textbf{Resolver un triángulo} significa calcular todos sus elementos: sus tres ángulos, que denotamos con letras mayúsculas ($A$, $B$ y $C$, o también $\widehat{A}$, $\widehat{B}$ y $\widehat{C}$), y sus tres lados, que denotamos con la minúscula del vértice \textbf{opuesto} ($a$ es el lado opuesto al ángulo $A$, $b$ el opuesto a $B$ y $c$ el opuesto a $C$).
+\end{definicion}
+
+En un triángulo rectángulo, si el ángulo recto es $A$, la hipotenusa es $a$ y los catetos son $b$ y $c$. Para resolverlo disponemos de tres herramientas:
+\begin{enumerate}
+  \item La \textbf{suma de los ángulos} de un triángulo es $180^\circ$; como uno de ellos es recto, los otros dos son complementarios: $B + C = 90^\circ$.
+  \item El \textbf{teorema de Pitágoras}, que relaciona los tres lados: $a^2 = b^2 + c^2$.
+  \item Las \textbf{definiciones de las razones trigonométricas}, que relacionan dos lados con un ángulo.
+\end{enumerate}
+
+\begin{center}
+\begin{minipage}{0.4\linewidth}
+\centering
+\begin{tikzpicture}[scale=0.95]
+  \coordinate (A) at (0,0); \coordinate (B) at (4.2,0); \coordinate (C) at (0,2.6);
+  \fill[colorPrimario!6] (A) -- (B) -- (C) -- cycle;
+  \draw[thick, colorPrimario] (A) -- (B) -- (C) -- cycle;
+  \draw[black!60] (0.25,0) -- (0.25,0.25) -- (0,0.25);
+  \pic[draw, colorAcento, thick, angle radius=0.7cm, "$B$", angle eccentricity=1.4] {angle = C--B--A};
+  \pic[draw, colorAcento, thick, angle radius=0.5cm, "$C$", angle eccentricity=1.5] {angle = A--C--B};
+  \node[below left] at (A) {$A$}; \node[below right] at (B) {$B$}; \node[above left] at (C) {$C$};
+  \node[below] at (2.1,0) {$c$};
+  \node[left] at (0,1.3) {$b$};
+  \node[above right] at (2.1,1.3) {$a$};
+\end{tikzpicture}
+\end{minipage}%
+\begin{minipage}{0.55\linewidth}
+\begin{cajadestacada}
+$$b = a\operatorname{sen}B = a\cos C$$
+$$c = a\cos B = a\operatorname{sen}C$$
+$$b = c\operatorname{tg}B, \qquad c = b\operatorname{tg}C$$
+\end{cajadestacada}
+\end{minipage}
+\end{center}
+
+\begin{ejemplo}{3.26}[Resolución de triángulos rectángulos]
+\begin{enumerate}[label=\alph*)]
+  \item \textbf{Conocidos la hipotenusa y un cateto:} resuelve el triángulo rectángulo en $A$ con $a = 12$ y $b = 6$.
+  $$12^2 = 6^2 + c^2 \iff c^2 = 144 - 36 = 108 \iff c = \sqrt{108} = 6\sqrt{3} \approx 10{,}39$$
+  $$\operatorname{sen}B = \frac{b}{a} = \frac{6}{12} = \frac{1}{2} \implies B = 30^\circ, \qquad C = 90^\circ - 30^\circ = 60^\circ$$
+  \item \textbf{Conocidos la hipotenusa y un ángulo:} resuelve el triángulo rectángulo en $A$ con $a = 15$ y $B = 37^\circ$.
+  $$C = 90^\circ - 37^\circ = 53^\circ, \qquad b = 15\operatorname{sen}37^\circ \approx 9{,}03, \qquad c = 15\cos37^\circ \approx 11{,}98$$
+  \textit{Comprobación:} $9{,}03^2 + 11{,}98^2 \approx 81{,}54 + 143{,}52 = 225{,}06 \approx 15^2$.
+\end{enumerate}
+\end{ejemplo}
+
+\subsection{Ángulos de elevación y de depresión}
+En los problemas de medición de alturas y distancias se utilizan con frecuencia los siguientes ángulos, medidos siempre \textbf{desde la horizontal} del observador:
+
+\begin{definicion}[Ángulo de elevación y ángulo de depresión]
+\begin{itemize}
+  \item El \textbf{ángulo de elevación} es el que forma la visual dirigida a un objeto situado \textbf{por encima} del observador con la horizontal.
+  \item El \textbf{ángulo de depresión} es el que forma la visual dirigida a un objeto situado \textbf{por debajo} del observador con la horizontal.
+\end{itemize}
+\end{definicion}
+
+\begin{center}
+\begin{tikzpicture}[scale=0.9, >=Stealth]
+  % Elevación
+  \begin{scope}
+    \draw[thick, black!60] (-0.3,0) -- (5.2,0);
+    \fill[colorPrimario] (0,0) circle (2pt) node[below, font=\small] {Observador};
+    \draw[dashed, black!50] (0,0) -- (4.6,0);
+    \draw[thick, colorPrimario] (0,0) -- (4.4,2.6);
+    \draw[thick, colorSecundario!80!black, line width=3pt] (4.4,0) -- (4.4,2.6);
+    \draw[->, thick, colorAcento] (1.4,0) arc (0:30.6:1.4);
+    \node[font=\small, colorAcento!90!black] at (11:2.45) {elevación};
+    \node[font=\small\montserratsemi\color{colorPrimario}] at (2.4,-1.0) {Ángulo de elevación};
+  \end{scope}
+  % Depresión
+  \begin{scope}[shift={(7.2,0)}]
+    \draw[thick, black!60] (-0.6,0) -- (5,0);
+    \fill[black!25] (-0.6,0) rectangle (0.3,2.6);
+    \fill[colorPrimario] (0,2.6) circle (2pt);
+    \draw[dashed, black!50] (0,2.6) -- (4.6,2.6) node[right, font=\scriptsize] {horizontal};
+    \draw[thick, colorPrimario] (0,2.6) -- (4.2,0);
+    \fill[colorSecundario] (4.2,0) circle (2.5pt) node[below, font=\small] {Objeto};
+    \draw[->, thick, colorAcento] (1.4,2.6) arc (0:-31.8:1.4);
+    \node[font=\small, colorAcento!90!black] at ($(0,2.6)+(-11:2.5)$) {depresión};
+    \node[font=\small\montserratsemi\color{colorPrimario}] at (2.2,-1.0) {Ángulo de depresión};
+  \end{scope}
+\end{tikzpicture}
+\end{center}
+
+Como la horizontal del observador y la del objeto son paralelas, el ángulo de depresión desde un punto alto hacia otro bajo es igual al ángulo de elevación desde el punto bajo hacia el alto (ángulos alternos internos).
+
+\begin{ejemplo}{3.27}[Longitud de una sombra]
+El ángulo de elevación del sol sobre la horizontal es de $35^\circ$. Calcula la longitud de la sombra que proyecta una persona de $1{,}75$ m de estatura.
+
+\textit{Solución:} la persona, su sombra y el rayo de sol forman un triángulo rectángulo en el que la estatura es el cateto opuesto al ángulo de $35^\circ$ y la sombra $x$, el contiguo:
+$$\operatorname{tg}35^\circ = \frac{1{,}75}{x} \implies x = \frac{1{,}75}{\operatorname{tg}35^\circ} \approx 2{,}50 \text{ m}$$
+\end{ejemplo}
+
+\subsection{Problemas de doble observación}
+Cuando queremos medir la altura de un objeto cuyo pie es \textbf{inaccesible} (una montaña, una torre al otro lado de un río), no podemos medir la distancia hasta su base. La técnica clásica consiste en medir el ángulo de elevación desde \textbf{dos puntos alineados con el pie} y conocer la distancia entre ellos. Se obtienen dos triángulos rectángulos que comparten la altura $h$ y se plantea un \textbf{sistema de ecuaciones}.
+
+\begin{ejemplo}{3.28}[Altura de un edificio desde dos puntos]
+Desde un punto del suelo se ve la azotea de un edificio bajo un ángulo de $35^\circ$. Si nos acercamos $20$ m hacia él, el ángulo de elevación pasa a ser de $50^\circ$. Calcula la altura del edificio.
+
+\begin{center}
+\begin{tikzpicture}[scale=0.13, >=Stealth]
+  \coordinate (P) at (0,0); \coordinate (Q) at (20,0); \coordinate (F) at (48.49,0); \coordinate (T) at (48.49,33.95);
+  \fill[black!12] (48.49,0) rectangle (56,33.95);
+  \draw[thick, black!60] (-3,0) -- (58,0);
+  \draw[thick, colorPrimario] (P) -- (T);
+  \draw[thick, colorSecundario] (Q) -- (T);
+  \draw[thick, colorAcento, line width=1.5pt] (F) -- (T);
+  \pic[draw, colorPrimario, thick, angle radius=0.8cm, "\scriptsize$35^\circ$", angle eccentricity=1.6] {angle = F--P--T};
+  \pic[draw, colorSecundario, thick, angle radius=0.8cm, "\scriptsize$50^\circ$", angle eccentricity=1.6] {angle = F--Q--T};
+  \draw[<->, black!70] (0,-2.5) -- node[below, font=\small] {$20$ m} (20,-2.5);
+  \draw[<->, black!70] (20,-2.5) -- node[below, font=\small] {$x$} (48.49,-2.5);
+  \node[right, font=\small, colorAcento!90!black] at (48.49,17) {$h$};
+\end{tikzpicture}
+\end{center}
+
+\textit{Solución:} llamamos $h$ a la altura y $x$ a la distancia desde el segundo punto hasta el pie del edificio. En cada triángulo rectángulo:
+$$\operatorname{tg}50^\circ = \frac{h}{x} \implies h = x\operatorname{tg}50^\circ, \qquad \operatorname{tg}35^\circ = \frac{h}{x + 20} \implies h = (x + 20)\operatorname{tg}35^\circ$$
+Igualando las dos expresiones de $h$:
+$$x\operatorname{tg}50^\circ = x\operatorname{tg}35^\circ + 20\operatorname{tg}35^\circ \implies x = \frac{20\operatorname{tg}35^\circ}{\operatorname{tg}50^\circ - \operatorname{tg}35^\circ} \approx \frac{14{,}004}{0{,}4915} \approx 28{,}49 \text{ m}$$
+y, por tanto, $h = x\operatorname{tg}50^\circ \approx 28{,}49 \cdot 1{,}1918 \approx 33{,}95$ m.
+\end{ejemplo}
+
+\begin{observacion}{12}[Redondeo de los cálculos intermedios]
+En los problemas con calculadora conviene \textbf{no redondear los resultados intermedios} (o hacerlo con bastantes decimales), y redondear solo el resultado final. Redondear demasiado pronto acumula errores que pueden alterar las últimas cifras de la solución.
+\end{observacion}
+
+\section{Resolución de triángulos cualesquiera}
+Para triángulos no rectángulos (llamados \textbf{oblicuángulos}) ya no podemos aplicar directamente las definiciones de las razones ni el teorema de Pitágoras. Mantenemos la notación: $a$, $b$ y $c$ son los lados opuestos, respectivamente, a los ángulos $A$, $B$ y $C$.
+
+\begin{center}
+\begin{tikzpicture}[scale=1.0]
+  \coordinate (A) at (0,0); \coordinate (B) at (5,0); \coordinate (C) at (1.6,2.6);
+  \fill[colorPrimario!6] (A) -- (B) -- (C) -- cycle;
+  \draw[thick, colorPrimario] (A) -- (B) -- (C) -- cycle;
+  \pic[draw, colorAcento, thick, angle radius=0.55cm, "$A$", angle eccentricity=1.5] {angle = B--A--C};
+  \pic[draw, colorAcento, thick, angle radius=0.65cm, "$B$", angle eccentricity=1.45] {angle = C--B--A};
+  \pic[draw, colorAcento, thick, angle radius=0.45cm, "$C$", angle eccentricity=1.6] {angle = A--C--B};
+  \node[below] at (2.5,0) {$c$}; \node[above left] at (0.8,1.3) {$b$}; \node[above right] at (3.3,1.3) {$a$};
+\end{tikzpicture}
+\end{center}
+
+\subsection{Teorema del seno}
+\begin{teorema}[Teorema del seno]
+En cualquier triángulo, los lados son proporcionales a los senos de los ángulos opuestos:
+\begin{cajadestacada}
+$$\frac{a}{\operatorname{sen}A} = \frac{b}{\operatorname{sen}B} = \frac{c}{\operatorname{sen}C}$$
+\end{cajadestacada}
+\end{teorema}
+
+\textit{Demostración:} trazando la altura $h$ desde el vértice $C$, el triángulo queda dividido en dos triángulos rectángulos.
+
+\begin{center}
+\begin{minipage}{0.42\linewidth}
+\centering
+\begin{tikzpicture}[scale=0.96]
+  \coordinate (A) at (0,0); \coordinate (B) at (5,0); \coordinate (C) at (1.6,2.6); \coordinate (H) at (1.6,0);
+  \fill[colorAcento!15] (A) -- (H) -- (C) -- cycle;
+  \fill[colorPrimario!10] (H) -- (B) -- (C) -- cycle;
+  \draw[thick, colorPrimario] (A) -- (B) -- (C) -- cycle;
+  \draw[thick, dashed, colorSecundario] (C) -- (H) node[midway, right, font=\small] {$h$};
+  \draw[black!60] (1.6,0.22) -- (1.82,0.22) -- (1.82,0);
+  \pic[draw, colorAcento, thick, angle radius=0.5cm, "$A$", angle eccentricity=1.55] {angle = B--A--C};
+  \pic[draw, colorAcento, thick, angle radius=0.65cm, "$B$", angle eccentricity=1.45] {angle = C--B--A};
+  \node[below left] at (A) {$A$}; \node[below right] at (B) {$B$}; \node[above] at (C) {$C$};
+  \node[below] at (2.5,-0.05) {$c$}; \node[above left] at (0.8,1.3) {$b$}; \node[above right] at (3.3,1.3) {$a$};
+\end{tikzpicture}
+\end{minipage}\hfill
+\begin{minipage}{0.56\linewidth}
+En el triángulo de la izquierda:
+$$\operatorname{sen}A = \frac{h}{b} \implies h = b\operatorname{sen}A$$
+En el de la derecha:
+$$\operatorname{sen}B = \frac{h}{a} \implies h = a\operatorname{sen}B$$
+Igualando ambas expresiones de $h$:
+$$a\operatorname{sen}B = b\operatorname{sen}A \implies \frac{a}{\operatorname{sen}A} = \frac{b}{\operatorname{sen}B}$$
+\end{minipage}
+\end{center}
+Trazando las alturas desde los otros dos vértices se obtienen las demás igualdades. Si el ángulo $A$ fuera obtuso, el pie de la altura caería fuera del lado $c$, pero el razonamiento es el mismo usando que $\operatorname{sen}(180^\circ - A) = \operatorname{sen}A$. \hfill $\blacksquare$
+
+\begin{observacion}{13}[Significado del teorema del seno]
+El teorema dice que hay \textbf{proporcionalidad directa} entre los lados de cualquier triángulo y los senos de sus ángulos opuestos. En consecuencia, \textbf{al mayor lado se opone el mayor ángulo} y al menor lado, el menor ángulo. Puede demostrarse además que la razón de proporcionalidad es el diámetro de la circunferencia circunscrita al triángulo: $\dfrac{a}{\operatorname{sen}A} = \dfrac{b}{\operatorname{sen}B} = \dfrac{c}{\operatorname{sen}C} = 2R$.
+\end{observacion}
+
+El teorema del seno relaciona cuatro elementos (dos lados y sus ángulos opuestos), así que permite calcular uno de ellos cuando se conocen los otros tres. Es la herramienta adecuada cuando se conocen \textbf{un lado y dos ángulos}, o \textbf{dos lados y el ángulo opuesto a uno de ellos}.
+
+\begin{ejemplo}{3.29}[Un lado y dos ángulos]
+Resuelve el triángulo con $c = 12$, $A = 50^\circ$ y $B = 70^\circ$.
+
+\textit{Solución:} el tercer ángulo es $C = 180^\circ - 50^\circ - 70^\circ = 60^\circ$. Con el teorema del seno, usando la razón conocida $\frac{c}{\operatorname{sen}C}$:
+$$\frac{a}{\operatorname{sen}50^\circ} = \frac{12}{\operatorname{sen}60^\circ} \implies a = \frac{12\operatorname{sen}50^\circ}{\operatorname{sen}60^\circ} \approx 10{,}61$$
+$$\frac{b}{\operatorname{sen}70^\circ} = \frac{12}{\operatorname{sen}60^\circ} \implies b = \frac{12\operatorname{sen}70^\circ}{\operatorname{sen}60^\circ} \approx 13{,}02$$
+Como esperábamos, el lado mayor ($b$) se opone al ángulo mayor ($B$).
+\end{ejemplo}
+
+\begin{ejemplo}{3.30}[Dos lados y el ángulo opuesto a uno de ellos]
+Resuelve el triángulo con $b = 7$, $c = 5$ y $B = 30^\circ$.
+
+\textit{Solución:} utilizamos la igualdad del teorema del seno que contiene $b$, $c$ y $B$:
+$$\frac{7}{\operatorname{sen}30^\circ} = \frac{5}{\operatorname{sen}C} \implies \operatorname{sen}C = \frac{5\operatorname{sen}30^\circ}{7} = \frac{5 \cdot \frac{1}{2}}{7} = \frac{5}{14} \implies C = \operatorname{arcsen}\frac{5}{14} \approx 20{,}92^\circ$$
+La otra solución de la ecuación, la del segundo cuadrante ($180^\circ - 20{,}92^\circ = 159{,}08^\circ$), es imposible: junto con $B = 30^\circ$ sumaría más de $180^\circ$. Por tanto:
+$$A \approx 180^\circ - 20{,}92^\circ - 30^\circ = 129{,}08^\circ, \qquad a = \frac{7\operatorname{sen}129{,}08^\circ}{\operatorname{sen}30^\circ} \approx 10{,}87$$
+\end{ejemplo}
+
+\subsection{Teorema del coseno}
+Si los datos son dos lados y el ángulo que forman, o los tres lados, el teorema del seno no sirve: cualquiera de sus igualdades contiene dos incógnitas. Necesitamos otra herramienta, que generaliza el teorema de Pitágoras.
+
+\begin{teorema}[Teorema del coseno]
+En cualquier triángulo, el cuadrado de un lado es igual a la suma de los cuadrados de los otros dos menos el doble de su producto por el coseno del ángulo que forman:
+\begin{cajadestacada}
+$$a^2 = b^2 + c^2 - 2bc\cos A$$
+$$b^2 = a^2 + c^2 - 2ac\cos B, \qquad c^2 = a^2 + b^2 - 2ab\cos C$$
+\end{cajadestacada}
+\end{teorema}
+
+\textit{Demostración:} trazamos de nuevo la altura $h$ desde el vértice $C$; su pie divide el lado $c$ en dos segmentos, $m$ y $n$, con $m + n = c$, es decir, $n = c - m$.
+
+\begin{center}
+\begin{minipage}{0.45\linewidth}
+\centering
+\begin{tikzpicture}[scale=1.0]
+  \coordinate (A) at (0,0); \coordinate (B) at (5,0); \coordinate (C) at (1.6,2.6); \coordinate (H) at (1.6,0);
+  \fill[colorAcento!15] (A) -- (H) -- (C) -- cycle;
+  \fill[colorPrimario!10] (H) -- (B) -- (C) -- cycle;
+  \draw[thick, colorPrimario] (A) -- (B) -- (C) -- cycle;
+  \draw[thick, dashed, colorSecundario] (C) -- (H) node[midway, right, font=\small] {$h$};
+  \draw[black!60] (1.6,0.22) -- (1.82,0.22) -- (1.82,0);
+  \pic[draw, colorAcento, thick, angle radius=0.5cm, "$A$", angle eccentricity=1.55] {angle = B--A--C};
+  \node[below left] at (A) {$A$}; \node[below right] at (B) {$B$}; \node[above] at (C) {$C$};
+  \draw[<->, black!60] (0,-0.35) -- node[below, font=\small] {$m$} (1.6,-0.35);
+  \draw[<->, black!60] (1.6,-0.35) -- node[below, font=\small] {$n = c - m$} (5,-0.35);
+  \node[above left] at (0.8,1.3) {$b$}; \node[above right] at (3.3,1.3) {$a$};
+\end{tikzpicture}
+\end{minipage}%
+\begin{minipage}{0.5\linewidth}
+En el triángulo de la derecha, por Pitágoras:
+$$a^2 = n^2 + h^2 = (c - m)^2 + h^2 = c^2 - 2cm + m^2 + h^2$$
+En el de la izquierda, $m^2 + h^2 = b^2$ y $\cos A = \dfrac{m}{b}$, es decir, $m = b\cos A$. Sustituyendo:
+$$a^2 = c^2 - 2c\,b\cos A + b^2$$
+\end{minipage}
+\end{center}
+Con las otras dos alturas se obtienen las demás igualdades. Si $A$ es obtuso, el pie de la altura queda fuera del lado $c$ y $m = b\cos A$ resulta negativo, pero la fórmula sigue siendo válida. \hfill $\blacksquare$
+
+\begin{observacion}{14}[El teorema de Pitágoras es un caso particular]
+Si $A = 90^\circ$, entonces $a$ es la hipotenusa de un triángulo rectángulo y, como $\cos90^\circ = 0$:
+$$a^2 = b^2 + c^2 - 2bc\cos90^\circ = b^2 + c^2 - 2bc \cdot 0 = b^2 + c^2$$
+Además, el signo del término $-2bc\cos A$ informa del tipo de ángulo: si $A$ es obtuso, $\cos A < 0$ y $a^2 > b^2 + c^2$; si es agudo, $a^2 < b^2 + c^2$.
+\end{observacion}
+
+Despejando el coseno, el teorema permite calcular \textbf{cualquier ángulo a partir de los tres lados}:
+\begin{cajadestacada}
+$$\cos A = \frac{b^2 + c^2 - a^2}{2bc}, \qquad \cos B = \frac{a^2 + c^2 - b^2}{2ac}, \qquad \cos C = \frac{a^2 + b^2 - c^2}{2ab}$$
+\end{cajadestacada}
+
+\begin{ejemplo}{3.31}[Dos lados y el ángulo que forman]
+Dos de los lados de un triángulo miden $3$ m y $5$ m y forman un ángulo de $40^\circ$. Resuelve el triángulo.
+
+\textit{Solución:} llamamos $b = 3$ y $c = 5$, de modo que el ángulo que forman es $A = 40^\circ$. Por el teorema del coseno:
+$$a^2 = 3^2 + 5^2 - 2 \cdot 3 \cdot 5 \cdot \cos40^\circ \approx 34 - 22{,}98 = 11{,}02 \implies a \approx \sqrt{11{,}02} \approx 3{,}32 \text{ m}$$
+Calculamos ahora el ángulo opuesto al \textbf{lado menor}, $B$, con el teorema del seno (el ángulo menor siempre es agudo, así que no hay ambigüedad):
+$$\operatorname{sen}B = \frac{3\operatorname{sen}40^\circ}{3{,}32} \approx 0{,}581 \implies B \approx 35{,}52^\circ, \qquad C \approx 180^\circ - 40^\circ - 35{,}52^\circ = 104{,}48^\circ$$
+\end{ejemplo}
+
+\begin{observacion}{15}[Cuidado con el arcoseno en ángulos obtusos]
+En el ejemplo anterior, si hubiéramos calculado $C$ con el teorema del seno, habríamos obtenido $\operatorname{sen}C = \frac{5\operatorname{sen}40^\circ}{a} \approx 0{,}9682$, y la calculadora daría $C \approx 75{,}52^\circ$, que es \textbf{incorrecto}: el ángulo es su suplementario, $104{,}48^\circ$. El arcoseno siempre devuelve un ángulo agudo y no distingue entre $C$ y $180^\circ - C$. En cambio, el arcocoseno sí distingue los ángulos obtusos (coseno negativo). Por eso:
+\begin{itemize}
+  \item con el teorema del seno, calcula siempre primero el ángulo opuesto al \textbf{lado menor};
+  \item o bien usa el \textbf{teorema del coseno} para los ángulos, que nunca es ambiguo.
+\end{itemize}
+\end{observacion}
+
+\begin{ejemplo}{3.32}[Los tres lados]
+Los lados de un triángulo miden $a = 3$ m, $b = 5$ m y $c = 6$ m. Calcula sus ángulos.
+$$\cos A = \frac{5^2 + 6^2 - 3^2}{2 \cdot 5 \cdot 6} = \frac{52}{60} \approx 0{,}8667 \implies A \approx 29{,}93^\circ$$
+$$\cos B = \frac{3^2 + 6^2 - 5^2}{2 \cdot 3 \cdot 6} = \frac{20}{36} \approx 0{,}5556 \implies B \approx 56{,}25^\circ$$
+$$C \approx 180^\circ - 29{,}93^\circ - 56{,}25^\circ = 93{,}82^\circ$$
+El triángulo es obtusángulo, como confirma que $c^2 = 36 > a^2 + b^2 = 34$.
+\end{ejemplo}
+
+\subsection{Estrategia de resolución: los cuatro casos}
+Un triángulo queda determinado por tres de sus elementos, siempre que al menos uno sea un lado. Según cuáles sean los datos, se presentan cuatro casos:
+
+\begin{center}
+\renewcommand{\arraystretch}{1.5}
+\begin{tabularx}{\linewidth}{|>{\raggedright\arraybackslash}p{3.6cm}|X|>{\centering\arraybackslash}p{2.4cm}|}
+\hline
+\textbf{Datos} & \textbf{Procedimiento} & \textbf{Soluciones} \\ \hline
+\textbf{I.} Un lado y dos ángulos & Tercer ángulo: $A + B + C = 180^\circ$. Lados: teorema del seno. & Una \\ \hline
+\textbf{II.} Dos lados y el ángulo que forman & Tercer lado: teorema del coseno. Ángulos: coseno, o seno para el opuesto al lado menor. & Una \\ \hline
+\textbf{III.} Tres lados & Dos ángulos con el teorema del coseno; el tercero, por la suma. & Una, si cada lado es menor que la suma de los otros dos \\ \hline
+\textbf{IV.} Dos lados y el ángulo opuesto a uno de ellos & Teorema del seno para el otro ángulo opuesto; estudiar las dos posibilidades $X$ y $180^\circ - X$. & Ninguna, una o dos (\textbf{caso ambiguo}) \\ \hline
+\end{tabularx}
+\end{center}
+
+El caso IV merece atención: al despejar $\operatorname{sen}X = k$ pueden darse tres situaciones:
+\begin{itemize}
+  \item $k > 1$: no existe ningún ángulo con ese seno y \textbf{no hay triángulo}.
+  \item $k \le 1$ y la solución obtusa $180^\circ - X$ es incompatible (junto con el ángulo dado suma $180^\circ$ o más): \textbf{una solución}, como en el ejemplo 3.30.
+  \item $k < 1$ y ambas soluciones son compatibles: hay \textbf{dos triángulos distintos} con los mismos datos.
+\end{itemize}
+
+\begin{ejemplo}{3.33}[Caso ambiguo con dos soluciones]
+Resuelve el triángulo con $b = 6$, $c = 8$ y $B = 40^\circ$.
+
+\textit{Solución:} por el teorema del seno,
+$$\frac{6}{\operatorname{sen}40^\circ} = \frac{8}{\operatorname{sen}C} \implies \operatorname{sen}C = \frac{8\operatorname{sen}40^\circ}{6} \approx 0{,}8571$$
+$$\implies C_1 \approx 58{,}99^\circ \quad \text{o} \quad C_2 \approx 180^\circ - 58{,}99^\circ = 121{,}01^\circ$$
+Las dos son válidas, pues $C_2 + B \approx 161{,}01^\circ < 180^\circ$. Hay, por tanto, dos triángulos:
+\begin{itemize}
+  \item \textbf{Solución 1:} $C_1 \approx 58{,}99^\circ$, $A_1 \approx 81{,}01^\circ$, $a_1 = \dfrac{6\operatorname{sen}81{,}01^\circ}{\operatorname{sen}40^\circ} \approx 9{,}22$.
+  \item \textbf{Solución 2:} $C_2 \approx 121{,}01^\circ$, $A_2 \approx 18{,}99^\circ$, $a_2 = \dfrac{6\operatorname{sen}18{,}99^\circ}{\operatorname{sen}40^\circ} \approx 3{,}04$.
+\end{itemize}
+
+\begin{center}
+\begin{tikzpicture}[scale=0.62]
+  \coordinate (B) at (0,0); \coordinate (A) at ({8*cos(40)},{8*sin(40)});
+  \coordinate (C1) at (9.22,0); \coordinate (C2) at (3.037,0);
+  \fill[colorPrimario!8] (B) -- (C1) -- (A) -- cycle;
+  \fill[colorAcento!18] (B) -- (C2) -- (A) -- cycle;
+  \draw[dashed, black!35] (A) ++(-90-48:6) arc (-138:-20:6);
+  \draw[thick, black!60] (-0.5,0) -- (10.2,0);
+  \draw[thick, colorPrimario] (B) -- (A) node[midway, above left, font=\small] {$c = 8$};
+  \draw[thick, colorPrimario] (A) -- (C1) node[midway, right, font=\small] {$6$};
+  \draw[thick, colorAcento] (A) -- (C2) node[midway, left, font=\small] {$6$};
+  \pic[draw, black!70, thick, angle radius=0.7cm, "\scriptsize$40^\circ$", angle eccentricity=1.7] {angle = C1--B--A};
+  \node[below left] at (B) {$B$}; \node[above] at (A) {$A$};
+  \node[below] at (C1) {$C_1$}; \node[below] at (C2) {$C_2$};
+\end{tikzpicture}
+\end{center}
+Geométricamente: la circunferencia de centro $A$ y radio $b = 6$ corta a la recta del lado $a$ en dos puntos, $C_1$ y $C_2$.
+\end{ejemplo}
+
+\begin{observacion}{16}[Coherencia de los datos y de las soluciones]
+Antes y después de resolver un triángulo conviene comprobar que los datos y los resultados son coherentes:
+\begin{itemize}
+  \item La suma de los tres ángulos es $180^\circ$.
+  \item Cada lado es menor que la suma de los otros dos (\textbf{desigualdad triangular}). Por ejemplo, no existe ningún triángulo de lados $8$, $12$ y $20$.
+  \item Al mayor lado se opone el mayor ángulo, y al menor lado, el menor ángulo.
+\end{itemize}
+Estas cuestiones son especialmente importantes cuando una ecuación tiene varias soluciones: si $\cos x = -\frac{1}{2}$, los ángulos posibles son $120^\circ$ y $240^\circ$, pero el segundo es imposible en un triángulo.
+\end{observacion}
+
+\section{Áreas y problemas de aplicación}
+
+\subsection{Área de un triángulo}
+Conocemos la fórmula $S = \frac{\text{base} \cdot \text{altura}}{2}$. Si tomamos como base el lado $c$, la altura trazada desde $C$ es, como vimos en la demostración del teorema del seno, $h = b\operatorname{sen}A$. Por tanto:
+\begin{cajadestacada}
+$$S = \frac{1}{2}\,b\,c\operatorname{sen}A = \frac{1}{2}\,a\,c\operatorname{sen}B = \frac{1}{2}\,a\,b\operatorname{sen}C$$
+\end{cajadestacada}
+Es decir, \textbf{el área de un triángulo es el semiproducto de dos lados por el seno del ángulo que forman}.
+
+\begin{ejemplo}{3.34}[Áreas con trigonometría]
+\begin{enumerate}[label=\alph*)]
+  \item \textbf{Triángulo:} el área del triángulo con $b = 7$ cm, $c = 10$ cm y $A = 35^\circ$ es
+  $$S = \frac{1}{2} \cdot 7 \cdot 10 \cdot \operatorname{sen}35^\circ \approx 20{,}08 \text{ cm}^2$$
+  \item \textbf{Rombo:} un rombo de lado $5$ cm con un ángulo de $60^\circ$ se divide, mediante una diagonal, en dos triángulos iguales con dos lados de $5$ cm que forman $60^\circ$:
+  $$S = 2 \cdot \frac{1}{2} \cdot 5 \cdot 5 \cdot \operatorname{sen}60^\circ = \frac{25\sqrt{3}}{2} \approx 21{,}65 \text{ cm}^2$$
+  Las diagonales se obtienen con el teorema del coseno: $d^2 = 5^2 + 5^2 - 50\cos60^\circ = 25$, luego $d = 5$ cm; y $D^2 = 50 - 50\cos120^\circ = 75$, luego $D = 5\sqrt{3}$ cm. Efectivamente, $\frac{d \cdot D}{2} = \frac{25\sqrt{3}}{2}$.
+\end{enumerate}
+\end{ejemplo}
+
+\subsection{Área de un polígono regular}
+Un polígono regular de $n$ lados inscrito en una circunferencia de radio $r$ se descompone en $n$ triángulos isósceles iguales, con vértice común en el centro, dos lados iguales a $r$ y ángulo central $\frac{360^\circ}{n}$. Si el dato es el lado $\ell$, la \textbf{apotema} (altura de cada triángulo) se obtiene en el triángulo rectángulo de catetos $\frac{\ell}{2}$ y $ap$, con ángulo $\frac{180^\circ}{n}$ en el centro:
+
+\begin{center}
+\begin{minipage}{0.35\linewidth}
+\centering
+\begin{tikzpicture}[scale=1.6]
+  \foreach \k in {0,...,5} \draw[thick, colorPrimario] ({60*\k+30}:1) -- ({60*\k+90}:1);
+  \fill[colorSecundario!15] (0,0) -- (-30:1) -- (30:1) -- cycle;
+  \draw[thick, colorSecundario] (0,0) -- (-30:1) (0,0) -- (30:1);
+  \draw[dashed, colorAcento, thick] (0,0) -- ({cos(30)},0) node[midway, below, font=\scriptsize] {$ap$};
+  \draw[black!40] (0,0) circle (1);
+  \node[font=\scriptsize] at (40:0.62) {$r$};
+  \node[right, font=\scriptsize] at (30:1) {};
+  \node[right, font=\scriptsize] at ({cos(30)},0.25) {$\frac{\ell}{2}$};
+  \fill (0,0) circle (0.025);
+\end{tikzpicture}
+\end{minipage}%
+\begin{minipage}{0.6\linewidth}
+\begin{cajadestacada}
+$$S = n \cdot \frac{1}{2}\,r^2\operatorname{sen}\frac{360^\circ}{n} \qquad \text{(conocido el radio)}$$
+$$ap = \frac{\ell/2}{\operatorname{tg}\frac{180^\circ}{n}}, \quad S = \frac{\text{perímetro} \cdot ap}{2}$$
+$$\text{(conocido el lado)}$$
+\end{cajadestacada}
+\end{minipage}
+\end{center}
+
+\begin{ejemplo}{3.35}[Áreas de polígonos regulares]
+\begin{enumerate}[label=\alph*)]
+  \item \textbf{Hexágono inscrito en una circunferencia de radio $4$ cm:}
+  $$S = 6 \cdot \frac{1}{2} \cdot 4^2 \cdot \operatorname{sen}60^\circ = 48 \cdot \frac{\sqrt{3}}{2} = 24\sqrt{3} \approx 41{,}57 \text{ cm}^2$$
+  \item \textbf{Octógono regular de lado $5$ cm:} el ángulo central de cada triángulo es $45^\circ$, y su mitad, $22{,}5^\circ$:
+  $$ap = \frac{2{,}5}{\operatorname{tg}22{,}5^\circ} \approx 6{,}036 \text{ cm}, \qquad S = \frac{8 \cdot 5 \cdot ap}{2} \approx 120{,}71 \text{ cm}^2$$
+\end{enumerate}
+\end{ejemplo}
+
+\subsection{Problemas de distancias}
+En los problemas de aplicación, la dificultad no suele estar en los cálculos sino en el planteamiento. Conviene seguir siempre el mismo esquema:
+\begin{enumerate}
+  \item Hacer un \textbf{dibujo} esquemático y situar en él los datos y las incógnitas.
+  \item Localizar un triángulo del que se conozcan \textbf{tres elementos} (al menos un lado) y resolverlo.
+  \item \textbf{Trasladar} los resultados obtenidos a otro triángulo de la figura, que así pasa a tener tres datos, y repetir el proceso hasta llegar a la incógnita.
+\end{enumerate}
+Cuando el triángulo con los datos no se puede resolver directamente, suele bastar con \textbf{partirlo} en dos (por ejemplo, trazando una altura o un segmento interior) y resolver los trozos uno tras otro.
+
+\begin{ejemplo}{3.36}[Distancia entre dos puntos inaccesibles]
+Para calcular la distancia entre dos árboles $P$ y $Q$, situados en la orilla opuesta de un río, se toman dos puntos $A$ y $B$ de nuestra orilla, separados $100$ m, y se miden los ángulos: $\angle PAB = 80^\circ$, $\angle QAB = 40^\circ$, $\angle PBA = 35^\circ$ y $\angle QBA = 85^\circ$. ¿Qué distancia separa los árboles?
+
+\begin{center}
+\begin{tikzpicture}[scale=0.068]
+  \coordinate (A) at (0,0); \coordinate (B) at (100,0);
+  \coordinate (P) at (10.99,62.33); \coordinate (Q) at (93.16,78.17);
+  \fill[colorSecundario!12] (-15,22) .. controls (40,30) and (70,15) .. (118,26) -- (118,52) .. controls (70,40) and (40,56) .. (-15,48) -- cycle;
+  \draw[thick, colorPrimario] (A) -- (B) node[midway, below, font=\small] {$100$ m};
+  \draw[colorPrimario!70] (A) -- (P) (A) -- (Q) (B) -- (P) (B) -- (Q);
+  \draw[very thick, colorAcento] (P) -- (Q) node[midway, above, font=\small] {$?$};
+  \pic[draw, black!70, angle radius=0.8cm, "\scriptsize$40^\circ$", angle eccentricity=1.75] {angle = B--A--Q};
+  \pic[draw, black!70, angle radius=1.5cm, "\scriptsize$80^\circ$", angle eccentricity=1.3] {angle = B--A--P};
+  \pic[draw, black!70, angle radius=0.8cm, "\scriptsize$35^\circ$", angle eccentricity=1.75] {angle = P--B--A};
+  \pic[draw, black!70, angle radius=1.5cm, "\scriptsize$85^\circ$", angle eccentricity=1.3] {angle = Q--B--A};
+  \foreach \p/\pos in {A/below left, B/below right, P/above, Q/above} {\fill (\p) circle (0.9); \node[\pos, font=\small] at (\p) {$\p$};}
+\end{tikzpicture}
+\end{center}
+
+\textit{Solución:} el triángulo $APQ$ contiene la incógnita, pero no conocemos ninguno de sus lados. Lo resolvemos en tres pasos:
+\begin{enumerate}
+  \item \textbf{Triángulo $ABP$:} conocemos un lado y dos ángulos. El tercero es $\widehat{P} = 180^\circ - 80^\circ - 35^\circ = 65^\circ$, y por el teorema del seno:
+  $$AP = \frac{100\operatorname{sen}35^\circ}{\operatorname{sen}65^\circ} \approx 63{,}29 \text{ m}$$
+  \item \textbf{Triángulo $ABQ$:} análogamente, $\widehat{Q} = 180^\circ - 40^\circ - 85^\circ = 55^\circ$ y
+  $$AQ = \frac{100\operatorname{sen}85^\circ}{\operatorname{sen}55^\circ} \approx 121{,}61 \text{ m}$$
+  \item \textbf{Triángulo $APQ$:} ahora conocemos dos lados y el ángulo que forman, $\angle PAQ = 80^\circ - 40^\circ = 40^\circ$. Por el teorema del coseno:
+  $$PQ^2 = AP^2 + AQ^2 - 2 \cdot AP \cdot AQ \cdot \cos40^\circ \approx 7003{,}2 \implies PQ \approx 83{,}69 \text{ m}$$
+\end{enumerate}
+\end{ejemplo}
+
+\section{Ejercicios propuestos}
+\begin{enumerate}[label=\textbf{\arabic*.}, leftmargin=*]
+  % --- Ángulos ---
+  \item Expresa en grados o en radianes, según corresponda:
+  \begin{multicols}{3}
+  \begin{enumerate}[label=\alph*)]
+    \item $\frac{3\pi}{4}$ \solucion{$135^\circ$}
+    \item $\frac{4\pi}{3}$ \solucion{$240^\circ$}
+    \item $\frac{3\pi}{2}$ \solucion{$270^\circ$}
+    \item $\frac{3\pi}{5}$ \solucion{$108^\circ$}
+    \item $\frac{5\pi}{6}$ \solucion{$150^\circ$}
+    \item $\frac{10\pi}{3}$ \solucion{$600^\circ$}
+    \item $315^\circ$ \solucion{$\frac{7\pi}{4}$}
+    \item $120^\circ$ \solucion{$\frac{2\pi}{3}$}
+    \item $260^\circ$ \solucion{$\frac{13\pi}{9}$}
+    \item $70^\circ$ \solucion{$\frac{7\pi}{18}$}
+    \item $230^\circ$ \solucion{$\frac{23\pi}{18}$}
+    \item $1$ rad \solucion{$57^\circ\,17'\,45''$}
+  \end{enumerate}
+  \end{multicols}
+
+  \item Expresa en grados, minutos y segundos o en forma decimal, según corresponda:
+  \begin{multicols}{2}
+  \begin{enumerate}[label=\alph*)]
+    \item $48{,}35^\circ$ \solucion{$48^\circ\,21'$}
+    \item $112{,}7^\circ$ \solucion{$112^\circ\,42'$}
+    \item $25^\circ\,30'\,36''$ \solucion{$25{,}51^\circ$}
+    \item $2$ rad \solucion{$114^\circ\,35'\,30''$}
+  \end{enumerate}
+  \end{multicols}
+
+  \item Reduce a la primera vuelta positiva:
+  \begin{multicols}{3}
+  \begin{enumerate}[label=\alph*)]
+    \item $1360^\circ$ \solucion{$280^\circ$}
+    \item $-45^\circ$ \solucion{$315^\circ$}
+    \item $715^\circ$ \solucion{$355^\circ$}
+    \item $400^\circ$ \solucion{$40^\circ$}
+    \item $-120^\circ$ \solucion{$240^\circ$}
+    \item $3600^\circ$ \solucion{$0^\circ$}
+    \item $-200^\circ$ \solucion{$160^\circ$}
+    \item $-500^\circ$ \solucion{$220^\circ$}
+    \item $\frac{25\pi}{6}$ \solucion{$\frac{\pi}{6}$}
+  \end{enumerate}
+  \end{multicols}
+
+  % --- Razones de cualquier ángulo ---
+  \item ¿Puede ocurrir que $2\cos\alpha = 3$? ¿Y que $\operatorname{tg}\alpha = -7$? ¿Existe la tangente de todos los ángulos? \solucion{No; sí ($\alpha \approx -81{,}87^\circ$); no ($\nexists \operatorname{tg}\frac{\pi}{2}$)}
+
+  \item Indica, sin calculadora, el signo de:
+  \begin{multicols}{3}
+  \begin{enumerate}[label=\alph*)]
+    \item $\operatorname{sen}140^\circ$ \solucion{$+$}
+    \item $\cos250^\circ$ \solucion{$-$}
+    \item $\operatorname{tg}300^\circ$ \solucion{$-$}
+    \item $\cos(-100^\circ)$ \solucion{$-$}
+    \item $\operatorname{sen}\frac{7\pi}{6}$ \solucion{$-$}
+    \item $\operatorname{tg}4$ \solucion{$+$}
+  \end{enumerate}
+  \end{multicols}
+
+  \item Indica en qué cuadrante está el ángulo $\alpha$ si:
+  \begin{multicols}{2}
+  \begin{enumerate}[label=\alph*)]
+    \item $\operatorname{sen}\alpha > 0$ y $\cos\alpha < 0$ \solucion{II}
+    \item $\operatorname{tg}\alpha > 0$ y $\operatorname{sen}\alpha < 0$ \solucion{III}
+    \item $\cos\alpha > 0$ y $\operatorname{tg}\alpha < 0$ \solucion{IV}
+    \item $\operatorname{cotg}\alpha > 0$ y $\cos\alpha < 0$ \solucion{III}
+  \end{enumerate}
+  \end{multicols}
+
+  \item Calcula exactamente el seno y el coseno de:
+  \begin{multicols}{2}
+  \begin{enumerate}[label=\alph*)]
+    \item $\frac{13\pi}{6}$ \solucion{$\frac{1}{2}$; $\frac{\sqrt{3}}{2}$}
+    \item $750^\circ$ \solucion{$\frac{1}{2}$; $\frac{\sqrt{3}}{2}$}
+    \item $1920^\circ$ \solucion{$\frac{\sqrt{3}}{2}$; $-\frac{1}{2}$}
+    \item $-300^\circ$ \solucion{$\frac{\sqrt{3}}{2}$; $\frac{1}{2}$}
+    \item $\frac{5\pi}{3}$ \solucion{$-\frac{\sqrt{3}}{2}$; $\frac{1}{2}$}
+    \item $120^\circ$ \solucion{$\frac{\sqrt{3}}{2}$; $-\frac{1}{2}$}
+    \item $\frac{4\pi}{3}$ \solucion{$-\frac{\sqrt{3}}{2}$; $-\frac{1}{2}$}
+    \item $315^\circ$ \solucion{$-\frac{\sqrt{2}}{2}$; $\frac{\sqrt{2}}{2}$}
+    \item $-210^\circ$ \solucion{$\frac{1}{2}$; $-\frac{\sqrt{3}}{2}$}
+    \item $135^\circ$ \solucion{$\frac{\sqrt{2}}{2}$; $-\frac{\sqrt{2}}{2}$}
+  \end{enumerate}
+  \end{multicols}
+
+  \item Calcula las restantes razones trigonométricas (seno, coseno y tangente) en cada caso:
+  \begin{enumerate}[label=\alph*)]
+    \item $\cos\alpha = \frac{4}{5}$, \ $\frac{3\pi}{2} < \alpha < 2\pi$ \solucion{$\operatorname{sen}\alpha = -\frac{3}{5}$; $\operatorname{tg}\alpha = -\frac{3}{4}$}
+    \item $\operatorname{tg}\alpha = 2$, \ $\pi < \alpha < \frac{3\pi}{2}$ \solucion{$\operatorname{sen}\alpha = -\frac{2\sqrt{5}}{5}$; $\cos\alpha = -\frac{\sqrt{5}}{5}$}
+    \item $\sec\alpha = 2$, \ $\alpha \in \text{IV}$ \solucion{$\operatorname{sen}\alpha = -\frac{\sqrt{3}}{2}$; $\cos\alpha = \frac{1}{2}$; $\operatorname{tg}\alpha = -\sqrt{3}$}
+  \end{enumerate}
+
+  \item Si $\operatorname{sen}\alpha = -\frac{1}{3}$ y $\alpha \in \text{III}$, calcula:
+  \begin{multicols}{2}
+  \begin{enumerate}[label=\alph*)]
+    \item $\cos\alpha$ \solucion{$-\frac{2\sqrt{2}}{3}$}
+    \item $\operatorname{tg}\alpha$ \solucion{$\frac{\sqrt{2}}{4}$}
+    \item $\cos\left(\frac{\pi}{2} - \alpha\right)$ \solucion{$-\frac{1}{3}$}
+    \item $\cos(\pi + \alpha)$ \solucion{$\frac{2\sqrt{2}}{3}$}
+    \item $\operatorname{sen}\left(\frac{\pi}{2} + \alpha\right)$ \solucion{$-\frac{2\sqrt{2}}{3}$}
+    \item $\cos(\pi - \alpha)$ \solucion{$\frac{2\sqrt{2}}{3}$}
+    \item $\operatorname{sen}(-\alpha)$ \solucion{$\frac{1}{3}$}
+  \end{enumerate}
+  \end{multicols}
+
+  \item Si $\cos x = \frac{3}{4}$ y $x \in \text{I}$, calcula:
+  \begin{multicols}{2}
+  \begin{enumerate}[label=\alph*)]
+    \item $\operatorname{sen}\left(\frac{\pi}{2} - x\right)$ \solucion{$\frac{3}{4}$}
+    \item $\cos\left(\frac{\pi}{2} + x\right)$ \solucion{$-\frac{\sqrt{7}}{4}$}
+    \item $\operatorname{sen}(\pi + x)$ \solucion{$-\frac{\sqrt{7}}{4}$}
+    \item $\operatorname{tg}(-x)$ \solucion{$-\frac{\sqrt{7}}{3}$}
+    \item $\cos(\pi - x)$ \solucion{$-\frac{3}{4}$}
+  \end{enumerate}
+  \end{multicols}
+
+  \item Calcula $\operatorname{sen}x$ y $\cos x$ en los siguientes casos:
+  \begin{enumerate}[label=\alph*)]
+    \item $x \in \text{I}$, \ $\operatorname{sen}(\pi - x) = \frac{1}{5}$ \solucion{$\frac{1}{5}$; $\frac{2\sqrt{6}}{5}$}
+    \item $x \in \text{II}$, \ $\operatorname{tg}(\pi + x) = -2$ \solucion{$\frac{2\sqrt{5}}{5}$; $-\frac{\sqrt{5}}{5}$}
+    \item $x \in \text{III}$, \ $\cos(-x) = -\frac{1}{3}$ \solucion{$-\frac{2\sqrt{2}}{3}$; $-\frac{1}{3}$}
+    \item $x \in \text{IV}$, \ $\operatorname{cosec}\left(\frac{\pi}{2} - x\right) = 2\sqrt{2}$ \solucion{$-\frac{\sqrt{14}}{4}$; $\frac{\sqrt{2}}{4}$}
+  \end{enumerate}
+
+  \item Si $\cos\alpha = a$ y $\operatorname{sen}\alpha = b$, simplifica en función de $a$ y $b$:
+  \begin{enumerate}[label=\alph*)]
+    \item $\operatorname{sen}\alpha + \operatorname{sen}(\pi - \alpha) - \cos\left(\frac{\pi}{2} - \alpha\right) + \operatorname{sen}(\pi + \alpha) + \cos\left(\frac{3\pi}{2} + \alpha\right)$ \solucion{$b$}
+    \item $\cos\alpha + \cos(\pi - \alpha) - \operatorname{sen}\left(\frac{\pi}{2} - \alpha\right) + \cos(\pi + \alpha) + \operatorname{sen}\left(\frac{3\pi}{2} + \alpha\right)$ \solucion{$-3a$}
+    \item $\cos\alpha + \operatorname{sen}\left(\frac{3\pi}{2} - \alpha\right) - \operatorname{sen}\left(\frac{\pi}{2} + \alpha\right) + \cos(-\alpha) - \cos(\pi - \alpha)$ \solucion{$a$}
+  \end{enumerate}
+
+  % --- Fórmulas e identidades ---
+  \item Sin usar la calculadora, calcula el seno y el coseno de:
+  \begin{multicols}{2}
+  \begin{enumerate}[label=\alph*)]
+    \item $105^\circ$ \solucion{$\frac{\sqrt{6} + \sqrt{2}}{4}$; $\frac{\sqrt{2} - \sqrt{6}}{4}$}
+    \item $67^\circ\,30'$ \solucion{$\frac{\sqrt{2 + \sqrt{2}}}{2}$; $\frac{\sqrt{2 - \sqrt{2}}}{2}$}
+    \item $285^\circ$ \solucion{$-\frac{\sqrt{6} + \sqrt{2}}{4}$; $\frac{\sqrt{6} - \sqrt{2}}{4}$}
+    \item $165^\circ$ \solucion{$\frac{\sqrt{6} - \sqrt{2}}{4}$; $-\frac{\sqrt{6} + \sqrt{2}}{4}$}
+  \end{enumerate}
+  \end{multicols}
+
+  \item Sabiendo que $\operatorname{sen}\alpha = \frac{4}{5}$ con $\alpha \in \text{II}$ y que $\cos\beta = \frac{12}{13}$ con $\beta \in \text{IV}$, calcula:
+  \begin{multicols}{2}
+  \begin{enumerate}[label=\alph*)]
+    \item $\operatorname{sen}(\alpha + \beta)$ \solucion{$\frac{63}{65}$}
+    \item $\cos(\alpha - \beta)$ \solucion{$-\frac{56}{65}$}
+    \item $\operatorname{tg}(\alpha + \beta)$ \solucion{$-\frac{63}{16}$}
+    \item $\operatorname{sen}2\alpha$ \solucion{$-\frac{24}{25}$}
+    \item $\cos\frac{\alpha}{2}$ \solucion{$\frac{\sqrt{5}}{5}$}
+  \end{enumerate}
+  \end{multicols}
+
+  \item Comprueba que si $A$, $B$ y $C$ son los ángulos de un triángulo, entonces:
+  \begin{multicols}{2}
+  \begin{enumerate}[label=\alph*)]
+    \item $\operatorname{sen}(A + B) - \operatorname{sen}C = 0$
+    \item $\cos(A + B) + \cos C = 0$
+    \item $\operatorname{tg}(A + B) + \operatorname{tg}C = 0$
+    \item $\operatorname{tg}A + \operatorname{tg}B + \operatorname{tg}C = \operatorname{tg}A\operatorname{tg}B\operatorname{tg}C$
+  \end{enumerate}
+  \end{multicols}
+
+  \item Demuestra que $\operatorname{sen}3x = 3\operatorname{sen}x - 4\operatorname{sen}^3x$. \solucion{Pista: $3x = 2x + x$}
+
+  \item Demuestra las siguientes igualdades:
+  \begin{multicols}{2}
+  \begin{enumerate}[label=\alph*)]
+    \item $\operatorname{tg}\alpha + \operatorname{cotg}\alpha = \dfrac{1}{\operatorname{sen}\alpha\cos\alpha}$
+    \item $\dfrac{1 + \operatorname{tg}\alpha}{1 - \operatorname{tg}\alpha} = \dfrac{\cos\alpha + \operatorname{sen}\alpha}{\cos\alpha - \operatorname{sen}\alpha}$
+    \item $\operatorname{cotg}^2\alpha - \cos^2\alpha = \operatorname{cotg}^2\alpha\cos^2\alpha$
+    \item $\dfrac{\operatorname{sen}\alpha + \operatorname{cotg}\alpha}{\operatorname{tg}\alpha + \operatorname{cosec}\alpha} = \cos\alpha$
+    \item $\dfrac{1 + \operatorname{tg}^2\alpha}{\operatorname{cotg}\alpha} = \dfrac{\operatorname{tg}\alpha}{\cos^2\alpha}$
+    \item $\sec^2\alpha - \cos^2\alpha = \operatorname{sen}^2\alpha + \operatorname{tg}^2\alpha$
+  \end{enumerate}
+  \end{multicols}
+
+  \item Demuestra las siguientes identidades:
+  \begin{multicols}{2}
+  \begin{enumerate}[label=\alph*)]
+    \item $\sec\alpha - \cos\alpha = \operatorname{tg}\alpha\operatorname{sen}\alpha$
+    \item $\operatorname{tg}\alpha + \operatorname{cotg}\alpha = \sec\alpha\operatorname{cosec}\alpha$
+    \item $\cos^2\alpha = \dfrac{\operatorname{cotg}^2\alpha}{1 + \operatorname{cotg}^2\alpha}$
+    \item $\dfrac{\cos(x - y) - \cos(x + y)}{\operatorname{sen}(x - y) + \operatorname{sen}(x + y)} = \operatorname{tg}y$
+    \item $\cos^4x - \operatorname{sen}^4x = \cos2x$
+    \item $\operatorname{sen}(x + y)\operatorname{sen}(x - y) = \operatorname{sen}^2x - \operatorname{sen}^2y$
+  \end{enumerate}
+  \end{multicols}
+
+  \item Demuestra las siguientes identidades:
+  \begin{multicols}{2}
+  \begin{enumerate}[label=\alph*)]
+    \item $\dfrac{1 - \operatorname{sen}\alpha}{\cos\alpha} = \dfrac{\cos\alpha}{1 + \operatorname{sen}\alpha}$
+    \item $\dfrac{1 + \operatorname{cotg}\alpha}{\operatorname{sen}\alpha + \cos\alpha} = \operatorname{cosec}\alpha$
+    \item $\dfrac{1 - \operatorname{tg}\alpha}{\cos\alpha - \operatorname{sen}\alpha} = \sec\alpha$
+    \item $\sec^2\alpha + \operatorname{cosec}^2\alpha = \sec^2\alpha\operatorname{cosec}^2\alpha$
+    \item $\dfrac{3\operatorname{sen}x\cos^2x - \operatorname{sen}^3x}{4\operatorname{sen}x\cos^2x - \operatorname{sen}x} = 1$
+  \end{enumerate}
+  \end{multicols}
+
+  \item Simplifica las siguientes expresiones:
+  \begin{multicols}{2}
+  \begin{enumerate}[label=\alph*)]
+    \item $\dfrac{\cos^2x}{1 - \operatorname{sen}x}$ \solucion{$1 + \operatorname{sen}x$}
+    \item $(\operatorname{sen}x + \cos x)^2 + (\operatorname{sen}x - \cos x)^2$ \solucion{$2$}
+    \item $\dfrac{\operatorname{sen}2x}{2\operatorname{sen}x}$ \solucion{$\cos x$}
+    \item $\dfrac{\cos2x + 1}{\cos x}$ \solucion{$2\cos x$}
+    \item $\dfrac{\operatorname{tg}x}{1 + \operatorname{tg}^2x}$ \solucion{$\operatorname{sen}x\cos x$}
+    \item $\dfrac{1 - \cos2x}{\operatorname{sen}2x}$ \solucion{$\operatorname{tg}x$}
+  \end{enumerate}
+  \end{multicols}
+
+  % --- Ecuaciones ---
+  \item Resuelve las siguientes ecuaciones trigonométricas ($k \in \mathbb{Z}$):
+  \begin{enumerate}[label=\alph*)]
+    \item $\operatorname{sen}\left(x + \frac{\pi}{4}\right) = \frac{\sqrt{3}}{2}$ \solucion{$\frac{\pi}{12} + 2k\pi$; $\frac{5\pi}{12} + 2k\pi$}
+    \item $\operatorname{sen}\left(2x + \frac{\pi}{4}\right) = \frac{\sqrt{3}}{2}$ \solucion{$\frac{\pi}{24} + k\pi$; $\frac{5\pi}{24} + k\pi$}
+    \item $\operatorname{sen}x = \cos x$ \solucion{$45^\circ + 180^\circ k$}
+    \item $\operatorname{sen}x = \operatorname{tg}x$ \solucion{$180^\circ k$}
+    \item $\operatorname{sen}^2x - 1 = 2\cos^2x$ \solucion{$90^\circ + 180^\circ k$}
+    \item $\operatorname{sen}2x = \cos x$ \solucion{$30^\circ, 90^\circ, 150^\circ, 270^\circ$ ($+\,360^\circ k$)}
+    \item $\cos2x + 6\cos^2x = 1$ \solucion{$60^\circ, 120^\circ, 240^\circ, 300^\circ$ ($+\,360^\circ k$)}
+    \item $\operatorname{sen}x\cos x = \frac{1}{2}$ \solucion{$45^\circ + 180^\circ k$}
+    \item $\cos^2x - \cos x = 0$ \solucion{$0^\circ, 90^\circ, 270^\circ$ ($+\,360^\circ k$)}
+    \item $\cos2x + 5\cos x + 3 = 0$ \solucion{$120^\circ, 240^\circ$ ($+\,360^\circ k$)}
+    \item $-3\operatorname{sen}x + \cos^2x = 3$ \solucion{$270^\circ + 360^\circ k$}
+    \item $\operatorname{sen}x - 2\cos2x = -\frac{1}{2}$ \solucion{$30^\circ, 150^\circ, 228{,}59^\circ, 311{,}41^\circ$ ($+\,360^\circ k$)}
+    \item $4\cos2x + 3\cos x = 1$ \solucion{$51{,}32^\circ, 180^\circ, 308{,}68^\circ$ ($+\,360^\circ k$)}
+    \item $8\operatorname{sen}x = 2 + \dfrac{4}{\operatorname{cosec}x}$, \ con $x \in [0^\circ, 360^\circ)$ \solucion{$30^\circ, 150^\circ$}
+    \item $\cos x(\cos x + 5) = 2 + \operatorname{sen}^2x$, \ con $x \in [0, 2\pi)$ \solucion{$\frac{\pi}{3}, \frac{5\pi}{3}$}
+    \item $\operatorname{sen}2x = 2\operatorname{sen}x$, \ con $x \in [0^\circ, 360^\circ)$ \solucion{$0^\circ, 180^\circ$}
+    \item $\sqrt{3}\operatorname{sen}x + \cos x = 1$ \solucion{$0^\circ, 120^\circ$ ($+\,360^\circ k$)}
+    \item $2\cos x + \operatorname{sen}x = 1$ \solucion{$90^\circ, 323^\circ\,7'\,48''$ ($+\,360^\circ k$)}
+    \item $\operatorname{sen}\left(\frac{\pi}{6} - x\right) + \cos\left(\frac{\pi}{3} - x\right) = \frac{1}{2}$ \solucion{$\frac{\pi}{3} + 2k\pi$; $\frac{5\pi}{3} + 2k\pi$}
+    \item $\cos\left(x + \frac{\pi}{3}\right) - \cos\left(x + \frac{2\pi}{3}\right) = 0$ \solucion{$\frac{\pi}{2} + k\pi$}
+  \end{enumerate}
+
+  % --- Resolución de triángulos ---
+  \item Calcula los ángulos y lados que faltan en cada triángulo:
+  \begin{enumerate}[label=\alph*)]
+    \item $a = 10$, $b = 9$, $C = 70^\circ$ \solucion{$c = 10{,}93$; $A = 59{,}30^\circ$; $B = 50{,}70^\circ$}
+    \item $a = 12$, $A = 30^\circ$, $B = 100^\circ$ \solucion{$b = 23{,}64$; $c = 18{,}39$; $C = 50^\circ$}
+    \item $a = 4$, $b = 8$, $B = 40^\circ$ \solucion{$c = 10{,}64$; $A = 18{,}75^\circ$; $C = 121{,}25^\circ$}
+    \item $a = 6$, $b = 7$, $c = 8$ \solucion{$A = 46{,}57^\circ$; $B = 57{,}91^\circ$; $C = 75{,}52^\circ$}
+    \item $a = 8$, $b = 12$, $c = 20$ \solucion{No existe}
+    \item $b = 10$, $c = 6$, $C = 45^\circ$ \solucion{No existe}
+    \item $a = 10$, $A = 45^\circ$, $C = 75^\circ$ \solucion{$b = 12{,}25$; $c = 13{,}66$; $B = 60^\circ$}
+    \item $a = 1$, $c = \sqrt{3}$, $B = 30^\circ$ \solucion{$b = 1$; $A = 30^\circ$; $C = 120^\circ$}
+  \end{enumerate}
+
+  \item Determina cuántos triángulos existen con los datos dados y resuélvelos:
+  \begin{enumerate}[label=\alph*)]
+    \item $a = 5$, $b = 7$, $A = 40^\circ$ \solucion{Dos: $B = 64{,}15^\circ$, $C = 75{,}85^\circ$, $c = 7{,}54$; $B = 115{,}85^\circ$, $C = 24{,}15^\circ$, $c = 3{,}18$}
+    \item $a = 3$, $b = 7$, $A = 40^\circ$ \solucion{Ninguno}
+    \item $a = 9$, $b = 7$, $A = 40^\circ$ \solucion{Uno: $B = 30{,}00^\circ$, $C = 110{,}00^\circ$, $c = 13{,}16$}
+  \end{enumerate}
+
+  \item Halla la altura y el área de un triángulo equilátero de $2{,}5$ m de lado. \solucion{$2{,}17$ m; $2{,}71$ m$^2$}
+
+  \item En un triángulo isósceles, el lado opuesto al ángulo desigual mide $7{,}4$ m y cada uno de los ángulos iguales mide $63^\circ$. Halla la altura y el área. \solucion{$h = 7{,}26$ m; $S = 26{,}87$ m$^2$}
+
+  \item Halla el área de un triángulo isósceles sabiendo que su base mide $4$ cm y el ángulo opuesto a ella, $45^\circ$. \solucion{$9{,}66$ cm$^2$}
+
+  \item Calcula el área de un triángulo en el que dos de sus lados miden $8$ m y $11$ m y forman un ángulo de $120^\circ$. \solucion{$38{,}11$ m$^2$}
+
+  \item El perímetro de un rombo es de $28$ cm y sus ángulos agudos miden $40^\circ$. ¿Cuánto miden sus diagonales? \solucion{$4{,}79$ cm; $13{,}16$ cm}
+
+  \item Calcula los ángulos de un rombo cuyo perímetro es $10$ m y cuya diagonal mayor mide $4$ m. \solucion{$73{,}74^\circ$; $106{,}26^\circ$}
+
+  \item Calcula los ángulos de un rombo cuyas diagonales miden $12$ cm y $6$ cm. \solucion{$53^\circ\,7'\,48''$; $126^\circ\,52'\,12''$}
+
+  \item Calcula el área de un decágono regular de $8$ cm de lado. \solucion{$\frac{160}{\operatorname{tg}18^\circ} \approx 492{,}43$ cm$^2$}
+
+  \item Obtén el área de un pentágono regular inscrito en una circunferencia de $30$ cm de diámetro. \solucion{$534{,}97$ cm$^2$}
+
+  \item Halla el área de un octógono regular inscrito en una circunferencia de $20$ m de radio. \solucion{$1131{,}37$ m$^2$}
+
+  \item Calcula el área de un pentágono regular de $30$ m de perímetro. \solucion{$61{,}94$ m$^2$}
+
+  \item Desde un punto que dista $25$ cm del centro de una circunferencia de radio $10$ cm, se trazan las dos tangentes a ella. Determina el ángulo que forman esas tangentes. \solucion{$47{,}16^\circ$}
+
+  % --- Problemas de alturas y distancias ---
+  \item Calcula la altura de un árbol sabiendo que desde un punto del terreno se observa su copa bajo un ángulo de $30^\circ$ y, si nos acercamos $10$ m hacia el árbol, bajo un ángulo de $60^\circ$. \solucion{$5\sqrt{3} \approx 8{,}66$ m}
+
+  \item Desde un punto $A$ del suelo se observa el punto más alto de una torre bajo un ángulo de $31^\circ$. Se avanza $40$ m en dirección a la torre y, ahora, se ve bajo un ángulo de $58^\circ$. Halla la altura de la torre y la distancia de $A$ a su pie. \solucion{$h = 38{,}48$ m; $d = 64{,}05$ m}
+
+  \item Una avioneta en vuelo horizontal se acerca a un poblado $P$ a $150$ km/h. El ángulo de depresión con el que se ve $P$ desde la avioneta es, en un momento dado, de $26^\circ$ y, $6$ segundos más tarde, de $58^\circ$. ¿Cuál es la altura del vuelo? \solucion{$175{,}39$ m}
+
+  \item Un poste estaba sujeto con un cable tensado de acero de $12{,}3$ m de longitud que formaba un ángulo de $60^\circ$ con el suelo. El cable se ha roto, pero se puede aprovechar si el anclaje al suelo se acerca $1{,}2$ m hacia la base del poste. ¿Cuáles son las longitudes de los dos trozos del cable roto? Haz un dibujo. \solucion{$11{,}75$ m y $0{,}55$ m}
+
+  \item En un observatorio astronómico comprueban que su distancia a un satélite $A$ es de $580$ km y a otro satélite $B$, de $420$ km. El ángulo que forman las dos señales recibidas es de $37^\circ$. ¿A qué distancia se encuentran entre sí ambos satélites? \solucion{$351{,}72$ km}
+
+  \item Dos exploradores se han perdido y deciden seguir caminos distintos para conseguir ayuda. Mantienen el rumbo fijo, y sus trayectorias forman un ángulo de $54^\circ$. Si uno camina a $5$ km/h y el otro a $4$ km/h, ¿a qué distancia se encuentran al cabo de $2$ horas? ¿Y después de $6$ horas? \solucion{$8{,}36$ km; $25{,}09$ km}
+
+  \item
+  \begin{minipage}[t]{0.52\linewidth}
+  Un poste está sujeto con dos cables, anclados al suelo a ambos lados de su base, como muestra la figura. Los anclajes distan $12{,}54$ m entre sí y los cables forman con el suelo ángulos de $46^\circ$ y $63^\circ$. Calcula la altura del poste y la longitud de los cables.
+
+  \solucion{Poste: $8{,}50$ m; cables: $11{,}82$ m y $9{,}54$ m}
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.42\linewidth}
+  \vspace{0pt}\centering
+  \begin{tikzpicture}[scale=0.42, >=Stealth]
+    \coordinate (L) at (0,0); \coordinate (R) at (12.54,0); \coordinate (F) at (8.209,0); \coordinate (T) at (8.209,8.5);
+    \draw[thick, black!60] (-0.4,0) -- (12.94,0);
+    \draw[line width=3pt, colorAcento!70!black] (F) -- (T);
+    \draw[thick, colorPrimario] (L) -- (T) -- (R);
+    \pic[draw, colorPrimario, angle radius=0.65cm, "\scriptsize$46^\circ$", angle eccentricity=1.6] {angle = F--L--T};
+    \pic[draw, colorPrimario, angle radius=0.55cm, "\scriptsize$63^\circ$", angle eccentricity=1.7] {angle = T--R--F};
+    \draw[<->, black!70] (0,-0.7) -- node[below, font=\scriptsize] {$12{,}54$ m} (12.54,-0.7);
+  \end{tikzpicture}
+  \end{minipage}
+
+  \item
+  \begin{minipage}[t]{0.52\linewidth}
+  Halla la altura de la torre y la anchura del río de la figura, suponiendo que el punto más alto de la torre cae verticalmente sobre la orilla. Desde el primer punto de observación, situado $8$ m antes de la orilla, la torre se ve bajo un ángulo de $45^\circ$, y desde la orilla, bajo un ángulo de $60^\circ$.
+
+  \solucion{Torre: $18{,}93$ m; río: $10{,}93$ m}
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.42\linewidth}
+  \vspace{0pt}\centering
+  \begin{tikzpicture}[scale=0.2, >=Stealth]
+    \coordinate (P) at (0,0); \coordinate (Q) at (8,0); \coordinate (F) at (18.93,0); \coordinate (T) at (18.93,18.93);
+    \fill[colorSecundario!40] (8,0) rectangle (18.93,-2.2);
+    \fill[black!35] (18.93,-2.2) rectangle (22,18.93);
+    \draw[thick, black!60] (-1,0) -- (8,0);
+    \draw[thick, colorPrimario] (P) -- (T); \draw[thick, colorPrimario] (Q) -- (T);
+    \pic[draw, colorPrimario, angle radius=0.6cm, "\scriptsize$45^\circ$", angle eccentricity=1.65] {angle = F--P--T};
+    \pic[draw, colorPrimario, angle radius=0.6cm, "\scriptsize$60^\circ$", angle eccentricity=1.65] {angle = F--Q--T};
+    \draw[<->, black!70] (0,-1.4) -- node[below, font=\scriptsize] {$8$ m} (8,-1.4);
+  \end{tikzpicture}
+  \end{minipage}
+
+  \item
+  \begin{minipage}[t]{0.52\linewidth}
+  Calcula la distancia entre los puntos $A$ y $C$, situados en orillas opuestas de un río, sabiendo que $AB = 50$ m, $\widehat{A} = 38^\circ$ y $\widehat{B} = 98^\circ$.
+
+  \solucion{$AC = 71{,}28$ m}
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.42\linewidth}
+  \vspace{0pt}\centering
+  \begin{tikzpicture}[scale=0.055]
+    \coordinate (A) at (0,0); \coordinate (B) at (50,0); \coordinate (C) at (56.17,43.88);
+    \fill[colorSecundario!25] (-8,14) .. controls (20,20) and (45,8) .. (72,18) -- (72,32) .. controls (45,22) and (20,34) .. (-8,28) -- cycle;
+    \draw[thick, colorPrimario] (A) -- (B) node[midway, below, font=\scriptsize] {$50$ m};
+    \draw[thick, dashed, colorPrimario] (A) -- (C) (B) -- (C);
+    \pic[draw, black!70, angle radius=0.55cm, "\scriptsize$38^\circ$", angle eccentricity=1.7] {angle = B--A--C};
+    \pic[draw, black!70, angle radius=0.4cm, "\scriptsize$98^\circ$", angle eccentricity=1.9] {angle = C--B--A};
+    \foreach \p/\pos in {A/below left, B/below right, C/above} {\fill (\p) circle (1); \node[\pos, font=\small] at (\p) {$\p$};}
+  \end{tikzpicture}
+  \end{minipage}
+
+  \item
+  \begin{minipage}[t]{0.52\linewidth}
+  Para medir la longitud de un estanque, desde un punto exterior se miden las distancias a sus extremos, $200$ m y $250$ m, y el ángulo que forman ambas visuales, $52^\circ$. ¿Qué longitud tiene el estanque?
+
+  \solucion{$202{,}32$ m}
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.42\linewidth}
+  \vspace{0pt}\centering
+  \begin{tikzpicture}[scale=0.0135]
+    \coordinate (V) at (0,0); \coordinate (E1) at ({200*cos(26)},{200*sin(26)}); \coordinate (E2) at ({250*cos(26)},{-250*sin(26)});
+    \fill[colorSecundario!25, draw=colorSecundario] (E1) .. controls ($(E1)+(45,10)$) and ($(E2)+(45,20)$) .. (E2) .. controls ($(E2)+(-35,30)$) and ($(E1)+(-35,-40)$) .. (E1) -- cycle;
+    \draw[thick, colorPrimario] (E1) -- (V) -- (E2);
+    \draw[dashed, colorAcento, thick] (E1) -- (E2);
+    \node[above, font=\scriptsize, rotate=26] at ($(V)!0.5!(E1)$) {$200$ m};
+    \node[below, font=\scriptsize, rotate=-26] at ($(V)!0.5!(E2)$) {$250$ m};
+    \pic[draw, black!70, angle radius=0.5cm, "\scriptsize$52^\circ$", angle eccentricity=1.7] {angle = E2--V--E1};
+  \end{tikzpicture}
+  \end{minipage}
+
+  \item Para medir la altura de una nube se han hecho dos observaciones simultáneas desde los puntos $A$ y $B$, que distan entre sí $1$ km y están situados al nivel del mar. La inclinación de la visual desde $A$ a la nube, respecto de la horizontal, es de $47^\circ$. Los ángulos que forman las visuales desde $A$ y desde $B$ con la recta $AB$ son, respectivamente, $38^\circ$ y $53^\circ$. Calcula la altura de la nube respecto del nivel del mar. \textit{(Pista: resuelve primero el triángulo formado por $A$, $B$ y la nube.)} \solucion{$0{,}58$ km}
+
+  \item
+  \begin{minipage}[t]{0.52\linewidth}
+  En la figura, $h$ representa la altura de una antena situada sobre un edificio de $30$ m de altura. Desde un punto del suelo se ve el extremo superior del edificio bajo un ángulo de $45^\circ$, y desde otro punto, $51$ m más alejado, se ve el extremo de la antena bajo un ángulo de $30^\circ$. Calcula la altura $h$ de la antena.
+
+  \solucion{$16{,}77$ m}
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.42\linewidth}
+  \vspace{0pt}\centering
+  \begin{tikzpicture}[scale=0.062, >=Stealth]
+    \coordinate (P) at (0,0); \coordinate (Q) at (51,0); \coordinate (F) at (81,0); \coordinate (E) at (81,30); \coordinate (T) at (81,46.77);
+    \fill[black!15] (81,0) rectangle (88,30);
+    \draw[thick, black!60] (-2,0) -- (89,0);
+    \draw[line width=1.5pt, colorAcento] (E) -- (T);
+    \draw[thick, colorPrimario] (P) -- (T); \draw[thick, colorSecundario] (Q) -- (E);
+    \pic[draw, colorPrimario, angle radius=0.6cm, "\scriptsize$30^\circ$", angle eccentricity=1.65] {angle = F--P--T};
+    \pic[draw, colorSecundario, angle radius=0.5cm, "\scriptsize$45^\circ$", angle eccentricity=1.75] {angle = F--Q--E};
+    \draw[<->, black!70] (0,-3.5) -- node[below, font=\scriptsize] {$51$ m} (51,-3.5);
+    \node[font=\scriptsize, rotate=90] at (84.5,15) {$30$ m};
+    \node[left, font=\scriptsize, colorAcento!90!black] at (81,38.4) {$h$};
+  \end{tikzpicture}
+  \end{minipage}
+
+  \item
+  \begin{minipage}[t]{0.52\linewidth}
+  Una torre se levanta en el fondo de un foso. Desde un punto del borde del foso se ve la parte más alta de la torre con un ángulo de elevación de $48^\circ$ y su base con un ángulo de depresión de $20^\circ$. Si nos alejamos $50$ m en línea recta, el ángulo de elevación hacia la parte más alta es de $30^\circ$. Halla la altura total de la torre.
+
+  \solucion{$79{,}82$ m}
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.42\linewidth}
+  \vspace{0pt}\centering
+  \begin{tikzpicture}[scale=0.045, >=Stealth]
+    \coordinate (B) at (0,-19.70); \coordinate (T) at (0,60.12); \coordinate (Q) at (54.12,0); \coordinate (P) at (104.12,0); \coordinate (G) at (0,0);
+    \fill[colorSecundario!20] (-8,0) rectangle (54.12,-19.70);
+    \fill[black!30] (-8,-19.70) rectangle (0,60.12);
+    \draw[thick, black!60] (54.12,0) -- (107,0);
+    \draw[thick, colorPrimario] (Q) -- (T); \draw[thick, colorPrimario] (P) -- (T);
+    \draw[thick, dashed, colorAcento] (Q) -- (B);
+    \draw[dashed, black!40] (G) -- (Q);
+    \pic[draw, colorPrimario, angle radius=0.55cm, "\scriptsize$48^\circ$", angle eccentricity=1.65, pic text options={xshift=-2pt, yshift=-1pt}] {angle = T--Q--G};
+    \pic[draw, colorAcento, angle radius=0.65cm, "\scriptsize$20^\circ$", angle eccentricity=1.6, pic text options={xshift=-3pt, yshift=-3pt}] {angle = G--Q--B};
+    \pic[draw, colorPrimario, angle radius=0.6cm, "\scriptsize$30^\circ$", angle eccentricity=1.7] {angle = T--P--Q};
+    \draw[<->, black!70] (54.12,-5) -- node[below, font=\scriptsize] {$50$ m} (104.12,-5);
+  \end{tikzpicture}
+  \end{minipage}
+
+  \item
+  \begin{minipage}[t]{0.52\linewidth}
+  Dos puentes levadizos iguales cubren un canal de $18$ m de anchura (cada uno mide la mitad cuando está bajado). Si ambos se elevan $33^\circ$, ¿cuál es la distancia entre sus extremos $A$ y $B$?
+
+  \solucion{$2{,}90$ m}
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.42\linewidth}
+  \vspace{0pt}\centering
+  \begin{tikzpicture}[scale=0.32, >=Stealth]
+    \coordinate (L) at (0,0); \coordinate (R) at (18,0);
+    \coordinate (A) at ({9*cos(33)},{9*sin(33)}); \coordinate (B) at ({18-9*cos(33)},{9*sin(33)});
+    \fill[colorSecundario!20] (0,-1.2) rectangle (18,0);
+    \draw[line width=2.5pt, colorAcento!80!black] (L) -- (A); \draw[line width=2.5pt, colorAcento!80!black] (R) -- (B);
+    \draw[dashed, black!40] (A) -- ({9*cos(33)},0) (B) -- ({18-9*cos(33)},0);
+    \pic[draw, black!70, angle radius=0.6cm, "\scriptsize$33^\circ$", angle eccentricity=1.7] {angle = R--L--A};
+    \pic[draw, black!70, angle radius=0.6cm, "\scriptsize$33^\circ$", angle eccentricity=1.7] {angle = B--R--L};
+    \node[above, font=\scriptsize] at (A) {$A$}; \node[above, font=\scriptsize] at (B) {$B$};
+    \draw[<->, black!70] (0,-1.9) -- node[below, font=\scriptsize] {$18$ m} (18,-1.9);
+  \end{tikzpicture}
+  \end{minipage}
+
+  \item
+  \begin{minipage}[t]{0.52\linewidth}
+  Desde lo alto de una torre de $40$ m de altura se ve el tope de otra más alta con un ángulo de elevación de $70^\circ$. Si las torres están separadas $20$ m, ¿qué longitud tiene la escalera que conecta los topes de ambas torres? ¿Qué altura tiene la torre más alta?
+
+  \solucion{Escalera: $58{,}48$ m; torre: $94{,}95$ m}
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.42\linewidth}
+  \vspace{0pt}\centering
+  \begin{tikzpicture}[scale=0.042, >=Stealth]
+    \coordinate (H) at (0,94.95); \coordinate (S) at (20,40); \coordinate (K) at (0,40);
+    \fill[black!25] (-8,0) rectangle (0,94.95);
+    \fill[black!25] (20,0) rectangle (27,40);
+    \draw[thick, black!60] (-10,0) -- (30,0);
+    \draw[line width=1.5pt, colorAcento!80!black] (S) -- (H);
+    \draw[dashed, black!50] (S) -- (K);
+    \pic[draw, black!70, angle radius=0.5cm, "\scriptsize$70^\circ$", angle eccentricity=1.7] {angle = H--S--K};
+    \draw[<->, black!70] (0,-4) -- node[below, font=\scriptsize] {$20$ m} (20,-4);
+    \node[right, font=\scriptsize] at (27,20) {$40$ m};
+  \end{tikzpicture}
+  \end{minipage}
+
+  \item
+  \begin{minipage}[t]{0.52\linewidth}
+  Una persona cuyos ojos están a $2$ m del suelo se encuentra a $10$ m de un pedestal de altura $p$, sobre el que hay una estatua de altura $m$. Desde sus ojos, el punto más alto del pedestal se ve con una elevación de $\alpha = 10^\circ$, y el ángulo entre esa visual y la dirigida a lo alto de la estatua es $\beta = 15^\circ$. Calcula la altura del pedestal y la de la estatua.
+
+  \solucion{$p = 3{,}76$ m; $m = 2{,}90$ m}
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.42\linewidth}
+  \vspace{0pt}\centering
+  \begin{tikzpicture}[scale=0.42, >=Stealth]
+    \coordinate (O) at (0,2); \coordinate (K) at (10,2); \coordinate (Pt) at (10,3.763); \coordinate (St) at (10,6.663);
+    \draw[thick, black!60] (-0.5,0) -- (11.5,0);
+    \draw[line width=2pt, black!70] (0,0) -- (O);
+    \fill[colorAcento!50] (9.5,0) rectangle (10.5,3.763);
+    \fill[colorPrimario!50] (9.75,3.763) rectangle (10.25,6.663);
+    \draw[dashed, black!50] (O) -- (K);
+    \draw[thick, colorPrimario] (O) -- (Pt); \draw[thick, colorSecundario] (O) -- (St);
+    \pic[draw, black!70, angle radius=1.45cm, "\scriptsize$\alpha$", angle eccentricity=1.28, pic text options={yshift=-1pt}] {angle = K--O--Pt};
+    \pic[draw, black!70, angle radius=1.1cm, "\scriptsize$\beta$", angle eccentricity=1.32, pic text options={yshift=1pt}] {angle = Pt--O--St};
+    \node[right, font=\scriptsize] at (10.5,1.8) {$p$}; \node[right, font=\scriptsize] at (10.3,5.2) {$m$};
+    \node[left, font=\scriptsize] at (0,1) {$2$};
+    \draw[<->, black!70] (0,-0.6) -- node[below, font=\scriptsize] {$10$ m} (10,-0.6);
+  \end{tikzpicture}
+  \end{minipage}
+
+  \item
+  \begin{minipage}[t]{0.52\linewidth}
+  En la figura, el triángulo $ABC$ es rectángulo en $B$, $AB = 18$, $\angle BDC = 72^\circ$ y $\angle ACD = 42^\circ$. Calcula $x = AD$ y $h = BC$.
+
+  \solucion{$h = 6\sqrt{3} \approx 10{,}39$; $x = 14{,}62$}
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.42\linewidth}
+  \vspace{0pt}\centering
+  \begin{tikzpicture}[scale=0.27, >=Stealth]
+    \coordinate (A) at (0,0); \coordinate (B) at (18,0); \coordinate (C) at (18,10.392); \coordinate (D) at (14.623,0);
+    \draw[thick, colorPrimario] (A) -- (B) -- (C) -- cycle;
+    \draw[thick, colorPrimario] (D) -- (C);
+    \draw[black!60] (17.3,0) -- (17.3,0.7) -- (18,0.7);
+    \pic[draw, black!70, angle radius=0.5cm, "\scriptsize$72^\circ$", angle eccentricity=1.75] {angle = B--D--C};
+    \pic[draw, black!70, angle radius=0.9cm, "\scriptsize$42^\circ$", angle eccentricity=1.4] {angle = A--C--D};
+    \node[below left] at (A) {$A$}; \node[below right] at (B) {$B$}; \node[above] at (C) {$C$}; \node[below] at (D) {$D$};
+    \node[above, font=\small] at (7.3,0) {$x$}; \node[right, font=\small] at (18,5.2) {$h$};
+    \draw[<->, black!70] (0,-1.8) -- node[below, font=\scriptsize] {$18$} (18,-1.8);
+  \end{tikzpicture}
+  \end{minipage}
+
+  \item Para calcular la altura de la torre Eiffel sin llegar hasta su base $O$, un ingeniero toma dos puntos $A$ y $B$ del suelo, separados $180$ m. Desde $A$ ve la cúspide $P$ con un ángulo de elevación de $40{,}6^\circ$, y mide además los ángulos $\angle PAB = 70^\circ$ y $\angle PBA = 85^\circ$. ¿Cuál es la altura de la torre? \textit{(Pista: resuelve primero el triángulo $ABP$, que no es horizontal.)} \solucion{$276{,}1$ m}
+\end{enumerate}

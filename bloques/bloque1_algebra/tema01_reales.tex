@@ -408,7 +408,8 @@ $$|x - c| > a \iff x < c - a \quad \text{o bien} \quad x > c + a \iff x \in (-\i
 Esta unión coincide exactamente con el \textbf{complementario} del entorno cerrado en toda la recta real:
 $$(-\infty, \ c - a) \cup (c + a, \ +\infty) = \mathbb{R} \setminus [c - a, \ c + a]$$
 De igual modo, si la desigualdad incluye la igualdad ($|x - c| \ge a$), las semirrectas pasan a ser cerradas:
-$$|x - c| \ge a \iff x \le c - a \quad \text{o bien} \quad x \ge c + a \iff x \in (-\infty, \ c - a] \cup [c + a, \ +\infty) = \mathbb{R} \setminus (c - a, \ c + a)$$
+$$|x - c| \ge a \iff x \le c - a \quad \text{o bien} \quad x \ge c + a$$
+$$\iff x \in (-\infty, \ c - a] \cup [c + a, \ +\infty) = \mathbb{R} \setminus (c - a, \ c + a)$$
 
 \begin{center}
 \begin{tikzpicture}[x=1.1cm, y=1cm, >=Stealth]
@@ -471,8 +472,10 @@ $$|x - c| \ge a \iff x \le c - a \quad \text{o bien} \quad x \ge c + a \iff x \i
 \begin{align*}
   \text{Proximidad estricta:} & \quad |x - c| < d \iff -d < x - c < d \iff x \in (c - d, \ c + d) = E_d(c) \\[0.4em]
   \text{Proximidad amplia:} & \quad |x - c| \le d \iff -d \le x - c \le d \iff x \in [c - d, \ c + d] = \bar{E}_d(c) \\[0.4em]
-  \text{Lejanía estricta:} & \quad |x - c| > a \iff x < c - a \enspace \text{o} \enspace x > c + a \iff x \in (-\infty, c - a) \cup (c + a, \infty) \\[0.4em]
-  \text{Lejanía amplia:} & \quad |x - c| \ge a \iff x \le c - a \enspace \text{o} \enspace x \ge c + a \iff x \in (-\infty, c - a] \cup [c + a, \infty)
+  \text{Lejanía estricta:} & \quad |x - c| > a \iff x < c - a \enspace \text{o} \enspace x > c + a \\
+  & \quad \phantom{|x - c| > a} \iff x \in (-\infty, c - a) \cup (c + a, \infty) \\[0.4em]
+  \text{Lejanía amplia:} & \quad |x - c| \ge a \iff x \le c - a \enspace \text{o} \enspace x \ge c + a \\
+  & \quad \phantom{|x - c| \ge a} \iff x \in (-\infty, c - a] \cup [c + a, \infty)
 \end{align*}
 \end{cajadestacada}
 
@@ -491,11 +494,13 @@ Analicemos diversas situaciones prácticas aplicando las equivalencias métricas
   $$|x| < 6 \iff -6 < x < 6 \iff x \in (-6, 6) = E_6(0)$$
 
   \item \textbf{Inecuación de lejanía con respecto a un centro:}
-  $$|x - 4| > 3 \iff x - 4 < -3 \enspace \text{o} \enspace x - 4 > 3 \iff x < 1 \enspace \text{o} \enspace x > 7 \iff x \in (-\infty, 1) \cup (7, \infty)$$
+  $$|x - 4| > 3 \iff x - 4 < -3 \enspace \text{o} \enspace x - 4 > 3$$
+  $$\iff x < 1 \enspace \text{o} \enspace x > 7 \iff x \in (-\infty, 1) \cup (7, \infty)$$
   Geométricamente, son los puntos que distan de $4$ más de $3$ unidades, es decir, $\mathbb{R} \setminus [1, 7]$.
 
   \item \textbf{Inecuación con centro negativo:}
-  $$|x + 3| \le 2 \iff |x - (-3)| \le 2 \iff -2 \le x + 3 \le 2 \iff -5 \le x \le -1 \iff x \in [-5, -1]$$
+  $$|x + 3| \le 2 \iff |x - (-3)| \le 2 \iff -2 \le x + 3 \le 2$$
+  $$\iff -5 \le x \le -1 \iff x \in [-5, -1]$$
   Se trata del entorno cerrado $\bar{E}_2(-3)$, centrado en $-3$ y con radio $2$.
 
   \item \textbf{Inecuación con coeficiente multiplicativo en la variable:}
@@ -679,7 +684,7 @@ En 1614, el matemático escocés \textbf{John Napier} (Neper) ideó los \textbf{
   \item Las \textbf{divisiones} pasaban a ser \textbf{restas}: $\log(A / B) = \log A - \log B$.
   \item Las \textbf{potencias} se reducían a un producto ordinario: $\log(A^k) = k \cdot \log A$.
 \end{itemize}
-Para poner esto en práctica, durante más de 350 años —hasta la llegada de las calculadoras de bolsillo en los años 70— científicos e ingenieros utilizaron libros de \textbf{tablas de logaritmos}. Para multiplicar dos números grandes, buscaban sus logaritmos en la tabla, los sumaban con lápiz y papel y comprobaban qué número correspondía a ese resultado. El célebre matemático Pierre-Simon Laplace afirmó que los logaritmos \textit{«habían duplicado la vida de los astrónomos al ahorrarles meses de cálculos»}.
+Para poner esto en práctica, durante más de 350 años ---hasta la llegada de las calculadoras de bolsillo en los años 70--- científicos e ingenieros utilizaron libros de \textbf{tablas de logaritmos}. Para multiplicar dos números grandes, buscaban sus logaritmos en la tabla, los sumaban con lápiz y papel y comprobaban qué número correspondía a ese resultado. El célebre matemático Pierre-Simon Laplace afirmó que los logaritmos \textit{«habían duplicado la vida de los astrónomos al ahorrarles meses de cálculos»}.
 
 \subsubsection*{¿Para qué sirven los logaritmos hoy en día?}
 Aunque hoy cualquier calculadora electrónica realiza productos al instante, los logaritmos siguen siendo una herramienta imprescindible por dos razones fundamentales:
@@ -853,7 +858,8 @@ Un cultivo de microorganismos cuenta inicialmente con $2\,000$ bacterias y se ob
   $$\log 3 = \log\left(2^{\frac{t}{3}}\right) = \frac{t}{3} \log 2 \implies t = 3 \cdot \frac{\log 3}{\log 2} \approx 3 \cdot \frac{0{,}4771}{0{,}3010} \approx 4{,}755 \text{ horas}$$
   Aproximadamente $4$ horas y $45$ minutos. Observa que el tiempo necesario para triplicarse es independiente del tamaño inicial $p_0$.
   \item \textbf{Tiempo para alcanzar una cota de saturación de $40\,000$ bacterias:}
-  $$40\,000 = 2\,000 \cdot 2^{\frac{t}{3}} \iff 20 = 2^{\frac{t}{3}} \implies \frac{t}{3} = \frac{\log 20}{\log 2} \implies t = 3 \cdot \frac{\log 20}{\log 2} \approx 3 \cdot \frac{1{,}3010}{0{,}3010} \approx 12{,}97 \text{ horas}$$
+  $$40\,000 = 2\,000 \cdot 2^{\frac{t}{3}} \iff 20 = 2^{\frac{t}{3}} \implies \frac{t}{3} = \frac{\log 20}{\log 2}$$
+  $$\implies t = 3 \cdot \frac{\log 20}{\log 2} \approx 3 \cdot \frac{1{,}3010}{0{,}3010} \approx 12{,}97 \text{ horas}$$
 \end{enumerate}
 \end{ejemplo}
 
@@ -900,7 +906,8 @@ Se depositan $3\,000\text{ \euro}$ en una cuenta bancaria a un tipo de interés 
   \item \textbf{Tiempo para alcanzar $5\,000\text{ \euro}$ con capitalización trimestral ($n = 4$):}
   $$5\,000 = 3\,000 \cdot \left(1 + \frac{4}{400}\right)^{4t} \iff \frac{5}{3} = (1{,}01)^{4t}$$
   Tomando logaritmos:
-  $$\log(5/3) = 4t \cdot \log(1{,}01) \implies t = \frac{\log(5/3)}{4 \cdot \log(1{,}01)} \approx \frac{0{,}22185}{4 \cdot 0{,}004321} \approx \frac{0{,}22185}{0{,}017286} \approx 12{,}83 \text{ años}$$
+  $$\log(5/3) = 4t \cdot \log(1{,}01) \implies t = \frac{\log(5/3)}{4 \cdot \log(1{,}01)}$$
+  $$\approx \frac{0{,}22185}{4 \cdot 0{,}004321} \approx \frac{0{,}22185}{0{,}017286} \approx 12{,}83 \text{ años}$$
   Deberán transcurrir aproximadamente $12$ años y $10$ meses.
 \end{enumerate}
 \end{ejemplo}

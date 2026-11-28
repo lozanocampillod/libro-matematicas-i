@@ -1,5 +1,7 @@
 \usepackage[spanish,es-nodecimaldot]{babel}
-\usepackage[utf8]{inputenc}
+% Con LuaLaTeX (necesario para el margen matemático) la entrada UTF-8 debe pasar por luainputenc
+% para que los caracteres como °, º o ¿ se traduzcan bien a la codificación T1.
+\ifdefined\directlua\usepackage[utf8]{luainputenc}\else\usepackage[utf8]{inputenc}\fi
 \usepackage[T1]{fontenc}
 \usepackage{lmodern}
 \usepackage{tgheros}
@@ -32,8 +34,8 @@
   a4paper,
   top=22mm,
   bottom=22mm,
-  left=20mm,
-  right=20mm,
+  inner=20mm,
+  outer=32mm,
   headheight=26pt,
   headsep=12pt,
   footskip=20pt
@@ -42,3 +44,13 @@
 \usetikzlibrary{babel,calc,shapes.geometric,angles,quotes,intersections,decorations.markings,arrows.meta}
 \pgfplotsset{compat=1.18}
 \tcbuselibrary{skins,breakable}
+
+% Margen exterior con símbolos y figuras matemáticas (como en cuaderno_plantilla, algo menos denso).
+% Necesita LuaLaTeX: ver .latexmkrc y config/florilegium/.
+\usepackage[grown,theme=math,density=0.1]{florilegium}
+% Sin margen en la portada: allí la mezcla matemática ocupa el centro de la página (ver main.tex).
+\newif\ifmargenmatematico \margenmatematicotrue
+\let\margenmatematicoOriginal\margingardengrown
+\renewcommand\margingardengrown{\ifmargenmatematico\margenmatematicoOriginal\fi}
+% Versión para imprimir sin símbolos en el margen: main-sin-simbolos.tex define \LibroSinSimbolos.
+\ifdefined\LibroSinSimbolos \renewcommand\margingardengrown{}\fi

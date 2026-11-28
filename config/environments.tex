@@ -133,9 +133,9 @@
 % Macro para respuestas a la derecha en ejercicios propuestos
 \newcommand{\solucion}[1]{%
   \ifmmode
-    \text{\hfill\fontsize{8}{10}\selectfont\montserratsemi\color{colorSolucion}[\,Sol:\,\normalfont#1\montserratsemi\,]}%
+    \text{\hfill\mbox{\fontsize{8}{10}\selectfont\montserratsemi\color{colorSolucion}[\,Sol:\,\normalfont#1\montserratsemi\,]}}%
   \else
-    \hfill{\fontsize{8}{10}\selectfont\montserratsemi\color{colorSolucion}[\,Sol:\,\normalfont#1\montserratsemi\,]}%
+    {\unskip\nobreak\hfil\penalty50\hskip1em\hbox{}\nobreak\hfil\mbox{\fontsize{8}{10}\selectfont\montserratsemi\color{colorSolucion}[\,Sol:\,\normalfont#1\montserratsemi\,]}\parfillskip=0pt\finalhyphendemerits=0\par}%
   \fi
 }
 \newcommand{\sol}[1]{\solucion{#1}}
